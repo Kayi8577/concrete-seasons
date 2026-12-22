@@ -1,7 +1,7 @@
 /* Concrete Seasons — service worker.
-   Cache-first so the game is fully playable offline / in airplane mode.
+   Network-first so the game is fully playable offline / in airplane mode.
    Bump CACHE_VERSION on every release so clients pick up new files. */
-const CACHE_VERSION = 'cs-v40';
+const CACHE_VERSION = 'cs-v41';
 const ASSETS = [
   './',
   './index.html',
@@ -21,6 +21,8 @@ const ASSETS = [
   './js/game.js',
   './js/ui.js',
   './js/main.js',
+  './js/radio.js',
+  './nyc/index.html',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
@@ -98,7 +100,7 @@ self.addEventListener('install', (e) => {
 self.addEventListener('activate', (e) => {
   e.waitUntil(
     caches.keys()
-      .then((keys) => Promise.all(keys.filter((k) => k !== CACHE_VERSION).map((k) => caches.delete(k))))
+      .then((keys) => Promise.all(keys.filter((k) => /^cs-v\d+$/.test(k) && k !== CACHE_VERSION).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -106,13 +108,14 @@ self.addEventListener('activate', (e) => {
 /* Network-first, cache fallback: online players always get the newest build,
    offline players (airplane mode) get the last cached one. */
 self.addEventListener('fetch', (e) => {
-  if (e.request.method !== 'GET') return;
+  if (e.request.method !== 'GET' || !e.request.url.startsWith(self.registration.scope)) return;
   e.respondWith(
     // no-cache: always revalidate with the server when online (avoids the
     // browser's heuristic HTTP cache serving stale JS); offline falls back
     // to the last cached copy.
     fetch(e.request, { cache: 'no-cache' })
       .then((res) => {
+        if (!res.ok) return res;
         const copy = res.clone();
         caches.open(CACHE_VERSION).then((c) => c.put(e.request, copy));
         return res;

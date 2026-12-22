@@ -14,6 +14,7 @@
     const startMoney = { cozy: 500, standard: 400, challenging: 300 }[player.difficulty] || CS.START_MONEY;
     return {
       saveVersion: CS.SAVE_VERSION,
+      newYork: null,
       slot,
       player: Object.assign({
         money: startMoney, energy: 100,
@@ -42,6 +43,7 @@
     S = state;
     // ---- migrations & Phase-2 defaults (works for v1 saves too) ----
     S.saveVersion = CS.SAVE_VERSION;
+    S.newYork = S.newYork || null;
     S.flags = S.flags || {};
     S.player.pref = S.player.pref || 'discover';
     S.phone = S.phone || {};              // npcId/'hp' -> {msgs:[{from,text,day}], unread, repliedDay}
@@ -3209,16 +3211,24 @@
     S.player.scene = S.playerRT.scene;
     S.player.x = S.playerRT.x;
     S.player.y = S.playerRT.y;
+    return G.writeSlot(slot, S);
+  };
+
+  // Also accepts a dormant slot from the title screen. Only rotate a valid,
+  // distinct snapshot, so returning from the city cannot erase the last backup.
+  G.writeSlot = function (slot, data, recovered = false) {
     const clean = {};
-    for (const k of Object.keys(S)) {
+    for (const k of Object.keys(data)) {
       if (['playerRT', 'npcRT', 'petRT', 'animT'].includes(k)) continue;
-      clean[k] = S[k];
+      clean[k] = data[k];
     }
     try {
       const key = SLOT_KEY(slot);
       const prev = localStorage.getItem(key);
-      if (prev) localStorage.setItem(key + '_bak', prev); // rolling backup
-      localStorage.setItem(key, JSON.stringify(clean));
+      const raw = JSON.stringify(clean);
+      if (prev === raw) return true;
+      if (!recovered && parseSave(prev)) localStorage.setItem(key + '_bak', prev);
+      localStorage.setItem(key, raw);
       return true;
     } catch (e) {
       CS.ui.toast('Save failed: ' + e.message);
@@ -3268,7 +3278,7 @@
     if (!data) return 'That file is not a valid Concrete Seasons save.';
     // first empty slot, else refuse (never silently overwrite)
     let slot = -1;
-    for (let i = 0; i < 3; i++) if (!localStorage.getItem(SLOT_KEY(i))) { slot = i; break; }
+    for (let i = 0; i < 3; i++) if (!localStorage.getItem(SLOT_KEY(i)) && !G.loadSlot(i)) { slot = i; break; }
     if (slot === -1) return 'All three slots are full — delete one first, then import again.';
     data.slot = slot;
     localStorage.setItem(SLOT_KEY(slot), JSON.stringify(data));
@@ -3285,7 +3295,10 @@
       pet: d.pet ? d.pet.name : '',
     };
   };
-  G.deleteSlot = function (slot) { localStorage.removeItem(SLOT_KEY(slot)); };
+  G.deleteSlot = function (slot) {
+    localStorage.removeItem(SLOT_KEY(slot));
+    localStorage.removeItem(SLOT_KEY(slot) + '_bak');
+  };
 
   /* ================= cheats ================= */
   G.cheat = function (raw) {

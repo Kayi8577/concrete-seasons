@@ -8,7 +8,7 @@
 <title>Concrete Seasons</title>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css?v=40">
+<link rel="stylesheet" href="css/style.css?v=41">
 </head>
 <body>
 
@@ -36,6 +36,37 @@
       <h1>Concrete <span>Seasons</span></h1>
       <p class="subtitle">a Harbor Point life · fully offline</p>
     </div>
+    <section class="city-ticket" aria-label="New York Radio">
+      <button type="button" id="city-start" class="city-launch">
+        <svg class="city-art" viewBox="0 0 190 138" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">
+          <circle cx="132" cy="40" r="28" fill="#ffd17d"/>
+          <path d="M18 119V91h13V75h11v20h15V64h21V42h12V27h3v15h10v42h8V71h15v12h23V67h15v-8h11v22h18v39Z" fill="#adcdc4"/>
+          <path d="M21 126v-18h8V89h17v11h11V77h9v-9h11v9h8v27h18V84h12v11h20v-9h20V75h19v17h20v34Z" fill="#678f92"/>
+          <path d="M0 114h190v25H0Z" fill="#3f9297"/>
+          <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke="#ffdda2" stroke-width="2.5" d="M57 121h35m13 7h19m25-8h15m-83 12h6m61 0h20"/>
+            <path stroke="#45363a" stroke-width="3.1" d="M26 32L196 -2 M82 45l20-27h8l18 27"/>
+            <path stroke="#363445" stroke-width="8" d="M87 19l34-6"/>
+            <path d="M92 18l22-4" stroke="#ffbc55" stroke-width="3.3" stroke-dasharray="2 5"/>
+            <rect x="58" y="42" width="93" height="58" rx="9" fill="#e44d39" stroke="#4a3432" stroke-width="3.4"/>
+            <path d="M60 50h89v29H60Z" fill="#25526a" stroke="#392f30" stroke-width="3"/>
+            <path d="M62 53h18L62 70zm22 0h18L83 72zm24 0h18l-18 17zm21 0h18l-18 18z" fill="#69afbc"/>
+            <path d="M81 51v27m24-27v27m22-27v27" stroke="#473739" stroke-width="3.3"/>
+            <path d="M68 88h9m16 0h22m17 0h9" stroke="#ffeab5" stroke-width="4"/>
+          </g>
+        </svg>
+        <span class="city-overline">FM 88.6 &nbsp; · &nbsp; 紐約漫遊</span>
+        <strong>New York Radio</strong>
+        <span class="city-cta">Explore in 3D <span aria-hidden="true">→</span></span>
+      </button>
+      <div class="city-options">
+        <label for="city-profile" id="city-label">Travel with</label>
+        <select id="city-profile" aria-label="Save for New York Radio"></select>
+        <div id="city-info"></div>
+        <label id="city-copy" hidden><input type="checkbox" id="city-copy-input"> Start with my solo trip</label>
+      </div>
+    </section>
+    <h2 class="town-head">Harbor Point <span>Original life sim</span></h2>
     <div id="slot-list" class="slot-list"></div>
     <p class="menu-footnote">Saves are stored on this device. No account, no internet needed.</p>
     <p class="menu-footnote"><button id="menu-import" class="link-btn">Import a save file…</button></p>
@@ -200,6 +231,8 @@
   <div id="panel-menu" class="panel hidden">
     <div class="panel-head"><h3>Menu</h3><button class="panel-close">✕</button></div>
     <div class="menu-list">
+      <button id="menu-city" class="btn wide">New York Radio · 紐約漫遊 <span aria-hidden="true">→</span></button>
+      <div id="menu-city-info"></div>
       <button id="menu-save" class="btn wide">Save Game</button>
       <button id="menu-export" class="btn wide ghost">Export Save to File</button>
       <button id="menu-mainmenu" class="btn wide ghost">Save &amp; Quit to Menu</button>
@@ -263,21 +296,29 @@
 </div>
 
 <!-- content (data-driven; load order: constants → world → things → people → words) -->
-<script src="js/data/core.js?v=40"></script>
-<script src="js/data/world.js?v=40"></script>
-<script src="js/data/economy.js?v=40"></script>
-<script src="js/data/npcs.js?v=40"></script>
-<script src="js/data/schedules.js?v=40"></script>
-<script src="js/data/dialogue.js?v=40"></script>
-<script src="js/data/festivals.js?v=40"></script>
-<script src="js/data/arcs.js?v=40"></script>
-<script src="js/data/events.js?v=40"></script>
+<dialog id="city-window" aria-label="New York Radio">
+  <div id="city-loading">
+    <strong>New York Radio</strong>
+    <p id="city-message" role="status"></p>
+    <button class="btn" id="city-back">Go back</button>
+  </div>
+</dialog>
+<script src="js/data/core.js?v=41"></script>
+<script src="js/data/world.js?v=41"></script>
+<script src="js/data/economy.js?v=41"></script>
+<script src="js/data/npcs.js?v=41"></script>
+<script src="js/data/schedules.js?v=41"></script>
+<script src="js/data/dialogue.js?v=41"></script>
+<script src="js/data/festivals.js?v=41"></script>
+<script src="js/data/arcs.js?v=41"></script>
+<script src="js/data/events.js?v=41"></script>
 <!-- systems -->
-<script src="js/audio.js?v=40"></script>
-<script src="js/art.js?v=40"></script>
-<script src="js/engine.js?v=40"></script>
-<script src="js/game.js?v=40"></script>
-<script src="js/ui.js?v=40"></script>
-<script src="js/main.js?v=40"></script>
+<script src="js/audio.js?v=41"></script>
+<script src="js/art.js?v=41"></script>
+<script src="js/engine.js?v=41"></script>
+<script src="js/game.js?v=41"></script>
+<script src="js/ui.js?v=41"></script>
+<script src="js/radio.js?v=41"></script>
+<script src="js/main.js?v=41"></script>
 </body>
 </html>

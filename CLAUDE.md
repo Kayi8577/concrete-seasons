@@ -1,6 +1,12 @@
 # Concrete Seasons — maintainer guide
 
-Cozy offline life-sim (fictional NYC island). Plain JS + canvas, **no build step, no frameworks, no image/audio assets**. One global namespace `CS`. Live at https://kayi8577.github.io/concrete-seasons/ (GitHub Pages, main branch root).
+Cozy offline life-sim on a fictional NYC island. Harbor Point uses plain JS + canvas under the global namespace `CS`. The checked-in game runs with no build step. Live at https://kayi8577.github.io/concrete-seasons/ (GitHub Pages, main branch root).
+
+## New York Radio
+
+See [nyc/README.md](nyc/README.md) before editing the 3D chapter. Change `nyc/src/` and rebuild the self-contained `nyc/index.html`. The root service worker caches the bundle. Keep the URL in `js/radio.js` in sync with each release. Run `node qa/bridge.mjs` from `nyc/` to verify both games together.
+
+The active farm pauses during visits. Only `js/radio.js` writes a linked city to `farm.newYork` via `CS.game.writeSlot`. Keep its `radio-*` receipts in farm Discoveries through all city-only resets and imports. Old saves may lack `newYork`.
 
 ## Where things live
 

@@ -12,7 +12,7 @@
     const dt = Math.min(50, now - last);
     last = now;
     const S = CS.game.state();
-    if (S && document.getElementById('screen-game').classList.contains('active')) {
+    if (S && !CS.radio.active && document.getElementById('screen-game').classList.contains('active')) {
       try {
         CS.game.tick(dt);
         CS.engine.render(S);
@@ -26,7 +26,7 @@
   // save on tab close / background (mobile-friendly)
   document.addEventListener('visibilitychange', () => {
     const S = CS.game.state();
-    if (document.visibilityState === 'hidden' && S) CS.game.saveToSlot(S.slot);
+    if (document.visibilityState === 'hidden' && S && !CS.radio.active) CS.game.saveToSlot(S.slot);
   });
 
   // offline support (PWA); no-op on file:// or unsupported browsers
@@ -38,7 +38,7 @@
   document.addEventListener('pointerdown', () => CS.audio.unlock(), { once: true });
   setInterval(() => {
     const S = CS.game.state();
-    if (S && document.getElementById('screen-game').classList.contains('active')) {
+    if (S && !CS.radio.active && document.getElementById('screen-game').classList.contains('active')) {
       CS.audio.update(S);
     }
   }, 1000);

@@ -187,6 +187,13 @@
     unlocked = true;
   };
 
+  // Keep the farm preference intact while the city runs its own soundscape.
+  AU.pauseForCity = function () {
+    if (!ctx || !master) return;
+    master.gain.cancelScheduledValues(ctx.currentTime);
+    master.gain.setTargetAtTime(0, ctx.currentTime, .035);
+  };
+
   AU.setEnabled = function (on) {
     const S = CS.game.state();
     if (S) S.settings.sound = on;

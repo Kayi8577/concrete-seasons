@@ -1,7 +1,7 @@
 {
   "name": "Concrete Seasons",
   "short_name": "Concrete Seasons",
-  "description": "A cozy Harbor Point life simulation. Fully offline.",
+  "description": "A cozy Harbor Point life sim and a 3D radio adventure through eight New York neighborhoods. Play offline.",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

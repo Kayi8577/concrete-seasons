@@ -730,6 +730,7 @@
     syncSettingRow('menu-textsize', s.textSize || 'standard');
     syncSettingRow('menu-motion', s.motion || 'full');
     syncSettingRow('menu-weatherfx', s.weatherFx || 'full');
+    CS.radio.updateMenu(G().state());
     openPanel('panel-menu');
   };
   $('menu-save').onclick = () => {
@@ -825,9 +826,11 @@
       card.className = 'slot-card' + (sum ? '' : ' empty');
       if (sum) {
         card.innerHTML = `<div class="slot-main">
-            <span class="slot-title">${sum.name}</span>
-            <span class="slot-sub">${sum.date} · $${sum.money}${sum.pet ? ' · with ' + sum.pet : ''}</span>
+            <span class="slot-title"></span>
+            <span class="slot-sub"></span>
           </div>`;
+        card.querySelector('.slot-title').textContent = sum.name;
+        card.querySelector('.slot-sub').textContent = sum.date + ' · $' + sum.money + (sum.pet ? ' · with ' + sum.pet : '');
         const del = document.createElement('button');
         del.className = 'slot-del';
         del.textContent = 'Delete';
@@ -852,6 +855,7 @@
       }
       list.appendChild(card);
     }
+    CS.radio.updateTitle();
     showScreen('screen-menu');
   };
 

@@ -4,6 +4,15 @@ A cozy, fully-offline life-simulation game set in **Harbor Point**, a fictional 
 
 **Play now: https://kayi8577.github.io/concrete-seasons/** — open it once, add to home screen, then it works fully offline.
 
+## New York Radio · 紐約漫遊
+
+Select **Explore in 3D** on the title screen, or visit New York Radio from the farm menu. Ride the Roosevelt Island Tram, take a ferry across the harbor, and record sounds in eight neighborhoods. Return to the rooftop to grow produce, meet the neighbors and mix your own four-season radio album. The 3D adventure is in Traditional Chinese and requires WebGL 2. Harbor Point remains playable in English without WebGL.
+
+- Choose **Solo trip** to explore without using a farm slot. If you later choose a farm with no city progress, **Start with my solo trip** copies that adventure into your farm. The solo trip stays separate.
+- A new linked trip starts in the farm's season. Your first farm harvest gives you a tomato to take to the rooftop. The farm clock pauses while you're away.
+- Each farm earns **$15 per first neighborhood recording** and **$30 per first seasonal broadcast**. Check Journal → Discoveries for postcards. Replaying a tune or resetting the city keeps your farm's existing rewards.
+- Use the return arrow to go back. A farm export includes its city, album and postcards. Use the 3D menu to export the adventure alone.
+
 ## Run it
 
 - **Quick:** open `index.html` in a browser (double-click works).
@@ -18,7 +27,7 @@ A cozy, fully-offline life-simulation game set in **Harbor Point**, a fictional 
 
 ## Architecture
 
-No frameworks, no build step, no image assets. Plain JS modules loaded in order, one global namespace `CS`.
+Harbor Point uses plain JS modules loaded in order under the global namespace `CS`. The checked-in game runs from static files. [New York Radio](nyc/README.md) includes source, build instructions and browser tests for its self-contained 3D chapter. `js/radio.js` connects the two games and owns writes to linked farm slots.
 
 **Content** lives in `js/data/` — one file per domain, load order matters (constants → world → things → people → words):
 
@@ -131,6 +140,8 @@ Everything from the v0.1 slice, plus:
 - **Low-pressure chickens**: build a three-hen community rescue coop, name each hen, feed or freely graze the whole flock, collect persistent quality eggs, and cook a garden omelet; skipped care has no illness, affection loss, death, or other penalty
 
 ### Release checklist
+
+When changing the 3D chapter, rebuild `nyc/index.html` and run the [browser tests](nyc/README.md). Keep the iframe version in `js/radio.js` in sync with the root asset URLs.
 
 Bump BOTH on every release: `CACHE_VERSION` in `sw.js` **and** the `?v=` query on every asset URL in `index.html` (defeats the browser's heuristic HTTP cache).
 

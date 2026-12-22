@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#315e51">
+<title>Concrete Seasons · 紐約漫遊</title><style>/*STYLE*/</style>
+</head><body>
+<canvas id="world" aria-label="港灣角屋頂花園"></canvas>
+<div id="hud">
+ <div id="tl"><button id="clock" data-do="rest" aria-label="時間與休息"></button><button id="goal" data-do="goal"></button></div>
+ <div id="notes"></div><button id="where" data-do="ny:map"></button>
+ <div id="tr"></div>
+ <div id="bar" role="toolbar" aria-label="隨身工具"></div>
+ <button id="frequency" data-do="audio" aria-label="音樂與音效"></button>
+ <button id="rest" data-do="rest"></button>
+ <button id="pin" data-do="goal" class="inworld"></button>
+ <div id="hover" class="inworld"></div>
+ <div id="tip" role="status"></div>
+</div>
+<div id="trip" hidden><div id="ticket"></div><button class="skip" data-do="ny:skip">直接到站　›</button><div id="routeFill"></div></div>
+<div id="event" hidden><div id="billText"></div><button class="skip" data-do="ny:skip">結束　×</button></div>
+<div id="photobar" hidden></div>
+<div id="layer" hidden><section id="card" role="dialog" aria-modal="true" aria-labelledby="heading"></section></div>
+<div id="curtain" hidden></div>
+<div id="load"><div><strong>Concrete Seasons</strong><br>紐 約 漫 遊　·　FM 88.6</div></div>
+<script>
+function beginRadio(host){
+window.harborLink=host
+try{
+ /*APP*/
+}catch(error){
+ document.getElementById('load').innerHTML='<div><strong>Concrete Seasons</strong><p>3D 場景無法啟動。請用支援 WebGL 2 的瀏覽器開啟，並確認已啟用硬體加速。</p></div>'
+ if(host)host.port.postMessage({type:'error',reason:error.message==='invalid city save'?'invalid':'graphics'})
+ console.error(error)
+}
+}
+// The standalone file starts immediately. Only the in-game chapter waits
+// for a private MessagePort from its own parent, including local file URLs.
+if(parent!==window && location.hash==='#harbor'){
+ function attach(e){
+  const fromFile=location.protocol==='file:'&&e.origin==='null'
+  if(e.source!==parent || (!fromFile&&e.origin!==location.origin) || e.data?.type!=='harbor' || !e.ports[0])return
+  removeEventListener('message',attach)
+  beginRadio({...e.data,port:e.ports[0]})
+ }
+ addEventListener('message',attach)
+}else beginRadio(null)
+</script>
+</body></html>
