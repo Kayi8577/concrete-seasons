@@ -1,3 +1,5 @@
+import {localLife,streetIcon} from './localLife.js'
+import {blocks,venues,streetStops,collections} from './neighborhoods.js'
 import {neighbors} from './neighbors.js'
 import {roomNames} from './rooms.js'
 import {makeMarkers} from './markers.js'
@@ -33,7 +35,7 @@ const chats={
  staten:'轉過木棧道就是林子。聽不見汽笛的時候，記得抬頭找找鳥巢。'
 }
 const tint={ruins:'camera',campus:'vinyl',apartment:'mail',grocer:'basket',diner:'tomato',library:'book',gardenRI:'seeds',produce:'tomato',till:'basket',stove:'tomato',booth:'basket',archive:'camera',shelf:'book',tableRI:'basket',radioRI:'radio',exit:'left',tram:'tram',tramEast:'tram',ferry:'ferry',orangeBoat:'orange',redbus:'map',lighthouse:'sun',countdown:'moon',press:'book',boat:'ferry',museum:'book',dj:'vinyl',band:'vinyl',busker:'vinyl',baseball:'hand',gardenBX:'tomato',hydrant:'can',fishing:'ferry',cherry:'sunflower',mural:'sun'}
-const emblem=id=>tint[id]||(transitIds.includes(id)?'metro':shops[id]?'basket':'compass')
+const emblem=id=>tint[id]||streetIcon(id)||(transitIds.includes(id)?'metro':shops[id]?'basket':'compass')
 const visitors=['mina','theo','jun','cat']
 const playable=['baseball','fishing','busker','band','dj']
 const $=id=>document.getElementById(id)
@@ -43,12 +45,14 @@ export function makeTown(api){
  const state=api.state,c=()=>state().ny,here=()=>c().here,away=()=>here()!=='roof'
  const place=()=>places[here()]
  const activities=()=>engine.targets.filter(a=>!a.type)
+ const count=()=>activities().filter(a=>c().done.includes(a.id)).length+' / '+activities().length
  const btn=(action,text,style='',disabled=false)=>button('ny:'+action,text,style,disabled)
  const full=(action,text,style='main')=>btn(action,text,'full '+style)
+ const life=localLife(api,btn,full)
  const local=neighbors(api,btn,full,visit,map)
  let selected='',journey=null,festival=null,markers=null
  function renderHUD(){
-  const ny=c(),id=here(),room=engine.room
+  const id=here(),room=engine.room
   $('world').setAttribute('aria-label',place()[0]+'　'+place()[1])
   $('hud').classList.toggle('away',away())
   $('where').innerHTML=icon('map')+'<span><strong>'+place()[0]+'</strong><small>'+place()[1].toUpperCase()+'</small></span>'+icon('next')
@@ -57,11 +61,11 @@ export function makeTown(api){
   markers=null
   $('neighbors').hidden=!away()
   if(!away())return
-  $('goal').innerHTML=icon('compass')+'探索街區 '+activities().filter(a=>ny.done.includes(a.id)).length+' / '+activities().length+icon('next')
+  $('goal').innerHTML=icon('compass')+(blocks[id]?'住家・商店・餐廳<span class="visitCount">'+count()+'</span>':'探索街區 '+count())+icon('next')
   $('pin').hidden=true
   $('neighbors').dataset.do=room?'ny:leave':'ny:journal'
-  $('neighbors').innerHTML=icon(room?'left':'mail')+'<span>'+local.label()+'</span>'+icon('next')
-  if(room)$('goal').innerHTML=icon('compass')+roomNames[room]+icon('next')
+  $('neighbors').innerHTML=icon(room?'left':'mail')+'<span>'+(venues[room]?'回到街上':local.label())+'</span>'+icon('next')
+  if(room)$('goal').innerHTML=icon('compass')+(venues[room]?.info.name[0]||roomNames[room])+icon('next')
   markers=makeMarkers($('notes'),engine,icon,emblem,here)
  }
  function tools(){
@@ -130,9 +134,10 @@ export function makeTown(api){
  }
  function tour(id){
   if(here()==='island')return local.guide()
-  const ny=c(),spots=activities()
-  modal('list',place()[0],place()[1].toUpperCase()+'　/　$'+ny.cash,'compass',
-   full('journal',local.label(),'gold')+'<p class="sub">點選地點，角色會自動走過去。第一次體驗各項活動可領取 $3。</p><div class="grid">'+spots.map(a=>btn('spot:'+a.id,icon(emblem(a.id))+labels[a.id]+(ny.done.includes(a.id)?' ✓':''),'site')).join('')+'</div>'+
+  if(venues[engine.room])return life.directory()
+  const ny=c(),spots=activities().filter(a=>!streetStops[a.id])
+  modal('list',blocks[here()].area[0],place()[1].toUpperCase()+'　·　'+count()+'　·　$'+ny.cash,'compass',
+   life.directory()+full('journal',local.label(),'')+'<h3>沿街景點與交通</h3><div class="grid">'+spots.map(a=>btn('spot:'+a.id,icon(emblem(a.id))+labels[a.id]+(ny.done.includes(a.id)?' ✓':''),'site')).join('')+'</div>'+
    row(btn('capture',icon('mic')+(ny.records.includes(here())?'重聽':'採集聲音'),'main'),btn('map',icon('map')+'地圖'))+
    (here()==='manhattan'?full('select:staten','到白廳碼頭搭橘色渡輪','gold')+full('select:island','往羅斯福島 · 纜車或渡輪',''):here()==='brooklyn'||here()==='queens'?full('select:island','到碼頭搭 NYC Ferry','gold'):''))
  }
@@ -190,7 +195,7 @@ export function makeTown(api){
    '<div class="passportGrid">'+Object.keys(sounds).map(id=>btn('select:'+id,'<b>'+places[id][0]+'</b><small>'+(done.includes(id)?'已採音':ny.visited.includes(id)?'已到訪':'尚未到訪')+'</small>',done.includes(id)?'earned':'')).join('')+'</div>'+
    '<h3>交通紀念章</h3><div class="need">'+trans.map(([id,n])=>'<span class="'+(ny.done.includes(id)?'ok':'')+'">'+(ny.done.includes(id)?'✓ ':'')+n+'</span>').join('')+'</div>'+
    '<p class="sub">棒球最佳成績 '+ny.high+' 分　·　釣起 '+ny.fish+' 尾魚<br>城市收藏　'+(ny.goods.map(id=>shops[id]?.[0]).filter(Boolean).join('、')||'等你去發掘')+'</p>'+
-   full('allStories','街坊任務　·　十篇城市故事','gold')+row(btn('album','聲音 '+done.length+'/8','main'),btn('press','報社 '+ny.filed.length+'/8','gold'))+button('journal','屋頂四季手帳','full'))
+   full('keepsakes','街區收藏　·　'+collections(ny).length+' / 14')+full('allStories','街坊任務　·　十篇城市故事','gold')+row(btn('album','聲音 '+done.length+'/8','main'),btn('press','報社 '+ny.filed.length+'/8','gold'))+button('journal','屋頂四季手帳','full'))
  }
  function album(){
   const list=c().records
@@ -220,7 +225,7 @@ export function makeTown(api){
   modal('task',labels[id],place()[1].toUpperCase()+'　/　$'+c().cash,artwork,'<p>'+text+'</p>'+full(op,action))
  }
  function visit(id,meta={}){
-  if(here()==='island'&&local.visit(id,meta))return
+  if(life.visit(id)||here()==='island'&&local.visit(id,meta))return
   const ny=c(),s=state()
   if(transitIds.includes(id))return stations(id)
   if(visitors.includes(id)){
@@ -284,7 +289,7 @@ export function makeTown(api){
   toast(message+(newMark?'　＋$3':''),emblem(id))
  }
  function command(op,a,b){
-  if(local.command(op,a,b))return
+  if(life.command(op,a,b)||local.command(op,a,b))return
   const ny=c(),s=state()
   switch(op){
    case 'map':map();break

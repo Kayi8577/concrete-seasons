@@ -266,3 +266,40 @@ summary{font-size:14px;margin:9px 0 4px;cursor:pointer;color:var(--teal)}
 #notes .doorArrow::after{display:none}
 #notes .waypoint.doorArrow span{display:none}
 #notes .doorArrow svg{width:21px}
+.venue{display:grid;grid-template-columns:1fr auto auto;border-radius:15px;overflow:hidden;margin:7px 0;background:#f6e6c4;gap:2px}
+.venue .btn{background:#f9ebce;gap:7px;text-align:left;border-radius:0;padding:9px 8px;justify-content:flex-start;line-height:1.55;font-size:14px;box-shadow:none}
+.venue small{display:block;font-size:11px;color:#79573f}
+.venue .walkIn svg,.venue .portrait{width:35px}
+.venue .portrait{box-shadow:none;border-width:1px}
+.venue .quick{color:#fff8da;background:#27665b;padding:5px 10px}
+.venue .btn:hover{filter:brightness(1.06)}
+.pattern{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.pattern span{padding:10px 0;color:#165750;text-align:center;background:#f6e5c0;border-radius:12px;font-weight:bold;font-size:14px}
+@media(max-width:440px){
+ .venue .btn{font-size:13px;gap:4px;padding:9px 5px;letter-spacing:0}
+ .venue .walkIn svg{display:none}
+ .venue .quick{padding:6px}
+ .venue .portrait{width:28px}
+ .venue small{font-size:10px}
+ .pattern span{font-size:12px}
+}
+.visitCount{font-size:.85em;opacity:.88}
+@media(max-width:389px){.visitCount{display:none}}
+@media(max-width:355px){
+ #where{padding-inline:6px;min-width:0;gap:3px}
+ #where strong{font-size:12px}
+ #where svg:first-child{display:none}
+}
+#notes .streetLeft,#notes .streetRight{background:#fff2ca;border-color:#594031}
+.waypoint.streetLeft:after,.waypoint.streetRight:after{bottom:calc(50% - 5px)}
+.waypoint.streetLeft:after{left:-6px;transform:rotate(135deg)}
+.waypoint.streetRight:after{left:auto;right:-6px;transform:rotate(-45deg)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.gallery .btn{padding:7px 2px;flex-direction:column;gap:3px;font-size:13px}
+.souvenir svg{width:56px}
+.souvenir:not(.owned) svg{filter:grayscale(.85);opacity:.68}
+.souvenir.owned{background:#fada94}
+.souvenir small{font-size:11px;color:#775840}
+.shopItem{float:right;margin-left:10px}
+.shopItem svg{width:78px}
+.shopItem~.btn{clear:both}

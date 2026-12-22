@@ -1,0 +1,1192 @@
+{
+  "manhattan": {
+    "code": "mh",
+    "area": [
+      "東城底片街",
+      "Midtown on film"
+    ],
+    "home": {
+      "name": [
+        "光影公寓",
+        "Photo flat"
+      ],
+      "a": [
+        "放大機",
+        "Enlarger"
+      ],
+      "b": [
+        "天際線相框",
+        "Skyline frame"
+      ],
+      "person": [
+        "諾拉",
+        "Nora"
+      ],
+      "story": [
+        "相紙浸入顯影盤，水塔先浮出來，接著才是那一排亮窗。",
+        "In the tray a water tower appears first, then a row of lit windows."
+      ],
+      "talk": [
+        "每天同一分鐘拍一次窗外，拼起來就看得到一整年的光。",
+        "One shot a day at the same time. Together they show a year of light."
+      ],
+      "reply": [
+        "你看，昨天開始，那棟樓多了一盆番茄。",
+        "See that tomato plant? It appeared yesterday."
+      ],
+      "item": [
+        "銀鹽相片",
+        "Silver print"
+      ],
+      "price": 0
+    },
+    "shop": {
+      "name": [
+        "街角花房",
+        "Corner florist"
+      ],
+      "a": [
+        "花束桌",
+        "Bouquet table"
+      ],
+      "b": [
+        "花店櫃檯",
+        "Flower stand"
+      ],
+      "person": [
+        "艾莉",
+        "Ellie"
+      ],
+      "story": [
+        "把高枝放在中央，用報紙把風信子包成小束。",
+        "Set tall stems in the middle. Wrap the hyacinths in newsprint."
+      ],
+      "talk": [
+        "晚班護士下班都會來挑一朵，只挑打算今天開的花。",
+        "A night nurse picks one flower after each shift, always one about to open."
+      ],
+      "reply": [
+        "我今天替她留了這枝黃色的。",
+        "I saved this yellow one for her."
+      ],
+      "item": [
+        "紙包風信子",
+        "Hyacinths"
+      ],
+      "price": 5
+    },
+    "food": {
+      "name": [
+        "通宵餐車館",
+        "Night Owl diner"
+      ],
+      "a": [
+        "鐵板",
+        "Griddle"
+      ],
+      "b": [
+        "轉椅吧檯",
+        "Lunch counter"
+      ],
+      "person": [
+        "路易",
+        "Lou"
+      ],
+      "story": [
+        "奶油碰上鐵板，沿著吐司的四個角慢慢融化。",
+        "Butter melts around all four corners of the toast."
+      ],
+      "talk": [
+        "第一班車的司機和最後一場戲的演員，在這裡一起吃早餐。",
+        "The first bus driver and the last actor out share breakfast here."
+      ],
+      "reply": [
+        "第二張椅子剛空下來。咖啡要續嗎？",
+        "The second stool just opened up. More coffee?"
+      ],
+      "item": [
+        "楓糖法式吐司",
+        "French toast"
+      ],
+      "price": 6
+    },
+    "work": {
+      "name": [
+        "報亭",
+        "Newsstand"
+      ],
+      "story": [
+        "地鐵口湧出第一批人潮。幫報販把晨報排上架。",
+        "The first train empties out. Set out the morning edition."
+      ]
+    },
+    "view": {
+      "name": [
+        "摩天樓眺台",
+        "Deco overlook"
+      ],
+      "story": [
+        "日落在退台式塔樓之間切出一道金邊，最上層的辦公室還亮著。",
+        "The stepped towers turn gold at the edges. The top office is still lit."
+      ]
+    },
+    "game": {
+      "name": [
+        "晨報頭版",
+        "Morning edition"
+      ],
+      "hint": [
+        "先拍照，再選片、排版，最後付印。",
+        "Shoot, select a frame, lay out the page, then print."
+      ],
+      "keys": [
+        [
+          "排版",
+          "Layout"
+        ],
+        [
+          "拍照",
+          "Shoot"
+        ],
+        [
+          "付印",
+          "Print"
+        ],
+        [
+          "選片",
+          "Select"
+        ]
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "win": [
+        "一整疊頭版上都是你拍下的東城。",
+        "Your skyline fills the front page."
+      ]
+    }
+  },
+  "park": {
+    "code": "cp",
+    "area": [
+      "湖畔林蔭道",
+      "Along the lake"
+    ],
+    "home": {
+      "name": [
+        "觀鳥人之家",
+        "Naturalist's home"
+      ],
+      "a": [
+        "望遠鏡",
+        "Telescope"
+      ],
+      "b": [
+        "植物標本冊",
+        "Herbarium"
+      ],
+      "person": [
+        "菲比",
+        "Phoebe"
+      ],
+      "story": [
+        "調好鏡距，一隻小鳥正在窗外扯走毛線。",
+        "Focus the lens. A bird outside is pulling a loose thread."
+      ],
+      "talk": [
+        "窗台的毛線我都剪得很短，方便牠們叼走。",
+        "I cut the yarn into tiny pieces so the birds can carry it."
+      ],
+      "reply": [
+        "昨天的紅毛線已經在巢裡了。",
+        "Yesterday’s red yarn is already in the nest."
+      ],
+      "item": [
+        "羽毛拓印",
+        "Feather print"
+      ],
+      "price": 0
+    },
+    "shop": {
+      "name": [
+        "公園單車行",
+        "Park cycles"
+      ],
+      "a": [
+        "腳踏車架",
+        "Cycle rack"
+      ],
+      "b": [
+        "修車檯",
+        "Repair desk"
+      ],
+      "person": [
+        "卡洛斯",
+        "Carlos"
+      ],
+      "story": [
+        "撥動車輪，輻條在指尖下發出不同的音高。",
+        "Spin the wheel. Each spoke rings at a different pitch."
+      ],
+      "talk": [
+        "上坡前要先換檔。來，我教你聽鏈條的聲音。",
+        "Shift before the hill. Listen to the chain with me."
+      ],
+      "reply": [
+        "這次沒聽到喀喀聲，調好了。",
+        "No clicks this time. Good tuning."
+      ],
+      "item": [
+        "黃銅車鈴",
+        "Brass bell"
+      ],
+      "price": 5
+    },
+    "food": {
+      "name": [
+        "柳蔭茶亭",
+        "Willow tea room"
+      ],
+      "a": [
+        "銅壺",
+        "Tea kettle"
+      ],
+      "b": [
+        "湖畔茶座",
+        "Lake table"
+      ],
+      "person": [
+        "悠",
+        "Yu"
+      ],
+      "story": [
+        "薄荷葉在熱氣裡舒展，玻璃上起了一層白霧。",
+        "Mint leaves unfurl. Steam mists the glass."
+      ],
+      "talk": [
+        "風把水面吹皺時，船夫會把槳架起來喝口茶。",
+        "When the wind ruffles the lake, the rowers put up their oars for tea."
+      ],
+      "reply": [
+        "這一壺有一點蘋果香，試試看。",
+        "Try this pot. There's a hint of apple."
+      ],
+      "item": [
+        "蜂蜜茶與司康",
+        "Tea and scones"
+      ],
+      "price": 6
+    },
+    "work": {
+      "name": [
+        "林間觀鳥站",
+        "Bird hide"
+      ],
+      "story": [
+        "木牆上有四筆野外紀錄。替觀鳥人補完這一頁。",
+        "Help finish the field notebook at the bird hide."
+      ]
+    },
+    "view": {
+      "name": [
+        "石拱橋",
+        "Stone arch"
+      ],
+      "story": [
+        "清晨，橋洞和倒影在湖面上剛好拼成一個圓。",
+        "At dawn the arch and its reflection make a perfect circle."
+      ]
+    },
+    "game": {
+      "name": [
+        "林鳥筆記",
+        "Field notes"
+      ],
+      "hint": [
+        "先聽聲辨向，用望遠鏡找鳥，畫輪廓，再記下時間。",
+        "Listen, spot the bird, sketch it, then log the time."
+      ],
+      "keys": [
+        [
+          "畫輪廓",
+          "Sketch"
+        ],
+        [
+          "記時間",
+          "Log time"
+        ],
+        [
+          "聽鳥鳴",
+          "Listen"
+        ],
+        [
+          "找鳥",
+          "Spot bird"
+        ]
+      ],
+      "order": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "win": [
+        "紅尾鵟飛過林間，筆記上多了牠展翅的身影。",
+        "Your sketch catches a hawk in flight."
+      ]
+    }
+  },
+  "times": {
+    "code": "ts",
+    "area": [
+      "百老匯後台街",
+      "Backstage"
+    ],
+    "home": {
+      "name": [
+        "戲服師公寓",
+        "Costumer's flat"
+      ],
+      "a": [
+        "縫紉機",
+        "Sewing machine"
+      ],
+      "b": [
+        "戲服人台",
+        "Dress form"
+      ],
+      "person": [
+        "薇拉",
+        "Vera"
+      ],
+      "story": [
+        "腳踏板一踩，銀線就沿著裙襬亮了起來。",
+        "Step on the pedal. Silver thread lights up the hem."
+      ],
+      "talk": [
+        "我把每一場首演的日期都繡在口袋裡。",
+        "I sew opening dates inside every pocket."
+      ],
+      "reply": [
+        "最小的口袋，裝過最大的一場戲。",
+        "The smallest pocket held our biggest show."
+      ],
+      "item": [
+        "首演節目單",
+        "Playbill"
+      ],
+      "price": 0
+    },
+    "shop": {
+      "name": [
+        "紅幕魔術店",
+        "Red curtain magic"
+      ],
+      "a": [
+        "魔術帽",
+        "Top hat"
+      ],
+      "b": [
+        "紙牌櫃檯",
+        "Card counter"
+      ],
+      "person": [
+        "奧茲",
+        "Oz"
+      ],
+      "story": [
+        "手伸進高帽，一條長到地板的彩帶跟著出來。",
+        "Reach into the hat and pull out a ribbon as long as the aisle."
+      ],
+      "talk": [
+        "看著我的袖子。很好，你就錯過了另一隻手。",
+        "Watch my sleeve. Good, you missed my other hand."
+      ],
+      "reply": [
+        "祕密就借你一天，明天記得帶回來。",
+        "Borrow my secret for a day. Bring it back tomorrow."
+      ],
+      "item": [
+        "星紋紙牌",
+        "Star deck"
+      ],
+      "price": 5
+    },
+    "food": {
+      "name": [
+        "午夜爵士廳",
+        "Midnight supper club"
+      ],
+      "a": [
+        "三角鋼琴",
+        "Grand piano"
+      ],
+      "b": [
+        "燭光餐桌",
+        "Supper table"
+      ],
+      "person": [
+        "朱恩",
+        "Jules"
+      ],
+      "story": [
+        "低音鍵才剛按下，鼓手就接了一個輕巧的切分音。",
+        "The drummer answers your low piano note with a syncopated tap."
+      ],
+      "talk": [
+        "演員散場才來吃飯，所以我們的晚餐從十一點開始。",
+        "Actors eat after curtain call. Supper starts at eleven."
+      ],
+      "reply": [
+        "昨晚那首曲子還差個名字，你有想法嗎？",
+        "Last night’s tune needs a name. Any ideas?"
+      ],
+      "item": [
+        "松露燉飯",
+        "Truffle risotto"
+      ],
+      "price": 6
+    },
+    "work": {
+      "name": [
+        "劇院側門",
+        "Stage door"
+      ],
+      "story": [
+        "舞台監督遞來一本畫滿記號的提示簿。今晚由你叫場。",
+        "The stage manager hands you the cue book. Call tonight’s opening."
+      ]
+    },
+    "view": {
+      "name": [
+        "霓虹招牌廊",
+        "Neon row"
+      ],
+      "story": [
+        "霓虹招牌逐排亮起，水窪裡的字反而看得最清楚。",
+        "The signs light up row by row. The letters are clearest in puddles."
+      ]
+    },
+    "game": {
+      "name": [
+        "首演倒數",
+        "Opening cues"
+      ],
+      "hint": [
+        "先響鈴，暗場，接著拉幕，最後開追光。",
+        "Ring the bell, dim the house, raise the curtain, hit the spot."
+      ],
+      "keys": [
+        [
+          "響鈴",
+          "Bell"
+        ],
+        [
+          "追光",
+          "Spotlight"
+        ],
+        [
+          "暗場",
+          "Dim"
+        ],
+        [
+          "拉幕",
+          "Curtain"
+        ]
+      ],
+      "order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "win": [
+        "台下安靜了一秒，接著是整廳掌聲。",
+        "A second of silence, then a full house applauds."
+      ]
+    }
+  },
+  "brooklyn": {
+    "code": "bk",
+    "area": [
+      "威廉斯堡廠房街",
+      "Williamsburg mills"
+    ],
+    "home": {
+      "name": [
+        "唱片閣樓",
+        "Factory loft"
+      ],
+      "a": [
+        "黑膠唱盤",
+        "Turntable"
+      ],
+      "b": [
+        "鐵窗畫牆",
+        "Window gallery"
+      ],
+      "person": [
+        "露比",
+        "Ruby"
+      ],
+      "story": [
+        "放下唱針，地板跟著低音微微震動。",
+        "Lower the needle. The bass runs through the floor."
+      ],
+      "talk": [
+        "以前這裡是紡織廠，排練時還聽得到樓下的機器。",
+        "This used to be a mill. We still hear machinery during practice."
+      ],
+      "reply": [
+        "昨晚我們把那段轟鳴錄進了歌裡。",
+        "We put that rumble on our record last night."
+      ],
+      "item": [
+        "試壓黑膠",
+        "Test pressing"
+      ],
+      "price": 0
+    },
+    "shop": {
+      "name": [
+        "油墨工坊",
+        "Print studio"
+      ],
+      "a": [
+        "油墨滾筒",
+        "Ink roller"
+      ],
+      "b": [
+        "海報架",
+        "Print rack"
+      ],
+      "person": [
+        "伊基",
+        "Iggy"
+      ],
+      "story": [
+        "把滾筒從紙的左邊推到右邊，一座橋就出現了。",
+        "Roll ink across the paper and a bridge appears."
+      ],
+      "talk": [
+        "橋的影子總是印歪一點，大家卻最喜歡那張。",
+        "The bridge shadow always slips. People love that print."
+      ],
+      "reply": [
+        "給你留了第一百號，油墨剛乾。",
+        "Number one hundred is yours. The ink just dried."
+      ],
+      "item": [
+        "河岸網版畫",
+        "River print"
+      ],
+      "price": 5
+    },
+    "food": {
+      "name": [
+        "磚窯披薩店",
+        "Brick oven pizza"
+      ],
+      "a": [
+        "柴燒窯",
+        "Wood oven"
+      ],
+      "b": [
+        "格紋桌",
+        "Checkered table"
+      ],
+      "person": [
+        "露西亞",
+        "Lucia"
+      ],
+      "story": [
+        "爐火烤起一圈小泡，餅皮邊緣透出麥香。",
+        "The crust bubbles in the fire and smells of toasted grain."
+      ],
+      "talk": [
+        "我爺爺把第一把披薩鏟掛在牆上，那時候店還只有兩張桌子。",
+        "Granddad hung his first peel here when we had only two tables."
+      ],
+      "reply": [
+        "今天的羅勒是隔壁屋頂送來的。",
+        "The basil came from the roof next door."
+      ],
+      "item": [
+        "窯烤瑪格麗特",
+        "Margherita"
+      ],
+      "price": 6
+    },
+    "work": {
+      "name": [
+        "河邊唱片市集",
+        "Record fair"
+      ],
+      "story": [
+        "為今晚的地下樂團做一張小樣唱片。",
+        "Cut a demo for tonight’s band."
+      ]
+    },
+    "view": {
+      "name": [
+        "河岸吊車台",
+        "River gantry"
+      ],
+      "story": [
+        "吊臂的影子掠過木棧道，對岸的玻璃樓正在反光。",
+        "The crane’s shadow crosses the planks. Midtown shines across the water."
+      ]
+    },
+    "game": {
+      "name": [
+        "壓一張唱片",
+        "Press a record"
+      ],
+      "hint": [
+        "錄音、混音、壓片、裝套，依次完成。",
+        "Record, mix, press, sleeve."
+      ],
+      "keys": [
+        [
+          "裝套",
+          "Sleeve"
+        ],
+        [
+          "壓片",
+          "Press"
+        ],
+        [
+          "錄音",
+          "Record"
+        ],
+        [
+          "混音",
+          "Mix"
+        ]
+      ],
+      "order": [
+        2,
+        3,
+        1,
+        0
+      ],
+      "win": [
+        "攤主替你的第一張小樣留了展示位。",
+        "The stall gives your first pressing pride of place."
+      ]
+    }
+  },
+  "queens": {
+    "code": "qn",
+    "area": [
+      "法拉盛燈街",
+      "Flushing lanterns"
+    ],
+    "home": {
+      "name": [
+        "三代同堂",
+        "Family flat"
+      ],
+      "a": [
+        "麻將桌",
+        "Mahjong table"
+      ],
+      "b": [
+        "全家福",
+        "Family photos"
+      ],
+      "person": [
+        "小琪",
+        "Qi"
+      ],
+      "story": [
+        "把牌疊成整齊的兩層，阿婆一眼就找出了缺的那張。",
+        "Stack the tiles two high. Grandma spots the missing piece at once."
+      ],
+      "talk": [
+        "家裡每次拍照，都會多擠進來一個新朋友。",
+        "Somehow every family picture has one extra friend."
+      ],
+      "reply": [
+        "下次你也站進來，位置已經留了。",
+        "Join the next one. We saved a spot."
+      ],
+      "item": [
+        "墨香春聯",
+        "Brush couplet"
+      ],
+      "price": 0
+    },
+    "shop": {
+      "name": [
+        "福光燈籠舖",
+        "Lucky lanterns"
+      ],
+      "a": [
+        "竹篾桌",
+        "Bamboo bench"
+      ],
+      "b": [
+        "吊燈架",
+        "Lantern rack"
+      ],
+      "person": [
+        "明叔",
+        "Ming"
+      ],
+      "story": [
+        "把竹篾彎成一圈，紙面就鼓起一個圓月。",
+        "Bend the bamboo. The paper opens into a full moon."
+      ],
+      "talk": [
+        "小時候我做的第一盞燈像一顆歪歪的梨。",
+        "My first lantern looked like a crooked pear."
+      ],
+      "reply": [
+        "那顆梨還掛在家裡，每年都亮。",
+        "That pear still lights up every year."
+      ],
+      "item": [
+        "兔子燈",
+        "Rabbit lantern"
+      ],
+      "price": 5
+    },
+    "food": {
+      "name": [
+        "金禾茶樓",
+        "Golden rice"
+      ],
+      "a": [
+        "蒸籠",
+        "Steam baskets"
+      ],
+      "b": [
+        "圓桌轉盤",
+        "Lazy Susan"
+      ],
+      "person": [
+        "美玲",
+        "Mei"
+      ],
+      "story": [
+        "揭開竹蓋，隔著蒸氣看見三顆透明的蝦餃。",
+        "Lift the lid. Three shrimp dumplings glisten in the steam."
+      ],
+      "talk": [
+        "轉盤先讓長輩挑，下一籠才輪到我。",
+        "The elders get the first turn. My basket comes next."
+      ],
+      "reply": [
+        "你敲了兩下桌子，我就知道你喝茶的習慣。",
+        "Two taps on the table. I see you know our tea custom."
+      ],
+      "item": [
+        "一盅兩件",
+        "Dim sum set"
+      ],
+      "price": 6
+    },
+    "work": {
+      "name": [
+        "書法攤",
+        "Brush stall"
+      ],
+      "story": [
+        "替燈籠舖寫一幅春聯。毛筆已經洗好了。",
+        "Write a couplet for the lantern shop. The brush is clean."
+      ]
+    },
+    "view": {
+      "name": [
+        "月門花園",
+        "Moon gate"
+      ],
+      "story": [
+        "圓門框住一輪淡月，遠處還能聽見七號線過站。",
+        "The moon lines up with the gate. The 7 train rattles past."
+      ]
+    },
+    "game": {
+      "name": [
+        "揮春",
+        "Ink and paper"
+      ],
+      "hint": [
+        "先鋪紅紙、磨墨，再提筆寫字，最後蓋章。",
+        "Lay red paper, grind ink, write, then stamp."
+      ],
+      "keys": [
+        [
+          "磨墨",
+          "Ink"
+        ],
+        [
+          "寫字",
+          "Write"
+        ],
+        [
+          "鋪紙",
+          "Paper"
+        ],
+        [
+          "蓋章",
+          "Seal"
+        ]
+      ],
+      "order": [
+        2,
+        0,
+        1,
+        3
+      ],
+      "win": [
+        "明叔把這副春聯貼在燈籠兩旁。",
+        "Ming hangs your couplet beside the lanterns."
+      ]
+    }
+  },
+  "bronx": {
+    "code": "bx",
+    "area": [
+      "球場節拍街",
+      "Ballpark beats"
+    ],
+    "home": {
+      "name": [
+        "節拍公寓",
+        "DJ’s apartment"
+      ],
+      "a": [
+        "雙唱盤",
+        "Twin decks"
+      ],
+      "b": [
+        "唱片箱",
+        "Vinyl crate"
+      ],
+      "person": [
+        "祖伊",
+        "Zoey"
+      ],
+      "story": [
+        "兩張黑膠的鼓點慢慢疊在一起，連窗框都開始震。",
+        "The beats lock together. The window frame begins to rattle."
+      ],
+      "talk": [
+        "我最早的觀眾是對面樓的鄰居，他們用開關燈來點歌。",
+        "My first audience lived across the street. They flashed their lights for requests."
+      ],
+      "reply": [
+        "三下是安可，我們一直都這樣。",
+        "Three flashes means an encore. Always has."
+      ],
+      "item": [
+        "街舞徽章",
+        "Dance pin"
+      ],
+      "price": 0
+    },
+    "shop": {
+      "name": [
+        "九局球具行",
+        "Ninth inning"
+      ],
+      "a": [
+        "木棒架",
+        "Bat rack"
+      ],
+      "b": [
+        "球衣牆",
+        "Jersey wall"
+      ],
+      "person": [
+        "安德烈",
+        "Andre"
+      ],
+      "story": [
+        "把兩支不同長度的球棒放到手心，感受重心差在哪。",
+        "Balance two bats in your palms. Feel how the weight shifts."
+      ],
+      "talk": [
+        "我幫街坊球隊縫過每一件背號，連替補的都記得。",
+        "I sewed every number on the block team. I know the reserves too."
+      ],
+      "reply": [
+        "九號剛升上先發，你來得正好。",
+        "Nine just made the starting lineup. Good timing."
+      ],
+      "item": [
+        "繡字棒球帽",
+        "Stitched cap"
+      ],
+      "price": 5
+    },
+    "food": {
+      "name": [
+        "香島廚房",
+        "Island kitchen"
+      ],
+      "a": [
+        "燉鍋",
+        "Stew pot"
+      ],
+      "b": [
+        "彩色吧檯",
+        "Painted counter"
+      ],
+      "person": [
+        "伊芙",
+        "Eve"
+      ],
+      "story": [
+        "百里香跟著鍋蓋一掀，整個廚房都香了。",
+        "Lift the lid and thyme fills the kitchen."
+      ],
+      "talk": [
+        "球賽結束前我就會多煮一鍋飯。",
+        "I start an extra pot of rice before the game ends."
+      ],
+      "reply": [
+        "贏球吃兩碗，輸球也要兩碗。",
+        "Two bowls if they win, two if they lose."
+      ],
+      "item": [
+        "加勒比燉雞飯",
+        "Island chicken"
+      ],
+      "price": 6
+    },
+    "work": {
+      "name": [
+        "街舞地板",
+        "Dance circle"
+      ],
+      "story": [
+        "鼓手敲了四拍，圍在旁邊的人讓出一塊空地。",
+        "Four beats from the drummer. The circle opens."
+      ]
+    },
+    "view": {
+      "name": [
+        "彩繪門階",
+        "Painted stoop"
+      ],
+      "story": [
+        "暮色讓牆上的色塊接成一幅長畫，台階上有人練著新舞步。",
+        "At dusk the painted steps form a mural. Someone rehearses a new move."
+      ]
+    },
+    "game": {
+      "name": [
+        "四拍舞步",
+        "Four-count"
+      ],
+      "hint": [
+        "左踏、右踏、轉身、定格，跟著鼓點走。",
+        "Step left, step right, spin, freeze."
+      ],
+      "keys": [
+        [
+          "定格",
+          "Freeze"
+        ],
+        [
+          "右踏",
+          "Right"
+        ],
+        [
+          "左踏",
+          "Left"
+        ],
+        [
+          "轉身",
+          "Spin"
+        ]
+      ],
+      "order": [
+        2,
+        1,
+        3,
+        0
+      ],
+      "win": [
+        "最後一拍停得正好，整條街都在歡呼。",
+        "Your freeze lands right on the beat."
+      ]
+    }
+  },
+  "staten": {
+    "code": "si",
+    "area": [
+      "聖喬治海港街",
+      "St. George harbor"
+    ],
+    "home": {
+      "name": [
+        "船匠小屋",
+        "Shipwright’s house"
+      ],
+      "a": [
+        "帆船模型",
+        "Model boat"
+      ],
+      "b": [
+        "凸窗台",
+        "Bay window"
+      ],
+      "person": [
+        "艾達",
+        "Ada"
+      ],
+      "story": [
+        "把小船放在窗邊，遠處的渡輪恰好駛過它的桅杆。",
+        "Set the model by the window. A ferry passes behind its mast."
+      ],
+      "talk": [
+        "我會把修過的每艘船都做成模型，連補丁也要一模一樣。",
+        "I model every boat I mend, right down to the patches."
+      ],
+      "reply": [
+        "這一艘是爸爸的，船頭有他刻的字。",
+        "This one was Dad’s. He carved his initials on the bow."
+      ],
+      "item": [
+        "小船木雕",
+        "Carved boat"
+      ],
+      "price": 0
+    },
+    "shop": {
+      "name": [
+        "潮汐釣具店",
+        "Tide tackle"
+      ],
+      "a": [
+        "網具檯",
+        "Net bench"
+      ],
+      "b": [
+        "釣竿架",
+        "Rod rack"
+      ],
+      "person": [
+        "芬恩",
+        "Finn"
+      ],
+      "story": [
+        "把纏在一起的浮標分開，挑出一顆橘色的。",
+        "Untangle the floats and pick an orange one."
+      ],
+      "talk": [
+        "我小時候常把渡輪的汽笛當作回家的鬧鐘。",
+        "The ferry horn used to call me home for dinner."
+      ],
+      "reply": [
+        "今天海風往岸上吹，聲音特別近。",
+        "With the wind onshore it sounds close today."
+      ],
+      "item": [
+        "彩繪浮標",
+        "Painted float"
+      ],
+      "price": 5
+    },
+    "food": {
+      "name": [
+        "碼頭湯屋",
+        "Chowder shack"
+      ],
+      "a": [
+        "湯鍋",
+        "Chowder pot"
+      ],
+      "b": [
+        "野餐桌",
+        "Picnic table"
+      ],
+      "person": [
+        "瑪戈",
+        "Margo"
+      ],
+      "story": [
+        "濃湯沿著木勺落下，剛好裹住一小塊馬鈴薯。",
+        "A curl of chowder coats the potato on your spoon."
+      ],
+      "talk": [
+        "開店那天只賣了兩碗。一碗給船匠，一碗給她那位牽狗來的朋友。",
+        "On opening day I sold two bowls. One to a shipwright and one to her friend."
+      ],
+      "reply": [
+        "現在第一桌還是她們兩個。",
+        "They still take the first table."
+      ],
+      "item": [
+        "蛤蜊濃湯",
+        "Clam chowder"
+      ],
+      "price": 6
+    },
+    "work": {
+      "name": [
+        "修船場",
+        "Boatyard"
+      ],
+      "story": [
+        "木製小艇等著下水。照船匠的工序把最後的工作做完。",
+        "A dinghy awaits its launch. Follow the shipwright’s order."
+      ]
+    },
+    "view": {
+      "name": [
+        "海港瞭望台",
+        "Harbor lookout"
+      ],
+      "story": [
+        "東邊水面亮起第一道橘光，第一艘渡輪正在轉向。",
+        "Orange light touches the water as the first ferry turns."
+      ]
+    },
+    "game": {
+      "name": [
+        "小艇下水",
+        "Boat launch"
+      ],
+      "hint": [
+        "先裁木板、拼船身，再刷漆，最後下水。",
+        "Cut boards, fit the hull, paint, launch."
+      ],
+      "keys": [
+        [
+          "刷漆",
+          "Paint"
+        ],
+        [
+          "裁木",
+          "Cut"
+        ],
+        [
+          "下水",
+          "Launch"
+        ],
+        [
+          "拼船身",
+          "Fit hull"
+        ]
+      ],
+      "order": [
+        1,
+        3,
+        0,
+        2
+      ],
+      "win": [
+        "小艇浮起來了。艾達把它縮小一百倍，放進你手心。",
+        "It floats! Ada puts a little copy in your palm."
+      ]
+    }
+  }
+}

@@ -1,3 +1,4 @@
+import {modelIds} from './neighborhoods.js'
 // Each moving joint carries one baked mesh. All coordinates are in metres, facing +Z.
 import * as T from 'three'
 
@@ -177,6 +178,90 @@ function beanie(b) {
   b.place()
 }
 
+// Wardrobes are attached to the head or torso so every accessory moves with
+// the same skeleton as the arms, face, idle breathing and walking clips.
+const cast=[
+ // complexion, hair, coat, trim, signature
+ [0xb86c49,0x44202a,0x345279,0xffb968,'beret'],
+ [0xffbc89,0xa34425,0x497b56,0xffc776,'flowers'],
+ [0xc58255,0x484253,0xf6e5c4,0xb83c39,'cook'],
+ [0xf5bc8e,0x633922,0x7f6e3f,0xcee0a3,'ranger'],
+ [0xbc704c,0x3a2528,0xc15e38,0xffcc71,'cap'],
+ [0xde9a66,0x211922,0x368681,0xffefc2,'bun'],
+ [0x935238,0x2d1b21,0xaa3170,0xffb85e,'curls'],
+ [0xe19c69,0x52244c,0x46284d,0xd48da8,'hat'],
+ [0x804635,0x2a2027,0x242d48,0xe5a842,'bow'],
+ [0xe6a97a,0x8d2635,0x514561,0xc493ee,'phones'],
+ [0xd48256,0x28273e,0x2e6a89,0xee7051,'cap'],
+ [0xedb082,0x49302d,0x903839,0xf4e5cb,'cook'],
+ [0xf5b98b,0x272136,0xbe413b,0xffdc92,'bobs'],
+ [0xc3845f,0x736064,0x2e4661,0x59a29b,'specs'],
+ [0xffbd87,0x321d26,0xe79947,0x8d3930,'bun'],
+ [0x79422e,0x351d36,0x2d7e88,0xff8ca9,'phones'],
+ [0xa2593a,0x241925,0x273e72,0xe65344,'cap'],
+ [0x80412b,0x281a23,0xe48828,0x327460,'wrap'],
+ [0xc68660,0x9c9a92,0x337282,0xffc96a,'ranger'],
+ [0xf5bf92,0x8a4428,0x51785d,0x9dc6bc,'sailor'],
+ [0xd38e66,0x462431,0x286888,0xe44542,'flowers']
+]
+for(const [i,id] of modelIds.entries()){
+ const [skin,hair,coat,trim,style]=cast[i]
+ palette[id]={skin,hair,coat,trim,style,i,blush:new T.Color(skin).lerp(new T.Color(0xdd4334),.45).getHex(),
+  streak:new T.Color(hair).lerp(new T.Color(trim),.16).getHex(),bib:milk,trousers:i%2?0x273956:0x4e3742,shoes:i%2?0x632e28:0x372031}
+}
+function headwear(b,c){
+ const {style,coat,trim,hair,i}=c
+ const puff=(x,y,z,r,color=hair)=>b.dot(color,x,y,z,r,r*.96,r,0,0,0,12)
+ if(['curls','phones','wrap','bow'].includes(style)){
+  for(let j=0;j<12;j++){
+   const a=j*TAU/12
+   puff(.37*sin(a),.315+.046*sin(3*a),.305*cos(a)-.025,.156+(j%2)*.045)
+  }
+  puff(0,.415,-.079,.24)
+ }
+ if(style==='flowers'||style==='bun'||style==='bobs'){
+  for(const s of SIDES){
+   if(style==='bobs')puff(.393*s,.322,-.205,.201)
+   b.dot(hair,.365*s,-.087,-.173,.17,.3,.21,s*.29)
+   puff(.456*s,-.16,.104,.037,brass)
+  }
+  if(style==='bun')puff(.04,.519,-.191,.224)
+  if(style==='flowers')for(let j=0;j<3;j++)flower(b,-.37+.085*j,.17+j*.072,.279,.098,j===1?milk:trim,brass,.12,-.32)
+ }
+ if(style==='phones')headphones(b)
+ if(style==='cap'||style==='ranger'||style==='sailor'){
+  const top=style==='ranger'?0xb88855:style==='sailor'?milk:coat
+  b.form(top,[[.18,.5,.466],[.34,.479,.461],[.48,.389,.35],[.526,.24,.211],[.53,.01]],22)
+  b.ring(style==='ranger'?0x643925:trim,.038,.475,.453,.243)
+  if(style==='ranger')b.dot(top,0,.17,-.01,.656,.041,.602)
+  else b.dot(style==='sailor'?0x243452:coat,0,.185,.453,.42,.04,.248)
+  b.dot(trim,0,.358,.44,.078,.083,.023)
+ }
+ if(style==='hat'){
+  b.dot(coat,0,.192,0,.617,.041,.572)
+  b.form(0x252237,[[.185,.441],[.563,.398],[.787,.431],[.8,.004]],18)
+  b.ring(trim,.047,.43,.43,.29)
+ }
+ if(style==='beret'||style==='specs'||style==='wrap'){
+  b.dot(style==='wrap'?trim:coat,-.041,.403,-.04,.506,.208,.465,.21)
+  b.ring(trim,.037,.457,.412,.249)
+  puff(-.087,.61,-.036,.04,trim)
+ }
+ if(style==='cook'){
+  for(let j=-1;j<=1;j++)puff(.266*j,.546-Math.abs(j)*.045,-.033,.239,milk)
+  b.form(milk,[[.216,.472,.437],[.456,.464,.42]],20)
+  b.ring(trim,.027,.47,.442,.24)
+ }
+ if(['specs','ranger','beret','bow'].includes(style)){
+  b.thread(ink,.017,[[-.055,0,.454],[0,.019,.461],[.055,0,.454]])
+  for(const s of SIDES){
+   b.place(.168*s,-.005,.433,0,.25*s)
+   b.thread(ink,.014,Array.from({length:16},(_,j)=>[.119*sin(TAU*j/16),.108*cos(TAU*j/16),0]),true,16)
+   b.place()
+  }
+ }
+}
+
 function buildHead(head,kind) {
   const c=palette[kind], player=kind==='player', mina=kind==='mina', jun=kind==='jun', theo=kind==='theo'
   const b=assembly(head)
@@ -250,6 +335,7 @@ function buildHead(head,kind) {
       flower(b,.209,.513,-.046,.096,0xff819e,brass,-.45,.91)
     }
   }
+  if(c.style)headwear(b,c)
   b.finish()
   eyes.finish()
   return eyeNode
@@ -292,7 +378,20 @@ function body(torso,kind) {
       flower(b,.172,.241,.173,.063,0xffc9ae,brass,-.2,.59)
     } else {
       b.ring(c.trim,.027,theo ? .283 :.258,.21,.03)
-      if(!theo){
+      if(c.style){
+        if(kind.endsWith('chef')){
+          b.dot(c.trim,0,.16,.2,.217,.218,.053)
+          b.thread(c.trim,.025,[[-.13,.25,.226],[0,.455,.157],[.13,.25,.226]])
+          b.dot(milk,.05,.11,.253,.088,.06,.015)
+        }else if(kind.endsWith('keeper')){
+          b.dot(milk,.143,.27,.179,.083,.047,.018)
+          b.dot(c.coat,.143,.27,.203,.06,.009,.014)
+        }else if(c.style==='beret'||c.style==='ranger'){
+          b.thread(ink,.019,[[-.174,.436,.114],[0,.197,.282],[.174,.436,.114]])
+          b.dot(ink,0,.194,.252,.159,.101,.069)
+          b.dot(0x6eb4bf,0,.195,.318,.066,.066,.023)
+        }
+      }else if(!theo){
         b.thread(0x543239,.02,[[-.194,.465,.08],[-.047,.311,.209],[.115,.146,.222],[.226,.054,.148]])
         b.dot(0xcc4439,.239,.058,.107,.107,.101,.126,0,0,.42)
         b.dot(0xff6446,.244,.084,.117,.116,.073,.127,0,0,.42)
@@ -400,7 +499,8 @@ function resident(kind) {
   const legs=SIDES.map(s=>limb(hip,kind,s,false))
   const arms=SIDES.map(s=>limb(torso,kind,s,true))
   const animateTool=kind==='player'?tools(arms[1],root):null
-  const phase={player:0,mina:.8,theo:1.73,jun:3.1}[kind]
+  const phase={player:0,mina:.8,theo:1.73,jun:3.1}[kind]??palette[kind].i*.47
+  if(palette[kind].style)root.scale.setScalar(.93+.033*(palette[kind].i%5))
   if(kind==='jun') hip.scale.setScalar(.94)
   if(kind==='theo') hip.scale.setScalar(1.05)
   let stride=0,last=0

@@ -155,7 +155,7 @@ function pedestrianSquare(d){
  k.box(ink,bx+.37,1.139,bz,.071,.066,.586)
  k.box(oak,bx+.653,.936,bz,.349,.27,.422)
  d.block(bx,bz,2,.368)
- for(let [x,z,s] of [[-12,4.4,1.19],[11.08,4.91,1.23],[-10.41,12.2,1.07],[12.4,12.39,1.19],[19,.3,1],[-17,.3,.9]])tree(d,x,z,s)
+ for(let [x,z,s] of [[-10.54,4.082,.83],[11.08,4.91,.84],[-10.41,12.2,1.07],[12.4,12.39,1.19],[20.163,2.131,.73],[-21.471,1.99,.77]])tree(d,x,z,s)
  for(const x of [-9.32,9.51])lamp(d,x,5.76)
  // Animated yellow cab. The two lanes run in opposite directions.
  for(const direction of [-1,1]){

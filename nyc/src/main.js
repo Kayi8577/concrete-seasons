@@ -1,9 +1,10 @@
+import {residents} from './neighborhoods.js'
 import {renderTape} from './mixtape.js'
 import {art as oldArt} from './art.js'
 import {nyArt} from './nyArt.js'
 import {streetSound} from './streetAudio.js'
 import {makeTown} from './town.js'
-import {citySeason,ensureCity,labels,sounds,places} from './atlas.js'
+import {citySeason,ensureCity,labels,sounds,places,localNames} from './atlas.js'
 const art=id=>nyArt(id)||oldArt(id)
 import {RadioAudio} from './audio.js'
 import {walk} from './walk.js'
@@ -22,7 +23,7 @@ const icons={
  right:'<path d="M19 5v6h-6M19 10a8 8 0 1 0-1 7"/>',
  play:'<path d="m7 4 12 8-12 8z" fill="currentColor"/>'
 }
-const icon=id=>['mina','theo','jun'].includes(id)?'<img class="portrait" alt="" src="'+engine.portrait(id)+'">':icons[id]?'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">'+icons[id]+'</svg>':art(id)
+const icon=id=>residents[id]||['mina','theo','jun'].includes(id)?'<img class="portrait" alt="" src="'+engine.portrait(id)+'">':icons[id]?'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">'+icons[id]+'</svg>':art(id)
 const button=(op,text,style='',disabled=false)=>'<button class="btn '+style+'" data-do="'+op+'" '+(disabled?'disabled':'')+'>'+text+'</button>'
 const row=(...items)=>'<div class="row">'+items.join('')+'</div>'
 const pad=n=>String(n).padStart(2,'0')
@@ -89,6 +90,7 @@ if(__QA__)window.Q={engine,state:()=>s,goal:()=>request,command,interact,sound,t
 function targetName(id){
  if(labels[id])return labels[id]
  if(town.away()&&s.ny.here==='manhattan'&&id==='cat')return '雜貨店的貓'
+ if(localNames[id])return localNames[id]
  if(id.startsWith('bed')){
   const p=s.plots[+id.slice(3)]
   return p.crop?crops[p.crop]+' · '+['','需要澆水','還有 '+p.left+' 分鐘','可以採收'][p.stage]:'種植床 · 播種'

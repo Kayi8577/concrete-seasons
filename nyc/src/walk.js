@@ -1,3 +1,4 @@
+import {blocks as areas,venues} from './neighborhoods.js'
 import {doors,roomNames} from './rooms.js'
 import * as T from 'three'
 import {citySeason} from './atlas.js'
@@ -36,7 +37,7 @@ export function walk(canvas,io){
  const above=a=>a.h??(a.type==='crop'?(io.state().plots[a.i].stage===3?io.state().plots[a.i].crop==='sunflower'?2.08:1.44:.69):a.id==='cat'?1:a.id==='studio'?2.1:a.type==='npc'?2.14:a.type==='decor'?1.88:1.49)
  function sync(){
   const s=io.state()
-  if(s.ny?.here!=='island')inside=''
+  if(inside&&s.ny?.here!==(venues[inside]?.district||'island'))inside=''
   const next=inside||s.ny?.here||'roof',season=citySeason(s)
   const key=next+'-'+season
   if(key!==locationKey){
@@ -50,7 +51,7 @@ export function walk(canvas,io){
    targets.splice(0,targets.length,...(area?[...area.spots,...locals]:roofTargets))
    for(let a of targets)byId[a.id]=a
    blocks.splice(0,blocks.length,...(area?[...area.blocks,...locals.map(a=>rect(a.x,a.z,a.id==='cat'?1.05:1.37,a.id==='cat'?.94:1.23))]:roofBlocks))
-   blocks.bounds=inside?{X:5.6,Z:3.64}:next==='island'?{X:31,Z:5.84}:undefined
+   blocks.bounds=inside?{X:5.6,Z:3.64}:next==='island'?{X:31,Z:5.84}:areas[next]?{X:26,Z:5.84}:undefined
    const at=keep||spawn
    resetCam();hero.rotation.y=.165;pos.set(at.x,next==='park'?.107:.03,at.z)
    Object.assign(cam,{x:pos.x,z:0,y:1.89,yaw:goalAngle,pitch:goalPitch,zoom})
@@ -74,10 +75,11 @@ export function walk(canvas,io){
  }
  function enter(id){
   if(district==='island'&&Object.hasOwn(doors,id)){inside=doors[id];sync()}
+  else if(venues[id]?.district===district){inside=id;sync()}
  }
  function leave(){
   if(!inside)return
-  const door=Object.keys(doors).find(id=>doors[id]===inside)
+  const door=venues[inside]?inside:Object.keys(doors).find(id=>doors[id]===inside)
   inside='';sync();jump(door)
  }
  function project(id){let a=byId[id];return a?center(a,above(a)+(a.type==="crop"?.22:.09)):null}
@@ -151,7 +153,7 @@ export function walk(canvas,io){
     if(free({x:pos.x,z:pos.z+dz},blocks))pos.z+=dz
     speed=1
    }else if(path.length){
-    let left=dt*(district==='island'&&path.length&&dist(pos,path.at(-1))>7?9:5.53)
+    let left=dt*((district==='island'||areas[district])&&path.length&&dist(pos,path.at(-1))>7?9:5.53)
     while(path.length&&left>0){
      const d=dist(pos,path[0]),m=Math.min(left,d)
      dx=path[0].x-pos.x;dz=path[0].z-pos.z
@@ -179,7 +181,7 @@ export function walk(canvas,io){
   const dt=Math.min(.075,(now-last)/1000);last=now;elapsed+=dt
   step(dt)
   if(!manual){
-   let rangeX=inside?clamp(6.65-innerWidth/v.scale*.5,0,4.25):district==='island'?clamp(32.5-innerWidth/v.scale*.39,23,29.4):clamp(9.75-innerWidth/v.scale*.435,0,7.65)
+   let rangeX=inside?clamp(6.65-innerWidth/v.scale*.5,0,4.25):district==='island'?clamp(32.5-innerWidth/v.scale*.39,23,29.4):areas[district]?clamp(27.6-innerWidth/v.scale*.39,17.3,25.1):clamp(9.75-innerWidth/v.scale*.435,0,7.65)
    focus.x=clamp(pos.x,-rangeX,rangeX)
    focus.z=clamp((zoom-1)*pos.z*1.45,-3.6,3.6)
   }
@@ -206,7 +208,7 @@ export function walk(canvas,io){
    if(Math.hypot(dx,dy)<6&&!pan.drag)return
    pan.drag=true;manual=true
    dx/=v.scale;dy/=v.scale*Math.sin(cam.pitch)
-   const limit=district==='island'?29.4:inside?4.75:7.2
+   const limit=district==='island'?29.4:inside?4.75:areas[district]?24.8:7.2
    focus.x=clamp(pan.x0-dx*Math.cos(cam.yaw)-dy*Math.sin(cam.yaw),-limit,limit)
    focus.z=clamp(pan.z0+dx*Math.sin(cam.yaw)-dy*Math.cos(cam.yaw),-4.5,4.5)
   }else if(!photo&&!io.busy()&&e.pointerType==='mouse'){
@@ -226,14 +228,14 @@ export function walk(canvas,io){
   const a=pick(e.clientX,e.clientY)
   if(a){go(a.id);return}
   const q=v.ground(e.clientX,e.clientY)
-  if(!q||Math.abs(q.x)>(district==='island'?32.4:9.4)||Math.abs(q.z)>6.74)return
+  if(!q||Math.abs(q.x)>(district==='island'?32.4:areas[district]?27.4:9.4)||Math.abs(q.z)>6.74)return
   stop();manual=false;path=route(pos,q,blocks)
   if(path.length){let p=path.at(-1);aim.position.set(p.x,.052,p.z);aim.visible=true}
  })
  canvas.addEventListener('wheel',e=>{e.preventDefault();zoomBy(-Math.sign(e.deltaY)*.12)},{passive:false})
  function zoomBy(d){zoom=clamp(zoom+d,.85,photo?2.55:1.81)}
  function resetCam(){
-  zoom=inside?1.27:district==='island'?.9:district==='times'?.948:1;manual=false
+  zoom=inside?1.27:district==='island'?.9:areas[district]?.91:1;manual=false
   goalAngle=inside?.12:{island:.229,manhattan:.176,times:.081,park:.25,staten:.177}[district]??.279
   goalPitch=inside?.69:district==='island'?.543:district==='times'?.566:.551
  }

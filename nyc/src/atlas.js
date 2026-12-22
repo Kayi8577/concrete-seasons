@@ -1,3 +1,4 @@
+import {blockNames,districtLabels,validLife} from './neighborhoods.js'
 import {tokens,validReceipts} from './errands.js'
 // These are condensed playable districts, not timetable or routing data.
 export const places={
@@ -12,7 +13,7 @@ export const places={
  roof:['屋頂電台','Harbor Point','回家種菜、交朋友、錄製四季節目','studio','屋頂上的晚風']
 }
 export const districtIds=Object.keys(places)
-export const labels={
+export const labels={...districtLabels,
  ruins:'舊醫院遺址',campus:'科技校園',apartment:'河景公寓',grocer:'島上鮮果店',diner:'渡口小館',library:'社區圖書館',gardenRI:'北岸菜園',
  exit:'回到主街',radioRI:'收音機',tableRI:'餐桌',produce:'蔬果架',till:'收銀台',stove:'爐台',booth:'靠窗座',archive:'典藏桌',shelf:'地方誌書架',
  tram:'空中纜車',ferry:'NYC Ferry',lighthouse:'北端燈塔',freedoms:'四大自由公園',redbus:'環島紅巴士',cherry:'河岸櫻花步道',islandMap:'島上導覽',
@@ -24,7 +25,7 @@ export const labels={
  baseball:'棒球打擊區',mural:'街坊壁畫',gardenBX:'社區農園',dj:'街頭 DJ',metroBX:'地鐵站',
  orangeBoat:'橘色渡輪',fishing:'海岸釣魚',trail:'森林步道',bird:'濱海觀鳥'
 }
-export const localNames={mina:'米娜',theo:'里奧',jun:'阿珍',cat:'橘子'}
+export const localNames={...blockNames,mina:'米娜',theo:'里奧',jun:'阿珍',cat:'橘子'}
 export const transitIds=['tram','ferry','tramEast','metroMH','metroTS','metroBK','seven','metroBX','orangeBoat']
 export const sounds={
  island:[2,4,5,1,2,4,3,0], manhattan:[3,2,1,0,2,3,5,4], park:[0,2,4,5,4,2,1,0], times:[5,5,4,3,2,3,4,0],
@@ -41,7 +42,7 @@ export function checkCity(c){
  const list=(a,allowed)=>Array.isArray(a)&&new Set(a).size===a.length&&[...a].every(i=>allowed.includes(i))
  const n=i=>Number.isSafeInteger(i)&&i>=0
  return !!c&&districtIds.includes(c.here)&&list(c.visited,districtIds)&&c.visited.includes(c.here)&&
-  list(c.done,known)&&validReceipts(c)&&list(c.records,Object.keys(sounds))&&c.records.every(id=>c.visited.includes(id))&&list(c.filed,c.records)&&list(c.goods,goods)&&
+  list(c.done,known)&&validReceipts(c)&&validLife(c)&&list(c.records,Object.keys(sounds))&&c.records.every(id=>c.visited.includes(id))&&list(c.filed,c.records)&&list(c.goods,goods)&&
   n(c.cash)&&n(c.high)&&n(c.fish)&&[null,0,1,2,3].includes(c.scenery)&&[0,1,2,3].includes(c.mural)
 }
 export function ensureCity(s){

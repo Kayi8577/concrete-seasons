@@ -277,12 +277,12 @@ function bronx(season) {
   flowers(x,7.37,4.08,.86,34,.621)
  }
  // Street edge, benches, park hydrant.
- for(const z of [-.97,1.27,3.53]){
+ for(const z of [-.97,3.53]){
   for(let i of [-1,1])k.box(iron,-8.47,.27,z+i*.76,.49,.54,.11)
   for(let i=-1;i<=1;i++)k.box(oak,-8.49+.208*i,.57,z,.179,.1,1.98)
   for(let i=0;i<2;i++)k.box(tan,-8.77,.868+i*.22,z,.09,.185,1.98)
  }
- block(-8.47,1.27,1.16,7.12)
+ block(-8.47,-.97,1.16,2.528);block(-8.47,3.53,1.16,2.528)
  k.cyl(red,-7.27,.443,4.92,.192,.886,.23).ball(red,-7.27,.896,4.92,.223,.171,.223)
  k.cyl(navy,-7.27,.293,4.92,.249,.071).cyl(cream,-7.27,.617,5.12,.124,.113,.124,12,PI/2)
  block(-7.27,4.92,1.01,1.04)
@@ -403,7 +403,7 @@ function harbor(a){
   waves.position.x=.21*sin(.88*t);waves.position.z=.111*cos(1.24*t)
  })
  // A pair of small sailboats out past the terminal.
- for(const [x,z,s] of [[-13.92,-2.4,1.12],[5.69,-10.69,.83],[9.04,-10.98,.64]]){
+ for(const [x,z,s] of [[-13.92,-7.115,1.12],[5.69,-10.69,.83],[9.04,-10.98,.64]]){
   const boat=group(root,x,-.699,z),m=new Kit()
   boat.scale.setScalar(s)
   m.soft(cream,0,.16,0,2.04,.316,.598,.127)
@@ -624,7 +624,8 @@ function landing(a) {
    if(i)k.wire('#dbac70',[u,.59,v],[u-(x2-x)/n,.59,v-(z2-z)/n],.204,.041)
   }
  }
- pierEdge(-8.716,-4.335,-8.716,6.289,5)
+ pierEdge(-8.716,-4.335,-8.716,-1.156,2)
+ pierEdge(-8.716,4.881,-8.716,6.289,1)
  pierEdge(-6.62,6.321,1.76,6.321,4)
  k.wire('#ddaf73',[-8.716,.616,6.289],[-6.62,.616,6.321],.232,.052)
  pierEdge(-6.77,-4.305,-5.07,-4.305,1)

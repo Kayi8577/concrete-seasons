@@ -1,3 +1,6 @@
+import {venues,residents} from './neighborhoods.js'
+import {expandDistrict} from './districtArt.js'
+import {districtRoom} from './districtRooms.js'
 import {room,roomNames} from './rooms.js'
 import * as T from 'three'
 import {makeRide} from './rides.js'
@@ -34,7 +37,7 @@ export function view(canvas){
   scene.add(actor.root);actor.shade=blob(scene,x,z,w,w*.79,.48,.045)
  }
  const home=Object.entries(npcs).map(([kind,a])=>({kind,x:a.root.position.x,z:a.root.position.z,yaw:a.baseAngle}))
- let area=null,activeKey='',ride=null,islandCache=null
+ let area=null,activeKey='',ride=null,outside=null
  const flags={drop:0,splash:false,washing:false}
  function release(root){
   root.traverse(obj=>{if(obj.material?.map&&!obj.material.map.userData.keep)obj.material.map.dispose()})
@@ -42,31 +45,45 @@ export function view(canvas){
  }
  function locate(id,season){
   const key=id+'-'+season
+  const parent=venues[id]?.district||(roomNames[id]?'island':null)
   if(key===activeKey)return area
   if(area){
-   if(activeKey==='island-'+season && roomNames[id]){
-    islandCache=area
+   if(parent&&activeKey===parent+'-'+season){
+    outside=area
     area.root.removeFromParent()
    }else release(area.root)
   }
-  if(islandCache && (islandCache.season!==season || id!=='island'&&!roomNames[id])){
-   release(islandCache.root);islandCache=null
+  if(outside && (outside.season!==season || outside.id!==(parent||id))){
+   release(outside.root);outside=null
   }
   area=null;activeKey=key
   flags.splash=false;flags.washing=false;flags.drop=0
   if(id!=='roof'){
    const maker={island,park:centralPark,manhattan,times:square}[id]
-   if(id==='island'&&islandCache){area=islandCache;islandCache=null}
-   else area=roomNames[id]?room(id):maker?maker(season):['queens','brooklyn'].includes(id)?brookQueens(id,season):bronxStaten(id,season)
+   if(outside&&id===outside.id){area=outside;outside=null}
+   else area=venues[id]?districtRoom(id):roomNames[id]?room(id):expandDistrict(id,season,maker?maker(season):['queens','brooklyn'].includes(id)?brookQueens(id,season):bronxStaten(id,season))
    if(area.indoors){
     const shadow=blob(area.root,0,.4,23,16,.68,-.88)
     shadow.renderOrder=-1
    }
-   area.season=season;scene.add(area.root)
+   area.id=id;area.season=season;scene.add(area.root)
   }
   upstairs.visible=!area
-  for(let a of Object.values(npcs))a.root.visible=a.shade.visible=false
+  for(const [kind,a] of Object.entries(npcs)){
+   if(residents[kind]&&residents[kind].district!==(parent||id)){
+    a.root.removeFromParent()
+    a.root.traverse(o=>o.geometry?.dispose())
+    a.shade.removeFromParent()
+    a.shade.material.dispose()
+    delete npcs[kind]
+   }else a.root.visible=a.shade.visible=false
+  }
   for(let {kind,x,z,yaw} of area?area.locals||[]:home){
+   if(!npcs[kind]){
+    const actor=makeActor(kind)
+    actor.shade=blob(scene,x,z,1.31,1.04,.45,.045)
+    npcs[kind]=actor;scene.add(actor.root)
+   }
    const a=npcs[kind];a.root.visible=a.shade.visible=true
    a.root.position.set(x,id==='park'?.115:.034,z)
    a.baseAngle=yaw??0;a.root.rotation.y=a.baseAngle;a.shade.position.set(x,id==='park'?.13:.047,z)
@@ -122,9 +139,10 @@ export function view(canvas){
   rim.intensity=.54+night*.25
   scene.fog.color.set('#f5e3d7').lerp(new T.Color('#827b9f'),night)
   player.root.visible=shade.visible=!(flags.row||flags.tour)
-  shade.position.y=s.ny?.here==='park'?.131:.046;shade.position.x=player.root.position.x;shade.position.z=player.root.position.z
+  shade.position.y=area?.id==='park'?.131:.046;shade.position.x=player.root.position.x;shade.position.z=player.root.position.z
   let i=0
   for(const [id,a] of Object.entries(npcs)){
+   if(!a.root.visible)continue
    const offset=t+i++*.4
    const dx=player.root.position.x-a.root.position.x,dz=player.root.position.z-a.root.position.z
    const close=Math.hypot(dx,dz)<(id==='cat'?1.38:1.95)
@@ -150,11 +168,12 @@ export function view(canvas){
   const studio=new T.Scene(),actor=npcs[id]
   actor.update(.31,0,null,0)
   const model=actor.root.clone()
+  model.visible=true
   model.position.set(0,0,0);model.rotation.y=.21
   const c=new T.OrthographicCamera(-.68,.68,.68,-.68,.1,9)
   const h=id==='jun'?1.16:id==='theo'?1.3:1.28
   c.position.set(0,h+.45,4);c.lookAt(0,h,0)
-  studio.background=new T.Color({mina:'#ffbd80',jun:'#fdc3a8',theo:'#9ddcca'}[id])
+  studio.background=new T.Color({mina:'#ffbd80',jun:'#fdc3a8',theo:'#9ddcca',home:'#f6c49b',shop:'#a3d6c4',food:'#fed182'}[residents[id]?.type||id])
   const key=new T.DirectionalLight('#fff2cd',2.1);key.position.set(-4,5,4)
   const edge=new T.DirectionalLight('#ffe9cd',2.2);edge.position.set(2,4,-4)
   studio.add(model,key,edge,new T.HemisphereLight('#ffffff','#ffdcca',1.9))
