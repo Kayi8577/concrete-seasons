@@ -1,3 +1,4 @@
+import {crowd} from './crowd.js'
 import {blocks as areas,venues} from './neighborhoods.js'
 import {doors,roomNames} from './rooms.js'
 import * as T from 'three'
@@ -31,6 +32,7 @@ export function walk(canvas,io){
  const glow=new T.Mesh(new T.TorusGeometry(.48,.024,5,42),new T.MeshBasicMaterial({color:0xffdb63}))
  glow.rotation.x=-PI/2;glow.visible=false;v.scene.add(glow)
  let path=[],task=null,act=null,last=performance.now(),elapsed=0,partyEnd=0,walking=0,pan=null,manual=false
+ let setClock=null
  let focus={x:0,z:0},zoom=1,goalAngle=.279,goalPitch=.551,photo=false
  const keys=new Set()
  const center=(a,y)=>v.screen(a.x,y,a.z)
@@ -51,11 +53,13 @@ export function walk(canvas,io){
    targets.splice(0,targets.length,...(area?[...area.spots,...locals]:roofTargets))
    for(let a of targets)byId[a.id]=a
    blocks.splice(0,blocks.length,...(area?[...area.blocks,...locals.map(a=>rect(a.x,a.z,a.id==='cat'?1.05:1.37,a.id==='cat'?.94:1.23))]:roofBlocks))
-   blocks.bounds=inside?{X:5.6,Z:3.64}:next==='island'?{X:31,Z:5.84}:areas[next]?{X:26,Z:5.84}:undefined
+   blocks.bounds=inside?{X:5.6,Z:3.64}:next==='island'?{X:53,Z:5.84}:areas[next]?{X:48,Z:5.84}:undefined
+   setClock=next==='roof'?null:crowd(s.ny.here,inside,blocks,byId,targets,v)
    const at=keep||spawn
    resetCam();hero.rotation.y=.165;pos.set(at.x,next==='park'?.107:.03,at.z)
    Object.assign(cam,{x:pos.x,z:0,y:1.89,yaw:goalAngle,pitch:goalPitch,zoom})
   }
+  setClock?.(s.time)
   v.crops(s.plots)
   if(next==='roof')blocks.length=roofBlocks.length
   for(let i=0;next==='roof'&&i<s.tracks.length;i++){
@@ -125,6 +129,14 @@ export function walk(canvas,io){
    let length=q=>q.reduce((s,p,i)=>s+dist(p,i?q[i-1]:pos),0)
    if(options.length)path=options.sort((p,q)=>length(p)-length(q))[0]
    else path=route(pos,a,blocks)
+  }else if(a.activity){
+   // Approach from the side, leaving the other members of a household visible.
+   const others=targets.filter(t=>t!==a&&t.activity)
+   const options=Array.from({length:12},(_,i)=>({x:a.x+1.45*Math.cos(i*PI/6),z:a.z+1.45*Math.sin(i*PI/6)})).filter(p=>free(p,blocks))
+   const score=p=>dist(pos,p)+Math.max(0,1.05-Math.abs(p.x-a.x))*2.5+
+    (others.some(t=>dist(t,p)<1.19)?9:0)
+   const approach=options.sort((a,b)=>score(a)-score(b))[0]||a
+   path=route(pos,approach,blocks)
   }else path=route(pos,target,blocks)
   if(path.length){const p=path.at(-1);aim.position.set(p.x,.052,p.z);aim.visible=true}
   io.hover(null)
@@ -181,7 +193,7 @@ export function walk(canvas,io){
   const dt=Math.min(.075,(now-last)/1000);last=now;elapsed+=dt
   step(dt)
   if(!manual){
-   let rangeX=inside?clamp(6.65-innerWidth/v.scale*.5,0,4.25):district==='island'?clamp(32.5-innerWidth/v.scale*.39,23,29.4):areas[district]?clamp(27.6-innerWidth/v.scale*.39,17.3,25.1):clamp(9.75-innerWidth/v.scale*.435,0,7.65)
+   let rangeX=inside?clamp(6.65-innerWidth/v.scale*.5,0,4.25):district==='island'?clamp(54.5-innerWidth/v.scale*.39,44,51.8):areas[district]?clamp(49.6-innerWidth/v.scale*.39,39,47.1):clamp(9.75-innerWidth/v.scale*.435,0,7.65)
    focus.x=clamp(pos.x,-rangeX,rangeX)
    focus.z=clamp((zoom-1)*pos.z*1.45,-3.6,3.6)
   }
@@ -208,7 +220,7 @@ export function walk(canvas,io){
    if(Math.hypot(dx,dy)<6&&!pan.drag)return
    pan.drag=true;manual=true
    dx/=v.scale;dy/=v.scale*Math.sin(cam.pitch)
-   const limit=district==='island'?29.4:inside?4.75:areas[district]?24.8:7.2
+   const limit=district==='island'?51.8:inside?4.75:areas[district]?46.9:7.2
    focus.x=clamp(pan.x0-dx*Math.cos(cam.yaw)-dy*Math.sin(cam.yaw),-limit,limit)
    focus.z=clamp(pan.z0+dx*Math.sin(cam.yaw)-dy*Math.cos(cam.yaw),-4.5,4.5)
   }else if(!photo&&!io.busy()&&e.pointerType==='mouse'){
@@ -228,7 +240,7 @@ export function walk(canvas,io){
   const a=pick(e.clientX,e.clientY)
   if(a){go(a.id);return}
   const q=v.ground(e.clientX,e.clientY)
-  if(!q||Math.abs(q.x)>(district==='island'?32.4:areas[district]?27.4:9.4)||Math.abs(q.z)>6.74)return
+  if(!q||Math.abs(q.x)>(district==='island'?54.4:areas[district]?49.4:9.4)||Math.abs(q.z)>6.74)return
   stop();manual=false;path=route(pos,q,blocks)
   if(path.length){let p=path.at(-1);aim.position.set(p.x,.052,p.z);aim.visible=true}
  })
@@ -256,11 +268,11 @@ export function walk(canvas,io){
  addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()))
  addEventListener('blur',()=>{keys.clear();pan=null})
  sync();requestAnimationFrame(frame)
- return {jump,enter,leave,avatar(){return center(pos,1.47)},get room(){return inside},get dragging(){return !!pan?.drag},go,stop,sync,animate,project,zoomBy,resetCam,portrait:v.portrait,
+ return {reschedule:time=>setClock?.(time),jump,enter,leave,avatar(){return center(pos,1.47)},get room(){return inside},get dragging(){return !!pan?.drag},go,stop,sync,animate,project,zoomBy,resetCam,portrait:v.portrait,
   flags:v.flags,travel:v.travel,targets,
   lookAt(x,z,amt=1.22){manual=true;focus={x,z};zoom=amt},
   partyFor(duration){partyEnd=elapsed+duration},
-  get locked(){return Boolean(act)},get moving(){return Boolean(path.length||task)},
+  get locked(){return Boolean(act)},get tracking(){return !!task?.a.activity||photo},get moving(){return Boolean(path.length||task)},
   party(){partyEnd=elapsed+5.2},
   reset(){inside='';stop();act=null;partyEnd=0;hero.rotation.y=.15;sync();pos.set(spawn.x,district==='park'?.107:.03,spawn.z);resetCam();sync()},
   photo(active){photo=active;stop();if(active){manual=true;focus={x:cam.x,z:cam.z}}else resetCam()},

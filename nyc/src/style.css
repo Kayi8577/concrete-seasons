@@ -303,3 +303,51 @@ summary{font-size:14px;margin:9px 0 4px;cursor:pointer;color:var(--teal)}
 .shopItem{float:right;margin-left:10px}
 .shopItem svg{width:78px}
 .shopItem~.btn{clear:both}
+#people{background:#ffdb83;color:#443128;border:2px solid #473324;box-shadow:0 3px #8d5832;border-radius:20px;gap:7px;font-size:14px;padding:5px 12px;font-weight:800;min-height:39px}
+#people svg:first-child{width:25px}#people svg:last-child{width:13px}
+.people{display:grid;gap:7px}
+#card .contact{justify-content:flex-start;gap:13px;text-align:left;padding:7px 12px}
+.contact .portrait{width:43px}.contact span{flex:1}
+.contact small{display:block;color:#6b5138;margin-top:3px;font-size:13px}
+.contact svg{width:16px}
+.address{font-weight:700;line-height:1.65;color:#226557}
+.dayPlan{list-style:none;padding:0;font-weight:650;font-size:14px}
+.dayPlan li{display:flex;align-items:center;border-bottom:1px solid #b3854738;gap:16px;padding:7px 9px}
+.dayPlan time{color:#795a44;font-variant-numeric:tabular-nums}
+.dayPlan .now,.dayPlan .now time{color:#fff6df;background:#216356;border-radius:9px}
+.meetHere .portrait{width:36px}
+.addresses .venue .walkIn small{line-height:1.35}
+.addresses h3{display:flex;align-items:center;gap:12px}
+.addresses h3:after{content:'';height:1px;background:#c99f64;flex:1}
+@media(max-width:620px){#people{font-size:12px;gap:4px;padding:3px 8px;min-height:34px}}
+@media(max-height:530px){#people{display:none}}
+
+/* The portrait shares the neighbor's street outfit. Give the speaker a
+   full-width backdrop, leaving the buttons and text outside the illustration. */
+.portrait{background:linear-gradient(#a4d7c9,#f9e3b3)}
+.portrait[data-mood=happy]{background:linear-gradient(#f7c06e,#ffe8bc)}
+#card.conversation{--inset:25px;--tint:#98d7ca;--glow:#fff4c1}
+#card.conversation[data-tone=sun]{--tint:#ffc778;--glow:#fff3ab}
+#card.conversation header{
+ margin:calc(-1 * var(--inset)) calc(-1 * var(--inset)) 17px;
+ padding:9px var(--inset) 0 8px;gap:8px;
+ background:radial-gradient(circle,#fff6ce77 1.2px,transparent 1.8px) 0 0 / 14px 14px,
+  radial-gradient(circle at 22% 84%,var(--glow),transparent 55%),var(--tint);
+ box-shadow:inset 0 4px #fffbe46b;border-bottom:2px solid #754a30
+}
+#card.conversation .exit{background:#fff6dc;z-index:1;box-shadow:0 2px #67442a40;top:12px;right:12px}
+#card.conversation header .portrait{
+ align-self:flex-end;width:min(48%,201px,29dvh);border:0;border-radius:0;box-shadow:none;
+ background:none;filter:drop-shadow(2px 0 #fff4d6) drop-shadow(-2px 0 #fff4d6) drop-shadow(0 -2px #fff4d6)
+}
+#card.conversation header>div{display:flex;flex-direction:column-reverse;gap:6px;padding:33px 0 16px;align-items:flex-start}
+#card.conversation #heading{background:#22564c;color:#fff9df;padding:4px 14px 6px;border-radius:20px;box-shadow:0 3px #183e36;font-size:clamp(17px,5vw,24px)}
+#card.conversation .eyebrow{font-size:13px;letter-spacing:.4px;line-height:1.55;color:#50351f;text-shadow:0 1px #fff3cc85}
+#card.conversation>p:first-of-type{font-weight:650;font-size:17px}
+@media(max-width:500px){#card.conversation{--inset:20px}}
+@media(max-width:365px),(max-height:510px){
+ #card.conversation header{padding-left:5px;margin-bottom:12px}
+ #card.conversation .eyebrow{font-size:12px}
+ #card.conversation #heading{font-size:17px;padding:4px 9px}
+ #card.conversation>p:first-of-type{font-size:15px}
+}

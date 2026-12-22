@@ -1,5 +1,7 @@
+import {timeOptions} from './households.js'
+import {timeLabel} from './routines.js'
 import {localLife,streetIcon} from './localLife.js'
-import {blocks,venues,streetStops,collections} from './neighborhoods.js'
+import {blocks,venues,streetStops,collections,purchases} from './neighborhoods.js'
 import {neighbors} from './neighbors.js'
 import {roomNames} from './rooms.js'
 import {makeMarkers} from './markers.js'
@@ -49,8 +51,10 @@ export function makeTown(api){
  const btn=(action,text,style='',disabled=false)=>button('ny:'+action,text,style,disabled)
  const full=(action,text,style='main')=>btn(action,text,'full '+style)
  const life=localLife(api,btn,full)
- const local=neighbors(api,btn,full,visit,map)
+ const local=neighbors(api,btn,full,visit,map,life.neighbors)
+ let remainder=0,minute=-1
  let selected='',journey=null,festival=null,markers=null
+ const cTime=()=>state().time
  function renderHUD(){
   const id=here(),room=engine.room
   $('world').setAttribute('aria-label',place()[0]+'　'+place()[1])
@@ -59,7 +63,9 @@ export function makeTown(api){
   $('where').title='紐約地圖　M'
   $('notes').innerHTML=''
   markers=null
-  $('neighbors').hidden=!away()
+  $('neighbors').hidden=$('people').hidden=!away()
+  if(minute!==cTime()){minute=cTime();remainder=0}
+  $('people').innerHTML=icon('book')+'街坊作息'+icon('next')
   if(!away())return
   $('goal').innerHTML=icon('compass')+(blocks[id]?'住家・商店・餐廳<span class="visitCount">'+count()+'</span>':'探索街區 '+count())+icon('next')
   $('pin').hidden=true
@@ -102,6 +108,16 @@ export function makeTown(api){
    return
   }
   if(!away())return
+  if(!api.busy()&&!engine.locked&&!engine.tracking&&!document.hidden&&cTime()<1260){
+   remainder+=dt*.5
+   if(remainder>=1){
+    remainder--
+    tick(state(),1);minute=cTime()
+    $('clock').querySelector('strong').textContent=timeLabel(minute)
+    if(minute%5===0)refresh()
+   }
+   if(engine.reschedule(Math.min(1260,cTime()+remainder)))markers=makeMarkers($('notes'),engine,icon,emblem,here)
+  }
   markers?.(api.busy()||engine.moving||engine.locked)
  }
  function map(dest){
@@ -183,8 +199,9 @@ export function makeTown(api){
   engine.resetCam();festival=null;api.lock(false);$('hud').hidden=false;$('event').hidden=true
  }
  function localTime(){
-  modal('time','街頭時光','CITY CALENDAR　/　'+place()[0],'sun','<p class="sub">挑一個季節散步。城市的風景可以隨時換，屋頂仍會照著你的廣播進度換季。</p>'+
+  modal('time','街頭時光','CITY CALENDAR　/　'+place()[0],'sun','<p class="sub">街坊會照時間出門、工作和回家。散步時每兩秒過一分鐘，打開選單時暫停。切換時段不會更改日期。</p>'+
    '<div class="row">'+seasons.map((n,i)=>btn('season:'+i,n+'天',i===citySeason(state())?'chosen':'')).join('')+'</div>'+
+   '<div class="grid">'+timeOptions.map(([t,n])=>btn('time:'+t,timeLabel(t)+' '+n,t===cTime()?'chosen':'')).join('')+'</div>'+
    row(btn('time:510','早晨'),btn('time:1035','夕陽'),btn('time:1180','夜景'))+full('season:auto','跟隨屋頂的季節')+button('tomorrow','睡到明天早上','full'))
  }
  function passport(){
@@ -195,7 +212,7 @@ export function makeTown(api){
    '<div class="passportGrid">'+Object.keys(sounds).map(id=>btn('select:'+id,'<b>'+places[id][0]+'</b><small>'+(done.includes(id)?'已採音':ny.visited.includes(id)?'已到訪':'尚未到訪')+'</small>',done.includes(id)?'earned':'')).join('')+'</div>'+
    '<h3>交通紀念章</h3><div class="need">'+trans.map(([id,n])=>'<span class="'+(ny.done.includes(id)?'ok':'')+'">'+(ny.done.includes(id)?'✓ ':'')+n+'</span>').join('')+'</div>'+
    '<p class="sub">棒球最佳成績 '+ny.high+' 分　·　釣起 '+ny.fish+' 尾魚<br>城市收藏　'+(ny.goods.map(id=>shops[id]?.[0]).filter(Boolean).join('、')||'等你去發掘')+'</p>'+
-   full('keepsakes','街區收藏　·　'+collections(ny).length+' / 14')+full('allStories','街坊任務　·　十篇城市故事','gold')+row(btn('album','聲音 '+done.length+'/8','main'),btn('press','報社 '+ny.filed.length+'/8','gold'))+button('journal','屋頂四季手帳','full'))
+   full('keepsakes','街區收藏　·　'+collections(ny).length+' / 14')+full('purchases','購物手帳　·　'+purchases(ny).length+' / 16')+full('allStories','街坊任務　·　十篇城市故事','gold')+row(btn('album','聲音 '+done.length+'/8','main'),btn('press','報社 '+ny.filed.length+'/8','gold'))+button('journal','屋頂四季手帳','full'))
  }
  function album(){
   const list=c().records
@@ -292,6 +309,7 @@ export function makeTown(api){
   if(life.command(op,a,b)||local.command(op,a,b))return
   const ny=c(),s=state()
   switch(op){
+   case 'hours':localTime();break
    case 'map':map();break
    case 'select':map(a);break
    case 'closeMap':close();break
@@ -320,7 +338,11 @@ export function makeTown(api){
    case 'again':visit(a);break
    case 'crop':s.bag[a]++;finish('gardenBX');break
    case 'paint':ny.mural=Number(a);finish('mural');break
-   case 'talk':s.bonds[a]++;tick(s,15);close();refresh();engine.animate('wave',null,a);sound.play('heart');toast(localNames[a]+'　♥ +1');break
+   case 'talk':
+    if(!engine.targets.some(t=>t.id===a))break
+    s.bonds[a]++;tick(s,15);close();refresh()
+    engine.animate('wave',null,engine.targets.some(t=>t.id===a)?a:null)
+    sound.play('heart');toast(localNames[a]+'　♥ +1');break
    case 'time':s.time=+a;close();refresh();break
    case 'season':case 'exhibit':ny.scenery=a==='auto'?null:+a;close();refresh();if(op==='exhibit')museum();break
   }

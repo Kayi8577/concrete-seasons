@@ -5,7 +5,7 @@ import {doors} from './rooms.js'
 // phones are allowed a left/right arrow instead of covering the whole view.
 export function makeMarkers(holder,engine,icon,emblem,here){
  holder.replaceChildren()
- const shops=engine.targets.filter(a=>['shop','food'].includes(venues[a.id]?.type))
+ const shops=engine.targets.filter(a=>['shop','food'].includes(venues[a.id]?.type)&&!venues[a.id]?.extra)
  const markers=engine.targets.map(a=>{
   const id=a.id,b=document.createElement('button'),text=labels[id]||localNames[id]
   const transit=transitIds.includes(id),npc=!!a.type
@@ -36,7 +36,7 @@ export function makeMarkers(holder,engine,icon,emblem,here){
    const arrow=!direction&&small&&edge&&(keySpot||transit&&Math.abs(p.x-w*.5)<w*.5+110)
    const half=direction?extent+5:arrow||a.id==='exit'?24:extent
    let x=Math.round(Math.min(w-half-4,Math.max(half+4,p.x)))
-   const minY=h<530?107:small?161:(x<225||x>w-220?199:129)
+   const minY=h<530?107:small?(x<185?194:161):(x<225?241:x>w-220?199:129)
    if(!direction&&((edge&&!arrow)||p.y<-15||p.y>h-42)){b.hidden=true;continue}
    const y0=direction?bottom-6:Math.round(Math.min(bottom,Math.max(minY,p.y+(a.id==='exit'?56:-6))))
    let y=null

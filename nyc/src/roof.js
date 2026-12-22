@@ -168,6 +168,20 @@ export function makeRoof(scene){
    daisies(k,r,xx,.57,zz,r(.27,.54),['#fff3ce','#f76160','#ffa51e','#f89ebe'][Math.floor(r(0,4))])
   }
  }
+ // Calls reach neighbors on their own rounds, with a labeled receiver at each
+ // of the old meeting points so delivery and gift controls stay in reach.
+ for(const [x,z,name,color] of [[-3.27,-.11,'MINA','#b84137'],[-4.77,3.34,'JUN','#26724e'],[-.89,-3.25,'THEO','#265877']]){
+  k.soft(wood,x,.455,z,.91,.89,.63,.074)
+  k.soft(oak,x,.902,z,1.11,.116,.8,.046)
+  k.soft(color,x,1.265,z,.982,.631,.563,.084)
+  k.soft(iron,x-.171,1.258,z+.279,.488,.456,.05,.048)
+  for(let i=-2;i<=2;i++)k.box(white,x-.172,1.257+i*.068,z+.31,.355,.017,.031)
+  k.box('#fedd88',x+.242,1.387,z+.29,.292,.119,.021)
+  for(let n of [-1,1])k.ball(white,x+.246+n*.087,1.193,z+.311,.073,.073,.069)
+  k.beam(iron,[x+.289,1.536,z],[x+.534,2.118,z-.06],.022)
+  k.ball('#ef6043',x+.534,2.118,z-.06,.055,.055,.055)
+  panel(g,sign(name,color,white,240,94,65),x,.563,z+.325,.78,.319,0,0,false)
+ }
  k.done(g)
  const bulbMat=new T.MeshLambertMaterial({vertexColors:true,emissive:0xffc35a})
  lights.done(g,false,false,bulbMat)

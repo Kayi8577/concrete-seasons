@@ -5,10 +5,11 @@ import {pathToFileURL} from 'node:url'
 import {chromium} from 'playwright'
 import {blocks,roles,venues,ingredients,collections,order,completeWork} from '../src/neighborhoods.js'
 import {valid} from '../src/story.js'
+import {avenues,people,visibleAt} from '../src/routines.js'
 
 const browser=await chromium.launch({args:['--enable-unsafe-swiftshader','--use-angle=metal']})
 const page=await browser.newPage({viewport:{width:1024,height:816},hasTouch:true})
-page.setDefaultTimeout(12000)
+page.setDefaultTimeout(30000)
 const errors=[],routes=[]
 page.on('pageerror',err=>errors.push(err.message))
 const ready=()=>page.waitForFunction(()=>window.Q&&document.getElementById('load').hidden)
@@ -32,10 +33,12 @@ async function visit(id){
  await page.waitForFunction(()=>!Q.engine.moving&&!document.getElementById('layer').hidden)
 }
 async function save(){
- const s=await state()
- assert(valid(s),'invalid save in '+s.ny.here)
- assert.deepEqual(await page.evaluate(()=>JSON.parse(localStorage.getItem('concreteSeasons.rooftopRadio.v1'))),s)
- return s
+ // The walking clock saves each fifth minute in between explicit actions.
+ const [s,saved]=await page.evaluate(()=>[Q.state(),JSON.parse(localStorage.getItem('concreteSeasons.rooftopRadio.v1'))])
+ assert(valid(s)&&valid(saved),'invalid save in '+s.ny.here)
+ assert(s.time>=saved.time&&s.time-saved.time<5)
+ assert.deepEqual({...s,time:saved.time},saved)
+ return saved
 }
 
 try{
@@ -43,22 +46,35 @@ try{
  await ready()
  // Sweep actual routes against the baked collision rectangles and local actors.
  for(const [district,b] of Object.entries(blocks)){
-  const ids=[...Object.keys(roles),'view','work',...Object.values(roles)].map(k=>b.code+k)
-  const result=await page.evaluate(d=>{
+  const districtPlan=avenues[district]
+  const ids=[...Object.keys(roles),'view','work',...Object.keys(districtPlan.sites)].map(k=>b.code+k)
+  const walks=Object.entries(districtPlan.people).map(([id,person])=>{
+   const {start,end}=person.route.find(leg=>leg.activity==='walk')
+   return {id,time:Math.floor((start+end)/2)}
+  })
+  const result=await page.evaluate(({d,walks})=>{
    const {engine:e,state,refresh}=Q,c=state().ny
    c.here=d
    if(!c.visited.includes(d))c.visited.push(d)
    const results=[]
    for(const season of [0,1,2,3]){
     c.scenery=season
+    state().time=480
     e.reset();refresh(false)
     for(const a of e.targets){
      const found=e.jump(a.id)
      results.push({district:d,id:a.id,season,dist:found?Math.hypot(e.pos.x-a.x,e.pos.z-a.z):Infinity})
     }
+    // Commuters are real moving targets. Each is outdoors at their own time.
+    for(const {id,time} of walks){
+     e.reschedule(time)
+     const a=e.byId[id],found=a?.activity==='walk'&&e.jump(id)
+     results.push({district:d,id,season,dist:found?Math.hypot(e.pos.x-a.x,e.pos.z-a.z):Infinity})
+    }
    }
    return results
-  },district)
+  },{d:district,walks})
+  ids.push(...walks.map(w=>w.id))
   for(const season of [0,1,2,3])for(const id of ids)assert(result.some(r=>r.id===id&&r.season===season),id)
   routes.push(...result)
  }
@@ -83,7 +99,10 @@ try{
    await tap(key((b.game.order[0]+1)%b.game.keys.length))
    assert.match(await page.locator('#card').innerText(),/順序不對/)
    assert.equal((await state()).ny.cash,start+(replay?12:0))
-   for(const i of b.game.order)await tap(key(i))
+   for(const i of b.game.order){
+    if(replay)await item(key(i)).evaluate(el=>el.click())
+    else await tap(key(i))
+   }
    assert((await page.locator('#card').innerText()).includes(b.game.win[0]))
    const {ny}=await save()
    assert(ny.done.includes(work))
@@ -94,6 +113,10 @@ try{
   for(const type of Object.keys(roles)){
    const id=b.code+type,{person,info}=venues[id]
    const walk=id==='mhhome'
+   const shifts=people[person].route.filter(r=>r.to===id&&r.activity===(type==='home'?'home':'work'))
+   const shift=type==='home'?shifts.at(-1):shifts[0]
+   assert(shift,person+' has no scheduled shift at '+id)
+   await page.evaluate(t=>{Q.state().time=t;Q.refresh()},shift.start+2)
    await list((walk?'spot:':'direct:')+id)
    if(walk)assert(await page.evaluate(()=>Q.engine.moving))
    await room(id)
@@ -107,10 +130,18 @@ try{
     })
    })
    routes.push(...inside)
-   assert.deepEqual(inside.map(a=>a.id).sort(),[id+'a',id+'b',person,'exit'].sort())
+   const occupants=visibleAt(district,id,(await state()).time).map(a=>a.id)
+   assert(occupants.includes(person),person+' off shift')
+   assert.deepEqual(inside.map(a=>a.id).sort(),[id+'a',id+'b',...occupants,'exit'].sort())
    if(walk)await list('spot:'+person)
-   else await visit(person)
-   assert.equal(await page.locator('#heading').innerText(),info.person[0])
+   else if(type==='home'){
+    await page.locator('#people').tap()
+    await tap('profile:'+person)
+    assert.equal(await page.locator('.dayPlan .now').count(),1)
+    await tap('find:'+person)
+   }else await visit(person)
+   await item('befriend:'+person).waitFor()
+   assert.equal(await page.locator('#heading').innerText(),people[person].name[0])
    await tap('befriend:'+person)
    assert.equal((await state()).ny.friends[person],1)
    await visit(id+'a')

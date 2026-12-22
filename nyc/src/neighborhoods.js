@@ -1,3 +1,4 @@
+import {people,extraDoors,newCast} from './routines.js'
 import blocks from './blocks.json' with {type:'json'}
 export {blocks}
 // All names and IDs are shared with the native build. Room IDs match their door.
@@ -20,6 +21,18 @@ for(const [district,block] of Object.entries(blocks)){
   }
  }
 }
+for(const [id,site] of Object.entries(extraDoors)){
+ venues[id]=streetStops[id]=site
+ districtLabels[id]=site.info.name[0]
+ for(const key of ['a','b']){
+  districtLabels[id+key]=site.info[key][0]
+  businesses[id+key]={...site,key}
+ }
+}
+for(const id of newCast){
+ residents[id]=venues[people[id].job]
+ blockNames[id]=people[id].name[0]
+}
 export const modelIds=Object.keys(residents)
 export const doorIds=Object.keys(venues)
 
@@ -41,6 +54,7 @@ export const catalog=Object.entries(blocks).flatMap(([district,b])=>[
  {district,id:b.code+'shop',key:b.code+'shopb',name:b.shop.item[0],where:b.shop.name[0]}
 ])
 export const collections=ny=>catalog.filter(item=>ny.done.includes(item.key)).map(item=>item.name)
+export const purchases=ny=>Object.values(extraDoors).filter(v=>v.type==='shop'&&ny.done.includes(v.id+'b'))
 export function mark(ny,id){
  if(ny.done.includes(id))return false
  ny.done.push(id)
@@ -53,7 +67,7 @@ export function befriend(ny,id){
  ny.friends[id]=(ny.friends[id]||0)+1
  return true
 }
-export const ingredients={manhattan:'berry',park:'mint',times:'mint',brooklyn:'tomato',queens:'berry',bronx:'tomato',staten:'mint'}
+export const ingredients={island:'berry',manhattan:'berry',park:'mint',times:'mint',brooklyn:'tomato',queens:'berry',bronx:'tomato',staten:'mint'}
 export function order(s,id){
  const v=venues[id],ny=s.ny
  if(!v||v.district!==ny.here||v.type==='home'||!ny.done.includes(id)||ny.cash<v.info.price)return false

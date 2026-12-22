@@ -1,7 +1,7 @@
 /* Concrete Seasons — service worker.
    Network-first so the game is fully playable offline / in airplane mode.
    Bump CACHE_VERSION on every release so clients pick up new files. */
-const CACHE_VERSION = 'cs-v43';
+const CACHE_VERSION = 'cs-v44';
 const ASSETS = [
   './',
   './index.html',

@@ -1,3 +1,7 @@
+import {portraitStudio} from './portraits.js'
+import {extendAvenues} from './avenueArt.js'
+import {avenueRoom} from './avenueRooms.js'
+import {extraDoors,people} from './routines.js'
 import {venues,residents} from './neighborhoods.js'
 import {expandDistrict} from './districtArt.js'
 import {districtRoom} from './districtRooms.js'
@@ -61,7 +65,14 @@ export function view(canvas){
   if(id!=='roof'){
    const maker={island,park:centralPark,manhattan,times:square}[id]
    if(outside&&id===outside.id){area=outside;outside=null}
-   else area=venues[id]?districtRoom(id):roomNames[id]?room(id):expandDistrict(id,season,maker?maker(season):['queens','brooklyn'].includes(id)?brookQueens(id,season):bronxStaten(id,season))
+   else if(extraDoors[id])area=avenueRoom(id)
+   else if(venues[id])area=districtRoom(id)
+   else if(roomNames[id])area=room(id)
+   else{
+    const base=maker?maker(season):['queens','brooklyn'].includes(id)?brookQueens(id,season):bronxStaten(id,season)
+    area=extendAvenues(id,season,expandDistrict(id,season,base))
+   }
+   area.locals=area.locals.filter(n=>!people[n.kind])
    if(area.indoors){
     const shadow=blob(area.root,0,.4,23,16,.68,-.88)
     shadow.renderOrder=-1
@@ -84,11 +95,31 @@ export function view(canvas){
     actor.shade=blob(scene,x,z,1.31,1.04,.45,.045)
     npcs[kind]=actor;scene.add(actor.root)
    }
-   const a=npcs[kind];a.root.visible=a.shade.visible=true
+   const a=npcs[kind];a.walking=false;a.root.visible=a.shade.visible=!!area||kind==='cat'
    a.root.position.set(x,id==='park'?.115:.034,z)
    a.baseAngle=yaw??0;a.root.rotation.y=a.baseAngle;a.shade.position.set(x,id==='park'?.13:.047,z)
   }
   return area
+ }
+ function actorFor(id){
+  if(npcs[id])return npcs[id]
+  const a=npcs[id]=makeActor(id)
+  a.shade=blob(scene,0,0,1.31,1.04,.45,.045)
+  a.root.visible=a.shade.visible=false
+  scene.add(a.root)
+  return a
+ }
+ function hidePerson(id){
+  const a=npcs[id]
+  if(a)a.root.visible=a.shade.visible=false
+ }
+ function placePerson(p,park){
+  const a=actorFor(p.id)
+  a.walking=p.moving
+  a.root.visible=a.shade.visible=true
+  a.root.position.set(p.x,park?.115:.034,p.z)
+  a.shade.position.set(p.x,park?.13:.047,p.z)
+  a.baseAngle=p.yaw
  }
  function travel(spec){
   if(ride){release(ride.scene);ride=null}
@@ -146,10 +177,11 @@ export function view(canvas){
    const offset=t+i++*.4
    const dx=player.root.position.x-a.root.position.x,dz=player.root.position.z-a.root.position.z
    const close=Math.hypot(dx,dz)<(id==='cat'?1.38:1.95)
-   const face=celebrate?cam.yaw:close?Math.atan2(dx,dz):a.baseAngle+Math.sin(offset*.75)*.1
+   const face=a.walking?a.baseAngle:celebrate?cam.yaw:close?Math.atan2(dx,dz):a.baseAngle+Math.sin(offset*.75)*.1
    const delta=face-a.root.rotation.y
    a.root.rotation.y+=Math.atan2(Math.sin(delta),Math.cos(delta))*.13
    const phase=(offset%11.5)/1.45
+   if(a.walking){a.update(offset,1,null,0);continue}
    a.update(offset,0,celebrate?'dance':close&&id==='cat'?'pet':phase<1?'wave':null,celebrate||id==='cat'?(t%1.6)/1.6:phase)
   }
   if(area){
@@ -161,30 +193,6 @@ export function view(canvas){
   effects(t,s,night,celebrate,cam.x,area?.indoors)
   renderer.render(scene,camera)
  }
- // Reuse each rig for a small portrait under studio lights.
- const portraits={}
- function portrait(id){
-  if(portraits[id])return portraits[id]
-  const studio=new T.Scene(),actor=npcs[id]
-  actor.update(.31,0,null,0)
-  const model=actor.root.clone()
-  model.visible=true
-  model.position.set(0,0,0);model.rotation.y=.21
-  const c=new T.OrthographicCamera(-.68,.68,.68,-.68,.1,9)
-  const h=id==='jun'?1.16:id==='theo'?1.3:1.28
-  c.position.set(0,h+.45,4);c.lookAt(0,h,0)
-  studio.background=new T.Color({mina:'#ffbd80',jun:'#fdc3a8',theo:'#9ddcca',home:'#f6c49b',shop:'#a3d6c4',food:'#fed182'}[residents[id]?.type||id])
-  const key=new T.DirectionalLight('#fff2cd',2.1);key.position.set(-4,5,4)
-  const edge=new T.DirectionalLight('#ffe9cd',2.2);edge.position.set(2,4,-4)
-  studio.add(model,key,edge,new T.HemisphereLight('#ffffff','#ffdcca',1.9))
-  const tile=document.createElement('canvas');tile.width=tile.height=192
-  const size=Math.min(228,canvas.width,canvas.height)
-  renderer.setViewport(0,0,size/renderer.getPixelRatio(),size/renderer.getPixelRatio())
-  renderer.render(studio,c)
-  tile.getContext('2d').drawImage(canvas,0,canvas.height-size,size,size,0,0,192,192)
-  renderer.setViewport(0,0,width,height)
-  portraits[id]=tile.toDataURL()
-  return portraits[id]
- }
- return {locate,travel,flags,scene,camera,renderer,cam,render,portrait,player,npcs,crops,screen,ground,get scale(){return height/span}}
+ const portrait=portraitStudio(renderer)
+ return {locate,placePerson,hidePerson,travel,flags,scene,camera,renderer,cam,render,portrait,player,npcs,crops,screen,ground,get scale(){return height/span}}
 }

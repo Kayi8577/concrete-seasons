@@ -23,7 +23,9 @@ const icons={
  right:'<path d="M19 5v6h-6M19 10a8 8 0 1 0-1 7"/>',
  play:'<path d="m7 4 12 8-12 8z" fill="currentColor"/>'
 }
-const icon=id=>residents[id]||['mina','theo','jun'].includes(id)?'<img class="portrait" alt="" src="'+engine.portrait(id)+'">':icons[id]?'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">'+icons[id]+'</svg>':art(id)
+const known=id=>(s.ny?.friends?.[id]||s.bonds[id]||0)>0
+const face=id=>'<img class="portrait" data-person="'+id+'" data-mood="'+(known(id)?'happy':'hello')+'" alt="" src="'+engine.portrait(id,known(id))+'">'
+const icon=id=>residents[id]||['mina','theo','jun'].includes(id)?face(id):icons[id]?'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">'+icons[id]+'</svg>':art(id)
 const button=(op,text,style='',disabled=false)=>'<button class="btn '+style+'" data-do="'+op+'" '+(disabled?'disabled':'')+'>'+text+'</button>'
 const row=(...items)=>'<div class="row">'+items.join('')+'</div>'
 const pad=n=>String(n).padStart(2,'0')
@@ -138,8 +140,13 @@ function float(id,label,which){
 function refresh(save=true){
  engine.sync();hud()
  sound.scene({season:citySeason(s),period:s.time<720?0:s.time<1040?1:2,rain:s.rain&&s.season!==3,voices:s.tracks.length})
- if(save)try{
+ if(save)saveCity()
+}
+let savedAt=s.time
+function saveCity(){
+ try{
   if(!valid(s))throw Error('Bad save')
+  savedAt=s.time
   if(host){
    host.port.postMessage({type:'save',city:s})
    return
@@ -149,6 +156,10 @@ function refresh(save=true){
   localStorage.setItem(storeKey,JSON.stringify(s));storageError=false
  }catch{storageError=true;toast('無法存檔，請在選單匯出進度','book',5200)}
 }
+// Checkpoint elapsed street time before the browser suspends this tab.
+document.addEventListener('visibilitychange',()=>{
+ if(document.hidden&&town.away()&&savedAt!==s.time&&!storageError&&!unsaved)saveCity()
+})
 function stopPlayback(){
  clearTimeout(trackTimer);playback++
  for(const el of document.querySelectorAll('.lit'))el.classList.remove('lit')
@@ -161,6 +172,10 @@ function modal(id,title,caption,artwork,content,wide=false){
  stopPlayback();engine.stop();$('hover').style.opacity=0
  current=id;$('hud').inert=true;$('layer').hidden=false
  const card=$('card');card.className=wide?'wide':''
+ if(['talk','friend','neighbor','reply','plan'].includes(id)&&(people[artwork]||residents[artwork])){
+  card.classList.add('conversation')
+  card.dataset.tone=known(artwork)?'sun':'river'
+ }else delete card.dataset.tone
  card.innerHTML='<button class="exit" data-do="close" aria-label="關閉">'+icon('close')+'</button><header>'+(artwork?icon(artwork):'')+'<div><div class="eyebrow">'+caption+'</div><h2 id="heading">'+title+'</h2></div></header>'+content
  card.scrollTop=0
 }
@@ -186,7 +201,7 @@ function needFriend(id){
  const p=people[id],e=ep(),main=id===e.host&&!complete(s)&&!s.delivered
  const level=s.bonds[id],line=p.lines[Math.min(level,p.lines.length-1)]
  const fav=p.favorite
- modal('friend',p.name+'　♥ '+level,p.role,id,
+ modal('friend',p.name+'　♥ '+level,'屋頂通話　·　'+p.role,id,
   '<p>'+(main?e.ask:line)+'</p>'+(main?need()+button(missing(s).length?'goal':'deliver',missing(s).length?request.label:'把材料交給'+p.name,'full main'):'')+
   (!main||missing(s).length?row(button('chat:'+id,'聊一會兒'),button('gift:'+id,art(fav)+'送'+crops[fav],'',s.bag[fav]<1)):''))
 }
@@ -323,7 +338,7 @@ function menu(){
   '</div><p class="sub">'+(storageError?'瀏覽器未能寫入進度，請匯出存檔。':help)+'</p>'+button('reset','重新開始','full'))
 }
 function guidance(){
- modal('help','紐約的一天','CONCRETE SEASONS','hand','<p>點上方地名或按 M 打開地圖。點左上方「探索街區」可走到當地景點，右下方月亮能切換季節和光線。點麥克風錄下城市的聲音，去時報廣場的報社交稿，回屋頂編曲。</p><p>在屋頂點種植床採收，空地可以播種。澆水後再點一下，就能等到作物成熟。四種作物全年可種，種子不限量。</p><p>把收成交給鄰居，再到電台編片頭曲。左上角的小任務會帶你走到目標。節目播出後，點月亮前往下一季。</p><p class="sub">點地面走路，拖曳平移鏡頭。也可用 WASD 或方向鍵移動，E 互動，數字 1–5 選工具，滑鼠滾輪縮放，0 復位，Esc 關閉。</p>'+button('close',town.away()?'繼續探索':'回到屋頂','main full'))
+ modal('help','紐約的一天','CONCRETE SEASONS','hand','<p>點上方地名或按 M 打開地圖。點左上方「街區」選擇去處，點「街坊作息」查看每個人的行程，右下方月亮能切換季節和光線。點麥克風錄下城市的聲音，去時報廣場的報社交稿，回屋頂編曲。</p><p>在屋頂點種植床採收，空地可以播種。澆水後再點一下，就能等到作物成熟。四種作物全年可種，種子不限量。</p><p>把收成交給鄰居，再到電台編片頭曲。左上角的小任務會帶你走到目標。節目播出後，點月亮前往下一季。</p><p class="sub">點地面走路，拖曳平移鏡頭。也可用 WASD 或方向鍵移動，E 互動，數字 1–5 選工具，滑鼠滾輪縮放，0 復位，Esc 關閉。</p>'+button('close',town.away()?'繼續探索':'回到屋頂','main full'))
 }
 function download(url,filename){
  const a=document.createElement('a');a.href=url;a.download=filename;document.body.appendChild(a);a.click();a.remove()

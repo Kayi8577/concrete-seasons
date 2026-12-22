@@ -26,15 +26,15 @@ const placesRI={
  campus:['校園試音室','河邊的玻璃樓映著橋影。學生把橋上的車輪聲拆成節拍，邀你試聽。','播放校園混音','sound'],
  ruins:['石窗下的回聲','步道繞過圍欄。透過舊醫院空著的窗框，你拍下對岸高樓的輪廓。','收下窗景明信片'],
  radioRI:['窗邊的收音機','調到 FM 88.6，聽一段今天從東河捎來的聲音。','播放島上錄音','sound'],
- tableRI:['河景公寓的晚餐','米娜已經擺好碗，等你一起吃飯。餐桌旁還能看到紅色纜車升起。','陪米娜吃飯','mina'],
+ tableRI:['河景公寓的晚餐','米娜在桌上留了一碗熱湯。餐桌旁還能看到紅色纜車升起。','喝湯、留張字條','mina'],
  produce:['今天的蔬果','紙箱裡是剛從島上菜園採的番茄，架上還有一籃新鮮草莓。','向阿珍挑選水果','shop'],
- till:['阿珍的櫃檯','阿珍正在稱今天送來的草莓。每籃 $4，可以帶回屋頂分給鄰居。','買一籃草莓　$4','shop'],
- stove:['餐廳的爐台','里奧捲起袖子教你把番茄熬成湯底，再撒上薄荷。','跟里奧學做湯','theo'],
+ till:['阿珍的櫃檯','阿珍備好了今天送來的草莓。每籃 $4，可以帶回屋頂分給鄰居。','買一籃草莓　$4','shop'],
+ stove:['餐廳的爐台','照著里奧的食譜把番茄熬成湯底，再撒上薄荷。','照食譜做湯','theo'],
  booth:['渡口小館菜單','坐到靠窗的紅色沙發。今日套餐有一碗濃湯和一份薄荷番茄吐司，里奧還包了一顆番茄讓你帶走。','點今日套餐　$6','meal'],
  archive:['典藏桌','從牛皮紙袋裡抽出老車票，背面有人寫下了第一趟纜車的聲音。','聽米娜讀信','sound'],
  shelf:['地方誌書架','翻開街坊相簿，第一頁是紅巴士，最後一頁留給下一位搬來的鄰居。','把名字寫在末頁','mina']
 }
-export function neighbors(api,btn,full,tour,tourMap){
+export function neighbors(api,btn,full,tour,tourMap,households){
  const {engine,state,refresh,close,toast,sound,modal,button,icon,row}=api
  const ny=()=>state().ny
  const name=who=>localNames[who]
@@ -83,16 +83,17 @@ export function neighbors(api,btn,full,tour,tourMap){
  function guide(bus=false){
   const c=ny(),iso=engine.room
   const links=ids=>'<div class="grid">'+ids.map(id=>btn((bus?'jump:':'spot:')+id,(c.done.includes(id)?'✓ ':'')+(labels[id]||localNames[id]),'site'+(errands.some(q=>stop(next(q))===id)?' taskSite':''))).join('')+'</div>'
-  if(iso&&!bus){
+  if(iso&&!bus&&roomProps[iso]){
    modal('room',roomNames[iso],'MAIN STREET　/　$'+c.cash,'compass',
-    links([...roomProps[iso],engine.targets.find(a=>a.type==='npc').id,'exit'])+full('journal','居民委託','gold')+full('bus','搭紅巴士去別處',''))
+    households.occupants()+links([...roomProps[iso],'exit'])+full('people','街坊作息','')+full('journal','居民委託','gold')+full('bus','搭紅巴士去別處',''))
    return
   }
   modal('list',bus?'環島紅巴士':'羅斯福島',bus?'RED BUS　/　免費搭乘':'ROOSEVELT ISLAND　/　$'+c.cash,bus?'map':'compass',
+   (bus?'':full('people','街坊的一天　·　查看作息與位置'))+
    row(btn('journal','居民委託','main'),bus?btn('event:redbus','環島遊覽','gold'):btn('bus','搭紅巴士','gold'))+
    '<p class="sub">'+(bus?'選一站直接下車，或坐一圈看看全島。':'點地名步行前往，金色菱形標出委託的下一站。')+'</p>'+
    '<section class="riStops">'+stops.map(([title,ids])=>'<h3>'+title+'</h3>'+links(ids)).join('')+'</section>'+
-   (bus?'':row(btn('capture','採集聲音'),btn('map','紐約地圖'))),true)
+   households.streets(bus)+(bus?'':row(btn('capture','採集聲音'),btn('map','紐約地圖'))),true)
  }
  function travel(id,jump=false){
   close()
@@ -132,7 +133,7 @@ export function neighbors(api,btn,full,tour,tourMap){
   }
   if(localNames[id]&&id!=='cat'){
    const q=errands.find(q=>q.owner===id)
-   modal('talk',name(id)+'　♥ '+state().bonds[id],roomNames[engine.room]||'羅斯福島',id,'<p>'+(next(q)?q.intro:q.end)+'</p>'+full('quest:'+q.id,q.name+'　'+progress(ny(),q)+'/4','gold')+full('talk:'+id,'聊一會兒　♥ +1'))
+   modal('talk',name(id)+'　♥ '+state().bonds[id],roomNames[engine.room]||labels[engine.room]||'羅斯福島',id,'<p>'+(next(q)?q.intro:q.end)+'</p>'+full('quest:'+q.id,q.name+'　'+progress(ny(),q)+'/4','gold')+full('talk:'+id,'聊一會兒　♥ +1')+full('profile:'+id,'看看今天的作息',''))
    return true
   }
   const item=placesRI[id]

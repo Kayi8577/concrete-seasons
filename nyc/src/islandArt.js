@@ -73,8 +73,8 @@ export function rooseveltIsland(season,{world,tag,tramStop,redCar,ferryAt,path,l
  }
  // Saltwater, sun flecks, stone revetments and an iron Esplanade railing.
  const sea=new Kit(),ripples=group(g)
- sea.box('#40acbe',0,-.805,6.4,113,.21,34.8)
- sea.box('#58bec0',0,-.696,-.3,66,.04,16.2)
+ sea.box('#40acbe',0,-.805,6.4,165,.21,34.8)
+ sea.box('#58bec0',0,-.696,-.3,110,.04,16.2)
  sea.done(g,false,false)
  for(let i=0;i<1360;i++){
   const x=r(-47,47),z=r(-10.8,16.8)
@@ -86,14 +86,14 @@ export function rooseveltIsland(season,{world,tag,tramStop,redCar,ferryAt,path,l
  path(k,r,-32,32,-7,7,1.29,['#eaca9e','#efdab6','#e9d1a7','#e9cfaf'])
  for(const j of [-1,1]){
   k.box('#ffebc9',0,-.092,j*7,64,.22,.223)
-  k.box('#dfceaf',32*j,-.104,0,.157,.229,14.13)
+  k.box('#dfceaf',54*j,-.104,0,.157,.229,14.13)
   for(let i=0;i<62;i++)k.box(['#947d6b','#ac9375','#997f6b'][i%3],-31.5+i*1.032,-.396,j*7.024,1.01,.393,.114)
-  for(let i=0;i<14;i++)k.box('#9a8572',32*j,-.412,i-6.5,.122,.431,.968)
+  for(let i=0;i<14;i++)k.box('#9a8572',54*j,-.412,i-6.5,.122,.431,.968)
   for(let i=0;i<12;i++){
-   k.cyl(iron,j*31.73,.41,i*1.19-6.55,.05,.81,.05,6)
-   leaf(gold,j*31.73,.85,i*1.19-6.55,.071)
+   k.cyl(iron,j*53.73,.41,i*1.19-6.55,.05,.81,.05,6)
+   leaf(gold,j*53.73,.85,i*1.19-6.55,.071)
   }
-  k.box(iron,j*31.73,.771,0,.059,.055,13.21)
+  k.box(iron,j*53.73,.771,0,.059,.055,13.21)
  }
  for(const [left,right,z] of [[-31.75,1.82,6.71],[7.4,31.75,6.71],[-31.75,31.75,-6.74]]){
   const n=Math.ceil(right-left)
@@ -146,7 +146,7 @@ export function rooseveltIsland(season,{world,tag,tramStop,redCar,ferryAt,path,l
   for(const z of [-5.61,-3.46,-1.16])tree(x,z,.622)
   block(x,-3.47,1.01,6.01)
  }
- for(let i=0;i<31;i++)leaf(i%2?'#bdab90':'#a69380',-31.85-r(0,.79),-.48,r(-6,6),r(.195,.56),r(.14,.37),r(.231,.591),i)
+ for(let i=0;i<31;i++)leaf(i%2?'#bdab90':'#a69380',-53.85-r(0,.79),-.48,r(-6,6),r(.195,.56),r(.14,.37),r(.231,.591),i)
  // Southpoint's ivy-covered Gothic shell. The openings really look through to the river.
  const rock=['#a17d64','#b98d6f','#967a67','#c5a485']
  stone(-21.18,-3.78,7.57,5.86)
@@ -540,7 +540,7 @@ export function rooseveltIsland(season,{world,tag,tramStop,redCar,ferryAt,path,l
  for(let i=0;i<3;i++)k.box('#4a453d',lx,1.901+i*.676,lz+.884-i*.087,.203,.383,.154)
  for(let i=0;i<3;i++)k.box('#e0cba9',lx,.077+i*.104,lz+1.451-i*.141,1.228,.137,.477)
  block(29.328,-3.698,4.258,6.569);spot('lighthouse',29,-1.3,5.962,2.401)
- for(let i=0;i<32;i++)leaf(i%2?'#857663':'#bca58c',32.088+r(0,.768),-.438,r(-6,6),r(.245,.519),r(.176,.391),r(.288,.617),i)
+ for(let i=0;i<32;i++)leaf(i%2?'#857663':'#bca58c',54.088+r(0,.768),-.438,r(-6,6),r(.245,.519),r(.176,.391),r(.288,.617),i)
  const locals=[{kind:'mina',x:-3,z:.3,yaw:.74},{kind:'theo',x:11.6,z:.35,yaw:-.496},{kind:'jun',x:24,z:1.25,yaw:-.529},{kind:'cat',x:-18,z:.25,yaw:.393}]
  return done({x:0,z:.35},locals,(t,night,flags={})=>{
   const angle=TAU*(flags.tour||0)/8.6,c=Math.cos(angle)

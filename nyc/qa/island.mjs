@@ -5,7 +5,7 @@ import {resolve} from 'node:path'
 import {pathToFileURL} from 'node:url'
 import {devices,webkit} from 'playwright'
 import {errands} from '../src/errands.js'
-import {valid} from '../src/story.js'
+import {valid,tick} from '../src/story.js'
 
 const browser=await webkit.launch()
 const page=await browser.newPage({...devices['iPhone 13'],deviceScaleFactor:1})
@@ -33,7 +33,13 @@ async function ready(){
  assert.equal(await page.evaluate(()=>typeof window.Q),'undefined','use the production build')
 }
 async function reload(){
+ // A tab suspending between five-minute checkpoints saves the visible clock.
+ if(!await page.locator('#layer').isVisible())await tap('#clock')
  const snapshot=await save()
+ const [h,m]=(await page.locator('#clock strong').innerText()).split(':').map(Number)
+ const elapsed=h*60+m-snapshot.time
+ assert(elapsed>=0&&elapsed<5)
+ tick(snapshot,elapsed)
  await page.reload()
  await ready()
  assert.deepEqual(await save(),snapshot,'reload must keep the full primary save')
@@ -116,6 +122,11 @@ async function visitRoom(door,title,byBus){
 async function purchase(id,crop,price){
  const before=await save()
  await action('spot:'+id)
+ // The walk to the counter takes real game time. Test the fee and time
+ // for the transaction separately from any minutes spent walking.
+ await wait(selector('local:'+id))
+ const clock=await page.locator('#clock strong').innerText()
+ const [hour,minute]=clock.split(':').map(Number)
  await action('local:'+id)
  await page.locator('#layer').waitFor({state:'hidden'})
  const after=await save()
@@ -124,7 +135,7 @@ async function purchase(id,crop,price){
  assert.deepEqual(after.bag,{...before.bag,[crop]:before.bag[crop]+1})
  assert.deepEqual(after.bonds,{...before.bonds,theo:before.bonds.theo+(id==='booth'?1:0)})
  assert(after.ny.done.includes(id))
- assert.equal(after.time,before.time+10)
+ assert.equal(after.time,Math.min(1260,hour*60+minute+10))
  assert.deepEqual(after.ny.done.filter(x=>x.startsWith('ri_')),receipts)
 }
 try{

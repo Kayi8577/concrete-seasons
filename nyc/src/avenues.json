@@ -1,0 +1,7650 @@
+{
+ "island": {
+  "code": "ri",
+  "sites": {
+   "flat": {
+    "theme": "radio",
+    "sign": "FM 88.6",
+    "name": [
+     "東河電台公寓",
+     "East River flat"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "東河電台公寓",
+     "East River flat"
+    ],
+    "a": [
+     "短波收音機",
+     "Shortwave set"
+    ],
+    "b": [
+     "錄音座",
+     "Tape deck"
+    ],
+    "story": [
+     "慢慢轉動旋鈕，雜訊間傳來一段報時聲。",
+     "Between stations, a clock chimes."
+    ],
+    "detail": [
+     "倒帶到鉛筆記號，聽見屋主試音時笑了出來。",
+     "Rewind to the pencil mark. The host laughs mid-take."
+    ],
+    "staff": ""
+   },
+   "loft": {
+    "theme": "garden",
+    "sign": "RIVER GARDENS",
+    "name": [
+     "花園陽台屋",
+     "Garden terrace"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "花園陽台屋",
+     "Garden terrace"
+    ],
+    "a": [
+     "育苗檯",
+     "Seed bench"
+    ],
+    "b": [
+     "溫室花架",
+     "Plant shelf"
+    ],
+    "story": [
+     "往育苗土噴水，嫩芽上的水珠慢慢滾下來。",
+     "Mist the seedlings. A drop rolls off a leaf."
+    ],
+    "detail": [
+     "把向陽的花盆轉半圈，背光那面也輪到曬太陽了。",
+     "Turn the pots so the shady side gets some sun."
+    ],
+    "staff": ""
+   },
+   "store": {
+    "theme": "books",
+    "sign": "TRAM BOOKS",
+    "name": [
+     "纜車書店",
+     "Tramway Books"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "東河橋樑小誌",
+     "Bridge zine"
+    ],
+    "a": [
+     "舊書架",
+     "Bookcase"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "書籤是一張打過孔的紙車票，夾在最後一章。",
+     "An old punched ticket marks the last chapter."
+    ],
+    "detail": [
+     "東河橋樑小誌",
+     "Bridge zine"
+    ],
+    "staff": "rivendor"
+   },
+   "mart": {
+    "theme": "bikes",
+    "sign": "NORTH WHEEL",
+    "name": [
+     "島北車行",
+     "North Wheel"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "反光車鈴",
+     "Reflector bell"
+    ],
+    "a": [
+     "修車架",
+     "Repair stand"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "踩幾圈踏板，鬆掉的鏈條終於安靜了。",
+     "Pedal a few turns. The chain runs quietly again."
+    ],
+    "detail": [
+     "反光車鈴",
+     "Reflector bell"
+    ],
+    "staff": "riseller"
+   },
+   "cafe": {
+    "theme": "bakery",
+    "sign": "FERRY BAKES",
+    "name": [
+     "晨渡麵包房",
+     "First Ferry Bakes"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "蘋果肉桂捲",
+     "Apple bun"
+    ],
+    "a": [
+     "麵包烤爐",
+     "Oven"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "爐門一開，熱氣把眼前的玻璃都蒸白了。",
+     "The oven opens and the glass fogs up."
+    ],
+    "detail": [
+     "蘋果肉桂捲",
+     "Apple bun"
+    ],
+    "staff": "ribaker"
+   },
+   "grill": {
+    "theme": "fish",
+    "sign": "RIVER CATCH",
+    "name": [
+     "河灣海鮮屋",
+     "River Catch"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "香草烤鱸魚",
+     "Roast bass"
+    ],
+    "a": [
+     "烤魚架",
+     "Fish grill"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "擠一片檸檬，熱炭上冒出一陣白煙。",
+     "Lemon juice sends a little smoke above the coals."
+    ],
+    "detail": [
+     "香草烤鱸魚",
+     "Roast bass"
+    ],
+    "staff": "ricook"
+   }
+  },
+  "people": {
+   "rivendor": {
+    "name": [
+     "露絲",
+     "Ruth"
+    ],
+    "job": "ristore",
+    "home": "riflat",
+    "talk": [
+     "第一位客人總會把讀完的書帶來交換。",
+     "Our first customer always brings a book to trade."
+    ],
+    "reply": [
+     "你上次翻的那本，我替你留著呢。",
+     "I kept that book you were looking at."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 504,
+      "activity": "home",
+      "from": "riflat",
+      "to": "riflat"
+     },
+     {
+      "start": 504,
+      "end": 542,
+      "activity": "walk",
+      "from": "riflat",
+      "to": "ristore"
+     },
+     {
+      "start": 542,
+      "end": 684,
+      "activity": "work",
+      "from": "ristore",
+      "to": "ristore"
+     },
+     {
+      "start": 684,
+      "end": 707,
+      "activity": "walk",
+      "from": "ristore",
+      "to": "diner"
+     },
+     {
+      "start": 707,
+      "end": 746,
+      "activity": "eat",
+      "from": "diner",
+      "to": "diner"
+     },
+     {
+      "start": 746,
+      "end": 776,
+      "activity": "walk",
+      "from": "diner",
+      "to": "ristore"
+     },
+     {
+      "start": 776,
+      "end": 944,
+      "activity": "work",
+      "from": "ristore",
+      "to": "ristore"
+     },
+     {
+      "start": 944,
+      "end": 975,
+      "activity": "walk",
+      "from": "ristore",
+      "to": "grocer"
+     },
+     {
+      "start": 975,
+      "end": 1004,
+      "activity": "shop",
+      "from": "grocer",
+      "to": "grocer"
+     },
+     {
+      "start": 1004,
+      "end": 1036,
+      "activity": "walk",
+      "from": "grocer",
+      "to": "cherry"
+     },
+     {
+      "start": 1036,
+      "end": 1075,
+      "activity": "leisure",
+      "from": "cherry",
+      "to": "cherry"
+     },
+     {
+      "start": 1075,
+      "end": 1118,
+      "activity": "walk",
+      "from": "cherry",
+      "to": "riflat"
+     },
+     {
+      "start": 1118,
+      "end": 1261,
+      "activity": "home",
+      "from": "riflat",
+      "to": "riflat"
+     }
+    ]
+   },
+   "riseller": {
+    "name": [
+     "阿杰",
+     "Jay"
+    ],
+    "job": "rimart",
+    "home": "riloft",
+    "talk": [
+     "我沿水邊騎來上班，每天都和同一班船打招呼。",
+     "I wave to the same boat on my ride to work."
+    ],
+    "reply": [
+     "下次一起沿著河岸騎吧。",
+     "Let’s ride the waterfront next time."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 518,
+      "activity": "home",
+      "from": "riloft",
+      "to": "riloft"
+     },
+     {
+      "start": 518,
+      "end": 556,
+      "activity": "walk",
+      "from": "riloft",
+      "to": "rimart"
+     },
+     {
+      "start": 556,
+      "end": 701,
+      "activity": "work",
+      "from": "rimart",
+      "to": "rimart"
+     },
+     {
+      "start": 701,
+      "end": 724,
+      "activity": "walk",
+      "from": "rimart",
+      "to": "ricafe"
+     },
+     {
+      "start": 724,
+      "end": 763,
+      "activity": "eat",
+      "from": "ricafe",
+      "to": "ricafe"
+     },
+     {
+      "start": 763,
+      "end": 793,
+      "activity": "walk",
+      "from": "ricafe",
+      "to": "rimart"
+     },
+     {
+      "start": 793,
+      "end": 967,
+      "activity": "work",
+      "from": "rimart",
+      "to": "rimart"
+     },
+     {
+      "start": 967,
+      "end": 998,
+      "activity": "walk",
+      "from": "rimart",
+      "to": "ristore"
+     },
+     {
+      "start": 998,
+      "end": 1027,
+      "activity": "shop",
+      "from": "ristore",
+      "to": "ristore"
+     },
+     {
+      "start": 1027,
+      "end": 1059,
+      "activity": "walk",
+      "from": "ristore",
+      "to": "gardenRI"
+     },
+     {
+      "start": 1059,
+      "end": 1098,
+      "activity": "leisure",
+      "from": "gardenRI",
+      "to": "gardenRI"
+     },
+     {
+      "start": 1098,
+      "end": 1141,
+      "activity": "walk",
+      "from": "gardenRI",
+      "to": "riloft"
+     },
+     {
+      "start": 1141,
+      "end": 1261,
+      "activity": "home",
+      "from": "riloft",
+      "to": "riloft"
+     }
+    ]
+   },
+   "ribaker": {
+    "name": [
+     "艾薇",
+     "Ivy"
+    ],
+    "job": "ricafe",
+    "home": "apartment",
+    "talk": [
+     "我在麵糰睡醒前就要起床。",
+     "I get up before the dough does."
+    ],
+    "reply": [
+     "今天有一份剛出爐的，趁熱吃。",
+     "This one just came out. Eat it warm."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 490,
+      "activity": "home",
+      "from": "apartment",
+      "to": "apartment"
+     },
+     {
+      "start": 490,
+      "end": 528,
+      "activity": "walk",
+      "from": "apartment",
+      "to": "ricafe"
+     },
+     {
+      "start": 528,
+      "end": 718,
+      "activity": "work",
+      "from": "ricafe",
+      "to": "ricafe"
+     },
+     {
+      "start": 718,
+      "end": 741,
+      "activity": "walk",
+      "from": "ricafe",
+      "to": "rigrill"
+     },
+     {
+      "start": 741,
+      "end": 780,
+      "activity": "eat",
+      "from": "rigrill",
+      "to": "rigrill"
+     },
+     {
+      "start": 780,
+      "end": 810,
+      "activity": "walk",
+      "from": "rigrill",
+      "to": "ricafe"
+     },
+     {
+      "start": 810,
+      "end": 990,
+      "activity": "work",
+      "from": "ricafe",
+      "to": "ricafe"
+     },
+     {
+      "start": 990,
+      "end": 1021,
+      "activity": "walk",
+      "from": "ricafe",
+      "to": "grocer"
+     },
+     {
+      "start": 1021,
+      "end": 1050,
+      "activity": "shop",
+      "from": "grocer",
+      "to": "grocer"
+     },
+     {
+      "start": 1050,
+      "end": 1082,
+      "activity": "walk",
+      "from": "grocer",
+      "to": "tram"
+     },
+     {
+      "start": 1082,
+      "end": 1121,
+      "activity": "leisure",
+      "from": "tram",
+      "to": "tram"
+     },
+     {
+      "start": 1121,
+      "end": 1164,
+      "activity": "walk",
+      "from": "tram",
+      "to": "apartment"
+     },
+     {
+      "start": 1164,
+      "end": 1261,
+      "activity": "home",
+      "from": "apartment",
+      "to": "apartment"
+     }
+    ]
+   },
+   "ricook": {
+    "name": [
+     "馬克",
+     "Marc"
+    ],
+    "job": "rigrill",
+    "home": "riloft",
+    "talk": [
+     "船靠岸的時候，我就在想晚餐的菜單。",
+     "I plan dinner when the boats come in."
+    ],
+    "reply": [
+     "給你留了靠窗的位置。",
+     "I saved the window seat for you."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 540,
+      "activity": "home",
+      "from": "riloft",
+      "to": "riloft"
+     },
+     {
+      "start": 540,
+      "end": 578,
+      "activity": "walk",
+      "from": "riloft",
+      "to": "rigrill"
+     },
+     {
+      "start": 578,
+      "end": 735,
+      "activity": "work",
+      "from": "rigrill",
+      "to": "rigrill"
+     },
+     {
+      "start": 735,
+      "end": 758,
+      "activity": "walk",
+      "from": "rigrill",
+      "to": "diner"
+     },
+     {
+      "start": 758,
+      "end": 797,
+      "activity": "eat",
+      "from": "diner",
+      "to": "diner"
+     },
+     {
+      "start": 797,
+      "end": 827,
+      "activity": "walk",
+      "from": "diner",
+      "to": "rigrill"
+     },
+     {
+      "start": 827,
+      "end": 1013,
+      "activity": "work",
+      "from": "rigrill",
+      "to": "rigrill"
+     },
+     {
+      "start": 1013,
+      "end": 1044,
+      "activity": "walk",
+      "from": "rigrill",
+      "to": "rimart"
+     },
+     {
+      "start": 1044,
+      "end": 1073,
+      "activity": "shop",
+      "from": "rimart",
+      "to": "rimart"
+     },
+     {
+      "start": 1073,
+      "end": 1105,
+      "activity": "walk",
+      "from": "rimart",
+      "to": "ferry"
+     },
+     {
+      "start": 1105,
+      "end": 1144,
+      "activity": "leisure",
+      "from": "ferry",
+      "to": "ferry"
+     },
+     {
+      "start": 1144,
+      "end": 1187,
+      "activity": "walk",
+      "from": "ferry",
+      "to": "riloft"
+     },
+     {
+      "start": 1187,
+      "end": 1261,
+      "activity": "home",
+      "from": "riloft",
+      "to": "riloft"
+     }
+    ]
+   },
+   "mina": {
+    "name": [
+     "米娜",
+     "Mina"
+    ],
+    "talk": [
+     "每天早上，圖書館還很安靜時，我會錄一些聲音。",
+     "I record the library before it gets busy."
+    ],
+    "reply": [
+     "今晚想播一段翻書聲。",
+     "Tonight I’ll play turning pages."
+    ],
+    "home": "apartment",
+    "job": "library",
+    "route": [
+     {
+      "start": 480,
+      "end": 528,
+      "activity": "home",
+      "from": "apartment",
+      "to": "apartment"
+     },
+     {
+      "start": 528,
+      "end": 566,
+      "activity": "walk",
+      "from": "apartment",
+      "to": "library"
+     },
+     {
+      "start": 566,
+      "end": 752,
+      "activity": "work",
+      "from": "library",
+      "to": "library"
+     },
+     {
+      "start": 752,
+      "end": 775,
+      "activity": "walk",
+      "from": "library",
+      "to": "ricafe"
+     },
+     {
+      "start": 775,
+      "end": 814,
+      "activity": "eat",
+      "from": "ricafe",
+      "to": "ricafe"
+     },
+     {
+      "start": 814,
+      "end": 844,
+      "activity": "walk",
+      "from": "ricafe",
+      "to": "library"
+     },
+     {
+      "start": 844,
+      "end": 1036,
+      "activity": "work",
+      "from": "library",
+      "to": "library"
+     },
+     {
+      "start": 1036,
+      "end": 1067,
+      "activity": "walk",
+      "from": "library",
+      "to": "rimart"
+     },
+     {
+      "start": 1067,
+      "end": 1096,
+      "activity": "shop",
+      "from": "rimart",
+      "to": "rimart"
+     },
+     {
+      "start": 1096,
+      "end": 1128,
+      "activity": "walk",
+      "from": "rimart",
+      "to": "campus"
+     },
+     {
+      "start": 1128,
+      "end": 1167,
+      "activity": "leisure",
+      "from": "campus",
+      "to": "campus"
+     },
+     {
+      "start": 1167,
+      "end": 1210,
+      "activity": "walk",
+      "from": "campus",
+      "to": "apartment"
+     },
+     {
+      "start": 1210,
+      "end": 1261,
+      "activity": "home",
+      "from": "apartment",
+      "to": "apartment"
+     }
+    ]
+   },
+   "jun": {
+    "name": [
+     "阿珍",
+     "Jun"
+    ],
+    "talk": [
+     "清早去店裡，剛好趕上第一車蔬果。",
+     "I catch the first produce delivery."
+    ],
+    "reply": [
+     "我把熟得剛好的番茄留在第一排。",
+     "The ripe tomatoes are on the first shelf."
+    ],
+    "home": "riflat",
+    "job": "grocer",
+    "route": [
+     {
+      "start": 480,
+      "end": 500,
+      "activity": "home",
+      "from": "riflat",
+      "to": "riflat"
+     },
+     {
+      "start": 500,
+      "end": 538,
+      "activity": "walk",
+      "from": "riflat",
+      "to": "grocer"
+     },
+     {
+      "start": 538,
+      "end": 769,
+      "activity": "work",
+      "from": "grocer",
+      "to": "grocer"
+     },
+     {
+      "start": 769,
+      "end": 792,
+      "activity": "walk",
+      "from": "grocer",
+      "to": "rigrill"
+     },
+     {
+      "start": 792,
+      "end": 831,
+      "activity": "eat",
+      "from": "rigrill",
+      "to": "rigrill"
+     },
+     {
+      "start": 831,
+      "end": 861,
+      "activity": "walk",
+      "from": "rigrill",
+      "to": "grocer"
+     },
+     {
+      "start": 861,
+      "end": 949,
+      "activity": "work",
+      "from": "grocer",
+      "to": "grocer"
+     },
+     {
+      "start": 949,
+      "end": 980,
+      "activity": "walk",
+      "from": "grocer",
+      "to": "ristore"
+     },
+     {
+      "start": 980,
+      "end": 1009,
+      "activity": "shop",
+      "from": "ristore",
+      "to": "ristore"
+     },
+     {
+      "start": 1009,
+      "end": 1041,
+      "activity": "walk",
+      "from": "ristore",
+      "to": "freedoms"
+     },
+     {
+      "start": 1041,
+      "end": 1080,
+      "activity": "leisure",
+      "from": "freedoms",
+      "to": "freedoms"
+     },
+     {
+      "start": 1080,
+      "end": 1123,
+      "activity": "walk",
+      "from": "freedoms",
+      "to": "riflat"
+     },
+     {
+      "start": 1123,
+      "end": 1261,
+      "activity": "home",
+      "from": "riflat",
+      "to": "riflat"
+     }
+    ]
+   },
+   "theo": {
+    "name": [
+     "里奧",
+     "Theo"
+    ],
+    "talk": [
+     "餐廳打烊後，我喜歡沿著東河散步。",
+     "After my shift I walk by the East River."
+    ],
+    "reply": [
+     "有時候汽笛會和我的腳步合拍。",
+     "Sometimes a horn matches my steps."
+    ],
+    "home": "riloft",
+    "job": "diner",
+    "route": [
+     {
+      "start": 480,
+      "end": 510,
+      "activity": "home",
+      "from": "riloft",
+      "to": "riloft"
+     },
+     {
+      "start": 510,
+      "end": 548,
+      "activity": "walk",
+      "from": "riloft",
+      "to": "diner"
+     },
+     {
+      "start": 548,
+      "end": 686,
+      "activity": "work",
+      "from": "diner",
+      "to": "diner"
+     },
+     {
+      "start": 686,
+      "end": 709,
+      "activity": "walk",
+      "from": "diner",
+      "to": "ricafe"
+     },
+     {
+      "start": 709,
+      "end": 748,
+      "activity": "eat",
+      "from": "ricafe",
+      "to": "ricafe"
+     },
+     {
+      "start": 748,
+      "end": 778,
+      "activity": "walk",
+      "from": "ricafe",
+      "to": "diner"
+     },
+     {
+      "start": 778,
+      "end": 972,
+      "activity": "work",
+      "from": "diner",
+      "to": "diner"
+     },
+     {
+      "start": 972,
+      "end": 1003,
+      "activity": "walk",
+      "from": "diner",
+      "to": "rimart"
+     },
+     {
+      "start": 1003,
+      "end": 1032,
+      "activity": "shop",
+      "from": "rimart",
+      "to": "rimart"
+     },
+     {
+      "start": 1032,
+      "end": 1064,
+      "activity": "walk",
+      "from": "rimart",
+      "to": "lighthouse"
+     },
+     {
+      "start": 1064,
+      "end": 1103,
+      "activity": "leisure",
+      "from": "lighthouse",
+      "to": "lighthouse"
+     },
+     {
+      "start": 1103,
+      "end": 1146,
+      "activity": "walk",
+      "from": "lighthouse",
+      "to": "riloft"
+     },
+     {
+      "start": 1146,
+      "end": 1261,
+      "activity": "home",
+      "from": "riloft",
+      "to": "riloft"
+     }
+    ]
+   }
+  }
+ },
+ "manhattan": {
+  "code": "mh",
+  "sites": {
+   "flat": {
+    "theme": "piano",
+    "sign": "88 KEYS",
+    "name": [
+     "鋼琴師公寓",
+     "Pianist’s flat"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "鋼琴師公寓",
+     "Pianist’s flat"
+    ],
+    "a": [
+     "直立鋼琴",
+     "Upright"
+    ],
+    "b": [
+     "樂譜架",
+     "Music stand"
+    ],
+    "story": [
+     "按下泛黃的琴鍵，低音和窗外的車聲合在一起。",
+     "The low keys harmonize with the street below."
+    ],
+    "detail": [
+     "譜架上有一份四手聯彈，右手聲部還空著。",
+     "There is an empty part in the duet on the stand."
+    ],
+    "staff": ""
+   },
+   "loft": {
+    "theme": "maps",
+    "sign": "ATLAS LOFT",
+    "name": [
+     "頂樓測繪室",
+     "Surveyor’s loft"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "頂樓測繪室",
+     "Surveyor’s loft"
+    ],
+    "a": [
+     "立體地球儀",
+     "Globe"
+    ],
+    "b": [
+     "地圖桌",
+     "Chart table"
+    ],
+    "story": [
+     "從紐約往東畫一道弧，指尖越過了大西洋。",
+     "Trace an arc across the Atlantic from New York."
+    ],
+    "detail": [
+     "舊地圖摺痕最深的地方，剛好是這間屋子。",
+     "The deepest crease runs right through this address."
+    ],
+    "staff": ""
+   },
+   "store": {
+    "theme": "hats",
+    "sign": "THIRD AVE HATS",
+    "name": [
+     "第三大道帽店",
+     "Third Avenue Hats"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "寬簷呢帽",
+     "Felt fedora"
+    ],
+    "a": [
+     "試帽架",
+     "Hat stand"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "試戴帽子，微微往左傾看起來最合適。",
+     "Tilt the brim a little to the left. Perfect."
+    ],
+    "detail": [
+     "寬簷呢帽",
+     "Felt fedora"
+    ],
+    "staff": "mhvendor"
+   },
+   "mart": {
+    "theme": "books",
+    "sign": "AFTER HOURS",
+    "name": [
+     "夜讀舊書店",
+     "After Hours Books"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "紐約攝影集",
+     "City photos"
+    ],
+    "a": [
+     "舊書架",
+     "Bookcase"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "書籤是一張打過孔的紙車票，夾在最後一章。",
+     "An old punched ticket marks the last chapter."
+    ],
+    "detail": [
+     "紐約攝影集",
+     "City photos"
+    ],
+    "staff": "mhseller"
+   },
+   "cafe": {
+    "theme": "coffee",
+    "sign": "EAST ROAST",
+    "name": [
+     "東城咖啡室",
+     "East Roast"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "焦糖拿鐵",
+     "Caramel latte"
+    ],
+    "a": [
+     "義式咖啡機",
+     "Espresso maker"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "牛奶打出細泡，倒進濃縮咖啡畫成葉子。",
+     "Pour steamed milk into a leaf on the espresso."
+    ],
+    "detail": [
+     "焦糖拿鐵",
+     "Caramel latte"
+    ],
+    "staff": "mhbaker"
+   },
+   "grill": {
+    "theme": "noodles",
+    "sign": "2 AV RAMEN",
+    "name": [
+     "第二大道麵屋",
+     "Second Avenue Ramen"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "柚子鹽拉麵",
+     "Yuzu ramen"
+    ],
+    "a": [
+     "煮麵鍋",
+     "Noodle pot"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "麵條在沸水裡翻滾，竹漏勺一抖就瀝乾了。",
+     "Lift and drain the noodles in one quick shake."
+    ],
+    "detail": [
+     "柚子鹽拉麵",
+     "Yuzu ramen"
+    ],
+    "staff": "mhcook"
+   }
+  },
+  "people": {
+   "mhvendor": {
+    "name": [
+     "薇拉",
+     "Vera"
+    ],
+    "job": "mhstore",
+    "home": "mhflat",
+    "talk": [
+     "我喜歡從車窗認出自己做的帽子。",
+     "I recognize my hats through train windows."
+    ],
+    "reply": [
+     "這頂帽子的內襯，我替你繡了一顆星。",
+     "I stitched a star inside yours."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 507,
+      "activity": "home",
+      "from": "mhflat",
+      "to": "mhflat"
+     },
+     {
+      "start": 507,
+      "end": 545,
+      "activity": "walk",
+      "from": "mhflat",
+      "to": "mhstore"
+     },
+     {
+      "start": 545,
+      "end": 688,
+      "activity": "work",
+      "from": "mhstore",
+      "to": "mhstore"
+     },
+     {
+      "start": 688,
+      "end": 711,
+      "activity": "walk",
+      "from": "mhstore",
+      "to": "mhfood"
+     },
+     {
+      "start": 711,
+      "end": 750,
+      "activity": "eat",
+      "from": "mhfood",
+      "to": "mhfood"
+     },
+     {
+      "start": 750,
+      "end": 780,
+      "activity": "walk",
+      "from": "mhfood",
+      "to": "mhstore"
+     },
+     {
+      "start": 780,
+      "end": 951,
+      "activity": "work",
+      "from": "mhstore",
+      "to": "mhstore"
+     },
+     {
+      "start": 951,
+      "end": 982,
+      "activity": "walk",
+      "from": "mhstore",
+      "to": "mhshop"
+     },
+     {
+      "start": 982,
+      "end": 1011,
+      "activity": "shop",
+      "from": "mhshop",
+      "to": "mhshop"
+     },
+     {
+      "start": 1011,
+      "end": 1043,
+      "activity": "walk",
+      "from": "mhshop",
+      "to": "mhview"
+     },
+     {
+      "start": 1043,
+      "end": 1082,
+      "activity": "leisure",
+      "from": "mhview",
+      "to": "mhview"
+     },
+     {
+      "start": 1082,
+      "end": 1125,
+      "activity": "walk",
+      "from": "mhview",
+      "to": "mhflat"
+     },
+     {
+      "start": 1125,
+      "end": 1261,
+      "activity": "home",
+      "from": "mhflat",
+      "to": "mhflat"
+     }
+    ]
+   },
+   "mhseller": {
+    "name": [
+     "凱文",
+     "Kevin"
+    ],
+    "job": "mhmart",
+    "home": "mhloft",
+    "talk": [
+     "第一位客人總會把讀完的書帶來交換。",
+     "Our first customer always brings a book to trade."
+    ],
+    "reply": [
+     "你上次翻的那本，我替你留著呢。",
+     "I kept that book you were looking at."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 521,
+      "activity": "home",
+      "from": "mhloft",
+      "to": "mhloft"
+     },
+     {
+      "start": 521,
+      "end": 559,
+      "activity": "walk",
+      "from": "mhloft",
+      "to": "mhmart"
+     },
+     {
+      "start": 559,
+      "end": 705,
+      "activity": "work",
+      "from": "mhmart",
+      "to": "mhmart"
+     },
+     {
+      "start": 705,
+      "end": 728,
+      "activity": "walk",
+      "from": "mhmart",
+      "to": "mhcafe"
+     },
+     {
+      "start": 728,
+      "end": 767,
+      "activity": "eat",
+      "from": "mhcafe",
+      "to": "mhcafe"
+     },
+     {
+      "start": 767,
+      "end": 797,
+      "activity": "walk",
+      "from": "mhcafe",
+      "to": "mhmart"
+     },
+     {
+      "start": 797,
+      "end": 974,
+      "activity": "work",
+      "from": "mhmart",
+      "to": "mhmart"
+     },
+     {
+      "start": 974,
+      "end": 1005,
+      "activity": "walk",
+      "from": "mhmart",
+      "to": "mhstore"
+     },
+     {
+      "start": 1005,
+      "end": 1034,
+      "activity": "shop",
+      "from": "mhstore",
+      "to": "mhstore"
+     },
+     {
+      "start": 1034,
+      "end": 1066,
+      "activity": "walk",
+      "from": "mhstore",
+      "to": "mhview"
+     },
+     {
+      "start": 1066,
+      "end": 1105,
+      "activity": "leisure",
+      "from": "mhview",
+      "to": "mhview"
+     },
+     {
+      "start": 1105,
+      "end": 1148,
+      "activity": "walk",
+      "from": "mhview",
+      "to": "mhloft"
+     },
+     {
+      "start": 1148,
+      "end": 1261,
+      "activity": "home",
+      "from": "mhloft",
+      "to": "mhloft"
+     }
+    ]
+   },
+   "mhbaker": {
+    "name": [
+     "蘿拉",
+     "Laura"
+    ],
+    "job": "mhcafe",
+    "home": "mhhome",
+    "talk": [
+     "客人還沒開口，我就記得他們喝什麼。",
+     "I remember regular orders before they ask."
+    ],
+    "reply": [
+     "還是老樣子嗎？",
+     "The usual today?"
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 493,
+      "activity": "home",
+      "from": "mhhome",
+      "to": "mhhome"
+     },
+     {
+      "start": 493,
+      "end": 531,
+      "activity": "walk",
+      "from": "mhhome",
+      "to": "mhcafe"
+     },
+     {
+      "start": 531,
+      "end": 722,
+      "activity": "work",
+      "from": "mhcafe",
+      "to": "mhcafe"
+     },
+     {
+      "start": 722,
+      "end": 745,
+      "activity": "walk",
+      "from": "mhcafe",
+      "to": "mhgrill"
+     },
+     {
+      "start": 745,
+      "end": 784,
+      "activity": "eat",
+      "from": "mhgrill",
+      "to": "mhgrill"
+     },
+     {
+      "start": 784,
+      "end": 814,
+      "activity": "walk",
+      "from": "mhgrill",
+      "to": "mhcafe"
+     },
+     {
+      "start": 814,
+      "end": 997,
+      "activity": "work",
+      "from": "mhcafe",
+      "to": "mhcafe"
+     },
+     {
+      "start": 997,
+      "end": 1028,
+      "activity": "walk",
+      "from": "mhcafe",
+      "to": "mhshop"
+     },
+     {
+      "start": 1028,
+      "end": 1057,
+      "activity": "shop",
+      "from": "mhshop",
+      "to": "mhshop"
+     },
+     {
+      "start": 1057,
+      "end": 1089,
+      "activity": "walk",
+      "from": "mhshop",
+      "to": "mhview"
+     },
+     {
+      "start": 1089,
+      "end": 1128,
+      "activity": "leisure",
+      "from": "mhview",
+      "to": "mhview"
+     },
+     {
+      "start": 1128,
+      "end": 1171,
+      "activity": "walk",
+      "from": "mhview",
+      "to": "mhhome"
+     },
+     {
+      "start": 1171,
+      "end": 1261,
+      "activity": "home",
+      "from": "mhhome",
+      "to": "mhhome"
+     }
+    ]
+   },
+   "mhcook": {
+    "name": [
+     "阿健",
+     "Ken"
+    ],
+    "job": "mhgrill",
+    "home": "mhloft",
+    "talk": [
+     "我每天第一碗都先喝湯，不加任何調味。",
+     "I taste the broth plain every morning."
+    ],
+    "reply": [
+     "今天的湯比昨天多熬了半小時。",
+     "Today the broth simmered half an hour longer."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 543,
+      "activity": "home",
+      "from": "mhloft",
+      "to": "mhloft"
+     },
+     {
+      "start": 543,
+      "end": 581,
+      "activity": "walk",
+      "from": "mhloft",
+      "to": "mhgrill"
+     },
+     {
+      "start": 581,
+      "end": 739,
+      "activity": "work",
+      "from": "mhgrill",
+      "to": "mhgrill"
+     },
+     {
+      "start": 739,
+      "end": 762,
+      "activity": "walk",
+      "from": "mhgrill",
+      "to": "mhfood"
+     },
+     {
+      "start": 762,
+      "end": 801,
+      "activity": "eat",
+      "from": "mhfood",
+      "to": "mhfood"
+     },
+     {
+      "start": 801,
+      "end": 831,
+      "activity": "walk",
+      "from": "mhfood",
+      "to": "mhgrill"
+     },
+     {
+      "start": 831,
+      "end": 1020,
+      "activity": "work",
+      "from": "mhgrill",
+      "to": "mhgrill"
+     },
+     {
+      "start": 1020,
+      "end": 1051,
+      "activity": "walk",
+      "from": "mhgrill",
+      "to": "mhmart"
+     },
+     {
+      "start": 1051,
+      "end": 1080,
+      "activity": "shop",
+      "from": "mhmart",
+      "to": "mhmart"
+     },
+     {
+      "start": 1080,
+      "end": 1112,
+      "activity": "walk",
+      "from": "mhmart",
+      "to": "mhview"
+     },
+     {
+      "start": 1112,
+      "end": 1151,
+      "activity": "leisure",
+      "from": "mhview",
+      "to": "mhview"
+     },
+     {
+      "start": 1151,
+      "end": 1194,
+      "activity": "walk",
+      "from": "mhview",
+      "to": "mhloft"
+     },
+     {
+      "start": 1194,
+      "end": 1261,
+      "activity": "home",
+      "from": "mhloft",
+      "to": "mhloft"
+     }
+    ]
+   },
+   "mhhost": {
+    "name": [
+     "諾拉",
+     "Nora"
+    ],
+    "talk": [
+     "每天同一分鐘拍一次窗外，拼起來就看得到一整年的光。",
+     "One shot a day at the same time. Together they show a year of light."
+    ],
+    "reply": [
+     "你看，昨天開始，那棟樓多了一盆番茄。",
+     "See that tomato plant? It appeared yesterday."
+    ],
+    "home": "mhhome",
+    "job": "mhwork",
+    "route": [
+     {
+      "start": 480,
+      "end": 531,
+      "activity": "home",
+      "from": "mhhome",
+      "to": "mhhome"
+     },
+     {
+      "start": 531,
+      "end": 569,
+      "activity": "walk",
+      "from": "mhhome",
+      "to": "mhwork"
+     },
+     {
+      "start": 569,
+      "end": 756,
+      "activity": "work",
+      "from": "mhwork",
+      "to": "mhwork"
+     },
+     {
+      "start": 756,
+      "end": 779,
+      "activity": "walk",
+      "from": "mhwork",
+      "to": "mhcafe"
+     },
+     {
+      "start": 779,
+      "end": 818,
+      "activity": "eat",
+      "from": "mhcafe",
+      "to": "mhcafe"
+     },
+     {
+      "start": 818,
+      "end": 848,
+      "activity": "walk",
+      "from": "mhcafe",
+      "to": "mhwork"
+     },
+     {
+      "start": 848,
+      "end": 1043,
+      "activity": "work",
+      "from": "mhwork",
+      "to": "mhwork"
+     },
+     {
+      "start": 1043,
+      "end": 1074,
+      "activity": "walk",
+      "from": "mhwork",
+      "to": "mhmart"
+     },
+     {
+      "start": 1074,
+      "end": 1103,
+      "activity": "shop",
+      "from": "mhmart",
+      "to": "mhmart"
+     },
+     {
+      "start": 1103,
+      "end": 1135,
+      "activity": "walk",
+      "from": "mhmart",
+      "to": "mhview"
+     },
+     {
+      "start": 1135,
+      "end": 1174,
+      "activity": "leisure",
+      "from": "mhview",
+      "to": "mhview"
+     },
+     {
+      "start": 1174,
+      "end": 1217,
+      "activity": "walk",
+      "from": "mhview",
+      "to": "mhhome"
+     },
+     {
+      "start": 1217,
+      "end": 1261,
+      "activity": "home",
+      "from": "mhhome",
+      "to": "mhhome"
+     }
+    ]
+   },
+   "mhkeeper": {
+    "name": [
+     "艾莉",
+     "Ellie"
+    ],
+    "talk": [
+     "晚班護士下班都會來挑一朵，只挑打算今天開的花。",
+     "A night nurse picks one flower after each shift, always one about to open."
+    ],
+    "reply": [
+     "我今天替她留了這枝黃色的。",
+     "I saved this yellow one for her."
+    ],
+    "home": "mhflat",
+    "job": "mhshop",
+    "route": [
+     {
+      "start": 480,
+      "end": 503,
+      "activity": "home",
+      "from": "mhflat",
+      "to": "mhflat"
+     },
+     {
+      "start": 503,
+      "end": 541,
+      "activity": "walk",
+      "from": "mhflat",
+      "to": "mhshop"
+     },
+     {
+      "start": 541,
+      "end": 773,
+      "activity": "work",
+      "from": "mhshop",
+      "to": "mhshop"
+     },
+     {
+      "start": 773,
+      "end": 796,
+      "activity": "walk",
+      "from": "mhshop",
+      "to": "mhgrill"
+     },
+     {
+      "start": 796,
+      "end": 835,
+      "activity": "eat",
+      "from": "mhgrill",
+      "to": "mhgrill"
+     },
+     {
+      "start": 835,
+      "end": 865,
+      "activity": "walk",
+      "from": "mhgrill",
+      "to": "mhshop"
+     },
+     {
+      "start": 865,
+      "end": 956,
+      "activity": "work",
+      "from": "mhshop",
+      "to": "mhshop"
+     },
+     {
+      "start": 956,
+      "end": 987,
+      "activity": "walk",
+      "from": "mhshop",
+      "to": "mhstore"
+     },
+     {
+      "start": 987,
+      "end": 1016,
+      "activity": "shop",
+      "from": "mhstore",
+      "to": "mhstore"
+     },
+     {
+      "start": 1016,
+      "end": 1048,
+      "activity": "walk",
+      "from": "mhstore",
+      "to": "mhview"
+     },
+     {
+      "start": 1048,
+      "end": 1087,
+      "activity": "leisure",
+      "from": "mhview",
+      "to": "mhview"
+     },
+     {
+      "start": 1087,
+      "end": 1130,
+      "activity": "walk",
+      "from": "mhview",
+      "to": "mhflat"
+     },
+     {
+      "start": 1130,
+      "end": 1261,
+      "activity": "home",
+      "from": "mhflat",
+      "to": "mhflat"
+     }
+    ]
+   },
+   "mhchef": {
+    "name": [
+     "路易",
+     "Lou"
+    ],
+    "talk": [
+     "第一班車的司機和最後一場戲的演員，在這裡一起吃早餐。",
+     "The first bus driver and the last actor out share breakfast here."
+    ],
+    "reply": [
+     "第二張椅子剛空下來。咖啡要續嗎？",
+     "The second stool just opened up. More coffee?"
+    ],
+    "home": "mhloft",
+    "job": "mhfood",
+    "route": [
+     {
+      "start": 480,
+      "end": 513,
+      "activity": "home",
+      "from": "mhloft",
+      "to": "mhloft"
+     },
+     {
+      "start": 513,
+      "end": 551,
+      "activity": "walk",
+      "from": "mhloft",
+      "to": "mhfood"
+     },
+     {
+      "start": 551,
+      "end": 690,
+      "activity": "work",
+      "from": "mhfood",
+      "to": "mhfood"
+     },
+     {
+      "start": 690,
+      "end": 713,
+      "activity": "walk",
+      "from": "mhfood",
+      "to": "mhcafe"
+     },
+     {
+      "start": 713,
+      "end": 752,
+      "activity": "eat",
+      "from": "mhcafe",
+      "to": "mhcafe"
+     },
+     {
+      "start": 752,
+      "end": 782,
+      "activity": "walk",
+      "from": "mhcafe",
+      "to": "mhfood"
+     },
+     {
+      "start": 782,
+      "end": 979,
+      "activity": "work",
+      "from": "mhfood",
+      "to": "mhfood"
+     },
+     {
+      "start": 979,
+      "end": 1010,
+      "activity": "walk",
+      "from": "mhfood",
+      "to": "mhmart"
+     },
+     {
+      "start": 1010,
+      "end": 1039,
+      "activity": "shop",
+      "from": "mhmart",
+      "to": "mhmart"
+     },
+     {
+      "start": 1039,
+      "end": 1071,
+      "activity": "walk",
+      "from": "mhmart",
+      "to": "mhview"
+     },
+     {
+      "start": 1071,
+      "end": 1110,
+      "activity": "leisure",
+      "from": "mhview",
+      "to": "mhview"
+     },
+     {
+      "start": 1110,
+      "end": 1153,
+      "activity": "walk",
+      "from": "mhview",
+      "to": "mhloft"
+     },
+     {
+      "start": 1153,
+      "end": 1261,
+      "activity": "home",
+      "from": "mhloft",
+      "to": "mhloft"
+     }
+    ]
+   }
+  }
+ },
+ "park": {
+  "code": "cp",
+  "sites": {
+   "flat": {
+    "theme": "garden",
+    "sign": "FERN HOUSE",
+    "name": [
+     "蕨園褐石屋",
+     "Fern House"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "蕨園褐石屋",
+     "Fern House"
+    ],
+    "a": [
+     "育苗檯",
+     "Seed bench"
+    ],
+    "b": [
+     "溫室花架",
+     "Plant shelf"
+    ],
+    "story": [
+     "往育苗土噴水，嫩芽上的水珠慢慢滾下來。",
+     "Mist the seedlings. A drop rolls off a leaf."
+    ],
+    "detail": [
+     "把向陽的花盆轉半圈，背光那面也輪到曬太陽了。",
+     "Turn the pots so the shady side gets some sun."
+    ],
+    "staff": ""
+   },
+   "loft": {
+    "theme": "painting",
+    "sign": "LAKE STUDIO",
+    "name": [
+     "湖畔畫室",
+     "Lakeside studio"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "湖畔畫室",
+     "Lakeside studio"
+    ],
+    "a": [
+     "風景畫架",
+     "Easel"
+    ],
+    "b": [
+     "調色盤",
+     "Palette"
+    ],
+    "story": [
+     "畫裡的街口多了一個戴草帽的小人。",
+     "A little straw hat appears on the painted corner."
+    ],
+    "detail": [
+     "把藍綠調在一起，正好是下雨天的河水。",
+     "Blue and green make the river on a rainy day."
+    ],
+    "staff": ""
+   },
+   "store": {
+    "theme": "pottery",
+    "sign": "ELM CERAMICS",
+    "name": [
+     "榆樹陶坊",
+     "Elm Ceramics"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "葉紋陶杯",
+     "Leaf mug"
+    ],
+    "a": [
+     "拉坯機",
+     "Potter’s wheel"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "濕泥在手心轉動，慢慢拉出一道碗沿。",
+     "Wet clay rises into a rim under your hands."
+    ],
+    "detail": [
+     "葉紋陶杯",
+     "Leaf mug"
+    ],
+    "staff": "cpvendor"
+   },
+   "mart": {
+    "theme": "kites",
+    "sign": "MEADOW KITES",
+    "name": [
+     "草坪風箏舖",
+     "Meadow Kites"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "燕子風箏",
+     "Swallow kite"
+    ],
+    "a": [
+     "彩繪風箏",
+     "Kite rail"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "撥動風箏尾巴，兩條絲帶在空中交錯。",
+     "Flick the tail. Two ribbons dance in the air."
+    ],
+    "detail": [
+     "燕子風箏",
+     "Swallow kite"
+    ],
+    "staff": "cpseller"
+   },
+   "cafe": {
+    "theme": "bakery",
+    "sign": "ACORN BAKERY",
+    "name": [
+     "橡果烘焙坊",
+     "Acorn Bakery"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "核桃麵包",
+     "Walnut loaf"
+    ],
+    "a": [
+     "麵包烤爐",
+     "Oven"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "爐門一開，熱氣把眼前的玻璃都蒸白了。",
+     "The oven opens and the glass fogs up."
+    ],
+    "detail": [
+     "核桃麵包",
+     "Walnut loaf"
+    ],
+    "staff": "cpbaker"
+   },
+   "grill": {
+    "theme": "picnic",
+    "sign": "MEADOW PICNIC",
+    "name": [
+     "長草坪野餐屋",
+     "Meadow Picnic"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "湖畔野餐籃",
+     "Lake picnic"
+    ],
+    "a": [
+     "野餐籃",
+     "Picnic hamper"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "掀開格紋餐巾，底下藏著兩顆小蘋果。",
+     "Two apples hide under a checked napkin."
+    ],
+    "detail": [
+     "湖畔野餐籃",
+     "Lake picnic"
+    ],
+    "staff": "cpcook"
+   }
+  },
+  "people": {
+   "cpvendor": {
+    "name": [
+     "珊娜",
+     "Sana"
+    ],
+    "job": "cpstore",
+    "home": "cpflat",
+    "talk": [
+     "每次開窯前，都猜不到釉色最後會變成什麼樣。",
+     "The glaze surprises me every time I open the kiln."
+    ],
+    "reply": [
+     "這次那抹藍，比上次更像海了。",
+     "This blue is closer to the sea than the last one."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 510,
+      "activity": "home",
+      "from": "cpflat",
+      "to": "cpflat"
+     },
+     {
+      "start": 510,
+      "end": 548,
+      "activity": "walk",
+      "from": "cpflat",
+      "to": "cpstore"
+     },
+     {
+      "start": 548,
+      "end": 692,
+      "activity": "work",
+      "from": "cpstore",
+      "to": "cpstore"
+     },
+     {
+      "start": 692,
+      "end": 715,
+      "activity": "walk",
+      "from": "cpstore",
+      "to": "cpfood"
+     },
+     {
+      "start": 715,
+      "end": 754,
+      "activity": "eat",
+      "from": "cpfood",
+      "to": "cpfood"
+     },
+     {
+      "start": 754,
+      "end": 784,
+      "activity": "walk",
+      "from": "cpfood",
+      "to": "cpstore"
+     },
+     {
+      "start": 784,
+      "end": 958,
+      "activity": "work",
+      "from": "cpstore",
+      "to": "cpstore"
+     },
+     {
+      "start": 958,
+      "end": 989,
+      "activity": "walk",
+      "from": "cpstore",
+      "to": "cpshop"
+     },
+     {
+      "start": 989,
+      "end": 1018,
+      "activity": "shop",
+      "from": "cpshop",
+      "to": "cpshop"
+     },
+     {
+      "start": 1018,
+      "end": 1050,
+      "activity": "walk",
+      "from": "cpshop",
+      "to": "cpview"
+     },
+     {
+      "start": 1050,
+      "end": 1089,
+      "activity": "leisure",
+      "from": "cpview",
+      "to": "cpview"
+     },
+     {
+      "start": 1089,
+      "end": 1132,
+      "activity": "walk",
+      "from": "cpview",
+      "to": "cpflat"
+     },
+     {
+      "start": 1132,
+      "end": 1261,
+      "activity": "home",
+      "from": "cpflat",
+      "to": "cpflat"
+     }
+    ]
+   },
+   "cpseller": {
+    "name": [
+     "修",
+     "Hugh"
+    ],
+    "job": "cpmart",
+    "home": "cploft",
+    "talk": [
+     "草地上的小孩是最好的試飛員。",
+     "The kids on the lawn are the best test pilots."
+    ],
+    "reply": [
+     "等西風一來，咱們就出發。",
+     "We’ll head out when the west wind comes."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 524,
+      "activity": "home",
+      "from": "cploft",
+      "to": "cploft"
+     },
+     {
+      "start": 524,
+      "end": 562,
+      "activity": "walk",
+      "from": "cploft",
+      "to": "cpmart"
+     },
+     {
+      "start": 562,
+      "end": 709,
+      "activity": "work",
+      "from": "cpmart",
+      "to": "cpmart"
+     },
+     {
+      "start": 709,
+      "end": 732,
+      "activity": "walk",
+      "from": "cpmart",
+      "to": "cpcafe"
+     },
+     {
+      "start": 732,
+      "end": 771,
+      "activity": "eat",
+      "from": "cpcafe",
+      "to": "cpcafe"
+     },
+     {
+      "start": 771,
+      "end": 801,
+      "activity": "walk",
+      "from": "cpcafe",
+      "to": "cpmart"
+     },
+     {
+      "start": 801,
+      "end": 981,
+      "activity": "work",
+      "from": "cpmart",
+      "to": "cpmart"
+     },
+     {
+      "start": 981,
+      "end": 1012,
+      "activity": "walk",
+      "from": "cpmart",
+      "to": "cpstore"
+     },
+     {
+      "start": 1012,
+      "end": 1041,
+      "activity": "shop",
+      "from": "cpstore",
+      "to": "cpstore"
+     },
+     {
+      "start": 1041,
+      "end": 1073,
+      "activity": "walk",
+      "from": "cpstore",
+      "to": "cpview"
+     },
+     {
+      "start": 1073,
+      "end": 1112,
+      "activity": "leisure",
+      "from": "cpview",
+      "to": "cpview"
+     },
+     {
+      "start": 1112,
+      "end": 1155,
+      "activity": "walk",
+      "from": "cpview",
+      "to": "cploft"
+     },
+     {
+      "start": 1155,
+      "end": 1261,
+      "activity": "home",
+      "from": "cploft",
+      "to": "cploft"
+     }
+    ]
+   },
+   "cpbaker": {
+    "name": [
+     "露比",
+     "Ruby"
+    ],
+    "job": "cpcafe",
+    "home": "cphome",
+    "talk": [
+     "我在麵糰睡醒前就要起床。",
+     "I get up before the dough does."
+    ],
+    "reply": [
+     "今天有一份剛出爐的，趁熱吃。",
+     "This one just came out. Eat it warm."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 496,
+      "activity": "home",
+      "from": "cphome",
+      "to": "cphome"
+     },
+     {
+      "start": 496,
+      "end": 534,
+      "activity": "walk",
+      "from": "cphome",
+      "to": "cpcafe"
+     },
+     {
+      "start": 534,
+      "end": 726,
+      "activity": "work",
+      "from": "cpcafe",
+      "to": "cpcafe"
+     },
+     {
+      "start": 726,
+      "end": 749,
+      "activity": "walk",
+      "from": "cpcafe",
+      "to": "cpgrill"
+     },
+     {
+      "start": 749,
+      "end": 788,
+      "activity": "eat",
+      "from": "cpgrill",
+      "to": "cpgrill"
+     },
+     {
+      "start": 788,
+      "end": 818,
+      "activity": "walk",
+      "from": "cpgrill",
+      "to": "cpcafe"
+     },
+     {
+      "start": 818,
+      "end": 1004,
+      "activity": "work",
+      "from": "cpcafe",
+      "to": "cpcafe"
+     },
+     {
+      "start": 1004,
+      "end": 1035,
+      "activity": "walk",
+      "from": "cpcafe",
+      "to": "cpshop"
+     },
+     {
+      "start": 1035,
+      "end": 1064,
+      "activity": "shop",
+      "from": "cpshop",
+      "to": "cpshop"
+     },
+     {
+      "start": 1064,
+      "end": 1096,
+      "activity": "walk",
+      "from": "cpshop",
+      "to": "cpview"
+     },
+     {
+      "start": 1096,
+      "end": 1135,
+      "activity": "leisure",
+      "from": "cpview",
+      "to": "cpview"
+     },
+     {
+      "start": 1135,
+      "end": 1178,
+      "activity": "walk",
+      "from": "cpview",
+      "to": "cphome"
+     },
+     {
+      "start": 1178,
+      "end": 1261,
+      "activity": "home",
+      "from": "cphome",
+      "to": "cphome"
+     }
+    ]
+   },
+   "cpcook": {
+    "name": [
+     "山姆",
+     "Sam"
+    ],
+    "job": "cpgrill",
+    "home": "cploft",
+    "talk": [
+     "午餐前先得找塊有樹蔭的草地。",
+     "I scout the shady spots before lunch."
+    ],
+    "reply": [
+     "老榆樹下今天很涼快。",
+     "It’s cool under the old elm today."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 546,
+      "activity": "home",
+      "from": "cploft",
+      "to": "cploft"
+     },
+     {
+      "start": 546,
+      "end": 584,
+      "activity": "walk",
+      "from": "cploft",
+      "to": "cpgrill"
+     },
+     {
+      "start": 584,
+      "end": 743,
+      "activity": "work",
+      "from": "cpgrill",
+      "to": "cpgrill"
+     },
+     {
+      "start": 743,
+      "end": 766,
+      "activity": "walk",
+      "from": "cpgrill",
+      "to": "cpfood"
+     },
+     {
+      "start": 766,
+      "end": 805,
+      "activity": "eat",
+      "from": "cpfood",
+      "to": "cpfood"
+     },
+     {
+      "start": 805,
+      "end": 835,
+      "activity": "walk",
+      "from": "cpfood",
+      "to": "cpgrill"
+     },
+     {
+      "start": 835,
+      "end": 1027,
+      "activity": "work",
+      "from": "cpgrill",
+      "to": "cpgrill"
+     },
+     {
+      "start": 1027,
+      "end": 1058,
+      "activity": "walk",
+      "from": "cpgrill",
+      "to": "cpmart"
+     },
+     {
+      "start": 1058,
+      "end": 1087,
+      "activity": "shop",
+      "from": "cpmart",
+      "to": "cpmart"
+     },
+     {
+      "start": 1087,
+      "end": 1119,
+      "activity": "walk",
+      "from": "cpmart",
+      "to": "cpview"
+     },
+     {
+      "start": 1119,
+      "end": 1158,
+      "activity": "leisure",
+      "from": "cpview",
+      "to": "cpview"
+     },
+     {
+      "start": 1158,
+      "end": 1201,
+      "activity": "walk",
+      "from": "cpview",
+      "to": "cploft"
+     },
+     {
+      "start": 1201,
+      "end": 1261,
+      "activity": "home",
+      "from": "cploft",
+      "to": "cploft"
+     }
+    ]
+   },
+   "cphost": {
+    "name": [
+     "菲比",
+     "Phoebe"
+    ],
+    "talk": [
+     "窗台的毛線我都剪得很短，方便牠們叼走。",
+     "I cut the yarn into tiny pieces so the birds can carry it."
+    ],
+    "reply": [
+     "昨天的紅毛線已經在巢裡了。",
+     "Yesterday’s red yarn is already in the nest."
+    ],
+    "home": "cphome",
+    "job": "cpwork",
+    "route": [
+     {
+      "start": 480,
+      "end": 534,
+      "activity": "home",
+      "from": "cphome",
+      "to": "cphome"
+     },
+     {
+      "start": 534,
+      "end": 572,
+      "activity": "walk",
+      "from": "cphome",
+      "to": "cpwork"
+     },
+     {
+      "start": 572,
+      "end": 760,
+      "activity": "work",
+      "from": "cpwork",
+      "to": "cpwork"
+     },
+     {
+      "start": 760,
+      "end": 783,
+      "activity": "walk",
+      "from": "cpwork",
+      "to": "cpcafe"
+     },
+     {
+      "start": 783,
+      "end": 822,
+      "activity": "eat",
+      "from": "cpcafe",
+      "to": "cpcafe"
+     },
+     {
+      "start": 822,
+      "end": 852,
+      "activity": "walk",
+      "from": "cpcafe",
+      "to": "cpwork"
+     },
+     {
+      "start": 852,
+      "end": 1050,
+      "activity": "work",
+      "from": "cpwork",
+      "to": "cpwork"
+     },
+     {
+      "start": 1050,
+      "end": 1081,
+      "activity": "walk",
+      "from": "cpwork",
+      "to": "cpmart"
+     },
+     {
+      "start": 1081,
+      "end": 1110,
+      "activity": "shop",
+      "from": "cpmart",
+      "to": "cpmart"
+     },
+     {
+      "start": 1110,
+      "end": 1142,
+      "activity": "walk",
+      "from": "cpmart",
+      "to": "cpview"
+     },
+     {
+      "start": 1142,
+      "end": 1181,
+      "activity": "leisure",
+      "from": "cpview",
+      "to": "cpview"
+     },
+     {
+      "start": 1181,
+      "end": 1224,
+      "activity": "walk",
+      "from": "cpview",
+      "to": "cphome"
+     },
+     {
+      "start": 1224,
+      "end": 1261,
+      "activity": "home",
+      "from": "cphome",
+      "to": "cphome"
+     }
+    ]
+   },
+   "cpkeeper": {
+    "name": [
+     "卡洛斯",
+     "Carlos"
+    ],
+    "talk": [
+     "上坡前要先換檔。來，我教你聽鏈條的聲音。",
+     "Shift before the hill. Listen to the chain with me."
+    ],
+    "reply": [
+     "這次沒聽到喀喀聲，調好了。",
+     "No clicks this time. Good tuning."
+    ],
+    "home": "cpflat",
+    "job": "cpshop",
+    "route": [
+     {
+      "start": 480,
+      "end": 506,
+      "activity": "home",
+      "from": "cpflat",
+      "to": "cpflat"
+     },
+     {
+      "start": 506,
+      "end": 544,
+      "activity": "walk",
+      "from": "cpflat",
+      "to": "cpshop"
+     },
+     {
+      "start": 544,
+      "end": 777,
+      "activity": "work",
+      "from": "cpshop",
+      "to": "cpshop"
+     },
+     {
+      "start": 777,
+      "end": 800,
+      "activity": "walk",
+      "from": "cpshop",
+      "to": "cpgrill"
+     },
+     {
+      "start": 800,
+      "end": 839,
+      "activity": "eat",
+      "from": "cpgrill",
+      "to": "cpgrill"
+     },
+     {
+      "start": 839,
+      "end": 869,
+      "activity": "walk",
+      "from": "cpgrill",
+      "to": "cpshop"
+     },
+     {
+      "start": 869,
+      "end": 963,
+      "activity": "work",
+      "from": "cpshop",
+      "to": "cpshop"
+     },
+     {
+      "start": 963,
+      "end": 994,
+      "activity": "walk",
+      "from": "cpshop",
+      "to": "cpstore"
+     },
+     {
+      "start": 994,
+      "end": 1023,
+      "activity": "shop",
+      "from": "cpstore",
+      "to": "cpstore"
+     },
+     {
+      "start": 1023,
+      "end": 1055,
+      "activity": "walk",
+      "from": "cpstore",
+      "to": "cpview"
+     },
+     {
+      "start": 1055,
+      "end": 1094,
+      "activity": "leisure",
+      "from": "cpview",
+      "to": "cpview"
+     },
+     {
+      "start": 1094,
+      "end": 1137,
+      "activity": "walk",
+      "from": "cpview",
+      "to": "cpflat"
+     },
+     {
+      "start": 1137,
+      "end": 1261,
+      "activity": "home",
+      "from": "cpflat",
+      "to": "cpflat"
+     }
+    ]
+   },
+   "cpchef": {
+    "name": [
+     "悠",
+     "Yu"
+    ],
+    "talk": [
+     "風把水面吹皺時，船夫會把槳架起來喝口茶。",
+     "When the wind ruffles the lake, the rowers put up their oars for tea."
+    ],
+    "reply": [
+     "這一壺有一點蘋果香，試試看。",
+     "Try this pot. There's a hint of apple."
+    ],
+    "home": "cploft",
+    "job": "cpfood",
+    "route": [
+     {
+      "start": 480,
+      "end": 516,
+      "activity": "home",
+      "from": "cploft",
+      "to": "cploft"
+     },
+     {
+      "start": 516,
+      "end": 554,
+      "activity": "walk",
+      "from": "cploft",
+      "to": "cpfood"
+     },
+     {
+      "start": 554,
+      "end": 694,
+      "activity": "work",
+      "from": "cpfood",
+      "to": "cpfood"
+     },
+     {
+      "start": 694,
+      "end": 717,
+      "activity": "walk",
+      "from": "cpfood",
+      "to": "cpcafe"
+     },
+     {
+      "start": 717,
+      "end": 756,
+      "activity": "eat",
+      "from": "cpcafe",
+      "to": "cpcafe"
+     },
+     {
+      "start": 756,
+      "end": 786,
+      "activity": "walk",
+      "from": "cpcafe",
+      "to": "cpfood"
+     },
+     {
+      "start": 786,
+      "end": 986,
+      "activity": "work",
+      "from": "cpfood",
+      "to": "cpfood"
+     },
+     {
+      "start": 986,
+      "end": 1017,
+      "activity": "walk",
+      "from": "cpfood",
+      "to": "cpmart"
+     },
+     {
+      "start": 1017,
+      "end": 1046,
+      "activity": "shop",
+      "from": "cpmart",
+      "to": "cpmart"
+     },
+     {
+      "start": 1046,
+      "end": 1078,
+      "activity": "walk",
+      "from": "cpmart",
+      "to": "cpview"
+     },
+     {
+      "start": 1078,
+      "end": 1117,
+      "activity": "leisure",
+      "from": "cpview",
+      "to": "cpview"
+     },
+     {
+      "start": 1117,
+      "end": 1160,
+      "activity": "walk",
+      "from": "cpview",
+      "to": "cploft"
+     },
+     {
+      "start": 1160,
+      "end": 1261,
+      "activity": "home",
+      "from": "cploft",
+      "to": "cploft"
+     }
+    ]
+   }
+  }
+ },
+ "times": {
+  "code": "ts",
+  "sites": {
+   "flat": {
+    "theme": "piano",
+    "sign": "KEYS 46",
+    "name": [
+     "伴奏師之家",
+     "Accompanist’s flat"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "伴奏師之家",
+     "Accompanist’s flat"
+    ],
+    "a": [
+     "直立鋼琴",
+     "Upright"
+    ],
+    "b": [
+     "樂譜架",
+     "Music stand"
+    ],
+    "story": [
+     "按下泛黃的琴鍵，低音和窗外的車聲合在一起。",
+     "The low keys harmonize with the street below."
+    ],
+    "detail": [
+     "譜架上有一份四手聯彈，右手聲部還空著。",
+     "There is an empty part in the duet on the stand."
+    ],
+    "staff": ""
+   },
+   "loft": {
+    "theme": "dance",
+    "sign": "STAGE LOFT",
+    "name": [
+     "舞者閣樓",
+     "Dancer’s loft"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "舞者閣樓",
+     "Dancer’s loft"
+    ],
+    "a": [
+     "練舞鏡牆",
+     "Barre"
+    ],
+    "b": [
+     "伴奏唱盤",
+     "Turntable"
+    ],
+    "story": [
+     "扶著把桿踮起腳，鏡子裡也有一雙腳輕輕落下。",
+     "Rise on your toes at the barre, then land softly."
+    ],
+    "detail": [
+     "唱片上貼著一張紙條，寫著第二段慢半拍。",
+     "A note on the record asks for a slower second verse."
+    ],
+    "staff": ""
+   },
+   "store": {
+    "theme": "records",
+    "sign": "MARQUEE VINYL",
+    "name": [
+     "劇場唱片行",
+     "Marquee Records"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "首演原聲帶",
+     "Cast album"
+    ],
+    "a": [
+     "黑膠箱",
+     "Record crates"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "在紙套間翻出一張手寫日期的試壓片。",
+     "A test pressing has a date in pencil."
+    ],
+    "detail": [
+     "首演原聲帶",
+     "Cast album"
+    ],
+    "staff": "tsvendor"
+   },
+   "mart": {
+    "theme": "masks",
+    "sign": "STAGE FACES",
+    "name": [
+     "假面工房",
+     "Stage Faces"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "金色半面具",
+     "Gold mask"
+    ],
+    "a": [
+     "面具牆",
+     "Mask wall"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "在燈下轉動半面具，金粉隨光線閃動。",
+     "Gold dust catches the light on a half mask."
+    ],
+    "detail": [
+     "金色半面具",
+     "Gold mask"
+    ],
+    "staff": "tsseller"
+   },
+   "cafe": {
+    "theme": "coffee",
+    "sign": "INTERMISSION",
+    "name": [
+     "幕間咖啡",
+     "Intermission"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "榛果摩卡",
+     "Hazelnut mocha"
+    ],
+    "a": [
+     "義式咖啡機",
+     "Espresso maker"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "牛奶打出細泡，倒進濃縮咖啡畫成葉子。",
+     "Pour steamed milk into a leaf on the espresso."
+    ],
+    "detail": [
+     "榛果摩卡",
+     "Hazelnut mocha"
+    ],
+    "staff": "tsbaker"
+   },
+   "grill": {
+    "theme": "burger",
+    "sign": "ENCORE BURGER",
+    "name": [
+     "散場漢堡店",
+     "Encore Burgers"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "雙層起司堡",
+     "Double burger"
+    ],
+    "a": [
+     "煎烤鐵板",
+     "Griddle"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "翻動肉排時，邊上的洋蔥也煎成金黃色。",
+     "The onions turn gold beside the patties."
+    ],
+    "detail": [
+     "雙層起司堡",
+     "Double burger"
+    ],
+    "staff": "tscook"
+   }
+  },
+  "people": {
+   "tsvendor": {
+    "name": [
+     "薩爾",
+     "Sal"
+    ],
+    "job": "tsstore",
+    "home": "tsflat",
+    "talk": [
+     "開店前我會聽完一整張唱片，才決定今天放什麼。",
+     "I play a whole record before I open."
+    ],
+    "reply": [
+     "今天的第一首，換你來選。",
+     "You get the first pick today."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 513,
+      "activity": "home",
+      "from": "tsflat",
+      "to": "tsflat"
+     },
+     {
+      "start": 513,
+      "end": 551,
+      "activity": "walk",
+      "from": "tsflat",
+      "to": "tsstore"
+     },
+     {
+      "start": 551,
+      "end": 696,
+      "activity": "work",
+      "from": "tsstore",
+      "to": "tsstore"
+     },
+     {
+      "start": 696,
+      "end": 719,
+      "activity": "walk",
+      "from": "tsstore",
+      "to": "tsfood"
+     },
+     {
+      "start": 719,
+      "end": 758,
+      "activity": "eat",
+      "from": "tsfood",
+      "to": "tsfood"
+     },
+     {
+      "start": 758,
+      "end": 788,
+      "activity": "walk",
+      "from": "tsfood",
+      "to": "tsstore"
+     },
+     {
+      "start": 788,
+      "end": 965,
+      "activity": "work",
+      "from": "tsstore",
+      "to": "tsstore"
+     },
+     {
+      "start": 965,
+      "end": 996,
+      "activity": "walk",
+      "from": "tsstore",
+      "to": "tsshop"
+     },
+     {
+      "start": 996,
+      "end": 1025,
+      "activity": "shop",
+      "from": "tsshop",
+      "to": "tsshop"
+     },
+     {
+      "start": 1025,
+      "end": 1057,
+      "activity": "walk",
+      "from": "tsshop",
+      "to": "tsview"
+     },
+     {
+      "start": 1057,
+      "end": 1096,
+      "activity": "leisure",
+      "from": "tsview",
+      "to": "tsview"
+     },
+     {
+      "start": 1096,
+      "end": 1139,
+      "activity": "walk",
+      "from": "tsview",
+      "to": "tsflat"
+     },
+     {
+      "start": 1139,
+      "end": 1261,
+      "activity": "home",
+      "from": "tsflat",
+      "to": "tsflat"
+     }
+    ]
+   },
+   "tsseller": {
+    "name": [
+     "芙蘿",
+     "Flo"
+    ],
+    "job": "tsmart",
+    "home": "tsloft",
+    "talk": [
+     "我把演員的名字寫在面具內側。",
+     "I write each actor’s name inside the mask."
+    ],
+    "reply": [
+     "這張還沒寫名字，你想演誰？",
+     "This one is blank. Who would you play?"
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 527,
+      "activity": "home",
+      "from": "tsloft",
+      "to": "tsloft"
+     },
+     {
+      "start": 527,
+      "end": 565,
+      "activity": "walk",
+      "from": "tsloft",
+      "to": "tsmart"
+     },
+     {
+      "start": 565,
+      "end": 713,
+      "activity": "work",
+      "from": "tsmart",
+      "to": "tsmart"
+     },
+     {
+      "start": 713,
+      "end": 736,
+      "activity": "walk",
+      "from": "tsmart",
+      "to": "tscafe"
+     },
+     {
+      "start": 736,
+      "end": 775,
+      "activity": "eat",
+      "from": "tscafe",
+      "to": "tscafe"
+     },
+     {
+      "start": 775,
+      "end": 805,
+      "activity": "walk",
+      "from": "tscafe",
+      "to": "tsmart"
+     },
+     {
+      "start": 805,
+      "end": 988,
+      "activity": "work",
+      "from": "tsmart",
+      "to": "tsmart"
+     },
+     {
+      "start": 988,
+      "end": 1019,
+      "activity": "walk",
+      "from": "tsmart",
+      "to": "tsstore"
+     },
+     {
+      "start": 1019,
+      "end": 1048,
+      "activity": "shop",
+      "from": "tsstore",
+      "to": "tsstore"
+     },
+     {
+      "start": 1048,
+      "end": 1080,
+      "activity": "walk",
+      "from": "tsstore",
+      "to": "tsview"
+     },
+     {
+      "start": 1080,
+      "end": 1119,
+      "activity": "leisure",
+      "from": "tsview",
+      "to": "tsview"
+     },
+     {
+      "start": 1119,
+      "end": 1162,
+      "activity": "walk",
+      "from": "tsview",
+      "to": "tsloft"
+     },
+     {
+      "start": 1162,
+      "end": 1261,
+      "activity": "home",
+      "from": "tsloft",
+      "to": "tsloft"
+     }
+    ]
+   },
+   "tsbaker": {
+    "name": [
+     "梅兒",
+     "Mel"
+    ],
+    "job": "tscafe",
+    "home": "tshome",
+    "talk": [
+     "客人還沒開口，我就記得他們喝什麼。",
+     "I remember regular orders before they ask."
+    ],
+    "reply": [
+     "還是老樣子嗎？",
+     "The usual today?"
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 499,
+      "activity": "home",
+      "from": "tshome",
+      "to": "tshome"
+     },
+     {
+      "start": 499,
+      "end": 537,
+      "activity": "walk",
+      "from": "tshome",
+      "to": "tscafe"
+     },
+     {
+      "start": 537,
+      "end": 730,
+      "activity": "work",
+      "from": "tscafe",
+      "to": "tscafe"
+     },
+     {
+      "start": 730,
+      "end": 753,
+      "activity": "walk",
+      "from": "tscafe",
+      "to": "tsgrill"
+     },
+     {
+      "start": 753,
+      "end": 792,
+      "activity": "eat",
+      "from": "tsgrill",
+      "to": "tsgrill"
+     },
+     {
+      "start": 792,
+      "end": 822,
+      "activity": "walk",
+      "from": "tsgrill",
+      "to": "tscafe"
+     },
+     {
+      "start": 822,
+      "end": 1011,
+      "activity": "work",
+      "from": "tscafe",
+      "to": "tscafe"
+     },
+     {
+      "start": 1011,
+      "end": 1042,
+      "activity": "walk",
+      "from": "tscafe",
+      "to": "tsshop"
+     },
+     {
+      "start": 1042,
+      "end": 1071,
+      "activity": "shop",
+      "from": "tsshop",
+      "to": "tsshop"
+     },
+     {
+      "start": 1071,
+      "end": 1103,
+      "activity": "walk",
+      "from": "tsshop",
+      "to": "tsview"
+     },
+     {
+      "start": 1103,
+      "end": 1142,
+      "activity": "leisure",
+      "from": "tsview",
+      "to": "tsview"
+     },
+     {
+      "start": 1142,
+      "end": 1185,
+      "activity": "walk",
+      "from": "tsview",
+      "to": "tshome"
+     },
+     {
+      "start": 1185,
+      "end": 1261,
+      "activity": "home",
+      "from": "tshome",
+      "to": "tshome"
+     }
+    ]
+   },
+   "tscook": {
+    "name": [
+     "班",
+     "Ben"
+    ],
+    "job": "tsgrill",
+    "home": "tsloft",
+    "talk": [
+     "午餐時段，整條街都聞得到烤洋蔥的味道。",
+     "The whole block smells of onions by noon."
+    ],
+    "reply": [
+     "這回給你加一片酸黃瓜。",
+     "An extra pickle for you this time."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 549,
+      "activity": "home",
+      "from": "tsloft",
+      "to": "tsloft"
+     },
+     {
+      "start": 549,
+      "end": 587,
+      "activity": "walk",
+      "from": "tsloft",
+      "to": "tsgrill"
+     },
+     {
+      "start": 587,
+      "end": 747,
+      "activity": "work",
+      "from": "tsgrill",
+      "to": "tsgrill"
+     },
+     {
+      "start": 747,
+      "end": 770,
+      "activity": "walk",
+      "from": "tsgrill",
+      "to": "tsfood"
+     },
+     {
+      "start": 770,
+      "end": 809,
+      "activity": "eat",
+      "from": "tsfood",
+      "to": "tsfood"
+     },
+     {
+      "start": 809,
+      "end": 839,
+      "activity": "walk",
+      "from": "tsfood",
+      "to": "tsgrill"
+     },
+     {
+      "start": 839,
+      "end": 1034,
+      "activity": "work",
+      "from": "tsgrill",
+      "to": "tsgrill"
+     },
+     {
+      "start": 1034,
+      "end": 1065,
+      "activity": "walk",
+      "from": "tsgrill",
+      "to": "tsmart"
+     },
+     {
+      "start": 1065,
+      "end": 1094,
+      "activity": "shop",
+      "from": "tsmart",
+      "to": "tsmart"
+     },
+     {
+      "start": 1094,
+      "end": 1126,
+      "activity": "walk",
+      "from": "tsmart",
+      "to": "tsview"
+     },
+     {
+      "start": 1126,
+      "end": 1165,
+      "activity": "leisure",
+      "from": "tsview",
+      "to": "tsview"
+     },
+     {
+      "start": 1165,
+      "end": 1208,
+      "activity": "walk",
+      "from": "tsview",
+      "to": "tsloft"
+     },
+     {
+      "start": 1208,
+      "end": 1261,
+      "activity": "home",
+      "from": "tsloft",
+      "to": "tsloft"
+     }
+    ]
+   },
+   "tshost": {
+    "name": [
+     "薇拉",
+     "Vera"
+    ],
+    "talk": [
+     "我把每一場首演的日期都繡在口袋裡。",
+     "I sew opening dates inside every pocket."
+    ],
+    "reply": [
+     "最小的口袋，裝過最大的一場戲。",
+     "The smallest pocket held our biggest show."
+    ],
+    "home": "tshome",
+    "job": "tswork",
+    "route": [
+     {
+      "start": 480,
+      "end": 537,
+      "activity": "home",
+      "from": "tshome",
+      "to": "tshome"
+     },
+     {
+      "start": 537,
+      "end": 575,
+      "activity": "walk",
+      "from": "tshome",
+      "to": "tswork"
+     },
+     {
+      "start": 575,
+      "end": 764,
+      "activity": "work",
+      "from": "tswork",
+      "to": "tswork"
+     },
+     {
+      "start": 764,
+      "end": 787,
+      "activity": "walk",
+      "from": "tswork",
+      "to": "tscafe"
+     },
+     {
+      "start": 787,
+      "end": 826,
+      "activity": "eat",
+      "from": "tscafe",
+      "to": "tscafe"
+     },
+     {
+      "start": 826,
+      "end": 856,
+      "activity": "walk",
+      "from": "tscafe",
+      "to": "tswork"
+     },
+     {
+      "start": 856,
+      "end": 947,
+      "activity": "work",
+      "from": "tswork",
+      "to": "tswork"
+     },
+     {
+      "start": 947,
+      "end": 978,
+      "activity": "walk",
+      "from": "tswork",
+      "to": "tsmart"
+     },
+     {
+      "start": 978,
+      "end": 1007,
+      "activity": "shop",
+      "from": "tsmart",
+      "to": "tsmart"
+     },
+     {
+      "start": 1007,
+      "end": 1039,
+      "activity": "walk",
+      "from": "tsmart",
+      "to": "tsview"
+     },
+     {
+      "start": 1039,
+      "end": 1078,
+      "activity": "leisure",
+      "from": "tsview",
+      "to": "tsview"
+     },
+     {
+      "start": 1078,
+      "end": 1121,
+      "activity": "walk",
+      "from": "tsview",
+      "to": "tshome"
+     },
+     {
+      "start": 1121,
+      "end": 1261,
+      "activity": "home",
+      "from": "tshome",
+      "to": "tshome"
+     }
+    ]
+   },
+   "tskeeper": {
+    "name": [
+     "奧茲",
+     "Oz"
+    ],
+    "talk": [
+     "看著我的袖子。很好，你就錯過了另一隻手。",
+     "Watch my sleeve. Good, you missed my other hand."
+    ],
+    "reply": [
+     "祕密就借你一天，明天記得帶回來。",
+     "Borrow my secret for a day. Bring it back tomorrow."
+    ],
+    "home": "tsflat",
+    "job": "tsshop",
+    "route": [
+     {
+      "start": 480,
+      "end": 509,
+      "activity": "home",
+      "from": "tsflat",
+      "to": "tsflat"
+     },
+     {
+      "start": 509,
+      "end": 547,
+      "activity": "walk",
+      "from": "tsflat",
+      "to": "tsshop"
+     },
+     {
+      "start": 547,
+      "end": 781,
+      "activity": "work",
+      "from": "tsshop",
+      "to": "tsshop"
+     },
+     {
+      "start": 781,
+      "end": 804,
+      "activity": "walk",
+      "from": "tsshop",
+      "to": "tsgrill"
+     },
+     {
+      "start": 804,
+      "end": 843,
+      "activity": "eat",
+      "from": "tsgrill",
+      "to": "tsgrill"
+     },
+     {
+      "start": 843,
+      "end": 873,
+      "activity": "walk",
+      "from": "tsgrill",
+      "to": "tsshop"
+     },
+     {
+      "start": 873,
+      "end": 970,
+      "activity": "work",
+      "from": "tsshop",
+      "to": "tsshop"
+     },
+     {
+      "start": 970,
+      "end": 1001,
+      "activity": "walk",
+      "from": "tsshop",
+      "to": "tsstore"
+     },
+     {
+      "start": 1001,
+      "end": 1030,
+      "activity": "shop",
+      "from": "tsstore",
+      "to": "tsstore"
+     },
+     {
+      "start": 1030,
+      "end": 1062,
+      "activity": "walk",
+      "from": "tsstore",
+      "to": "tsview"
+     },
+     {
+      "start": 1062,
+      "end": 1101,
+      "activity": "leisure",
+      "from": "tsview",
+      "to": "tsview"
+     },
+     {
+      "start": 1101,
+      "end": 1144,
+      "activity": "walk",
+      "from": "tsview",
+      "to": "tsflat"
+     },
+     {
+      "start": 1144,
+      "end": 1261,
+      "activity": "home",
+      "from": "tsflat",
+      "to": "tsflat"
+     }
+    ]
+   },
+   "tschef": {
+    "name": [
+     "朱恩",
+     "Jules"
+    ],
+    "talk": [
+     "演員散場才來吃飯，所以我們的晚餐從十一點開始。",
+     "Actors eat after curtain call. Supper starts at eleven."
+    ],
+    "reply": [
+     "昨晚那首曲子還差個名字，你有想法嗎？",
+     "Last night’s tune needs a name. Any ideas?"
+    ],
+    "home": "tsloft",
+    "job": "tsfood",
+    "route": [
+     {
+      "start": 480,
+      "end": 519,
+      "activity": "home",
+      "from": "tsloft",
+      "to": "tsloft"
+     },
+     {
+      "start": 519,
+      "end": 557,
+      "activity": "walk",
+      "from": "tsloft",
+      "to": "tsfood"
+     },
+     {
+      "start": 557,
+      "end": 698,
+      "activity": "work",
+      "from": "tsfood",
+      "to": "tsfood"
+     },
+     {
+      "start": 698,
+      "end": 721,
+      "activity": "walk",
+      "from": "tsfood",
+      "to": "tscafe"
+     },
+     {
+      "start": 721,
+      "end": 760,
+      "activity": "eat",
+      "from": "tscafe",
+      "to": "tscafe"
+     },
+     {
+      "start": 760,
+      "end": 790,
+      "activity": "walk",
+      "from": "tscafe",
+      "to": "tsfood"
+     },
+     {
+      "start": 790,
+      "end": 993,
+      "activity": "work",
+      "from": "tsfood",
+      "to": "tsfood"
+     },
+     {
+      "start": 993,
+      "end": 1024,
+      "activity": "walk",
+      "from": "tsfood",
+      "to": "tsmart"
+     },
+     {
+      "start": 1024,
+      "end": 1053,
+      "activity": "shop",
+      "from": "tsmart",
+      "to": "tsmart"
+     },
+     {
+      "start": 1053,
+      "end": 1085,
+      "activity": "walk",
+      "from": "tsmart",
+      "to": "tsview"
+     },
+     {
+      "start": 1085,
+      "end": 1124,
+      "activity": "leisure",
+      "from": "tsview",
+      "to": "tsview"
+     },
+     {
+      "start": 1124,
+      "end": 1167,
+      "activity": "walk",
+      "from": "tsview",
+      "to": "tsloft"
+     },
+     {
+      "start": 1167,
+      "end": 1261,
+      "activity": "home",
+      "from": "tsloft",
+      "to": "tsloft"
+     }
+    ]
+   }
+  }
+ },
+ "brooklyn": {
+  "code": "bk",
+  "sites": {
+   "flat": {
+    "theme": "painting",
+    "sign": "INK HOUSE",
+    "name": [
+     "版畫師之家",
+     "Printer’s flat"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "版畫師之家",
+     "Printer’s flat"
+    ],
+    "a": [
+     "風景畫架",
+     "Easel"
+    ],
+    "b": [
+     "調色盤",
+     "Palette"
+    ],
+    "story": [
+     "畫裡的街口多了一個戴草帽的小人。",
+     "A little straw hat appears on the painted corner."
+    ],
+    "detail": [
+     "把藍綠調在一起，正好是下雨天的河水。",
+     "Blue and green make the river on a rainy day."
+    ],
+    "staff": ""
+   },
+   "loft": {
+    "theme": "drums",
+    "sign": "BEAT LOFT",
+    "name": [
+     "鼓手倉庫閣樓",
+     "Drummer’s loft"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "鼓手倉庫閣樓",
+     "Drummer’s loft"
+    ],
+    "a": [
+     "爵士鼓組",
+     "Drum kit"
+    ],
+    "b": [
+     "擴音箱",
+     "Amplifier"
+    ],
+    "story": [
+     "輕敲鼓邊，隔壁傳來兩下回應。",
+     "Tap the rim. Two taps answer next door."
+    ],
+    "detail": [
+     "把音量轉小，還是聽得見低音弦在震。",
+     "Even turned down, the bass strings hum."
+    ],
+    "staff": ""
+   },
+   "store": {
+    "theme": "pottery",
+    "sign": "BRICK KILN",
+    "name": [
+     "磚牆陶工室",
+     "Brick Kiln"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "鈷藍小碟",
+     "Cobalt saucer"
+    ],
+    "a": [
+     "拉坯機",
+     "Potter’s wheel"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "濕泥在手心轉動，慢慢拉出一道碗沿。",
+     "Wet clay rises into a rim under your hands."
+    ],
+    "detail": [
+     "鈷藍小碟",
+     "Cobalt saucer"
+    ],
+    "staff": "bkvendor"
+   },
+   "mart": {
+    "theme": "bikes",
+    "sign": "RIVER CYCLES",
+    "name": [
+     "河岸單車房",
+     "Waterfront Cycles"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "皮革工具袋",
+     "Tool roll"
+    ],
+    "a": [
+     "修車架",
+     "Repair stand"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "踩幾圈踏板，鬆掉的鏈條終於安靜了。",
+     "Pedal a few turns. The chain runs quietly again."
+    ],
+    "detail": [
+     "皮革工具袋",
+     "Tool roll"
+    ],
+    "staff": "bkseller"
+   },
+   "cafe": {
+    "theme": "bakery",
+    "sign": "SOUR FLOUR",
+    "name": [
+     "酸種麵包工房",
+     "Sour Flour"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "橄欖酸種麵包",
+     "Olive sourdough"
+    ],
+    "a": [
+     "麵包烤爐",
+     "Oven"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "爐門一開，熱氣把眼前的玻璃都蒸白了。",
+     "The oven opens and the glass fogs up."
+    ],
+    "detail": [
+     "橄欖酸種麵包",
+     "Olive sourdough"
+    ],
+    "staff": "bkbaker"
+   },
+   "grill": {
+    "theme": "burger",
+    "sign": "VIADUCT GRILL",
+    "name": [
+     "高架橋漢堡",
+     "Viaduct Grill"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "煙燻蘑菇堡",
+     "Mushroom burger"
+    ],
+    "a": [
+     "煎烤鐵板",
+     "Griddle"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "翻動肉排時，邊上的洋蔥也煎成金黃色。",
+     "The onions turn gold beside the patties."
+    ],
+    "detail": [
+     "煙燻蘑菇堡",
+     "Mushroom burger"
+    ],
+    "staff": "bkcook"
+   }
+  },
+  "people": {
+   "bkvendor": {
+    "name": [
+     "諾艾",
+     "Noel"
+    ],
+    "job": "bkstore",
+    "home": "bkflat",
+    "talk": [
+     "每次開窯前，都猜不到釉色最後會變成什麼樣。",
+     "The glaze surprises me every time I open the kiln."
+    ],
+    "reply": [
+     "這次那抹藍，比上次更像海了。",
+     "This blue is closer to the sea than the last one."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 504,
+      "activity": "home",
+      "from": "bkflat",
+      "to": "bkflat"
+     },
+     {
+      "start": 504,
+      "end": 542,
+      "activity": "walk",
+      "from": "bkflat",
+      "to": "bkstore"
+     },
+     {
+      "start": 542,
+      "end": 700,
+      "activity": "work",
+      "from": "bkstore",
+      "to": "bkstore"
+     },
+     {
+      "start": 700,
+      "end": 723,
+      "activity": "walk",
+      "from": "bkstore",
+      "to": "bkfood"
+     },
+     {
+      "start": 723,
+      "end": 762,
+      "activity": "eat",
+      "from": "bkfood",
+      "to": "bkfood"
+     },
+     {
+      "start": 762,
+      "end": 792,
+      "activity": "walk",
+      "from": "bkfood",
+      "to": "bkstore"
+     },
+     {
+      "start": 792,
+      "end": 972,
+      "activity": "work",
+      "from": "bkstore",
+      "to": "bkstore"
+     },
+     {
+      "start": 972,
+      "end": 1003,
+      "activity": "walk",
+      "from": "bkstore",
+      "to": "bkshop"
+     },
+     {
+      "start": 1003,
+      "end": 1032,
+      "activity": "shop",
+      "from": "bkshop",
+      "to": "bkshop"
+     },
+     {
+      "start": 1032,
+      "end": 1064,
+      "activity": "walk",
+      "from": "bkshop",
+      "to": "bkview"
+     },
+     {
+      "start": 1064,
+      "end": 1103,
+      "activity": "leisure",
+      "from": "bkview",
+      "to": "bkview"
+     },
+     {
+      "start": 1103,
+      "end": 1146,
+      "activity": "walk",
+      "from": "bkview",
+      "to": "bkflat"
+     },
+     {
+      "start": 1146,
+      "end": 1261,
+      "activity": "home",
+      "from": "bkflat",
+      "to": "bkflat"
+     }
+    ]
+   },
+   "bkseller": {
+    "name": [
+     "蘇菲",
+     "Sofie"
+    ],
+    "job": "bkmart",
+    "home": "bkloft",
+    "talk": [
+     "我沿水邊騎來上班，每天都和同一班船打招呼。",
+     "I wave to the same boat on my ride to work."
+    ],
+    "reply": [
+     "下次一起沿著河岸騎吧。",
+     "Let’s ride the waterfront next time."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 518,
+      "activity": "home",
+      "from": "bkloft",
+      "to": "bkloft"
+     },
+     {
+      "start": 518,
+      "end": 556,
+      "activity": "walk",
+      "from": "bkloft",
+      "to": "bkmart"
+     },
+     {
+      "start": 556,
+      "end": 717,
+      "activity": "work",
+      "from": "bkmart",
+      "to": "bkmart"
+     },
+     {
+      "start": 717,
+      "end": 740,
+      "activity": "walk",
+      "from": "bkmart",
+      "to": "bkcafe"
+     },
+     {
+      "start": 740,
+      "end": 779,
+      "activity": "eat",
+      "from": "bkcafe",
+      "to": "bkcafe"
+     },
+     {
+      "start": 779,
+      "end": 809,
+      "activity": "walk",
+      "from": "bkcafe",
+      "to": "bkmart"
+     },
+     {
+      "start": 809,
+      "end": 995,
+      "activity": "work",
+      "from": "bkmart",
+      "to": "bkmart"
+     },
+     {
+      "start": 995,
+      "end": 1026,
+      "activity": "walk",
+      "from": "bkmart",
+      "to": "bkstore"
+     },
+     {
+      "start": 1026,
+      "end": 1055,
+      "activity": "shop",
+      "from": "bkstore",
+      "to": "bkstore"
+     },
+     {
+      "start": 1055,
+      "end": 1087,
+      "activity": "walk",
+      "from": "bkstore",
+      "to": "bkview"
+     },
+     {
+      "start": 1087,
+      "end": 1126,
+      "activity": "leisure",
+      "from": "bkview",
+      "to": "bkview"
+     },
+     {
+      "start": 1126,
+      "end": 1169,
+      "activity": "walk",
+      "from": "bkview",
+      "to": "bkloft"
+     },
+     {
+      "start": 1169,
+      "end": 1261,
+      "activity": "home",
+      "from": "bkloft",
+      "to": "bkloft"
+     }
+    ]
+   },
+   "bkbaker": {
+    "name": [
+     "米洛",
+     "Milo"
+    ],
+    "job": "bkcafe",
+    "home": "bkhome",
+    "talk": [
+     "我在麵糰睡醒前就要起床。",
+     "I get up before the dough does."
+    ],
+    "reply": [
+     "今天有一份剛出爐的，趁熱吃。",
+     "This one just came out. Eat it warm."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 490,
+      "activity": "home",
+      "from": "bkhome",
+      "to": "bkhome"
+     },
+     {
+      "start": 490,
+      "end": 528,
+      "activity": "walk",
+      "from": "bkhome",
+      "to": "bkcafe"
+     },
+     {
+      "start": 528,
+      "end": 734,
+      "activity": "work",
+      "from": "bkcafe",
+      "to": "bkcafe"
+     },
+     {
+      "start": 734,
+      "end": 757,
+      "activity": "walk",
+      "from": "bkcafe",
+      "to": "bkgrill"
+     },
+     {
+      "start": 757,
+      "end": 796,
+      "activity": "eat",
+      "from": "bkgrill",
+      "to": "bkgrill"
+     },
+     {
+      "start": 796,
+      "end": 826,
+      "activity": "walk",
+      "from": "bkgrill",
+      "to": "bkcafe"
+     },
+     {
+      "start": 826,
+      "end": 1018,
+      "activity": "work",
+      "from": "bkcafe",
+      "to": "bkcafe"
+     },
+     {
+      "start": 1018,
+      "end": 1049,
+      "activity": "walk",
+      "from": "bkcafe",
+      "to": "bkshop"
+     },
+     {
+      "start": 1049,
+      "end": 1078,
+      "activity": "shop",
+      "from": "bkshop",
+      "to": "bkshop"
+     },
+     {
+      "start": 1078,
+      "end": 1110,
+      "activity": "walk",
+      "from": "bkshop",
+      "to": "bkview"
+     },
+     {
+      "start": 1110,
+      "end": 1149,
+      "activity": "leisure",
+      "from": "bkview",
+      "to": "bkview"
+     },
+     {
+      "start": 1149,
+      "end": 1192,
+      "activity": "walk",
+      "from": "bkview",
+      "to": "bkhome"
+     },
+     {
+      "start": 1192,
+      "end": 1261,
+      "activity": "home",
+      "from": "bkhome",
+      "to": "bkhome"
+     }
+    ]
+   },
+   "bkcook": {
+    "name": [
+     "琪拉",
+     "Kira"
+    ],
+    "job": "bkgrill",
+    "home": "bkloft",
+    "talk": [
+     "午餐時段，整條街都聞得到烤洋蔥的味道。",
+     "The whole block smells of onions by noon."
+    ],
+    "reply": [
+     "這回給你加一片酸黃瓜。",
+     "An extra pickle for you this time."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 540,
+      "activity": "home",
+      "from": "bkloft",
+      "to": "bkloft"
+     },
+     {
+      "start": 540,
+      "end": 578,
+      "activity": "walk",
+      "from": "bkloft",
+      "to": "bkgrill"
+     },
+     {
+      "start": 578,
+      "end": 751,
+      "activity": "work",
+      "from": "bkgrill",
+      "to": "bkgrill"
+     },
+     {
+      "start": 751,
+      "end": 774,
+      "activity": "walk",
+      "from": "bkgrill",
+      "to": "bkfood"
+     },
+     {
+      "start": 774,
+      "end": 813,
+      "activity": "eat",
+      "from": "bkfood",
+      "to": "bkfood"
+     },
+     {
+      "start": 813,
+      "end": 843,
+      "activity": "walk",
+      "from": "bkfood",
+      "to": "bkgrill"
+     },
+     {
+      "start": 843,
+      "end": 1041,
+      "activity": "work",
+      "from": "bkgrill",
+      "to": "bkgrill"
+     },
+     {
+      "start": 1041,
+      "end": 1072,
+      "activity": "walk",
+      "from": "bkgrill",
+      "to": "bkmart"
+     },
+     {
+      "start": 1072,
+      "end": 1101,
+      "activity": "shop",
+      "from": "bkmart",
+      "to": "bkmart"
+     },
+     {
+      "start": 1101,
+      "end": 1133,
+      "activity": "walk",
+      "from": "bkmart",
+      "to": "bkview"
+     },
+     {
+      "start": 1133,
+      "end": 1172,
+      "activity": "leisure",
+      "from": "bkview",
+      "to": "bkview"
+     },
+     {
+      "start": 1172,
+      "end": 1215,
+      "activity": "walk",
+      "from": "bkview",
+      "to": "bkloft"
+     },
+     {
+      "start": 1215,
+      "end": 1261,
+      "activity": "home",
+      "from": "bkloft",
+      "to": "bkloft"
+     }
+    ]
+   },
+   "bkhost": {
+    "name": [
+     "露比",
+     "Ruby"
+    ],
+    "talk": [
+     "以前這裡是紡織廠，排練時還聽得到樓下的機器。",
+     "This used to be a mill. We still hear machinery during practice."
+    ],
+    "reply": [
+     "昨晚我們把那段轟鳴錄進了歌裡。",
+     "We put that rumble on our record last night."
+    ],
+    "home": "bkhome",
+    "job": "bkwork",
+    "route": [
+     {
+      "start": 480,
+      "end": 528,
+      "activity": "home",
+      "from": "bkhome",
+      "to": "bkhome"
+     },
+     {
+      "start": 528,
+      "end": 566,
+      "activity": "walk",
+      "from": "bkhome",
+      "to": "bkwork"
+     },
+     {
+      "start": 566,
+      "end": 768,
+      "activity": "work",
+      "from": "bkwork",
+      "to": "bkwork"
+     },
+     {
+      "start": 768,
+      "end": 791,
+      "activity": "walk",
+      "from": "bkwork",
+      "to": "bkcafe"
+     },
+     {
+      "start": 791,
+      "end": 830,
+      "activity": "eat",
+      "from": "bkcafe",
+      "to": "bkcafe"
+     },
+     {
+      "start": 830,
+      "end": 860,
+      "activity": "walk",
+      "from": "bkcafe",
+      "to": "bkwork"
+     },
+     {
+      "start": 860,
+      "end": 954,
+      "activity": "work",
+      "from": "bkwork",
+      "to": "bkwork"
+     },
+     {
+      "start": 954,
+      "end": 985,
+      "activity": "walk",
+      "from": "bkwork",
+      "to": "bkmart"
+     },
+     {
+      "start": 985,
+      "end": 1014,
+      "activity": "shop",
+      "from": "bkmart",
+      "to": "bkmart"
+     },
+     {
+      "start": 1014,
+      "end": 1046,
+      "activity": "walk",
+      "from": "bkmart",
+      "to": "bkview"
+     },
+     {
+      "start": 1046,
+      "end": 1085,
+      "activity": "leisure",
+      "from": "bkview",
+      "to": "bkview"
+     },
+     {
+      "start": 1085,
+      "end": 1128,
+      "activity": "walk",
+      "from": "bkview",
+      "to": "bkhome"
+     },
+     {
+      "start": 1128,
+      "end": 1261,
+      "activity": "home",
+      "from": "bkhome",
+      "to": "bkhome"
+     }
+    ]
+   },
+   "bkkeeper": {
+    "name": [
+     "伊基",
+     "Iggy"
+    ],
+    "talk": [
+     "橋的影子總是印歪一點，大家卻最喜歡那張。",
+     "The bridge shadow always slips. People love that print."
+    ],
+    "reply": [
+     "給你留了第一百號，油墨剛乾。",
+     "Number one hundred is yours. The ink just dried."
+    ],
+    "home": "bkflat",
+    "job": "bkshop",
+    "route": [
+     {
+      "start": 480,
+      "end": 500,
+      "activity": "home",
+      "from": "bkflat",
+      "to": "bkflat"
+     },
+     {
+      "start": 500,
+      "end": 538,
+      "activity": "walk",
+      "from": "bkflat",
+      "to": "bkshop"
+     },
+     {
+      "start": 538,
+      "end": 685,
+      "activity": "work",
+      "from": "bkshop",
+      "to": "bkshop"
+     },
+     {
+      "start": 685,
+      "end": 708,
+      "activity": "walk",
+      "from": "bkshop",
+      "to": "bkgrill"
+     },
+     {
+      "start": 708,
+      "end": 747,
+      "activity": "eat",
+      "from": "bkgrill",
+      "to": "bkgrill"
+     },
+     {
+      "start": 747,
+      "end": 777,
+      "activity": "walk",
+      "from": "bkgrill",
+      "to": "bkshop"
+     },
+     {
+      "start": 777,
+      "end": 977,
+      "activity": "work",
+      "from": "bkshop",
+      "to": "bkshop"
+     },
+     {
+      "start": 977,
+      "end": 1008,
+      "activity": "walk",
+      "from": "bkshop",
+      "to": "bkstore"
+     },
+     {
+      "start": 1008,
+      "end": 1037,
+      "activity": "shop",
+      "from": "bkstore",
+      "to": "bkstore"
+     },
+     {
+      "start": 1037,
+      "end": 1069,
+      "activity": "walk",
+      "from": "bkstore",
+      "to": "bkview"
+     },
+     {
+      "start": 1069,
+      "end": 1108,
+      "activity": "leisure",
+      "from": "bkview",
+      "to": "bkview"
+     },
+     {
+      "start": 1108,
+      "end": 1151,
+      "activity": "walk",
+      "from": "bkview",
+      "to": "bkflat"
+     },
+     {
+      "start": 1151,
+      "end": 1261,
+      "activity": "home",
+      "from": "bkflat",
+      "to": "bkflat"
+     }
+    ]
+   },
+   "bkchef": {
+    "name": [
+     "露西亞",
+     "Lucia"
+    ],
+    "talk": [
+     "我爺爺把第一把披薩鏟掛在牆上，那時候店還只有兩張桌子。",
+     "Granddad hung his first peel here when we had only two tables."
+    ],
+    "reply": [
+     "今天的羅勒是隔壁屋頂送來的。",
+     "The basil came from the roof next door."
+    ],
+    "home": "bkloft",
+    "job": "bkfood",
+    "route": [
+     {
+      "start": 480,
+      "end": 510,
+      "activity": "home",
+      "from": "bkloft",
+      "to": "bkloft"
+     },
+     {
+      "start": 510,
+      "end": 548,
+      "activity": "walk",
+      "from": "bkloft",
+      "to": "bkfood"
+     },
+     {
+      "start": 548,
+      "end": 702,
+      "activity": "work",
+      "from": "bkfood",
+      "to": "bkfood"
+     },
+     {
+      "start": 702,
+      "end": 725,
+      "activity": "walk",
+      "from": "bkfood",
+      "to": "bkcafe"
+     },
+     {
+      "start": 725,
+      "end": 764,
+      "activity": "eat",
+      "from": "bkcafe",
+      "to": "bkcafe"
+     },
+     {
+      "start": 764,
+      "end": 794,
+      "activity": "walk",
+      "from": "bkcafe",
+      "to": "bkfood"
+     },
+     {
+      "start": 794,
+      "end": 1000,
+      "activity": "work",
+      "from": "bkfood",
+      "to": "bkfood"
+     },
+     {
+      "start": 1000,
+      "end": 1031,
+      "activity": "walk",
+      "from": "bkfood",
+      "to": "bkmart"
+     },
+     {
+      "start": 1031,
+      "end": 1060,
+      "activity": "shop",
+      "from": "bkmart",
+      "to": "bkmart"
+     },
+     {
+      "start": 1060,
+      "end": 1092,
+      "activity": "walk",
+      "from": "bkmart",
+      "to": "bkview"
+     },
+     {
+      "start": 1092,
+      "end": 1131,
+      "activity": "leisure",
+      "from": "bkview",
+      "to": "bkview"
+     },
+     {
+      "start": 1131,
+      "end": 1174,
+      "activity": "walk",
+      "from": "bkview",
+      "to": "bkloft"
+     },
+     {
+      "start": 1174,
+      "end": 1261,
+      "activity": "home",
+      "from": "bkloft",
+      "to": "bkloft"
+     }
+    ]
+   }
+  }
+ },
+ "queens": {
+  "code": "qn",
+  "sites": {
+   "flat": {
+    "theme": "garden",
+    "sign": "蘭花居",
+    "name": [
+     "蘭花公寓",
+     "Orchid House"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "蘭花公寓",
+     "Orchid House"
+    ],
+    "a": [
+     "育苗檯",
+     "Seed bench"
+    ],
+    "b": [
+     "溫室花架",
+     "Plant shelf"
+    ],
+    "story": [
+     "往育苗土噴水，嫩芽上的水珠慢慢滾下來。",
+     "Mist the seedlings. A drop rolls off a leaf."
+    ],
+    "detail": [
+     "把向陽的花盆轉半圈，背光那面也輪到曬太陽了。",
+     "Turn the pots so the shady side gets some sun."
+    ],
+    "staff": ""
+   },
+   "loft": {
+    "theme": "calligraphy",
+    "sign": "墨香樓",
+    "name": [
+     "書法家小樓",
+     "Inkstone loft"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "書法家小樓",
+     "Inkstone loft"
+    ],
+    "a": [
+     "毛筆桌",
+     "Brush desk"
+    ],
+    "b": [
+     "水墨掛軸",
+     "Ink scroll"
+    ],
+    "story": [
+     "試著提腕，墨色在宣紙上慢慢暈開。",
+     "Lift your wrist as ink spreads over rice paper."
+    ],
+    "detail": [
+     "掛軸裡的小巷，正是樓下的茶莊。",
+     "The scroll shows the tea shop down the street."
+    ],
+    "staff": ""
+   },
+   "store": {
+    "theme": "tea",
+    "sign": "山霧茶莊",
+    "name": [
+     "山霧茶莊",
+     "Mountain Mist"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "桂花烏龍茶罐",
+     "Osmanthus tin"
+    ],
+    "a": [
+     "茶葉罐",
+     "Tea tins"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "一開蓋，桂花香混進清新的烏龍茶香。",
+     "Osmanthus rises from an open tin of oolong."
+    ],
+    "detail": [
+     "桂花烏龍茶罐",
+     "Osmanthus tin"
+    ],
+    "staff": "qnvendor"
+   },
+   "mart": {
+    "theme": "books",
+    "sign": "新華書屋",
+    "name": [
+     "新華書屋",
+     "Main St Books"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "雙語詩集",
+     "Poetry book"
+    ],
+    "a": [
+     "舊書架",
+     "Bookcase"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "書籤是一張打過孔的紙車票，夾在最後一章。",
+     "An old punched ticket marks the last chapter."
+    ],
+    "detail": [
+     "雙語詩集",
+     "Poetry book"
+    ],
+    "staff": "qnseller"
+   },
+   "cafe": {
+    "theme": "bubble",
+    "sign": "巷口珍奶",
+    "name": [
+     "巷口珍奶",
+     "Little Boba"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "黑糖珍珠鮮奶",
+     "Brown sugar boba"
+    ],
+    "a": [
+     "搖茶機",
+     "Tea shaker"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "冰塊碰著杯壁，黑糖沿著杯緣緩緩流下。",
+     "Ice clinks and brown sugar trickles down the glass."
+    ],
+    "detail": [
+     "黑糖珍珠鮮奶",
+     "Brown sugar boba"
+    ],
+    "staff": "qnbaker"
+   },
+   "grill": {
+    "theme": "noodles",
+    "sign": "老街麵館",
+    "name": [
+     "老街麵館",
+     "Old Street Noodles"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "紅燒牛肉麵",
+     "Beef noodles"
+    ],
+    "a": [
+     "煮麵鍋",
+     "Noodle pot"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "麵條在沸水裡翻滾，竹漏勺一抖就瀝乾了。",
+     "Lift and drain the noodles in one quick shake."
+    ],
+    "detail": [
+     "紅燒牛肉麵",
+     "Beef noodles"
+    ],
+    "staff": "qncook"
+   }
+  },
+  "people": {
+   "qnvendor": {
+    "name": [
+     "秀蓮",
+     "Xiulian"
+    ],
+    "job": "qnstore",
+    "home": "qnflat",
+    "talk": [
+     "茶葉得等水涼一點才會甜。",
+     "Let the water cool for a sweeter cup."
+    ],
+    "reply": [
+     "給你留的頭泡，今天正好喝。",
+     "I saved you the first pour."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 507,
+      "activity": "home",
+      "from": "qnflat",
+      "to": "qnflat"
+     },
+     {
+      "start": 507,
+      "end": 545,
+      "activity": "walk",
+      "from": "qnflat",
+      "to": "qnstore"
+     },
+     {
+      "start": 545,
+      "end": 704,
+      "activity": "work",
+      "from": "qnstore",
+      "to": "qnstore"
+     },
+     {
+      "start": 704,
+      "end": 727,
+      "activity": "walk",
+      "from": "qnstore",
+      "to": "qnfood"
+     },
+     {
+      "start": 727,
+      "end": 766,
+      "activity": "eat",
+      "from": "qnfood",
+      "to": "qnfood"
+     },
+     {
+      "start": 766,
+      "end": 796,
+      "activity": "walk",
+      "from": "qnfood",
+      "to": "qnstore"
+     },
+     {
+      "start": 796,
+      "end": 979,
+      "activity": "work",
+      "from": "qnstore",
+      "to": "qnstore"
+     },
+     {
+      "start": 979,
+      "end": 1010,
+      "activity": "walk",
+      "from": "qnstore",
+      "to": "qnshop"
+     },
+     {
+      "start": 1010,
+      "end": 1039,
+      "activity": "shop",
+      "from": "qnshop",
+      "to": "qnshop"
+     },
+     {
+      "start": 1039,
+      "end": 1071,
+      "activity": "walk",
+      "from": "qnshop",
+      "to": "qnview"
+     },
+     {
+      "start": 1071,
+      "end": 1110,
+      "activity": "leisure",
+      "from": "qnview",
+      "to": "qnview"
+     },
+     {
+      "start": 1110,
+      "end": 1153,
+      "activity": "walk",
+      "from": "qnview",
+      "to": "qnflat"
+     },
+     {
+      "start": 1153,
+      "end": 1261,
+      "activity": "home",
+      "from": "qnflat",
+      "to": "qnflat"
+     }
+    ]
+   },
+   "qnseller": {
+    "name": [
+     "阿哲",
+     "Zhe"
+    ],
+    "job": "qnmart",
+    "home": "qnloft",
+    "talk": [
+     "第一位客人總會把讀完的書帶來交換。",
+     "Our first customer always brings a book to trade."
+    ],
+    "reply": [
+     "你上次翻的那本，我替你留著呢。",
+     "I kept that book you were looking at."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 521,
+      "activity": "home",
+      "from": "qnloft",
+      "to": "qnloft"
+     },
+     {
+      "start": 521,
+      "end": 559,
+      "activity": "walk",
+      "from": "qnloft",
+      "to": "qnmart"
+     },
+     {
+      "start": 559,
+      "end": 721,
+      "activity": "work",
+      "from": "qnmart",
+      "to": "qnmart"
+     },
+     {
+      "start": 721,
+      "end": 744,
+      "activity": "walk",
+      "from": "qnmart",
+      "to": "qncafe"
+     },
+     {
+      "start": 744,
+      "end": 783,
+      "activity": "eat",
+      "from": "qncafe",
+      "to": "qncafe"
+     },
+     {
+      "start": 783,
+      "end": 813,
+      "activity": "walk",
+      "from": "qncafe",
+      "to": "qnmart"
+     },
+     {
+      "start": 813,
+      "end": 1002,
+      "activity": "work",
+      "from": "qnmart",
+      "to": "qnmart"
+     },
+     {
+      "start": 1002,
+      "end": 1033,
+      "activity": "walk",
+      "from": "qnmart",
+      "to": "qnstore"
+     },
+     {
+      "start": 1033,
+      "end": 1062,
+      "activity": "shop",
+      "from": "qnstore",
+      "to": "qnstore"
+     },
+     {
+      "start": 1062,
+      "end": 1094,
+      "activity": "walk",
+      "from": "qnstore",
+      "to": "qnview"
+     },
+     {
+      "start": 1094,
+      "end": 1133,
+      "activity": "leisure",
+      "from": "qnview",
+      "to": "qnview"
+     },
+     {
+      "start": 1133,
+      "end": 1176,
+      "activity": "walk",
+      "from": "qnview",
+      "to": "qnloft"
+     },
+     {
+      "start": 1176,
+      "end": 1261,
+      "activity": "home",
+      "from": "qnloft",
+      "to": "qnloft"
+     }
+    ]
+   },
+   "qnbaker": {
+    "name": [
+     "小葵",
+     "Kui"
+    ],
+    "job": "qncafe",
+    "home": "qnhome",
+    "talk": [
+     "我會在珍珠煮好前五分鐘把茶泡開。",
+     "I steep the tea five minutes before the pearls are ready."
+    ],
+    "reply": [
+     "幫你留了剛起鍋的珍珠。",
+     "I saved the freshest pearls for you."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 493,
+      "activity": "home",
+      "from": "qnhome",
+      "to": "qnhome"
+     },
+     {
+      "start": 493,
+      "end": 531,
+      "activity": "walk",
+      "from": "qnhome",
+      "to": "qncafe"
+     },
+     {
+      "start": 531,
+      "end": 738,
+      "activity": "work",
+      "from": "qncafe",
+      "to": "qncafe"
+     },
+     {
+      "start": 738,
+      "end": 761,
+      "activity": "walk",
+      "from": "qncafe",
+      "to": "qngrill"
+     },
+     {
+      "start": 761,
+      "end": 800,
+      "activity": "eat",
+      "from": "qngrill",
+      "to": "qngrill"
+     },
+     {
+      "start": 800,
+      "end": 830,
+      "activity": "walk",
+      "from": "qngrill",
+      "to": "qncafe"
+     },
+     {
+      "start": 830,
+      "end": 1025,
+      "activity": "work",
+      "from": "qncafe",
+      "to": "qncafe"
+     },
+     {
+      "start": 1025,
+      "end": 1056,
+      "activity": "walk",
+      "from": "qncafe",
+      "to": "qnshop"
+     },
+     {
+      "start": 1056,
+      "end": 1085,
+      "activity": "shop",
+      "from": "qnshop",
+      "to": "qnshop"
+     },
+     {
+      "start": 1085,
+      "end": 1117,
+      "activity": "walk",
+      "from": "qnshop",
+      "to": "qnview"
+     },
+     {
+      "start": 1117,
+      "end": 1156,
+      "activity": "leisure",
+      "from": "qnview",
+      "to": "qnview"
+     },
+     {
+      "start": 1156,
+      "end": 1199,
+      "activity": "walk",
+      "from": "qnview",
+      "to": "qnhome"
+     },
+     {
+      "start": 1199,
+      "end": 1261,
+      "activity": "home",
+      "from": "qnhome",
+      "to": "qnhome"
+     }
+    ]
+   },
+   "qncook": {
+    "name": [
+     "陳師傅",
+     "Chen"
+    ],
+    "job": "qngrill",
+    "home": "qnloft",
+    "talk": [
+     "我每天第一碗都先喝湯，不加任何調味。",
+     "I taste the broth plain every morning."
+    ],
+    "reply": [
+     "今天的湯比昨天多熬了半小時。",
+     "Today the broth simmered half an hour longer."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 543,
+      "activity": "home",
+      "from": "qnloft",
+      "to": "qnloft"
+     },
+     {
+      "start": 543,
+      "end": 581,
+      "activity": "walk",
+      "from": "qnloft",
+      "to": "qngrill"
+     },
+     {
+      "start": 581,
+      "end": 755,
+      "activity": "work",
+      "from": "qngrill",
+      "to": "qngrill"
+     },
+     {
+      "start": 755,
+      "end": 778,
+      "activity": "walk",
+      "from": "qngrill",
+      "to": "qnfood"
+     },
+     {
+      "start": 778,
+      "end": 817,
+      "activity": "eat",
+      "from": "qnfood",
+      "to": "qnfood"
+     },
+     {
+      "start": 817,
+      "end": 847,
+      "activity": "walk",
+      "from": "qnfood",
+      "to": "qngrill"
+     },
+     {
+      "start": 847,
+      "end": 1048,
+      "activity": "work",
+      "from": "qngrill",
+      "to": "qngrill"
+     },
+     {
+      "start": 1048,
+      "end": 1079,
+      "activity": "walk",
+      "from": "qngrill",
+      "to": "qnmart"
+     },
+     {
+      "start": 1079,
+      "end": 1108,
+      "activity": "shop",
+      "from": "qnmart",
+      "to": "qnmart"
+     },
+     {
+      "start": 1108,
+      "end": 1140,
+      "activity": "walk",
+      "from": "qnmart",
+      "to": "qnview"
+     },
+     {
+      "start": 1140,
+      "end": 1179,
+      "activity": "leisure",
+      "from": "qnview",
+      "to": "qnview"
+     },
+     {
+      "start": 1179,
+      "end": 1222,
+      "activity": "walk",
+      "from": "qnview",
+      "to": "qnloft"
+     },
+     {
+      "start": 1222,
+      "end": 1261,
+      "activity": "home",
+      "from": "qnloft",
+      "to": "qnloft"
+     }
+    ]
+   },
+   "qnhost": {
+    "name": [
+     "小琪",
+     "Qi"
+    ],
+    "talk": [
+     "家裡每次拍照，都會多擠進來一個新朋友。",
+     "Somehow every family picture has one extra friend."
+    ],
+    "reply": [
+     "下次你也站進來，位置已經留了。",
+     "Join the next one. We saved a spot."
+    ],
+    "home": "qnhome",
+    "job": "qnwork",
+    "route": [
+     {
+      "start": 480,
+      "end": 531,
+      "activity": "home",
+      "from": "qnhome",
+      "to": "qnhome"
+     },
+     {
+      "start": 531,
+      "end": 569,
+      "activity": "walk",
+      "from": "qnhome",
+      "to": "qnwork"
+     },
+     {
+      "start": 569,
+      "end": 772,
+      "activity": "work",
+      "from": "qnwork",
+      "to": "qnwork"
+     },
+     {
+      "start": 772,
+      "end": 795,
+      "activity": "walk",
+      "from": "qnwork",
+      "to": "qncafe"
+     },
+     {
+      "start": 795,
+      "end": 834,
+      "activity": "eat",
+      "from": "qncafe",
+      "to": "qncafe"
+     },
+     {
+      "start": 834,
+      "end": 864,
+      "activity": "walk",
+      "from": "qncafe",
+      "to": "qnwork"
+     },
+     {
+      "start": 864,
+      "end": 961,
+      "activity": "work",
+      "from": "qnwork",
+      "to": "qnwork"
+     },
+     {
+      "start": 961,
+      "end": 992,
+      "activity": "walk",
+      "from": "qnwork",
+      "to": "qnmart"
+     },
+     {
+      "start": 992,
+      "end": 1021,
+      "activity": "shop",
+      "from": "qnmart",
+      "to": "qnmart"
+     },
+     {
+      "start": 1021,
+      "end": 1053,
+      "activity": "walk",
+      "from": "qnmart",
+      "to": "qnview"
+     },
+     {
+      "start": 1053,
+      "end": 1092,
+      "activity": "leisure",
+      "from": "qnview",
+      "to": "qnview"
+     },
+     {
+      "start": 1092,
+      "end": 1135,
+      "activity": "walk",
+      "from": "qnview",
+      "to": "qnhome"
+     },
+     {
+      "start": 1135,
+      "end": 1261,
+      "activity": "home",
+      "from": "qnhome",
+      "to": "qnhome"
+     }
+    ]
+   },
+   "qnkeeper": {
+    "name": [
+     "明叔",
+     "Ming"
+    ],
+    "talk": [
+     "小時候我做的第一盞燈像一顆歪歪的梨。",
+     "My first lantern looked like a crooked pear."
+    ],
+    "reply": [
+     "那顆梨還掛在家裡，每年都亮。",
+     "That pear still lights up every year."
+    ],
+    "home": "qnflat",
+    "job": "qnshop",
+    "route": [
+     {
+      "start": 480,
+      "end": 503,
+      "activity": "home",
+      "from": "qnflat",
+      "to": "qnflat"
+     },
+     {
+      "start": 503,
+      "end": 541,
+      "activity": "walk",
+      "from": "qnflat",
+      "to": "qnshop"
+     },
+     {
+      "start": 541,
+      "end": 689,
+      "activity": "work",
+      "from": "qnshop",
+      "to": "qnshop"
+     },
+     {
+      "start": 689,
+      "end": 712,
+      "activity": "walk",
+      "from": "qnshop",
+      "to": "qngrill"
+     },
+     {
+      "start": 712,
+      "end": 751,
+      "activity": "eat",
+      "from": "qngrill",
+      "to": "qngrill"
+     },
+     {
+      "start": 751,
+      "end": 781,
+      "activity": "walk",
+      "from": "qngrill",
+      "to": "qnshop"
+     },
+     {
+      "start": 781,
+      "end": 984,
+      "activity": "work",
+      "from": "qnshop",
+      "to": "qnshop"
+     },
+     {
+      "start": 984,
+      "end": 1015,
+      "activity": "walk",
+      "from": "qnshop",
+      "to": "qnstore"
+     },
+     {
+      "start": 1015,
+      "end": 1044,
+      "activity": "shop",
+      "from": "qnstore",
+      "to": "qnstore"
+     },
+     {
+      "start": 1044,
+      "end": 1076,
+      "activity": "walk",
+      "from": "qnstore",
+      "to": "qnview"
+     },
+     {
+      "start": 1076,
+      "end": 1115,
+      "activity": "leisure",
+      "from": "qnview",
+      "to": "qnview"
+     },
+     {
+      "start": 1115,
+      "end": 1158,
+      "activity": "walk",
+      "from": "qnview",
+      "to": "qnflat"
+     },
+     {
+      "start": 1158,
+      "end": 1261,
+      "activity": "home",
+      "from": "qnflat",
+      "to": "qnflat"
+     }
+    ]
+   },
+   "qnchef": {
+    "name": [
+     "美玲",
+     "Mei"
+    ],
+    "talk": [
+     "轉盤先讓長輩挑，下一籠才輪到我。",
+     "The elders get the first turn. My basket comes next."
+    ],
+    "reply": [
+     "你敲了兩下桌子，我就知道你喝茶的習慣。",
+     "Two taps on the table. I see you know our tea custom."
+    ],
+    "home": "qnloft",
+    "job": "qnfood",
+    "route": [
+     {
+      "start": 480,
+      "end": 513,
+      "activity": "home",
+      "from": "qnloft",
+      "to": "qnloft"
+     },
+     {
+      "start": 513,
+      "end": 551,
+      "activity": "walk",
+      "from": "qnloft",
+      "to": "qnfood"
+     },
+     {
+      "start": 551,
+      "end": 706,
+      "activity": "work",
+      "from": "qnfood",
+      "to": "qnfood"
+     },
+     {
+      "start": 706,
+      "end": 729,
+      "activity": "walk",
+      "from": "qnfood",
+      "to": "qncafe"
+     },
+     {
+      "start": 729,
+      "end": 768,
+      "activity": "eat",
+      "from": "qncafe",
+      "to": "qncafe"
+     },
+     {
+      "start": 768,
+      "end": 798,
+      "activity": "walk",
+      "from": "qncafe",
+      "to": "qnfood"
+     },
+     {
+      "start": 798,
+      "end": 1007,
+      "activity": "work",
+      "from": "qnfood",
+      "to": "qnfood"
+     },
+     {
+      "start": 1007,
+      "end": 1038,
+      "activity": "walk",
+      "from": "qnfood",
+      "to": "qnmart"
+     },
+     {
+      "start": 1038,
+      "end": 1067,
+      "activity": "shop",
+      "from": "qnmart",
+      "to": "qnmart"
+     },
+     {
+      "start": 1067,
+      "end": 1099,
+      "activity": "walk",
+      "from": "qnmart",
+      "to": "qnview"
+     },
+     {
+      "start": 1099,
+      "end": 1138,
+      "activity": "leisure",
+      "from": "qnview",
+      "to": "qnview"
+     },
+     {
+      "start": 1138,
+      "end": 1181,
+      "activity": "walk",
+      "from": "qnview",
+      "to": "qnloft"
+     },
+     {
+      "start": 1181,
+      "end": 1261,
+      "activity": "home",
+      "from": "qnloft",
+      "to": "qnloft"
+     }
+    ]
+   }
+  }
+ },
+ "bronx": {
+  "code": "bx",
+  "sites": {
+   "flat": {
+    "theme": "drums",
+    "sign": "CONGA HOUSE",
+    "name": [
+     "康加鼓之家",
+     "Conga flat"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "康加鼓之家",
+     "Conga flat"
+    ],
+    "a": [
+     "康加鼓組",
+     "Congas"
+    ],
+    "b": [
+     "擴音箱",
+     "Amplifier"
+    ],
+    "story": [
+     "輕敲鼓邊，隔壁傳來兩下回應。",
+     "Tap the rim. Two taps answer next door."
+    ],
+    "detail": [
+     "把音量轉小，還是聽得見低音弦在震。",
+     "Even turned down, the bass strings hum."
+    ],
+    "staff": ""
+   },
+   "loft": {
+    "theme": "painting",
+    "sign": "COLOR LOFT",
+    "name": [
+     "壁畫家公寓",
+     "Muralist’s loft"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "壁畫家公寓",
+     "Muralist’s loft"
+    ],
+    "a": [
+     "風景畫架",
+     "Easel"
+    ],
+    "b": [
+     "調色盤",
+     "Palette"
+    ],
+    "story": [
+     "畫裡的街口多了一個戴草帽的小人。",
+     "A little straw hat appears on the painted corner."
+    ],
+    "detail": [
+     "把藍綠調在一起，正好是下雨天的河水。",
+     "Blue and green make the river on a rainy day."
+    ],
+    "staff": ""
+   },
+   "store": {
+    "theme": "records",
+    "sign": "SOUTH SOUND",
+    "name": [
+     "南區唱片行",
+     "South Sound"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "經典放克單曲",
+     "Funk single"
+    ],
+    "a": [
+     "黑膠箱",
+     "Record crates"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "在紙套間翻出一張手寫日期的試壓片。",
+     "A test pressing has a date in pencil."
+    ],
+    "detail": [
+     "經典放克單曲",
+     "Funk single"
+    ],
+    "staff": "bxvendor"
+   },
+   "mart": {
+    "theme": "hats",
+    "sign": "BALLPARK CAPS",
+    "name": [
+     "球場帽舖",
+     "Ballpark Caps"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "刺繡棒球帽",
+     "Stitched cap"
+    ],
+    "a": [
+     "試帽架",
+     "Hat stand"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "試戴帽子，微微往左傾看起來最合適。",
+     "Tilt the brim a little to the left. Perfect."
+    ],
+    "detail": [
+     "刺繡棒球帽",
+     "Stitched cap"
+    ],
+    "staff": "bxseller"
+   },
+   "cafe": {
+    "theme": "coffee",
+    "sign": "RHYTHM CAFE",
+    "name": [
+     "節奏咖啡",
+     "Rhythm Café"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "肉桂奶咖",
+     "Cinnamon coffee"
+    ],
+    "a": [
+     "義式咖啡機",
+     "Espresso maker"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "牛奶打出細泡，倒進濃縮咖啡畫成葉子。",
+     "Pour steamed milk into a leaf on the espresso."
+    ],
+    "detail": [
+     "肉桂奶咖",
+     "Cinnamon coffee"
+    ],
+    "staff": "bxbaker"
+   },
+   "grill": {
+    "theme": "tacos",
+    "sign": "TAQUERIA SOL",
+    "name": [
+     "陽光玉米餅",
+     "Sol Taqueria"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "烤玉米塔可",
+     "Corn tacos"
+    ],
+    "a": [
+     "玉米餅壓模",
+     "Tortilla press"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "壓平麵糰，還沒下鍋就聞到玉米香。",
+     "Press the dough. You can already smell the corn."
+    ],
+    "detail": [
+     "烤玉米塔可",
+     "Corn tacos"
+    ],
+    "staff": "bxcook"
+   }
+  },
+  "people": {
+   "bxvendor": {
+    "name": [
+     "多米",
+     "Domi"
+    ],
+    "job": "bxstore",
+    "home": "bxflat",
+    "talk": [
+     "開店前我會聽完一整張唱片，才決定今天放什麼。",
+     "I play a whole record before I open."
+    ],
+    "reply": [
+     "今天的第一首，換你來選。",
+     "You get the first pick today."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 510,
+      "activity": "home",
+      "from": "bxflat",
+      "to": "bxflat"
+     },
+     {
+      "start": 510,
+      "end": 548,
+      "activity": "walk",
+      "from": "bxflat",
+      "to": "bxstore"
+     },
+     {
+      "start": 548,
+      "end": 708,
+      "activity": "work",
+      "from": "bxstore",
+      "to": "bxstore"
+     },
+     {
+      "start": 708,
+      "end": 731,
+      "activity": "walk",
+      "from": "bxstore",
+      "to": "bxfood"
+     },
+     {
+      "start": 731,
+      "end": 770,
+      "activity": "eat",
+      "from": "bxfood",
+      "to": "bxfood"
+     },
+     {
+      "start": 770,
+      "end": 800,
+      "activity": "walk",
+      "from": "bxfood",
+      "to": "bxstore"
+     },
+     {
+      "start": 800,
+      "end": 986,
+      "activity": "work",
+      "from": "bxstore",
+      "to": "bxstore"
+     },
+     {
+      "start": 986,
+      "end": 1017,
+      "activity": "walk",
+      "from": "bxstore",
+      "to": "bxshop"
+     },
+     {
+      "start": 1017,
+      "end": 1046,
+      "activity": "shop",
+      "from": "bxshop",
+      "to": "bxshop"
+     },
+     {
+      "start": 1046,
+      "end": 1078,
+      "activity": "walk",
+      "from": "bxshop",
+      "to": "bxview"
+     },
+     {
+      "start": 1078,
+      "end": 1117,
+      "activity": "leisure",
+      "from": "bxview",
+      "to": "bxview"
+     },
+     {
+      "start": 1117,
+      "end": 1160,
+      "activity": "walk",
+      "from": "bxview",
+      "to": "bxflat"
+     },
+     {
+      "start": 1160,
+      "end": 1261,
+      "activity": "home",
+      "from": "bxflat",
+      "to": "bxflat"
+     }
+    ]
+   },
+   "bxseller": {
+    "name": [
+     "妮娜",
+     "Nina"
+    ],
+    "job": "bxmart",
+    "home": "bxloft",
+    "talk": [
+     "我喜歡從車窗認出自己做的帽子。",
+     "I recognize my hats through train windows."
+    ],
+    "reply": [
+     "這頂帽子的內襯，我替你繡了一顆星。",
+     "I stitched a star inside yours."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 524,
+      "activity": "home",
+      "from": "bxloft",
+      "to": "bxloft"
+     },
+     {
+      "start": 524,
+      "end": 562,
+      "activity": "walk",
+      "from": "bxloft",
+      "to": "bxmart"
+     },
+     {
+      "start": 562,
+      "end": 725,
+      "activity": "work",
+      "from": "bxmart",
+      "to": "bxmart"
+     },
+     {
+      "start": 725,
+      "end": 748,
+      "activity": "walk",
+      "from": "bxmart",
+      "to": "bxcafe"
+     },
+     {
+      "start": 748,
+      "end": 787,
+      "activity": "eat",
+      "from": "bxcafe",
+      "to": "bxcafe"
+     },
+     {
+      "start": 787,
+      "end": 817,
+      "activity": "walk",
+      "from": "bxcafe",
+      "to": "bxmart"
+     },
+     {
+      "start": 817,
+      "end": 1009,
+      "activity": "work",
+      "from": "bxmart",
+      "to": "bxmart"
+     },
+     {
+      "start": 1009,
+      "end": 1040,
+      "activity": "walk",
+      "from": "bxmart",
+      "to": "bxstore"
+     },
+     {
+      "start": 1040,
+      "end": 1069,
+      "activity": "shop",
+      "from": "bxstore",
+      "to": "bxstore"
+     },
+     {
+      "start": 1069,
+      "end": 1101,
+      "activity": "walk",
+      "from": "bxstore",
+      "to": "bxview"
+     },
+     {
+      "start": 1101,
+      "end": 1140,
+      "activity": "leisure",
+      "from": "bxview",
+      "to": "bxview"
+     },
+     {
+      "start": 1140,
+      "end": 1183,
+      "activity": "walk",
+      "from": "bxview",
+      "to": "bxloft"
+     },
+     {
+      "start": 1183,
+      "end": 1261,
+      "activity": "home",
+      "from": "bxloft",
+      "to": "bxloft"
+     }
+    ]
+   },
+   "bxbaker": {
+    "name": [
+     "胡安",
+     "Juan"
+    ],
+    "job": "bxcafe",
+    "home": "bxhome",
+    "talk": [
+     "客人還沒開口，我就記得他們喝什麼。",
+     "I remember regular orders before they ask."
+    ],
+    "reply": [
+     "還是老樣子嗎？",
+     "The usual today?"
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 496,
+      "activity": "home",
+      "from": "bxhome",
+      "to": "bxhome"
+     },
+     {
+      "start": 496,
+      "end": 534,
+      "activity": "walk",
+      "from": "bxhome",
+      "to": "bxcafe"
+     },
+     {
+      "start": 534,
+      "end": 742,
+      "activity": "work",
+      "from": "bxcafe",
+      "to": "bxcafe"
+     },
+     {
+      "start": 742,
+      "end": 765,
+      "activity": "walk",
+      "from": "bxcafe",
+      "to": "bxgrill"
+     },
+     {
+      "start": 765,
+      "end": 804,
+      "activity": "eat",
+      "from": "bxgrill",
+      "to": "bxgrill"
+     },
+     {
+      "start": 804,
+      "end": 834,
+      "activity": "walk",
+      "from": "bxgrill",
+      "to": "bxcafe"
+     },
+     {
+      "start": 834,
+      "end": 1032,
+      "activity": "work",
+      "from": "bxcafe",
+      "to": "bxcafe"
+     },
+     {
+      "start": 1032,
+      "end": 1063,
+      "activity": "walk",
+      "from": "bxcafe",
+      "to": "bxshop"
+     },
+     {
+      "start": 1063,
+      "end": 1092,
+      "activity": "shop",
+      "from": "bxshop",
+      "to": "bxshop"
+     },
+     {
+      "start": 1092,
+      "end": 1124,
+      "activity": "walk",
+      "from": "bxshop",
+      "to": "bxview"
+     },
+     {
+      "start": 1124,
+      "end": 1163,
+      "activity": "leisure",
+      "from": "bxview",
+      "to": "bxview"
+     },
+     {
+      "start": 1163,
+      "end": 1206,
+      "activity": "walk",
+      "from": "bxview",
+      "to": "bxhome"
+     },
+     {
+      "start": 1206,
+      "end": 1261,
+      "activity": "home",
+      "from": "bxhome",
+      "to": "bxhome"
+     }
+    ]
+   },
+   "bxcook": {
+    "name": [
+     "瑪雅",
+     "Maya"
+    ],
+    "job": "bxgrill",
+    "home": "bxloft",
+    "talk": [
+     "我跟隔壁攤用玉米餅換辣椒。",
+     "I trade tortillas for peppers next door."
+    ],
+    "reply": [
+     "今天換來的青辣椒很香，試一點？",
+     "Today’s green peppers smell amazing. Try one?"
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 546,
+      "activity": "home",
+      "from": "bxloft",
+      "to": "bxloft"
+     },
+     {
+      "start": 546,
+      "end": 584,
+      "activity": "walk",
+      "from": "bxloft",
+      "to": "bxgrill"
+     },
+     {
+      "start": 584,
+      "end": 759,
+      "activity": "work",
+      "from": "bxgrill",
+      "to": "bxgrill"
+     },
+     {
+      "start": 759,
+      "end": 782,
+      "activity": "walk",
+      "from": "bxgrill",
+      "to": "bxfood"
+     },
+     {
+      "start": 782,
+      "end": 821,
+      "activity": "eat",
+      "from": "bxfood",
+      "to": "bxfood"
+     },
+     {
+      "start": 821,
+      "end": 851,
+      "activity": "walk",
+      "from": "bxfood",
+      "to": "bxgrill"
+     },
+     {
+      "start": 851,
+      "end": 945,
+      "activity": "work",
+      "from": "bxgrill",
+      "to": "bxgrill"
+     },
+     {
+      "start": 945,
+      "end": 976,
+      "activity": "walk",
+      "from": "bxgrill",
+      "to": "bxmart"
+     },
+     {
+      "start": 976,
+      "end": 1005,
+      "activity": "shop",
+      "from": "bxmart",
+      "to": "bxmart"
+     },
+     {
+      "start": 1005,
+      "end": 1037,
+      "activity": "walk",
+      "from": "bxmart",
+      "to": "bxview"
+     },
+     {
+      "start": 1037,
+      "end": 1076,
+      "activity": "leisure",
+      "from": "bxview",
+      "to": "bxview"
+     },
+     {
+      "start": 1076,
+      "end": 1119,
+      "activity": "walk",
+      "from": "bxview",
+      "to": "bxloft"
+     },
+     {
+      "start": 1119,
+      "end": 1261,
+      "activity": "home",
+      "from": "bxloft",
+      "to": "bxloft"
+     }
+    ]
+   },
+   "bxhost": {
+    "name": [
+     "祖伊",
+     "Zoey"
+    ],
+    "talk": [
+     "我最早的觀眾是對面樓的鄰居，他們用開關燈來點歌。",
+     "My first audience lived across the street. They flashed their lights for requests."
+    ],
+    "reply": [
+     "三下是安可，我們一直都這樣。",
+     "Three flashes means an encore. Always has."
+    ],
+    "home": "bxhome",
+    "job": "bxwork",
+    "route": [
+     {
+      "start": 480,
+      "end": 534,
+      "activity": "home",
+      "from": "bxhome",
+      "to": "bxhome"
+     },
+     {
+      "start": 534,
+      "end": 572,
+      "activity": "walk",
+      "from": "bxhome",
+      "to": "bxwork"
+     },
+     {
+      "start": 572,
+      "end": 776,
+      "activity": "work",
+      "from": "bxwork",
+      "to": "bxwork"
+     },
+     {
+      "start": 776,
+      "end": 799,
+      "activity": "walk",
+      "from": "bxwork",
+      "to": "bxcafe"
+     },
+     {
+      "start": 799,
+      "end": 838,
+      "activity": "eat",
+      "from": "bxcafe",
+      "to": "bxcafe"
+     },
+     {
+      "start": 838,
+      "end": 868,
+      "activity": "walk",
+      "from": "bxcafe",
+      "to": "bxwork"
+     },
+     {
+      "start": 868,
+      "end": 968,
+      "activity": "work",
+      "from": "bxwork",
+      "to": "bxwork"
+     },
+     {
+      "start": 968,
+      "end": 999,
+      "activity": "walk",
+      "from": "bxwork",
+      "to": "bxmart"
+     },
+     {
+      "start": 999,
+      "end": 1028,
+      "activity": "shop",
+      "from": "bxmart",
+      "to": "bxmart"
+     },
+     {
+      "start": 1028,
+      "end": 1060,
+      "activity": "walk",
+      "from": "bxmart",
+      "to": "bxview"
+     },
+     {
+      "start": 1060,
+      "end": 1099,
+      "activity": "leisure",
+      "from": "bxview",
+      "to": "bxview"
+     },
+     {
+      "start": 1099,
+      "end": 1142,
+      "activity": "walk",
+      "from": "bxview",
+      "to": "bxhome"
+     },
+     {
+      "start": 1142,
+      "end": 1261,
+      "activity": "home",
+      "from": "bxhome",
+      "to": "bxhome"
+     }
+    ]
+   },
+   "bxkeeper": {
+    "name": [
+     "安德烈",
+     "Andre"
+    ],
+    "talk": [
+     "我幫街坊球隊縫過每一件背號，連替補的都記得。",
+     "I sewed every number on the block team. I know the reserves too."
+    ],
+    "reply": [
+     "九號剛升上先發，你來得正好。",
+     "Nine just made the starting lineup. Good timing."
+    ],
+    "home": "bxflat",
+    "job": "bxshop",
+    "route": [
+     {
+      "start": 480,
+      "end": 506,
+      "activity": "home",
+      "from": "bxflat",
+      "to": "bxflat"
+     },
+     {
+      "start": 506,
+      "end": 544,
+      "activity": "walk",
+      "from": "bxflat",
+      "to": "bxshop"
+     },
+     {
+      "start": 544,
+      "end": 693,
+      "activity": "work",
+      "from": "bxshop",
+      "to": "bxshop"
+     },
+     {
+      "start": 693,
+      "end": 716,
+      "activity": "walk",
+      "from": "bxshop",
+      "to": "bxgrill"
+     },
+     {
+      "start": 716,
+      "end": 755,
+      "activity": "eat",
+      "from": "bxgrill",
+      "to": "bxgrill"
+     },
+     {
+      "start": 755,
+      "end": 785,
+      "activity": "walk",
+      "from": "bxgrill",
+      "to": "bxshop"
+     },
+     {
+      "start": 785,
+      "end": 991,
+      "activity": "work",
+      "from": "bxshop",
+      "to": "bxshop"
+     },
+     {
+      "start": 991,
+      "end": 1022,
+      "activity": "walk",
+      "from": "bxshop",
+      "to": "bxstore"
+     },
+     {
+      "start": 1022,
+      "end": 1051,
+      "activity": "shop",
+      "from": "bxstore",
+      "to": "bxstore"
+     },
+     {
+      "start": 1051,
+      "end": 1083,
+      "activity": "walk",
+      "from": "bxstore",
+      "to": "bxview"
+     },
+     {
+      "start": 1083,
+      "end": 1122,
+      "activity": "leisure",
+      "from": "bxview",
+      "to": "bxview"
+     },
+     {
+      "start": 1122,
+      "end": 1165,
+      "activity": "walk",
+      "from": "bxview",
+      "to": "bxflat"
+     },
+     {
+      "start": 1165,
+      "end": 1261,
+      "activity": "home",
+      "from": "bxflat",
+      "to": "bxflat"
+     }
+    ]
+   },
+   "bxchef": {
+    "name": [
+     "伊芙",
+     "Eve"
+    ],
+    "talk": [
+     "球賽結束前我就會多煮一鍋飯。",
+     "I start an extra pot of rice before the game ends."
+    ],
+    "reply": [
+     "贏球吃兩碗，輸球也要兩碗。",
+     "Two bowls if they win, two if they lose."
+    ],
+    "home": "bxloft",
+    "job": "bxfood",
+    "route": [
+     {
+      "start": 480,
+      "end": 516,
+      "activity": "home",
+      "from": "bxloft",
+      "to": "bxloft"
+     },
+     {
+      "start": 516,
+      "end": 554,
+      "activity": "walk",
+      "from": "bxloft",
+      "to": "bxfood"
+     },
+     {
+      "start": 554,
+      "end": 710,
+      "activity": "work",
+      "from": "bxfood",
+      "to": "bxfood"
+     },
+     {
+      "start": 710,
+      "end": 733,
+      "activity": "walk",
+      "from": "bxfood",
+      "to": "bxcafe"
+     },
+     {
+      "start": 733,
+      "end": 772,
+      "activity": "eat",
+      "from": "bxcafe",
+      "to": "bxcafe"
+     },
+     {
+      "start": 772,
+      "end": 802,
+      "activity": "walk",
+      "from": "bxcafe",
+      "to": "bxfood"
+     },
+     {
+      "start": 802,
+      "end": 1014,
+      "activity": "work",
+      "from": "bxfood",
+      "to": "bxfood"
+     },
+     {
+      "start": 1014,
+      "end": 1045,
+      "activity": "walk",
+      "from": "bxfood",
+      "to": "bxmart"
+     },
+     {
+      "start": 1045,
+      "end": 1074,
+      "activity": "shop",
+      "from": "bxmart",
+      "to": "bxmart"
+     },
+     {
+      "start": 1074,
+      "end": 1106,
+      "activity": "walk",
+      "from": "bxmart",
+      "to": "bxview"
+     },
+     {
+      "start": 1106,
+      "end": 1145,
+      "activity": "leisure",
+      "from": "bxview",
+      "to": "bxview"
+     },
+     {
+      "start": 1145,
+      "end": 1188,
+      "activity": "walk",
+      "from": "bxview",
+      "to": "bxloft"
+     },
+     {
+      "start": 1188,
+      "end": 1261,
+      "activity": "home",
+      "from": "bxloft",
+      "to": "bxloft"
+     }
+    ]
+   }
+  }
+ },
+ "staten": {
+  "code": "si",
+  "sites": {
+   "flat": {
+    "theme": "maps",
+    "sign": "CHART HOUSE",
+    "name": [
+     "海圖老宅",
+     "Chart House"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "海圖老宅",
+     "Chart House"
+    ],
+    "a": [
+     "立體地球儀",
+     "Globe"
+    ],
+    "b": [
+     "地圖桌",
+     "Chart table"
+    ],
+    "story": [
+     "從紐約往東畫一道弧，指尖越過了大西洋。",
+     "Trace an arc across the Atlantic from New York."
+    ],
+    "detail": [
+     "舊地圖摺痕最深的地方，剛好是這間屋子。",
+     "The deepest crease runs right through this address."
+    ],
+    "staff": ""
+   },
+   "loft": {
+    "theme": "radio",
+    "sign": "HARBOR RADIO",
+    "name": [
+     "港口電台閣樓",
+     "Harbor loft"
+    ],
+    "type": "home",
+    "price": 0,
+    "item": [
+     "港口電台閣樓",
+     "Harbor loft"
+    ],
+    "a": [
+     "短波收音機",
+     "Shortwave set"
+    ],
+    "b": [
+     "錄音座",
+     "Tape deck"
+    ],
+    "story": [
+     "慢慢轉動旋鈕，雜訊間傳來一段報時聲。",
+     "Between stations, a clock chimes."
+    ],
+    "detail": [
+     "倒帶到鉛筆記號，聽見屋主試音時笑了出來。",
+     "Rewind to the pencil mark. The host laughs mid-take."
+    ],
+    "staff": ""
+   },
+   "store": {
+    "theme": "boats",
+    "sign": "MODEL WHARF",
+    "name": [
+     "小帆船模型店",
+     "Model Wharf"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "港灣帆船模型",
+     "Harbor sloop"
+    ],
+    "a": [
+     "帆船模型",
+     "Model sloop"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "調整細繩，布帆鼓起像是要離港了。",
+     "Trim the thread and the little sail fills."
+    ],
+    "detail": [
+     "港灣帆船模型",
+     "Harbor sloop"
+    ],
+    "staff": "sivendor"
+   },
+   "mart": {
+    "theme": "pottery",
+    "sign": "SHELL KILN",
+    "name": [
+     "貝殼陶舍",
+     "Shell Kiln"
+    ],
+    "type": "shop",
+    "price": 5,
+    "item": [
+     "貝殼釉花瓶",
+     "Shell vase"
+    ],
+    "a": [
+     "拉坯機",
+     "Potter’s wheel"
+    ],
+    "b": [
+     "結帳櫃檯",
+     "Checkout"
+    ],
+    "story": [
+     "濕泥在手心轉動，慢慢拉出一道碗沿。",
+     "Wet clay rises into a rim under your hands."
+    ],
+    "detail": [
+     "貝殼釉花瓶",
+     "Shell vase"
+    ],
+    "staff": "siseller"
+   },
+   "cafe": {
+    "theme": "bakery",
+    "sign": "CAPTAIN BAKES",
+    "name": [
+     "船長烘焙屋",
+     "Captain’s Bakery"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "海鹽奶油捲",
+     "Sea salt roll"
+    ],
+    "a": [
+     "麵包烤爐",
+     "Oven"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "爐門一開，熱氣把眼前的玻璃都蒸白了。",
+     "The oven opens and the glass fogs up."
+    ],
+    "detail": [
+     "海鹽奶油捲",
+     "Sea salt roll"
+    ],
+    "staff": "sibaker"
+   },
+   "grill": {
+    "theme": "fish",
+    "sign": "WHITE SAIL",
+    "name": [
+     "白帆海鮮餐館",
+     "White Sail"
+    ],
+    "type": "food",
+    "price": 6,
+    "item": [
+     "炸魚薯條",
+     "Fish and chips"
+    ],
+    "a": [
+     "烤魚架",
+     "Fish grill"
+    ],
+    "b": [
+     "用餐桌",
+     "Dining table"
+    ],
+    "story": [
+     "擠一片檸檬，熱炭上冒出一陣白煙。",
+     "Lemon juice sends a little smoke above the coals."
+    ],
+    "detail": [
+     "炸魚薯條",
+     "Fish and chips"
+    ],
+    "staff": "sicook"
+   }
+  },
+  "people": {
+   "sivendor": {
+    "name": [
+     "雷伊",
+     "Ray"
+    ],
+    "job": "sistore",
+    "home": "siflat",
+    "talk": [
+     "這些船都是我坐渡輪時畫下來的。",
+     "I sketch these boats on my ferry rides."
+    ],
+    "reply": [
+     "你看，這艘也有橘色的船身。",
+     "See the orange hull on this one?"
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 513,
+      "activity": "home",
+      "from": "siflat",
+      "to": "siflat"
+     },
+     {
+      "start": 513,
+      "end": 551,
+      "activity": "walk",
+      "from": "siflat",
+      "to": "sistore"
+     },
+     {
+      "start": 551,
+      "end": 712,
+      "activity": "work",
+      "from": "sistore",
+      "to": "sistore"
+     },
+     {
+      "start": 712,
+      "end": 735,
+      "activity": "walk",
+      "from": "sistore",
+      "to": "sifood"
+     },
+     {
+      "start": 735,
+      "end": 774,
+      "activity": "eat",
+      "from": "sifood",
+      "to": "sifood"
+     },
+     {
+      "start": 774,
+      "end": 804,
+      "activity": "walk",
+      "from": "sifood",
+      "to": "sistore"
+     },
+     {
+      "start": 804,
+      "end": 993,
+      "activity": "work",
+      "from": "sistore",
+      "to": "sistore"
+     },
+     {
+      "start": 993,
+      "end": 1024,
+      "activity": "walk",
+      "from": "sistore",
+      "to": "sishop"
+     },
+     {
+      "start": 1024,
+      "end": 1053,
+      "activity": "shop",
+      "from": "sishop",
+      "to": "sishop"
+     },
+     {
+      "start": 1053,
+      "end": 1085,
+      "activity": "walk",
+      "from": "sishop",
+      "to": "siview"
+     },
+     {
+      "start": 1085,
+      "end": 1124,
+      "activity": "leisure",
+      "from": "siview",
+      "to": "siview"
+     },
+     {
+      "start": 1124,
+      "end": 1167,
+      "activity": "walk",
+      "from": "siview",
+      "to": "siflat"
+     },
+     {
+      "start": 1167,
+      "end": 1261,
+      "activity": "home",
+      "from": "siflat",
+      "to": "siflat"
+     }
+    ]
+   },
+   "siseller": {
+    "name": [
+     "黛西",
+     "Daisy"
+    ],
+    "job": "simart",
+    "home": "siloft",
+    "talk": [
+     "每次開窯前，都猜不到釉色最後會變成什麼樣。",
+     "The glaze surprises me every time I open the kiln."
+    ],
+    "reply": [
+     "這次那抹藍，比上次更像海了。",
+     "This blue is closer to the sea than the last one."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 527,
+      "activity": "home",
+      "from": "siloft",
+      "to": "siloft"
+     },
+     {
+      "start": 527,
+      "end": 565,
+      "activity": "walk",
+      "from": "siloft",
+      "to": "simart"
+     },
+     {
+      "start": 565,
+      "end": 729,
+      "activity": "work",
+      "from": "simart",
+      "to": "simart"
+     },
+     {
+      "start": 729,
+      "end": 752,
+      "activity": "walk",
+      "from": "simart",
+      "to": "sicafe"
+     },
+     {
+      "start": 752,
+      "end": 791,
+      "activity": "eat",
+      "from": "sicafe",
+      "to": "sicafe"
+     },
+     {
+      "start": 791,
+      "end": 821,
+      "activity": "walk",
+      "from": "sicafe",
+      "to": "simart"
+     },
+     {
+      "start": 821,
+      "end": 1016,
+      "activity": "work",
+      "from": "simart",
+      "to": "simart"
+     },
+     {
+      "start": 1016,
+      "end": 1047,
+      "activity": "walk",
+      "from": "simart",
+      "to": "sistore"
+     },
+     {
+      "start": 1047,
+      "end": 1076,
+      "activity": "shop",
+      "from": "sistore",
+      "to": "sistore"
+     },
+     {
+      "start": 1076,
+      "end": 1108,
+      "activity": "walk",
+      "from": "sistore",
+      "to": "siview"
+     },
+     {
+      "start": 1108,
+      "end": 1147,
+      "activity": "leisure",
+      "from": "siview",
+      "to": "siview"
+     },
+     {
+      "start": 1147,
+      "end": 1190,
+      "activity": "walk",
+      "from": "siview",
+      "to": "siloft"
+     },
+     {
+      "start": 1190,
+      "end": 1261,
+      "activity": "home",
+      "from": "siloft",
+      "to": "siloft"
+     }
+    ]
+   },
+   "sibaker": {
+    "name": [
+     "奧利",
+     "Ollie"
+    ],
+    "job": "sicafe",
+    "home": "sihome",
+    "talk": [
+     "我在麵糰睡醒前就要起床。",
+     "I get up before the dough does."
+    ],
+    "reply": [
+     "今天有一份剛出爐的，趁熱吃。",
+     "This one just came out. Eat it warm."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 499,
+      "activity": "home",
+      "from": "sihome",
+      "to": "sihome"
+     },
+     {
+      "start": 499,
+      "end": 537,
+      "activity": "walk",
+      "from": "sihome",
+      "to": "sicafe"
+     },
+     {
+      "start": 537,
+      "end": 746,
+      "activity": "work",
+      "from": "sicafe",
+      "to": "sicafe"
+     },
+     {
+      "start": 746,
+      "end": 769,
+      "activity": "walk",
+      "from": "sicafe",
+      "to": "sigrill"
+     },
+     {
+      "start": 769,
+      "end": 808,
+      "activity": "eat",
+      "from": "sigrill",
+      "to": "sigrill"
+     },
+     {
+      "start": 808,
+      "end": 838,
+      "activity": "walk",
+      "from": "sigrill",
+      "to": "sicafe"
+     },
+     {
+      "start": 838,
+      "end": 1039,
+      "activity": "work",
+      "from": "sicafe",
+      "to": "sicafe"
+     },
+     {
+      "start": 1039,
+      "end": 1070,
+      "activity": "walk",
+      "from": "sicafe",
+      "to": "sishop"
+     },
+     {
+      "start": 1070,
+      "end": 1099,
+      "activity": "shop",
+      "from": "sishop",
+      "to": "sishop"
+     },
+     {
+      "start": 1099,
+      "end": 1131,
+      "activity": "walk",
+      "from": "sishop",
+      "to": "siview"
+     },
+     {
+      "start": 1131,
+      "end": 1170,
+      "activity": "leisure",
+      "from": "siview",
+      "to": "siview"
+     },
+     {
+      "start": 1170,
+      "end": 1213,
+      "activity": "walk",
+      "from": "siview",
+      "to": "sihome"
+     },
+     {
+      "start": 1213,
+      "end": 1261,
+      "activity": "home",
+      "from": "sihome",
+      "to": "sihome"
+     }
+    ]
+   },
+   "sicook": {
+    "name": [
+     "洛莎",
+     "Rosa"
+    ],
+    "job": "sigrill",
+    "home": "siloft",
+    "talk": [
+     "船靠岸的時候，我就在想晚餐的菜單。",
+     "I plan dinner when the boats come in."
+    ],
+    "reply": [
+     "給你留了靠窗的位置。",
+     "I saved the window seat for you."
+    ],
+    "route": [
+     {
+      "start": 480,
+      "end": 549,
+      "activity": "home",
+      "from": "siloft",
+      "to": "siloft"
+     },
+     {
+      "start": 549,
+      "end": 587,
+      "activity": "walk",
+      "from": "siloft",
+      "to": "sigrill"
+     },
+     {
+      "start": 587,
+      "end": 763,
+      "activity": "work",
+      "from": "sigrill",
+      "to": "sigrill"
+     },
+     {
+      "start": 763,
+      "end": 786,
+      "activity": "walk",
+      "from": "sigrill",
+      "to": "sifood"
+     },
+     {
+      "start": 786,
+      "end": 825,
+      "activity": "eat",
+      "from": "sifood",
+      "to": "sifood"
+     },
+     {
+      "start": 825,
+      "end": 855,
+      "activity": "walk",
+      "from": "sifood",
+      "to": "sigrill"
+     },
+     {
+      "start": 855,
+      "end": 952,
+      "activity": "work",
+      "from": "sigrill",
+      "to": "sigrill"
+     },
+     {
+      "start": 952,
+      "end": 983,
+      "activity": "walk",
+      "from": "sigrill",
+      "to": "simart"
+     },
+     {
+      "start": 983,
+      "end": 1012,
+      "activity": "shop",
+      "from": "simart",
+      "to": "simart"
+     },
+     {
+      "start": 1012,
+      "end": 1044,
+      "activity": "walk",
+      "from": "simart",
+      "to": "siview"
+     },
+     {
+      "start": 1044,
+      "end": 1083,
+      "activity": "leisure",
+      "from": "siview",
+      "to": "siview"
+     },
+     {
+      "start": 1083,
+      "end": 1126,
+      "activity": "walk",
+      "from": "siview",
+      "to": "siloft"
+     },
+     {
+      "start": 1126,
+      "end": 1261,
+      "activity": "home",
+      "from": "siloft",
+      "to": "siloft"
+     }
+    ]
+   },
+   "sihost": {
+    "name": [
+     "艾達",
+     "Ada"
+    ],
+    "talk": [
+     "我會把修過的每艘船都做成模型，連補丁也要一模一樣。",
+     "I model every boat I mend, right down to the patches."
+    ],
+    "reply": [
+     "這一艘是爸爸的，船頭有他刻的字。",
+     "This one was Dad’s. He carved his initials on the bow."
+    ],
+    "home": "sihome",
+    "job": "siwork",
+    "route": [
+     {
+      "start": 480,
+      "end": 537,
+      "activity": "home",
+      "from": "sihome",
+      "to": "sihome"
+     },
+     {
+      "start": 537,
+      "end": 575,
+      "activity": "walk",
+      "from": "sihome",
+      "to": "siwork"
+     },
+     {
+      "start": 575,
+      "end": 780,
+      "activity": "work",
+      "from": "siwork",
+      "to": "siwork"
+     },
+     {
+      "start": 780,
+      "end": 803,
+      "activity": "walk",
+      "from": "siwork",
+      "to": "sicafe"
+     },
+     {
+      "start": 803,
+      "end": 842,
+      "activity": "eat",
+      "from": "sicafe",
+      "to": "sicafe"
+     },
+     {
+      "start": 842,
+      "end": 872,
+      "activity": "walk",
+      "from": "sicafe",
+      "to": "siwork"
+     },
+     {
+      "start": 872,
+      "end": 975,
+      "activity": "work",
+      "from": "siwork",
+      "to": "siwork"
+     },
+     {
+      "start": 975,
+      "end": 1006,
+      "activity": "walk",
+      "from": "siwork",
+      "to": "simart"
+     },
+     {
+      "start": 1006,
+      "end": 1035,
+      "activity": "shop",
+      "from": "simart",
+      "to": "simart"
+     },
+     {
+      "start": 1035,
+      "end": 1067,
+      "activity": "walk",
+      "from": "simart",
+      "to": "siview"
+     },
+     {
+      "start": 1067,
+      "end": 1106,
+      "activity": "leisure",
+      "from": "siview",
+      "to": "siview"
+     },
+     {
+      "start": 1106,
+      "end": 1149,
+      "activity": "walk",
+      "from": "siview",
+      "to": "sihome"
+     },
+     {
+      "start": 1149,
+      "end": 1261,
+      "activity": "home",
+      "from": "sihome",
+      "to": "sihome"
+     }
+    ]
+   },
+   "sikeeper": {
+    "name": [
+     "芬恩",
+     "Finn"
+    ],
+    "talk": [
+     "我小時候常把渡輪的汽笛當作回家的鬧鐘。",
+     "The ferry horn used to call me home for dinner."
+    ],
+    "reply": [
+     "今天海風往岸上吹，聲音特別近。",
+     "With the wind onshore it sounds close today."
+    ],
+    "home": "siflat",
+    "job": "sishop",
+    "route": [
+     {
+      "start": 480,
+      "end": 509,
+      "activity": "home",
+      "from": "siflat",
+      "to": "siflat"
+     },
+     {
+      "start": 509,
+      "end": 547,
+      "activity": "walk",
+      "from": "siflat",
+      "to": "sishop"
+     },
+     {
+      "start": 547,
+      "end": 697,
+      "activity": "work",
+      "from": "sishop",
+      "to": "sishop"
+     },
+     {
+      "start": 697,
+      "end": 720,
+      "activity": "walk",
+      "from": "sishop",
+      "to": "sigrill"
+     },
+     {
+      "start": 720,
+      "end": 759,
+      "activity": "eat",
+      "from": "sigrill",
+      "to": "sigrill"
+     },
+     {
+      "start": 759,
+      "end": 789,
+      "activity": "walk",
+      "from": "sigrill",
+      "to": "sishop"
+     },
+     {
+      "start": 789,
+      "end": 998,
+      "activity": "work",
+      "from": "sishop",
+      "to": "sishop"
+     },
+     {
+      "start": 998,
+      "end": 1029,
+      "activity": "walk",
+      "from": "sishop",
+      "to": "sistore"
+     },
+     {
+      "start": 1029,
+      "end": 1058,
+      "activity": "shop",
+      "from": "sistore",
+      "to": "sistore"
+     },
+     {
+      "start": 1058,
+      "end": 1090,
+      "activity": "walk",
+      "from": "sistore",
+      "to": "siview"
+     },
+     {
+      "start": 1090,
+      "end": 1129,
+      "activity": "leisure",
+      "from": "siview",
+      "to": "siview"
+     },
+     {
+      "start": 1129,
+      "end": 1172,
+      "activity": "walk",
+      "from": "siview",
+      "to": "siflat"
+     },
+     {
+      "start": 1172,
+      "end": 1261,
+      "activity": "home",
+      "from": "siflat",
+      "to": "siflat"
+     }
+    ]
+   },
+   "sichef": {
+    "name": [
+     "瑪戈",
+     "Margo"
+    ],
+    "talk": [
+     "開店那天只賣了兩碗。一碗給船匠，一碗給她那位牽狗來的朋友。",
+     "On opening day I sold two bowls. One to a shipwright and one to her friend."
+    ],
+    "reply": [
+     "現在第一桌還是她們兩個。",
+     "They still take the first table."
+    ],
+    "home": "siloft",
+    "job": "sifood",
+    "route": [
+     {
+      "start": 480,
+      "end": 519,
+      "activity": "home",
+      "from": "siloft",
+      "to": "siloft"
+     },
+     {
+      "start": 519,
+      "end": 557,
+      "activity": "walk",
+      "from": "siloft",
+      "to": "sifood"
+     },
+     {
+      "start": 557,
+      "end": 714,
+      "activity": "work",
+      "from": "sifood",
+      "to": "sifood"
+     },
+     {
+      "start": 714,
+      "end": 737,
+      "activity": "walk",
+      "from": "sifood",
+      "to": "sicafe"
+     },
+     {
+      "start": 737,
+      "end": 776,
+      "activity": "eat",
+      "from": "sicafe",
+      "to": "sicafe"
+     },
+     {
+      "start": 776,
+      "end": 806,
+      "activity": "walk",
+      "from": "sicafe",
+      "to": "sifood"
+     },
+     {
+      "start": 806,
+      "end": 1021,
+      "activity": "work",
+      "from": "sifood",
+      "to": "sifood"
+     },
+     {
+      "start": 1021,
+      "end": 1052,
+      "activity": "walk",
+      "from": "sifood",
+      "to": "simart"
+     },
+     {
+      "start": 1052,
+      "end": 1081,
+      "activity": "shop",
+      "from": "simart",
+      "to": "simart"
+     },
+     {
+      "start": 1081,
+      "end": 1113,
+      "activity": "walk",
+      "from": "simart",
+      "to": "siview"
+     },
+     {
+      "start": 1113,
+      "end": 1152,
+      "activity": "leisure",
+      "from": "siview",
+      "to": "siview"
+     },
+     {
+      "start": 1152,
+      "end": 1195,
+      "activity": "walk",
+      "from": "siview",
+      "to": "siloft"
+     },
+     {
+      "start": 1195,
+      "end": 1261,
+      "activity": "home",
+      "from": "siloft",
+      "to": "siloft"
+     }
+    ]
+   }
+  }
+ }
+}

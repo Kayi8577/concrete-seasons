@@ -7,10 +7,10 @@ import {keepsake} from '../src/keepsakes.js'
 import {makeActor} from '../src/actors.js'
 
 const start=()=>({...fresh(),ny:newCity()})
-test('one named local per building with a complete bilingual catalog and a working rig',()=>{
+test('every neighborhood has a complete bilingual catalog and working character rigs',()=>{
  assert.equal(Object.keys(blocks).length,7)
- assert.equal(new Set(doorIds).size,21)
- assert.equal(new Set(modelIds).size,21)
+ assert.equal(new Set(doorIds).size,69)
+ assert.equal(new Set(modelIds).size,53)
  assert.equal(new Set(catalog.map(item=>keepsake(item.id))).size,14)
  for(const item of catalog)assert.match(keepsake(item.id),/^<svg/)
  for(const b of Object.values(blocks)){
@@ -72,4 +72,52 @@ test('every district pays only once, shops sell one piece and meals can be order
   const prior=structuredClone(low)
   assert(!order(low,food));assert.deepEqual(low,prior)
  }
+})
+
+import {avenues,people,homes,statusAt,visibleAt} from '../src/routines.js'
+import {doors} from '../src/rooms.js'
+import {venues,purchases} from '../src/neighborhoods.js'
+import {labels} from '../src/atlas.js'
+
+test('all 56 neighbors have a continuous day and exactly one location at every transition',()=>{
+ assert.equal(Object.keys(people).length,56)
+ for(const [district,{people:neighbors}] of Object.entries(avenues)){
+  assert.equal(Object.keys(neighbors).length,7)
+  const sites=Object.values(venues).filter(v=>v.district===district)
+  const rooms=sites.map(v=>v.id)
+  if(district==='island')rooms.push(...Object.values(doors))
+  for(const type of ['home','shop','food'])assert.equal(sites.filter(s=>s.type===type).length+(district==='island'),3)
+  for(const [id,{home,job,route}] of Object.entries(neighbors)){
+   assert(homes[home].includes(id))
+   assert.equal(statusAt(id,480).to,home)
+   assert.equal(statusAt(id,1260).to,home)
+   assert.deepEqual(new Set(route.map(r=>r.activity)),new Set(['home','walk','work','eat','shop','leisure']))
+   let minute=480,at=home
+   for(const leg of route){
+    assert.equal(leg.start,minute)
+    assert(leg.end>minute)
+    assert.equal(leg.from,at)
+    assert(labels[leg.to],leg.to)
+    if(leg.activity==='work')assert.equal(leg.to,job)
+    const matches=['',...rooms].flatMap(r=>visibleAt(district,r,minute)).filter(p=>p.id===id)
+    assert.equal(matches.length,1,id+' at '+minute)
+    assert.equal(matches[0].activity,leg.activity)
+    minute=leg.end;at=leg.to
+   }
+   assert.equal(minute,1261)
+  }
+ }
+})
+test('new receipts and friendships survive saves and reject repeat purchases',()=>{
+ const s=start(),ny=s.ny
+ ny.cash=200
+ for(const v of Object.values(venues).filter(v=>v.extra&&v.type==='shop')){
+  if(v.district!==ny.here)arrive(ny,v.district,'metro')
+  mark(ny,v.id)
+  assert(order(s,v.id))
+  assert(!order(s,v.id))
+  assert.equal(ny.friends[v.person],1)
+  assert(valid(JSON.parse(JSON.stringify(s))))
+ }
+ assert.equal(purchases(ny).length,16)
 })

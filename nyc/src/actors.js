@@ -204,6 +204,13 @@ const cast=[
  [0xf5bf92,0x8a4428,0x51785d,0x9dc6bc,'sailor'],
  [0xd38e66,0x462431,0x286888,0xe44542,'flowers']
 ]
+// Distinct street clothes and hair silhouettes for the second set of households.
+const jackets=[0x487297,0xc66e2e,0xc94255,0x577e5a,0x745097,0x297c7b,0x39405d,0xad4669]
+const styles=['specs','cap','flowers','cook','beret','sailor','bun','wrap','bobs','ranger','curls','phones']
+for(let n=0;n<32;n++){
+ const [skin,hair,,,]=cast[(n*5+4)%21]
+ cast.push([skin,hair,jackets[(n*3+Math.floor(n/4))%8],n%3?0xffdfa3:0xa5ddd1,styles[(n+4*Math.floor(n/12))%styles.length]])
+}
 for(const [i,id] of modelIds.entries()){
  const [skin,hair,coat,trim,style]=cast[i]
  palette[id]={skin,hair,coat,trim,style,i,blush:new T.Color(skin).lerp(new T.Color(0xdd4334),.45).getHex(),
@@ -262,7 +269,7 @@ function headwear(b,c){
  }
 }
 
-function buildHead(head,kind) {
+function buildHead(head,kind,happy,portrait) {
   const c=palette[kind], player=kind==='player', mina=kind==='mina', jun=kind==='jun', theo=kind==='theo'
   const b=assembly(head)
   const eyeNode=joint(head,0,-.006,.002), eyes=assembly(eyeNode)
@@ -276,8 +283,12 @@ function buildHead(head,kind) {
     b.dot(c.skin,.423*s,-.075,.016,.094,.111,.089)
     b.dot(c.blush,.462*s,-.075,.067,.04,.055,.036)
     b.dot(c.blush,.279*s,-.112,.329,.071,.036,.016,.015,0,.68*s)
-    eyes.dot(ink,.168*s,0,.389,.045,.068,.03,0,-.04,.399*s,14)
-    eyes.dot(glint,.168*s-.007,.023,.413,.015)
+    if(happy){
+      eyes.thread(ink,.016,[[.105*s,-.012,.419],[.14*s,.019,.415],[.169*s,.026,.411],[.2*s,.018,.401],[.23*s,-.007,.383]])
+    }else{
+      eyes.dot(ink,.168*s,0,.389,.045,.068,.03,0,-.04,.399*s,14)
+      eyes.dot(glint,.168*s-.007,.023,.413,.015)
+    }
     b.thread(c.hair,.014,[[.115*s,.102,.389],[.173*s,.116,.364],[.228*s,.093,.342]])
     if(!theo) b.dot(c.hair,.396*s,.113,.146,.079,.207,.122,-s*.13,-.13,0,14)
     if (!theo) {
@@ -301,7 +312,10 @@ function buildHead(head,kind) {
     }
   }
   b.dot(c.skin,0,-.083,.434,.037,.033,.039)
-  b.thread(0x712d2a,.013,[[-.063,-.162,.41],[-.022,-.184,.411],[.024,-.183,.411],[.066,-.157,.41]])
+  if(happy){
+    b.dot(0x722936,0,-.177,.404,.084,.058,.023,-.3,0,0,18)
+    b.dot(0xfe8881,0,-.202,.419,.055,.022,.012,-.3,0,0,16)
+  }else b.thread(0x712d2a,.013,[[-.063,-.162,.41],[-.022,-.184,.411],[.024,-.183,.411],[.066,-.157,.41]])
   if(theo) {
     for(const s of SIDES) {
       b.dot(c.hair,.396*s,-.004,.15,.058,.167,.068)
@@ -312,11 +326,14 @@ function buildHead(head,kind) {
     beanie(b)
   } else {
     const hair=jun?0xdccdd1:c.hair
+    // Keep the fringe tucked under hat bands at conversation distance.
+    if(portrait&&['cook','specs','beret','wrap','sailor','cap','ranger','hat'].includes(c.style))b.place(0,0,-.083)
     b.dot(hair,-.173,.255,.283,.248,.136,.118,.48,.01,-.47,18)
     b.dot(hair,.241,.247,.266,.218,.135,.118,-.56,-.04,.51,18)
     b.dot(hair,.026,.284,.334,.196,.12,.103,.82,.12,.21,16)
     b.dot(c.streak,-.184,.241,.416,.076,.014,.018,.48,.15,-.31)
     b.dot(c.streak,.251,.222,.389,.068,.013,.021,-.74,-.05,.46)
+    b.place()
     if (player) strawHat(b)
     if (mina) headphones(b)
     if (jun) {
@@ -379,11 +396,11 @@ function body(torso,kind) {
     } else {
       b.ring(c.trim,.027,theo ? .283 :.258,.21,.03)
       if(c.style){
-        if(kind.endsWith('chef')){
+        if(/chef$|cook$|baker$/.test(kind)){
           b.dot(c.trim,0,.16,.2,.217,.218,.053)
           b.thread(c.trim,.025,[[-.13,.25,.226],[0,.455,.157],[.13,.25,.226]])
           b.dot(milk,.05,.11,.253,.088,.06,.015)
-        }else if(kind.endsWith('keeper')){
+        }else if(/keeper$|vendor$|seller$/.test(kind)){
           b.dot(milk,.143,.27,.179,.083,.047,.018)
           b.dot(c.coat,.143,.27,.203,.06,.009,.014)
         }else if(c.style==='beret'||c.style==='ranger'){
@@ -491,11 +508,11 @@ function blink(t) {
   return .086+.914*ease(distance*9)
 }
 
-function resident(kind) {
+function resident(kind,happy=false,portrait=false) {
   const root=new T.Group(), hip=joint(root,0,.5), torso=joint(hip)
   const head=joint(torso,0,.845,.018)
   body(torso,kind)
-  const eyes=buildHead(head,kind)
+  const eyes=buildHead(head,kind,happy,portrait)
   const legs=SIDES.map(s=>limb(hip,kind,s,false))
   const arms=SIDES.map(s=>limb(torso,kind,s,true))
   const animateTool=kind==='player'?tools(arms[1],root):null
@@ -554,7 +571,15 @@ function resident(kind) {
     if(animateTool) animateTool(time,action,p,reach)
   }
   update()
-  return {root,update}
+  function poseForPortrait(){
+    update(.22,0,happy?'wave':null,.5)
+    root.scale.setScalar(1)
+    hip.scale.setScalar(1);hip.position.y=.5
+    eyes.scale.y=1
+    torso.rotation.set(0,.08,0)
+    head.rotation.set(-.075,.09,happy?-.107:.027)
+  }
+  return {root,update,poseForPortrait}
 }
 
 function tabby() {
@@ -640,8 +665,8 @@ function tabby() {
   return {root,update}
 }
 
-export function makeActor(kind='player') {
-  const actor=kind==='cat'?tabby():resident(kind)
+export function makeActor(kind='player',{happy=false,portrait=false}={}) {
+  const actor=kind==='cat'?tabby():resident(kind,happy,portrait)
   actor.root.name=kind
   return actor
 }
