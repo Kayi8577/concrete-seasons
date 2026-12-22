@@ -1,6 +1,7 @@
+import {tokens,validReceipts} from './errands.js'
 // These are condensed playable districts, not timetable or routing data.
 export const places={
- island:['羅斯福島','Roosevelt Island','紅色纜車、燈塔與東河渡輪','tram','纜索上的風'],
+ island:['羅斯福島','Roosevelt Island','南端公園、主街店家、北岸燈塔','tram','纜索上的風'],
  manhattan:['曼哈頓東城','East Midtown','街角雜貨店、貝果與地鐵樂手','bagel','月台上的薩克斯風'],
  park:['中央公園','Central Park','湖上小船、博物館與四季林蔭道','leaves','划槳與落葉'],
  times:['時報廣場','Times Square','百老匯、報社、聖誕市集與跨年','countdown','倒數最後一秒'],
@@ -12,6 +13,8 @@ export const places={
 }
 export const districtIds=Object.keys(places)
 export const labels={
+ ruins:'舊醫院遺址',campus:'科技校園',apartment:'河景公寓',grocer:'島上鮮果店',diner:'渡口小館',library:'社區圖書館',gardenRI:'北岸菜園',
+ exit:'回到主街',radioRI:'收音機',tableRI:'餐桌',produce:'蔬果架',till:'收銀台',stove:'爐台',booth:'靠窗座',archive:'典藏桌',shelf:'地方誌書架',
  tram:'空中纜車',ferry:'NYC Ferry',lighthouse:'北端燈塔',freedoms:'四大自由公園',redbus:'環島紅巴士',cherry:'河岸櫻花步道',islandMap:'島上導覽',
  deli:'街角 Bodega',laundry:'自助洗衣店',bagel:'手工貝果',tramEast:'空中纜車',halal:'清真餐車',metroMH:'地鐵站',busker:'地鐵樂手',
  museum:'博物館',boat:'湖畔划船',fountain:'噴泉廣場',leaves:'林蔭大道',pretzel:'公園餐車',
@@ -30,7 +33,7 @@ export const sounds={
 export const role=n=>n>=8?'紐約特派員':n>=5?'專欄作家':n>=2?'街區記者':'實習記者'
 const entries=Object.keys(labels)
 const goods=['deli','bagel','halal','xmas','pretzel','theater','cafe','pizza','flea','market','dumplings','arepa','noodles']
-const known=[...entries,...districtIds,...Object.keys(localNames),'tramRide','ferryRide','orangeRide','sevenRide','metroRide']
+const known=[...tokens,...entries,...districtIds,...Object.keys(localNames),'tramRide','ferryRide','orangeRide','sevenRide','metroRide']
 export function newCity(here='island'){
  return {here,visited:[here],done:[],records:[],filed:[],goods:[],cash:36,scenery:null,mural:0,high:0,fish:0}
 }
@@ -38,7 +41,7 @@ export function checkCity(c){
  const list=(a,allowed)=>Array.isArray(a)&&new Set(a).size===a.length&&[...a].every(i=>allowed.includes(i))
  const n=i=>Number.isSafeInteger(i)&&i>=0
  return !!c&&districtIds.includes(c.here)&&list(c.visited,districtIds)&&c.visited.includes(c.here)&&
-  list(c.done,known)&&list(c.records,Object.keys(sounds))&&c.records.every(id=>c.visited.includes(id))&&list(c.filed,c.records)&&list(c.goods,goods)&&
+  list(c.done,known)&&validReceipts(c)&&list(c.records,Object.keys(sounds))&&c.records.every(id=>c.visited.includes(id))&&list(c.filed,c.records)&&list(c.goods,goods)&&
   n(c.cash)&&n(c.high)&&n(c.fish)&&[null,0,1,2,3].includes(c.scenery)&&[0,1,2,3].includes(c.mural)
 }
 export function ensureCity(s){

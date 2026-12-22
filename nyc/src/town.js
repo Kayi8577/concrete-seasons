@@ -1,3 +1,6 @@
+import {neighbors} from './neighbors.js'
+import {roomNames} from './rooms.js'
+import {makeMarkers} from './markers.js'
 import {streetSound} from './streetAudio.js'
 import {citySeason,places,labels,localNames,districtIds,transitIds,modes,trip,arrive,stamp,buy,sounds,role,collect,fileStory} from './atlas.js'
 import {seasons,tick} from './story.js'
@@ -29,7 +32,7 @@ const chats={
  bronx:'那面牆去年畫的是一整座球場。多虧了社區農園，今年又多了幾朵花。',
  staten:'轉過木棧道就是林子。聽不見汽笛的時候，記得抬頭找找鳥巢。'
 }
-const tint={tram:'tram',tramEast:'tram',ferry:'ferry',orangeBoat:'orange',redbus:'map',lighthouse:'sun',countdown:'moon',press:'book',boat:'ferry',museum:'book',dj:'vinyl',band:'vinyl',busker:'vinyl',baseball:'hand',gardenBX:'tomato',hydrant:'can',fishing:'ferry',cherry:'sunflower',mural:'sun'}
+const tint={ruins:'camera',campus:'vinyl',apartment:'mail',grocer:'basket',diner:'tomato',library:'book',gardenRI:'seeds',produce:'tomato',till:'basket',stove:'tomato',booth:'basket',archive:'camera',shelf:'book',tableRI:'basket',radioRI:'radio',exit:'left',tram:'tram',tramEast:'tram',ferry:'ferry',orangeBoat:'orange',redbus:'map',lighthouse:'sun',countdown:'moon',press:'book',boat:'ferry',museum:'book',dj:'vinyl',band:'vinyl',busker:'vinyl',baseball:'hand',gardenBX:'tomato',hydrant:'can',fishing:'ferry',cherry:'sunflower',mural:'sun'}
 const emblem=id=>tint[id]||(transitIds.includes(id)?'metro':shops[id]?'basket':'compass')
 const visitors=['mina','theo','jun','cat']
 const playable=['baseball','fishing','busker','band','dj']
@@ -42,25 +45,24 @@ export function makeTown(api){
  const activities=()=>engine.targets.filter(a=>!a.type)
  const btn=(action,text,style='',disabled=false)=>button('ny:'+action,text,style,disabled)
  const full=(action,text,style='main')=>btn(action,text,'full '+style)
- let selected='',journey=null,festival=null,markers=[]
+ const local=neighbors(api,btn,full,visit,map)
+ let selected='',journey=null,festival=null,markers=null
  function renderHUD(){
-  const ny=c(),id=here()
+  const ny=c(),id=here(),room=engine.room
   $('world').setAttribute('aria-label',place()[0]+'　'+place()[1])
   $('hud').classList.toggle('away',away())
   $('where').innerHTML=icon('map')+'<span><strong>'+place()[0]+'</strong><small>'+place()[1].toUpperCase()+'</small></span>'+icon('next')
   $('where').title='紐約地圖　M'
   $('notes').innerHTML=''
-  markers=[]
+  markers=null
+  $('neighbors').hidden=!away()
   if(!away())return
   $('goal').innerHTML=icon('compass')+'探索街區 '+activities().filter(a=>ny.done.includes(a.id)).length+' / '+activities().length+icon('next')
   $('pin').hidden=true
-  const picked=activities().filter(o=>transitIds.includes(o.id)||o.id===place()[3]||id==='times'&&o.id==='press')
-  for(const a of picked){
-   const b=document.createElement('button')
-   b.className='waypoint'+(transitIds.includes(a.id)?' routeMark':'')
-   b.dataset.do='ny:spot:'+a.id;b.innerHTML=icon(emblem(a.id))+'<span>'+labels[a.id]+'</span>'
-   b.setAttribute('aria-label',labels[a.id]);$('notes').appendChild(b);markers.push({a,b})
-  }
+  $('neighbors').dataset.do=room?'ny:leave':'ny:journal'
+  $('neighbors').innerHTML=icon(room?'left':'mail')+'<span>'+local.label()+'</span>'+icon('next')
+  if(room)$('goal').innerHTML=icon('compass')+roomNames[room]+icon('next')
+  markers=makeMarkers($('notes'),engine,icon,emblem,here)
  }
  function tools(){
   const items=[['map','map','地圖'],['list','compass','街區'],['capture','mic','採音'],['passport','passport','護照'],['home','radio','回家']]
@@ -86,39 +88,17 @@ export function makeTown(api){
      if(!i){engine.partyFor(4.8);sound.play('reward');$('event').classList.add('boom')}
     }
    }else if(f.type==='redbus'){
-    let i=Math.min(2,Math.floor(f.age/2.85))
     engine.flags.tour=f.age
-    if(f.last!==i){
-     f.last=i
-     const [x,z,title]=[[-5.12,-3.14,'01　纜車廣場'],[3.31,-4.02,'02　北端燈塔'],[-5.39,2.19,'03　四大自由公園']][i]
-     engine.lookAt(x,z,1.61);$('billText').textContent=title;sound.play('tune')
-    }
+    const busX=-1.9+27.2*Math.sin(Math.PI*2*f.age/8.6)
+    const title=busX>21?'北端燈塔與菜園':busX>4?'主街商店':busX<-19?'南端公園':busX<-7?'校園與櫻花步道':'纜車廣場'
+    engine.lookAt(busX,1,1.06)
+    if(title!==f.last){f.last=title;$('billText').textContent=title;sound.play('tune')}
    }else if(f.type==='boat'){engine.flags.row=f.age}
    if(f.age>=f.duration)stopEvent()
    return
   }
   if(!away())return
-  const hide=api.busy()||engine.moving||engine.locked
-  for(const {a,b} of markers){
-   const p=engine.project(a.id)
-   if(!p)continue
-   const compact=innerWidth<=620,edge=compact?32:60
-   const side=p.x<edge?'left':p.x>innerWidth-edge?'right':''
-   const guide=side&&compact&&transitIds.includes(a.id)&&innerHeight>=480
-   if(guide){
-    const x=side==='left'?edge:innerWidth-edge
-    b.hidden=hide
-    b.classList.toggle('pointLeft',side==='left')
-    b.classList.toggle('pointRight',side==='right')
-    b.style.left=x+'px'
-    b.style.top=Math.round(Math.max(191,Math.min(innerHeight-153,p.y)))+'px'
-    continue
-   }
-   b.classList.remove('pointLeft','pointRight')
-   const y=p.y
-   b.hidden=hide||!!side||y<65||y>innerHeight-65||p.x<195&&y<179||p.x>innerWidth-196&&y<118
-   if(!b.hidden){b.style.left=p.x+'px';b.style.top=y+'px'}
-  }
+  markers?.(api.busy()||engine.moving||engine.locked)
  }
  function map(dest){
   const ny=c()
@@ -149,9 +129,10 @@ export function makeTown(api){
   modal('station',labels[id],line,emblem(id),action+full('map','其他目的地',''))
  }
  function tour(id){
+  if(here()==='island')return local.guide()
   const ny=c(),spots=activities()
   modal('list',place()[0],place()[1].toUpperCase()+'　/　$'+ny.cash,'compass',
-   '<p class="sub">點選地點，角色會自動走過去。第一次體驗各項活動可領取 $3。</p><div class="grid">'+spots.map(a=>btn('spot:'+a.id,icon(emblem(a.id))+labels[a.id]+(ny.done.includes(a.id)?' ✓':''),'site')).join('')+'</div>'+
+   full('journal',local.label(),'gold')+'<p class="sub">點選地點，角色會自動走過去。第一次體驗各項活動可領取 $3。</p><div class="grid">'+spots.map(a=>btn('spot:'+a.id,icon(emblem(a.id))+labels[a.id]+(ny.done.includes(a.id)?' ✓':''),'site')).join('')+'</div>'+
    row(btn('capture',icon('mic')+(ny.records.includes(here())?'重聽':'採集聲音'),'main'),btn('map',icon('map')+'地圖'))+
    (here()==='manhattan'?full('select:staten','到白廳碼頭搭橘色渡輪','gold')+full('select:island','往羅斯福島 · 纜車或渡輪',''):here()==='brooklyn'||here()==='queens'?full('select:island','到碼頭搭 NYC Ferry','gold'):''))
  }
@@ -181,6 +162,7 @@ export function makeTown(api){
  function event(type){
   close();engine.stop()
   const count=type==='countdown',bus=type==='redbus'
+  if(bus&&engine.room)engine.leave()
   if(count){state().time=1260;c().scenery=3;engine.resetCam()}
   if(type==='boat')engine.lookAt(3.78,-6.29,1.86)
   stamp(c(),type);refresh()
@@ -208,7 +190,7 @@ export function makeTown(api){
    '<div class="passportGrid">'+Object.keys(sounds).map(id=>btn('select:'+id,'<b>'+places[id][0]+'</b><small>'+(done.includes(id)?'已採音':ny.visited.includes(id)?'已到訪':'尚未到訪')+'</small>',done.includes(id)?'earned':'')).join('')+'</div>'+
    '<h3>交通紀念章</h3><div class="need">'+trans.map(([id,n])=>'<span class="'+(ny.done.includes(id)?'ok':'')+'">'+(ny.done.includes(id)?'✓ ':'')+n+'</span>').join('')+'</div>'+
    '<p class="sub">棒球最佳成績 '+ny.high+' 分　·　釣起 '+ny.fish+' 尾魚<br>城市收藏　'+(ny.goods.map(id=>shops[id]?.[0]).filter(Boolean).join('、')||'等你去發掘')+'</p>'+
-   row(btn('album','聲音 '+done.length+'/8','main'),btn('press','報社 '+ny.filed.length+'/8','gold'))+button('journal','屋頂四季手帳','full'))
+   full('allStories','街坊任務　·　十篇城市故事','gold')+row(btn('album','聲音 '+done.length+'/8','main'),btn('press','報社 '+ny.filed.length+'/8','gold'))+button('journal','屋頂四季手帳','full'))
  }
  function album(){
   const list=c().records
@@ -237,7 +219,8 @@ export function makeTown(api){
  function task(id,text,action,op='do:'+id,artwork=emblem(id)){
   modal('task',labels[id],place()[1].toUpperCase()+'　/　$'+c().cash,artwork,'<p>'+text+'</p>'+full(op,action))
  }
- function visit(id){
+ function visit(id,meta={}){
+  if(here()==='island'&&local.visit(id,meta))return
   const ny=c(),s=state()
   if(transitIds.includes(id))return stations(id)
   if(visitors.includes(id)){
@@ -259,9 +242,7 @@ export function makeTown(api){
    modal('won',caption,labels[id]+'　/　'+score+' 分','vinyl','<p>演出與活動獎金　＋$'+(reward+bonus)+'</p>'+row(btn('again:'+id,'再來一次'),button('close','回到街區','main')))
   }})
   switch(id){
-   case 'islandMap':stamp(ny,id);refresh();tour();break
    case 'press':press();break
-   case 'redbus':task(id,'搭上紅巴士，從纜車廣場看向北端燈塔，再沿著河岸回到南端的石階。','搭紅巴士遊島','event:redbus');break
    case 'countdown':task(id,'大螢幕亮了。站到紅色階梯前，跟著人群一起向最後五秒倒數。','前往冬夜倒數','event:countdown');break
    case 'boat':task(id,'一槳劃開小橋的倒影，回頭看，湖面又慢慢合攏。','沿湖划一圈','event:boat');break
    case 'museum':museum();break
@@ -303,6 +284,7 @@ export function makeTown(api){
   toast(message+(newMark?'　＋$3':''),emblem(id))
  }
  function command(op,a,b){
+  if(local.command(op,a,b))return
   const ny=c(),s=state()
   switch(op){
    case 'map':map();break

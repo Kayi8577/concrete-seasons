@@ -242,7 +242,7 @@ function farm(i,meta={}){
  if(stage===1)sfx('water')
 }
 function interact(id,meta){
- if(town.away()){sfx('open');town.visit(id);return}
+ if(town.away()){sfx('open');town.visit(id,meta);return}
  if(id.startsWith('bed')){farm(+id.slice(3),meta);return}
  if(id.startsWith('decor')){record(+id.slice(-1));return}
  if(id==='cat'){

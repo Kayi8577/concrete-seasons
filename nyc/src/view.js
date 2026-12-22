@@ -1,3 +1,4 @@
+import {room,roomNames} from './rooms.js'
 import * as T from 'three'
 import {makeRide} from './rides.js'
 import {citySeason} from './atlas.js'
@@ -20,7 +21,7 @@ export function view(canvas){
  sun.shadow.mapSize.set(2048,2048);sun.shadow.normalBias=.025;sun.shadow.bias=-.00022
  const sky=new T.HemisphereLight('#fff9fa','#ffb1a1',1.85)
  const rim=new T.DirectionalLight('#ade3ff',.64);rim.position.set(5,4,-8)
- scene.add(sun,sky,rim)
+ scene.add(sun,sun.target,sky,rim)
  scene.fog=new T.Fog('#ffe7ca',37,54)
  const upstairs=group(scene)
  const city=makeCity(upstairs),roof=makeRoof(upstairs),crops=makeCrops(upstairs),effects=weather(scene)
@@ -33,7 +34,7 @@ export function view(canvas){
   scene.add(actor.root);actor.shade=blob(scene,x,z,w,w*.79,.48,.045)
  }
  const home=Object.entries(npcs).map(([kind,a])=>({kind,x:a.root.position.x,z:a.root.position.z,yaw:a.baseAngle}))
- let area=null,activeKey='',ride=null
+ let area=null,activeKey='',ride=null,islandCache=null
  const flags={drop:0,splash:false,washing:false}
  function release(root){
   root.traverse(obj=>{if(obj.material?.map&&!obj.material.map.userData.keep)obj.material.map.dispose()})
@@ -42,13 +43,26 @@ export function view(canvas){
  function locate(id,season){
   const key=id+'-'+season
   if(key===activeKey)return area
-  if(area)release(area.root)
+  if(area){
+   if(activeKey==='island-'+season && roomNames[id]){
+    islandCache=area
+    area.root.removeFromParent()
+   }else release(area.root)
+  }
+  if(islandCache && (islandCache.season!==season || id!=='island'&&!roomNames[id])){
+   release(islandCache.root);islandCache=null
+  }
   area=null;activeKey=key
   flags.splash=false;flags.washing=false;flags.drop=0
   if(id!=='roof'){
    const maker={island,park:centralPark,manhattan,times:square}[id]
-   area=maker?maker(season):['queens','brooklyn'].includes(id)?brookQueens(id,season):bronxStaten(id,season)
-   scene.add(area.root)
+   if(id==='island'&&islandCache){area=islandCache;islandCache=null}
+   else area=roomNames[id]?room(id):maker?maker(season):['queens','brooklyn'].includes(id)?brookQueens(id,season):bronxStaten(id,season)
+   if(area.indoors){
+    const shadow=blob(area.root,0,.4,23,16,.68,-.88)
+    shadow.renderOrder=-1
+   }
+   area.season=season;scene.add(area.root)
   }
   upstairs.visible=!area
   for(let a of Object.values(npcs))a.root.visible=a.shade.visible=false
@@ -74,7 +88,8 @@ export function view(canvas){
  function pose(){
   const aspect=width/height
   span=Math.max(14.2,Math.min(17.3,22.6/aspect))/cam.zoom
-  if(area&&aspect<.78)span*=1+Math.min(.21,(.78-aspect)*.64)
+  if(area?.indoors)span=Math.max(11.95,13.65/aspect)*1.27/cam.zoom
+  else if(area&&aspect<.78)span*=1+Math.min(.21,(.78-aspect)*.64)
   let h=span*.5,w=h*aspect
   Object.assign(camera,{left:-w,right:w,top:h,bottom:-h});camera.updateProjectionMatrix()
   const {yaw,pitch,x,y,z}=cam
@@ -91,6 +106,7 @@ export function view(canvas){
  }
  function render(t,s,train,celebrate=false){
   pose()
+  sun.position.x=cam.x-9;sun.target.position.x=cam.x
   if(ride){
    const {spec}=ride;ride.update(spec.progress,clamp((s.time-1040)/119),spec.reverse)
    renderer.render(ride.scene,ride.camera);return
@@ -100,7 +116,7 @@ export function view(canvas){
   const night=clamp((s.time-1040)/119),dusk=clamp(1-Math.abs(s.time-1050)/170),overcast=s.rain
   sky.color.set(overcast?'#d6e7ff':'#fff9fa').lerp(new T.Color('#8599f9'),night)
   sky.groundColor.set('#ffc6ba').lerp(new T.Color('#a274ae'),night)
-  sky.intensity=1.83-night*.52
+  sky.intensity=area?.indoors?2:1.83-night*.52
   sun.color.set('#ffebbd').lerp(new T.Color('#ff9a59'),dusk).lerp(new T.Color('#849cf8'),night)
   sun.intensity=(overcast?1.3:2.2)-night*.63
   rim.intensity=.54+night*.25
@@ -124,7 +140,7 @@ export function view(canvas){
    area.update(t,night,flags)
   }else roof(t,s.season,night,celebrate)
   city(t,night,dusk,s.season,s.rain,area?null:train,s.ny?.here==='island')
-  effects(t,s,night,celebrate)
+  effects(t,s,night,celebrate,cam.x,area?.indoors)
   renderer.render(scene,camera)
  }
  // Reuse each rig for a small portrait under studio lights.

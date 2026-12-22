@@ -1,12 +1,13 @@
 // Walk in the x/z plane. The supplied rectangles already include body clearance.
 // Their edges are legal routes, even through an aisle narrower than a grid cell.
-const X = 8.12, Z = 5.84
+const standard = {X:8.12,Z:5.84}
 const EPS = 1e-9
 const clamp = (v, low, high) => Math.max(low, Math.min(v, high))
-const onRoof = ({x,z}) => ({x:clamp(x,-X,X), z:clamp(z,-Z,Z)})
+const inBounds = ({x,z},{X,Z}) => ({x:clamp(x,-X,X), z:clamp(z,-Z,Z)})
 const distance = (a,b) => Math.hypot(a.x-b.x, a.z-b.z)
 
-export function free({x,z}, blocks) {
+export function free({x,z}, blocks, bounds = blocks.bounds || standard) {
+  const {X,Z}=bounds
   if (!(Math.abs(x) <= X && Math.abs(z) <= Z)) return false
   for (const b of blocks) {
     if (Math.abs(x-b.x) < b.w/2-EPS && Math.abs(z-b.z) < b.d/2-EPS) return false
@@ -34,12 +35,13 @@ function visible(a,b,rects) {
 
 // Shortest walks turn only at corners. The closest usable spot to a blocked
 // click can also lie midway down an edge or where two overlapping edges meet.
-function candidates(goal,blocks,rects) {
+function candidates(goal,blocks,rects,limits) {
+  const {X,Z}=limits
   const bounds=[...rects,{left:-X,right:X,top:-Z,bottom:Z}]
   const points=[]
   function add(x,z) {
     const p={x,z}
-    if (free(p,blocks) && !points.some(q=>Math.abs(q.x-x)<EPS && Math.abs(q.z-z)<EPS)) points.push(p)
+    if (free(p,blocks,limits) && !points.some(q=>Math.abs(q.x-x)<EPS && Math.abs(q.z-z)<EPS)) points.push(p)
   }
   add(goal.x,goal.z)
   for (const r of bounds) {
@@ -58,23 +60,23 @@ function candidates(goal,blocks,rects) {
   return points
 }
 
-export function route(from,to,blocks) {
-  const goal=onRoof(to)
-  let start=onRoof(from)
+export function route(from,to,blocks,limits=blocks.bounds || standard) {
+  const goal=inBounds(to,limits)
+  let start=inBounds(from,limits)
   const rects=blocks.map(b=>({
     left:b.x-b.w/2, right:b.x+b.w/2, top:b.z-b.d/2, bottom:b.z+b.d/2
   }))
   // A layout change can leave a saved position inside furniture.
-  if (!free(start,blocks)) {
-    const exits=candidates(start,blocks,rects)
+  if (!free(start,blocks,limits)) {
+    const exits=candidates(start,blocks,rects,limits)
     if (!exits.length) return []
     start=exits.reduce((p,q)=>distance(start,p)<=distance(start,q)?p:q)
   }
   const recovery=distance(start,from)>EPS?[start]:[]
   if (distance(start,goal)<=EPS) return recovery
-  if (free(goal,blocks) && visible(start,goal,rects)) return recovery.concat(goal)
+  if (free(goal,blocks,limits) && visible(start,goal,rects)) return recovery.concat(goal)
 
-  const nodes=[start,...candidates(goal,blocks,rects).filter(p=>distance(p,start)>EPS)]
+  const nodes=[start,...candidates(goal,blocks,rects,limits).filter(p=>distance(p,start)>EPS)]
   const costs=nodes.map(()=>Infinity), parents=nodes.map(()=>-1)
   const gap=nodes.map(p=>distance(p,goal)), closest=Math.min(...gap)
   const visited=new Uint8Array(nodes.length)

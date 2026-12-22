@@ -228,3 +228,41 @@ summary{font-size:14px;margin:9px 0 4px;cursor:pointer;color:var(--teal)}
  .cityBack span{display:none}
 }
 @media(max-width:650px){#tr .cityBack+[data-do=photo]{display:none}}
+/* Street signs, quick access to neighbors and a walkable Main Street. */
+#neighbors{position:absolute;left:50%;translate:-50% 0;bottom:max(139px,calc(5.1vw + 72px));display:flex;gap:7px;white-space:nowrap;min-height:42px;background:#ffda83;color:#433223;box-shadow:inset 0 -3px #eab654,0 3px #753f29,0 4px 10px #3221104a;border:2px solid #3a3027;padding:4px 13px;border-radius:22px;font-size:15px;font-weight:800}
+#neighbors svg:last-child{width:15px}
+#hud:has(#tip:not(:empty)) #neighbors{visibility:hidden}
+#notes .waypoint{min-height:32px;padding:4px 9px;width:auto;height:auto;border-radius:18px;font-size:13px;line-height:1.15;gap:4px}
+#notes .waypoint span{display:block}
+#notes .waypoint svg{width:22px}
+#notes .waypoint.localPin{color:#fef3d2;background:#215248;border-color:#233f38;min-height:27px;font-size:12px}
+#notes .waypoint.frontDoor{background:#ffe19b}
+#notes .waypoint:is(.pointLeft,.pointRight){width:40px;height:40px;padding:2px}
+#notes .waypoint:is(.pointLeft,.pointRight) span{display:none}
+#notes .waypoint:is(.pointLeft,.pointRight) svg{width:27px}
+#card .errandRow{justify-content:flex-start;text-align:left;gap:14px;min-height:65px}
+.errandRow span{flex:1}.errandRow small,.routeSteps small{opacity:.81;display:block;font-size:13px;line-height:1.57}
+.errandRow img{width:49px;height:49px;border-radius:50%;border:2px solid #604331}
+.routeSteps{list-style:none;padding:6px 0;margin:8px 0}
+.routeSteps li{display:flex;gap:12px;align-items:center;padding:7px 10px;border-left:3px solid #d2b484;margin:0 0 0 13px}
+.routeSteps b{display:grid;place-items:center;width:27px;height:27px;background:#f6d894;border-radius:50%;margin-left:-25px;color:#3a3028}
+.routeSteps li.checked b{background:#236255;color:#fff8dc}
+.routeSteps li.target{background:#ffe6ac;border-radius:0 15px 15px 0;color:#124c40}
+.riStops .grid{margin-top:5px;gap:7px}
+#card .riStops h3{margin-top:12px;display:flex;gap:7px;align-items:center}
+.riStops h3:after{content:"";flex:auto;height:1px;background:#c7ad7b}
+.riStops .site{min-height:40px;padding:7px 10px;font-size:14px}
+.site.taskSite:after{content:"";background:#ffbf42;rotate:45deg;width:8px;height:8px;border:1px solid #9a552f;margin-left:auto}
+@media(max-width:900px){#neighbors{bottom:116px;font-size:14px}}
+@media(max-width:620px){
+ #neighbors{bottom:max(106px,calc(94px + env(safe-area-inset-bottom)));font-size:13px;gap:5px;min-height:41px;padding:4px 10px}
+ #notes .waypoint{font-size:11.5px;padding:4px 6px;gap:3px}
+ #notes .waypoint svg{width:18px}
+ #notes .waypoint.localPin{font-size:11px;min-height:24px}
+ #goal{letter-spacing:0}
+}
+@media(max-height:530px){#neighbors{bottom:79px;min-height:32px;font-size:12px;padding:3px 9px}#neighbors svg{width:20px}}
+#notes .waypoint.doorArrow{padding:6px 9px;background:#235047;color:#fff7da;border-color:#1c3831}
+#notes .doorArrow::after{display:none}
+#notes .waypoint.doorArrow span{display:none}
+#notes .doorArrow svg{width:21px}

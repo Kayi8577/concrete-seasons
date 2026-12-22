@@ -12,7 +12,8 @@ export function weather(scene){
  })
  const decorations=[]
  let last='',start=-50
- return (time,s,night,party)=>{
+ return (time,s,night,party,x=0,indoors=false)=>{
+  petals.position.x=x;petals.visible=!indoors||party
   lights.forEach((l,i)=>{l.intensity=night*(i===0?9:6)})
   const tracks=s.ny&&s.ny.here!=='roof'?[]:s.tracks
   tracks.forEach(({choice},i)=>{

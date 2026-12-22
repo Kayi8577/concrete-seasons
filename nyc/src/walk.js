@@ -1,3 +1,4 @@
+import {doors,roomNames} from './rooms.js'
 import * as T from 'three'
 import {citySeason} from './atlas.js'
 import {view} from './view.js'
@@ -23,7 +24,7 @@ export function walk(canvas,io){
  const byId=Object.fromEntries(targets.map(a=>[a.id,a]))
  const blocks=[...permanent,...targets.filter(o=>o.type==='npc').map(o=>rect(o.x,o.z,o.id==='cat'?1.17:1.65,o.id==='cat'?1.17:1.52))]
  const roofTargets=targets.slice(),roofBlocks=blocks.slice()
- let district='',locationKey='',spawn={x:-.88,z:.86}
+ let inside='',district='',locationKey='',spawn={x:-.88,z:.86}
  const aim=new T.Mesh(new T.RingGeometry(.319,.365,40),new T.MeshBasicMaterial({color:0xfff4ae,side:T.DoubleSide,transparent:true,opacity:.95}))
  aim.rotation.x=-PI/2;aim.visible=false;v.scene.add(aim)
  const glow=new T.Mesh(new T.TorusGeometry(.48,.024,5,42),new T.MeshBasicMaterial({color:0xffdb63}))
@@ -35,9 +36,11 @@ export function walk(canvas,io){
  const above=a=>a.h??(a.type==='crop'?(io.state().plots[a.i].stage===3?io.state().plots[a.i].crop==='sunflower'?2.08:1.44:.69):a.id==='cat'?1:a.id==='studio'?2.1:a.type==='npc'?2.14:a.type==='decor'?1.88:1.49)
  function sync(){
   const s=io.state()
-  const next=s.ny?.here||'roof',season=citySeason(s)
+  if(s.ny?.here!=='island')inside=''
+  const next=inside||s.ny?.here||'roof',season=citySeason(s)
   const key=next+'-'+season
   if(key!==locationKey){
+   const keep=next===district&&district!=='roof'&&{x:pos.x,z:pos.z}
    const area=v.locate(next,season)
    district=next;locationKey=key
    stop();pan=null;act=null;partyEnd=0;glow.visible=false
@@ -47,8 +50,10 @@ export function walk(canvas,io){
    targets.splice(0,targets.length,...(area?[...area.spots,...locals]:roofTargets))
    for(let a of targets)byId[a.id]=a
    blocks.splice(0,blocks.length,...(area?[...area.blocks,...locals.map(a=>rect(a.x,a.z,a.id==='cat'?1.05:1.37,a.id==='cat'?.94:1.23))]:roofBlocks))
-   resetCam();hero.rotation.y=.165;pos.set(spawn.x,next==='park'?.107:.03,spawn.z)
-   Object.assign(cam,{x:0,z:0,y:1.89,yaw:goalAngle,pitch:goalPitch,zoom})
+   blocks.bounds=inside?{X:5.6,Z:3.64}:next==='island'?{X:31,Z:5.84}:undefined
+   const at=keep||spawn
+   resetCam();hero.rotation.y=.165;pos.set(at.x,next==='park'?.107:.03,at.z)
+   Object.assign(cam,{x:pos.x,z:0,y:1.89,yaw:goalAngle,pitch:goalPitch,zoom})
   }
   v.crops(s.plots)
   if(next==='roof')blocks.length=roofBlocks.length
@@ -56,6 +61,24 @@ export function walk(canvas,io){
    const [x,z]=rewardPos[i];blocks.push(rect(x,z,[4.34,3.1,3.06,4.5][i],[1,1.67,1.43,1][i]))
   }
   if(!free(pos,blocks)){let q=route(pos,pos,blocks)[0];if(q){pos.x=q.x;pos.z=q.z}}
+ }
+ function jump(id){
+  const a=byId[id]
+  if(!a)return false
+  stop();resetCam()
+  const last=route(pos,a,blocks).at(-1)
+  if(last){pos.x=last.x;pos.z=last.z}
+  hero.rotation.y=.18
+  cam.x=pos.x;cam.z=0
+  return true
+ }
+ function enter(id){
+  if(district==='island'&&Object.hasOwn(doors,id)){inside=doors[id];sync()}
+ }
+ function leave(){
+  if(!inside)return
+  const door=Object.keys(doors).find(id=>doors[id]===inside)
+  inside='';sync();jump(door)
  }
  function project(id){let a=byId[id];return a?center(a,above(a)+(a.type==="crop"?.22:.09)):null}
  function pick(x,y){
@@ -128,7 +151,7 @@ export function walk(canvas,io){
     if(free({x:pos.x,z:pos.z+dz},blocks))pos.z+=dz
     speed=1
    }else if(path.length){
-    let left=dt*5.53
+    let left=dt*(district==='island'&&path.length&&dist(pos,path.at(-1))>7?9:5.53)
     while(path.length&&left>0){
      const d=dist(pos,path[0]),m=Math.min(left,d)
      dx=path[0].x-pos.x;dz=path[0].z-pos.z
@@ -156,7 +179,7 @@ export function walk(canvas,io){
   const dt=Math.min(.075,(now-last)/1000);last=now;elapsed+=dt
   step(dt)
   if(!manual){
-   let rangeX=clamp(9.75-innerWidth/v.scale*.435,0,7.65)
+   let rangeX=inside?clamp(6.65-innerWidth/v.scale*.5,0,4.25):district==='island'?clamp(32.5-innerWidth/v.scale*.39,23,29.4):clamp(9.75-innerWidth/v.scale*.435,0,7.65)
    focus.x=clamp(pos.x,-rangeX,rangeX)
    focus.z=clamp((zoom-1)*pos.z*1.45,-3.6,3.6)
   }
@@ -183,7 +206,8 @@ export function walk(canvas,io){
    if(Math.hypot(dx,dy)<6&&!pan.drag)return
    pan.drag=true;manual=true
    dx/=v.scale;dy/=v.scale*Math.sin(cam.pitch)
-   focus.x=clamp(pan.x0-dx*Math.cos(cam.yaw)-dy*Math.sin(cam.yaw),-7.2,7.2)
+   const limit=district==='island'?29.4:inside?4.75:7.2
+   focus.x=clamp(pan.x0-dx*Math.cos(cam.yaw)-dy*Math.sin(cam.yaw),-limit,limit)
    focus.z=clamp(pan.z0+dx*Math.sin(cam.yaw)-dy*Math.cos(cam.yaw),-4.5,4.5)
   }else if(!photo&&!io.busy()&&e.pointerType==='mouse'){
    const target=pick(e.clientX,e.clientY)
@@ -202,16 +226,16 @@ export function walk(canvas,io){
   const a=pick(e.clientX,e.clientY)
   if(a){go(a.id);return}
   const q=v.ground(e.clientX,e.clientY)
-  if(Math.abs(q.x)>9.4||Math.abs(q.z)>6.74)return
+  if(!q||Math.abs(q.x)>(district==='island'?32.4:9.4)||Math.abs(q.z)>6.74)return
   stop();manual=false;path=route(pos,q,blocks)
   if(path.length){let p=path.at(-1);aim.position.set(p.x,.052,p.z);aim.visible=true}
  })
  canvas.addEventListener('wheel',e=>{e.preventDefault();zoomBy(-Math.sign(e.deltaY)*.12)},{passive:false})
  function zoomBy(d){zoom=clamp(zoom+d,.85,photo?2.55:1.81)}
  function resetCam(){
-  zoom=district==='island'?.957:district==='times'?.948:1;manual=false
-  goalAngle={island:.229,manhattan:.176,times:.081,park:.25,staten:.177}[district]??.279
-  goalPitch=district==='island'?.543:district==='times'?.566:.551
+  zoom=inside?1.27:district==='island'?.9:district==='times'?.948:1;manual=false
+  goalAngle=inside?.12:{island:.229,manhattan:.176,times:.081,park:.25,staten:.177}[district]??.279
+  goalPitch=inside?.69:district==='island'?.543:district==='times'?.566:.551
  }
  function onkey(e){
   const k=e.key.toLowerCase()
@@ -230,13 +254,13 @@ export function walk(canvas,io){
  addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()))
  addEventListener('blur',()=>{keys.clear();pan=null})
  sync();requestAnimationFrame(frame)
- return {go,stop,sync,animate,project,zoomBy,resetCam,portrait:v.portrait,
+ return {jump,enter,leave,avatar(){return center(pos,1.47)},get room(){return inside},get dragging(){return !!pan?.drag},go,stop,sync,animate,project,zoomBy,resetCam,portrait:v.portrait,
   flags:v.flags,travel:v.travel,targets,
   lookAt(x,z,amt=1.22){manual=true;focus={x,z};zoom=amt},
   partyFor(duration){partyEnd=elapsed+duration},
   get locked(){return Boolean(act)},get moving(){return Boolean(path.length||task)},
   party(){partyEnd=elapsed+5.2},
-  reset(){stop();act=null;partyEnd=0;hero.rotation.y=.15;sync();pos.set(spawn.x,district==='park'?.107:.03,spawn.z);resetCam();sync()},
+  reset(){inside='';stop();act=null;partyEnd=0;hero.rotation.y=.15;sync();pos.set(spawn.x,district==='park'?.107:.03,spawn.z);resetCam();sync()},
   photo(active){photo=active;stop();if(active){manual=true;focus={x:cam.x,z:cam.z}}else resetCam()},
   rotate(d){goalAngle=clamp(goalAngle+d,-.49,.78)},
   capture(){v.render(elapsed,io.state(),null,elapsed<partyEnd);return canvas.toDataURL('image/png')},

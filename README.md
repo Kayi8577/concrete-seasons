@@ -8,6 +8,7 @@ A cozy, fully-offline life-simulation game set in **Harbor Point**, a fictional 
 
 Select **Explore in 3D** on the title screen, or visit New York Radio from the farm menu. Ride the Roosevelt Island Tram, take a ferry across the harbor, and record sounds in eight neighborhoods. Return to the rooftop to grow produce, meet the neighbors and mix your own four-season radio album. The 3D adventure is in Traditional Chinese and requires WebGL 2. Harbor Point remains playable in English without WebGL.
 
+- Explore all 14 Roosevelt Island stops on foot or by free Red Bus. Walk into a riverside apartment, a grocer, a diner or the library. Meet Jun, Mina and Theo through three errands. Seven other neighborhoods each have a local story to publish.
 - Choose **Solo trip** to explore without using a farm slot. If you later choose a farm with no city progress, **Start with my solo trip** copies that adventure into your farm. The solo trip stays separate.
 - A new linked trip starts in the farm's season. Your first farm harvest gives you a tomato to take to the rooftop. The farm clock pauses while you're away.
 - Each farm earns **$15 per first neighborhood recording** and **$30 per first seasonal broadcast**. Check Journal → Discoveries for postcards. Replaying a tune or resetting the city keeps your farm's existing rewards.
