@@ -6,6 +6,7 @@ import {cityMorning} from './cityClock.js'
 import {doors} from './rooms.js'
 import {candy} from './mementos.js'
 import {lives} from './lives.js'
+import {musicCue} from './musicScore.js'
 
 const name=id=>localNames[id]
 const title=e=>e.role?.[0]||e.item?.[0]||e.title[0]
@@ -96,7 +97,7 @@ export function makeNews(api,full,btn){
    (scene.attending&&promised(ny(),e)&&e.favor&&!favorReady(ny(),e)?full('newsFavor:'+e.token,'幫他們完成委託','gold'):'')+
    (e.district===ny().here?full('profile:'+speaker,'看看'+name(speaker)+'現在的生活',''):full('select:'+e.district,'前往'+places[e.district][0],''))
   modal('townScene',name(speaker),(scene.recounting?'親口轉述　·　':'')+e.title[0]+'　·　'+dayName(e.date),speaker,
-   '<p aria-live="polite">'+line+'</p><div class="responses">'+(more?'':'<small class="recall">'+pair(e)+'　·　'+outcome+(remembers(ny(),e)?'<br>✓ 這一天，你們在一起。':'')+'</small>')+actions+'</div>',false,mood)
+   '<p aria-live="polite">'+line+'</p><div class="responses">'+(more?'':'<small class="recall">'+pair(e)+'　·　'+outcome+(remembers(ny(),e)?'<br>✓ 這一天，你們在一起。':'')+'</small>')+actions+'</div>',false,mood,musicCue({kind:e.kind}))
  }
  function showFavor(){
   const e=favor?.e
@@ -104,7 +105,7 @@ export function makeNews(api,full,btn){
   const steps=favorSteps(ny(),e),ready=favorReady(ny(),e)
   modal('townFavor',name(e.lines[0][0]),e.title[0]+'　·　'+labels[e.meet],e.lines[0][0],
    favorBoard(e,steps,btn)+(ready?'<p class="sub">✓ 已幫兩人準備好。回到對話，就能完成委託。</p>':'')+
-   full('newsFavorReset','重新開始')+full('newsFavorBack','回到對話','gold'))
+   full('newsFavorReset','重新開始')+full('newsFavorBack','回到對話','gold'),false,null,musicCue({kind:e.kind}))
  }
  function command(op,a){
   if(op==='newsRequest'){

@@ -2,6 +2,10 @@
 
 The checked-in `index.html` is a complete offline game. It runs on its own or inside the [Harbor Point game](../README.md). Open it with a WebGL 2 browser. A direct visit to the hosted New York page also installs the full offline bundle. On iPhone, open the Home Screen app once while connected and check the title screen's green offline-ready message before riding the subway. Scenes, icons, recordings and music are generated locally. Three.js is distributed under the [MIT license](THREE-LICENSE.txt), also embedded in the bundle.
 
+### 音樂
+
+開啟「聲音」後，八個街區各有自己的循環主題。居民故事依友情、親密、沉思、希望和道別五種情緒選曲；十二場活動各有獨立配樂，進入活動玩法後繼續播放，結束對話或離開場地會切回所在地的音樂。切換時淡入淡出。所有曲子由 `src/music_cues.json` 的原創音符資料在本機合成，離線可以播放。iPhone 第一次點畫面後才會啟動聲音；選單可隨時關閉。
+
 ## 街坊的一天
 
 八區各有三間住宅、三間商店、三間餐廳和七位居民。加上羅斯福島的圖書館，全市共 73 間可進入的室內空間。居民與室友同住，會在不同時間出門，走去工作、吃午餐、逛街和散步。

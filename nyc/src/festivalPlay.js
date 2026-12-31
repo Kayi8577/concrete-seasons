@@ -70,6 +70,7 @@ export function playFestival(api,config,done){
  const count=get('#secondsLeft')
  let screen,paused=true,closed=false,last=0,frameId,stroke=null,remaining=.8
  api.close();api.lock(true);api.engine.stop();api.engine.flags.festivalPlay=true
+ api.sound.setCue('festival/'+key)
  document.getElementById('hud').inert=true
  document.body.append(root)
  function clearHeld(){

@@ -6,6 +6,7 @@ import {calendar,districts,pairOf} from '../src/townlife.js'
 import {newCity} from '../src/atlas.js'
 import {valid} from '../src/story.js'
 import {validProgress} from '../src/favorRules.js'
+import {musicCue} from '../src/musicScore.js'
 
 const solution=f=>{
  if(f.mode!=='route')return f.answer
@@ -49,6 +50,7 @@ try{
   await page.evaluate(id=>Q.interact(id),issuer)
   await page.waitForSelector('#card[data-dialog="neighbor"]')
   await button('newsScene:'+event.token).tap()
+  assert.equal(await page.evaluate(()=>Q.sound.cue),musicCue({kind:event.kind}))
   for(let i=1;i<event.lines.length;i++)await button('newsNext').tap()
   assert.equal(await page.evaluate(()=>Q.state().ny.cash),before,'dialogue alone does not pay an accepted favor')
   await button('newsFavor:'+event.token).tap()

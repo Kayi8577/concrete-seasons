@@ -1,3 +1,5 @@
+import {musicCues,renderMusicCue} from './musicScore.js'
+
 // "Across the Aerials" — an original rooftop waltz in four eight-bar sections.
 // Each row has an upright bass note, a left-to-right voicing and six swung eighths.
 // A dash holds the preceding melody note. Spaces let the other players answer.
@@ -61,6 +63,8 @@ const bounded = (x,high) => Math.max(0, Math.min(high, x|0))
 export class RadioAudio {
   constructor() {
     this.enabled = false
+    this.cue = null
+    this.cueCache = new Map()
     this.season = this.period = this.voices = this.step = 0
     this.rain = false
     this.visibility = () => this._update()
@@ -71,6 +75,43 @@ export class RadioAudio {
     this.period = bounded(period,2)
     this.voices = bounded(voices,4)
     this.rain = !!rain
+  }
+
+  setCue(id) {
+    if (id && !musicCues[id]) return false
+    if (this.cue === id) return true
+    this.cue = id
+    if (this.ctx) this._switchCue(id)
+    return true
+  }
+
+  _switchCue(id) {
+    const c=this.ctx,t=c.currentTime
+    this.music.gain.cancelScheduledValues(t)
+    this.music.gain.setTargetAtTime(id?.08:1,t,.26)
+    if(this.cueAudio){
+      const {source,gain}=this.cueAudio
+      gain.gain.setTargetAtTime(0,t,.16)
+      source.stop(t+1)
+      this.cueAudio=null
+    }
+    if(!id)return
+    let buffer=this.cueCache.get(id)
+    if(!buffer){
+      const samples=renderMusicCue(id)
+      buffer=c.createBuffer(1,samples.length,22050)
+      buffer.copyToChannel(samples,0)
+      this.cueCache.set(id,buffer)
+      if(this.cueCache.size>3)this.cueCache.delete(this.cueCache.keys().next().value)
+    }
+    const source=c.createBufferSource(),gain=c.createGain()
+    source.buffer=buffer;source.loop=true
+    gain.gain.value=0
+    source.connect(gain).connect(this.cueBus)
+    source.onended=()=>{source.disconnect();gain.disconnect()}
+    source.start(t)
+    gain.gain.setTargetAtTime(.58,t,.18)
+    this.cueAudio={source,gain}
   }
 
   // Called from a gesture. Muting and backgrounding both put the device to sleep.
@@ -98,6 +139,8 @@ export class RadioAudio {
     clearTimeout(this.sleepTimer)
     this.ctx?.close?.().catch(() => {})
     this.ctx = null
+    this.cueAudio = null
+    this.cueCache.clear()
     this.active = this.enabled = false
   }
 
@@ -141,8 +184,10 @@ export class RadioAudio {
     limiter.release.value = .24
     limiter.connect(this.output)
     this.music = c.createGain()
+    this.cueBus = c.createGain()
     this.fx = c.createGain()
     this.music.connect(limiter)
+    this.cueBus.connect(limiter)
     this.fx.connect(limiter)
 
     // A short stereo room with a soft top end and a little pre-delay.
@@ -159,6 +204,7 @@ export class RadioAudio {
     room.buffer = impulse
     send.gain.value = .22
     this.music.connect(send)
+    this.cueBus.connect(send)
     this.fx.connect(send)
     send.connect(room).connect(limiter)
 
@@ -180,6 +226,7 @@ export class RadioAudio {
     }
     this.wind = breeze(260,-.26,0)
     this.rainfall = breeze(2600,.3,1.37)
+    if(this.cue)this._switchCue(this.cue)
   }
 
   _pan(input, pan, bus) {
@@ -296,10 +343,11 @@ export class RadioAudio {
   }
 
   _duck(time,duration) {
-    const level = this.music.gain
-    level.cancelScheduledValues(time)
-    level.setTargetAtTime(.32,time,.035)
-    level.setTargetAtTime(1,time+duration,.38)
+    for(const [level,normal] of [[this.music.gain,this.cue?.08:1],[this.cueBus.gain,1]]){
+      level.cancelScheduledValues(time)
+      level.setTargetAtTime(normal*.32,time,.035)
+      level.setTargetAtTime(normal,time+duration,.38)
+    }
   }
 
   note(index,season=this.season) {

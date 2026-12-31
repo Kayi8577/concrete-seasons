@@ -13,6 +13,8 @@ import {dayName,cityDay} from './letters.js'
 import {citySeason,ensureCity,labels,sounds,places,localNames} from './atlas.js'
 const art=id=>nyArt(id)||oldArt(id)
 import {RadioAudio} from './audio.js'
+import {musicCue} from './musicScore.js'
+import {eventOn} from './festivals.js'
 import {walk} from './walk.js'
 import {fresh,valid,episodes,seasons,crops,people,names,goal,complete,missing,deliver,tick,tend,rest,broadcast} from './story.js'
 
@@ -63,7 +65,7 @@ if(host?.linked&&!host.data&&!recovered){
  if(host.harvest)s.bag.tomato=1
 }
 let tipToken,trackTimer,wakeTimer
-let photo=false,current='',seed=null,tool='hand',request=goal(s),playback=0,mix=[],choice=0,locked=false
+let photo=false,current='',modalMusic=null,seed=null,tool='hand',request=goal(s),playback=0,mix=[],choice=0,locked=false
 const tools=['hand','seeds','can','basket','radio'],toolNames=['互動','種子','澆水壺','收成籃','屋頂電台']
 const ep=()=>episodes[s.season]
 const date=()=>s.ny.here!=='roof'&&s.ny.cityDay?dayName(cityDay(s.ny)).split('　')[1]:seasons[citySeason(s)]+'季　'+pad(s.day)+' 日'
@@ -142,7 +144,13 @@ function float(id,label,which){
 function refresh(save=true){
  engine.sync();hud()
  sound.scene({season:citySeason(s),period:s.time<720?0:s.time<1040?1:2,rain:s.rain&&s.season!==3,voices:s.tracks.length})
+ sound.setCue(current?modalMusic:streetMusic())
  if(save)saveCity()
+}
+function streetMusic(){
+ if(!town.away())return null
+ const festival=eventOn(cityDay(s.ny))
+ return musicCue({district:s.ny.here,festival:festival?.district===s.ny.here?festival.key:null})
 }
 let savedAt=s.time
 function saveCity(){
@@ -162,14 +170,17 @@ function stopPlayback(){
 function close(){
  stopPlayback()
  current='';$('hud').inert=false;$('layer').hidden=true;$('card').replaceChildren()
+ modalMusic=null;sound.setCue(streetMusic())
 }
-function modal(id,title,caption,artwork,content,wide=false,mood){
+function modal(id,title,caption,artwork,content,wide=false,mood,cue){
  stopPlayback();engine.stop();$('hover').style.opacity=0
  current=id;$('hud').inert=true;$('layer').hidden=false
  const card=$('card');card.className=wide?'wide':''
  card.dataset.dialog=id
  const character=artwork!=='cat'&&(people[artwork]||residents[artwork]||guestArt(artwork))
  const speaking=character&&['friend','talk','neighbor','scene','reply','visitLine','phone','outCall','planMemory','lifeScene','townScene','festScene','festMemory','festInvite','festFinish','festRead','festAnswered'].includes(id)
+ modalMusic=cue||((speaking&&town.away()&&!id.startsWith('fest'))?musicCue({mood:mood||'calm'}):streetMusic())
+ sound.setCue(modalMusic)
  $('layer').classList.toggle('listening',!!speaking)
  if(speaking)card.classList.add('conversation','speech')
  else if(id==='plan')card.classList.add('conversation')

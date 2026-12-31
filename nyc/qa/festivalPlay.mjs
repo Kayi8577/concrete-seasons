@@ -55,6 +55,7 @@ try{
    await p.evaluate(()=>{Q.command('close');Q.command('ny:festivals')})
   }
   await tap('festPlay:'+key)
+  assert.equal(await p.evaluate(()=>Q.sound.cue),'festival/'+key,key+' has its own activity score')
   const start=()=>p.locator('#festivalPlay [data-start]').tap()
   if(key==='bikes'){
    await snap('intro')

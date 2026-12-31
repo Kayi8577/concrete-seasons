@@ -181,7 +181,7 @@
         harvest:!!farm?.flags?.firstHarvest, quiet:farm?.settings?.sound === false},
         origin, [port2]);
     }, {once:true});
-    frame.src = 'nyc/index.html?v=62#harbor';
+    frame.src = 'nyc/index.html?v=63#harbor';
     loading('Crossing the East River…');
     win.showModal();
     CS.audio.pauseForCity();
