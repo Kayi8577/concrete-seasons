@@ -3,6 +3,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#315e51">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="紐約漫遊">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="nyc-icon.png">
 <title>Concrete Seasons · 紐約漫遊</title><style>*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{--ink:#49332a;--brown:#89543a;--cream:#fff5d8;--dough:#f6dea3;--teal:#205b51;--gold:#ffbf45;--shadow:0 3px 0 #915e3c,0 6px 12px #361e2354;--pad:clamp(14px,2.1vw,36px);--ui:"Avenir Next","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
 body{margin:0;overflow:hidden;color:var(--ink);font:600 16px/1.55 var(--ui);background:#fbeabe;user-select:none;overscroll-behavior:none}
@@ -695,6 +699,8 @@ body:has(#layer.listening:not([hidden])) #hud{visibility:hidden}
  #hud.away #festBanner{grid-area:3/1}
  #hud.away #datePing{grid-area:3/2}
 }
+#install-status{position:fixed;z-index:8;left:50%;bottom:max(108px,calc(88px + env(safe-area-inset-bottom)));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 30px);padding:10px 15px;border-radius:18px;background:#fff9edeb;color:#244b49;font-size:13px;font-weight:750;text-align:center;box-shadow:0 10px 35px #172e3b45;backdrop-filter:blur(12px)}
+#install-status[data-ready=true]{background:#e8fff0ec;color:#175d43}
 </style>
 </head><body>
 <canvas id="world" aria-label="港灣角屋頂花園"></canvas>
@@ -715,11 +721,32 @@ body:has(#layer.listening:not([hidden])) #hud{visibility:hidden}
 <div id="layer" hidden><section id="card" role="dialog" aria-modal="true" aria-labelledby="heading"></section></div>
 <div id="curtain" hidden></div>
 <div id="load"><div><strong>Concrete Seasons</strong><br>紐 約 漫 遊　·　FM 88.6</div></div>
+<div id="install-status" role="status" aria-live="polite" hidden>正在準備離線遊戲…</div>
 <script>
 // A direct visit to the New York chapter installs the same complete offline
 // bundle as Harbor Point. The embedded chapter uses its parent's worker.
-if(parent===window && 'serviceWorker' in navigator && location.protocol.startsWith('http')){
- navigator.serviceWorker.register('../sw.js').catch(()=>{})
+if(parent===window && location.protocol.startsWith('http')){
+ const status=document.getElementById('install-status')
+ status.hidden=false
+ if('serviceWorker' in navigator){
+  navigator.serviceWorker.register('../sw.js').catch(()=>{status.textContent='離線安裝未完成，請保持網路並重開。'})
+  async function checkInstall(){
+   const worker=navigator.serviceWorker.controller
+   if(!worker)return
+   const reply=await new Promise(resolve=>{
+    const channel=new MessageChannel(),timeout=setTimeout(()=>resolve(null),8000)
+    channel.port1.onmessage=({data})=>{clearTimeout(timeout);channel.port1.close();resolve(data)}
+    worker.postMessage({type:'offline-check'},[channel.port2])
+   })
+   status.textContent=reply?.ready?'✓ 紐約漫遊已可離線玩；可加入主畫面。':'離線資料仍在下載，請保持網路。'
+   status.dataset.ready=reply?.ready?'true':'false'
+   if(reply?.ready)setTimeout(()=>{status.hidden=true},6500)
+  }
+  navigator.serviceWorker.addEventListener('controllerchange',checkInstall)
+  navigator.serviceWorker.ready.then(checkInstall).catch(()=>{})
+  addEventListener('pageshow',checkInstall)
+ }else status.textContent='請用 Safari 加入主畫面，並先連網開啟一次。'
+ status.onclick=()=>{if(status.dataset.ready==='true')status.hidden=true}
 }
 function beginRadio(host){
 window.harborLink=host

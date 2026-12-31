@@ -1,6 +1,6 @@
 # New York Radio · 紐約漫遊
 
-The checked-in `index.html` is a complete offline game. It runs on its own or inside the [Harbor Point game](../README.md). Open it with a WebGL 2 browser. A direct visit to the hosted New York page also installs the full offline bundle. On iPhone, open the Home Screen app once while connected and check the title screen's green offline-ready message before riding the subway. Scenes, icons, recordings and music are generated locally. Three.js is distributed under the [MIT license](THREE-LICENSE.txt), also embedded in the bundle.
+The checked-in `index.html` is a complete offline game. It runs on its own or inside the [Harbor Point game](../README.md). Open it with a WebGL 2 browser. The [direct New York link](https://kayi8577.github.io/concrete-seasons/nyc/) opens the 3D game on Roosevelt Island. The parent website also contains a separate pixel-art Harbor Point farm; choosing its save slot opens that older 2D game. On iPhone, add the direct New York page to the Home Screen, open its icon once while connected, and wait for the green offline-ready message before riding the subway. Scenes, icons, recordings and music are generated locally. Three.js is distributed under the [MIT license](THREE-LICENSE.txt), also embedded in the bundle.
 
 ### 音樂
 

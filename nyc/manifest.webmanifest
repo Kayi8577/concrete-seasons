@@ -1,0 +1,12 @@
+{
+  "name": "紐約漫遊 · New York Radio",
+  "short_name": "紐約漫遊",
+  "description": "從羅斯福島出發，離線探索八個紐約街區。",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1d4b57",
+  "theme_color": "#1d4b57",
+  "icons": [{"src":"nyc-icon.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
+}

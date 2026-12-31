@@ -1,7 +1,7 @@
 /* Concrete Seasons — complete local game bundle.
    Installed assets start from the device, including on a weak connection.
    Bump CACHE_VERSION on every release so clients pick up new files. */
-const CACHE_VERSION = 'cs-v63';
+const CACHE_VERSION = 'cs-v64';
 const ASSETS = [
   './',
   './index.html',
@@ -24,6 +24,8 @@ const ASSETS = [
   './js/offline.js',
   './js/radio.js',
   './nyc/index.html',
+  './nyc/manifest.webmanifest',
+  './nyc/nyc-icon.png',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
@@ -124,6 +126,11 @@ self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || !e.request.url.startsWith(self.registration.scope)) return;
   e.respondWith((async () => {
     const cache = await caches.open(CACHE_VERSION);
+    // Safari may keep the trailing-slash URL when adding this chapter to Home Screen.
+    if (new URL(e.request.url).pathname === new URL('./nyc/', self.registration.scope).pathname) {
+      const chapter = await cache.match('./nyc/index.html');
+      if (chapter) return chapter;
+    }
     if (PRELOADED.has(new URL(e.request.url).pathname)) {
       const local = await cache.match(e.request, { ignoreSearch: true });
       if (local) return local;

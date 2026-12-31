@@ -13,11 +13,11 @@ const root=process.argv[2]||sourceRoot
 const output=resolve(sourceRoot,'nyc/qa/output')
 await mkdir(output,{recursive:true})
 let stallLaunch=false
-const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png'}
+const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.webmanifest':'application/manifest+json','.png':'image/png'}
 const server=createServer(async(req,res)=>{
  try{
   const path=new URL(req.url,'http://localhost').pathname.replace(/^\/concrete-seasons\//,'')
-  const file=resolve(root,path||'index.html')
+  const file=resolve(root,path.endsWith('/')?path+'index.html':path||'index.html')
   if(!file.startsWith(root)||file.includes(sep+'.git')||!types[extname(file)])throw Error()
   if(stallLaunch&&(file===resolve(root,'index.html')||file===resolve(root,'nyc/index.html')))await new Promise(resolve=>setTimeout(resolve,5000))
   const body=await readFile(file)
@@ -221,9 +221,12 @@ try {
  console.log('Warm install starts from cache during a stalled connection OK')
  const direct=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true})
  const dp=await direct.newPage();listen(dp)
- await dp.goto(url+'nyc/index.html')
+ await dp.goto(url+'nyc/')
  await dp.waitForFunction(()=>!!navigator.serviceWorker.controller)
- assert(await dp.evaluate(async()=>!!await caches.match(location.href)))
+ await dp.waitForFunction(()=>document.querySelector('#install-status')?.dataset.ready==='true')
+ assert.equal(await dp.evaluate(async()=> (await (await fetch('manifest.webmanifest')).json()).start_url),'./index.html')
+ assert(await dp.evaluate(async()=>!!await caches.match(new URL('nyc/nyc-icon.png',new URL('..',location.href)).href)))
+ assert(await dp.evaluate(async()=>!!await caches.match(new URL('index.html',location.href).href)))
  await direct.setOffline(true)
  await dp.reload()
  await dp.locator('#load[hidden]').waitFor({state:'attached'})
@@ -262,6 +265,17 @@ try {
   await ic.locator('#where strong').waitFor()
   await ios.close()
   console.log('WebKit phone-sized offline Home Screen path OK')
+  const directIos=await safari.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true})
+  const directPage=await directIos.newPage();listen(directPage)
+  await directPage.goto(url+'nyc/')
+  await directPage.waitForFunction(()=>document.querySelector('#install-status')?.dataset.ready==='true',{timeout:30000})
+  await directPage.screenshot({path:resolve(output,'bridge-direct-nyc.jpg'),quality:90})
+  await directIos.setOffline(true)
+  await directPage.reload()
+  await directPage.locator('#load[hidden]').waitFor({state:'attached'})
+  assert.match(await directPage.locator('#where').innerText(),/羅斯福島/)
+  await directIos.close()
+  console.log('WebKit direct New York Home Screen path OK')
  }finally{await safari.close()}
  assert.deepEqual(errors,[])
 } finally {await browser.close();server.close()}

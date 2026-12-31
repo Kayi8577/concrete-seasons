@@ -36,7 +36,7 @@
     const progress = cityProgress(linked ? farm?.newYork : solo);
     $('city-info').textContent = linked
       ? (progress ? progress + '. ' : '') + payment
-      : (progress ? progress + '. ' : '') + 'A solo trip through eight neighborhoods. Saves separately from Harbor Point.';
+      : (progress ? progress + '。' : '') + '從羅斯福島出發，探索八個 3D 紐約街區；進度與像素農場分開保存。';
   }
   function updateTitle() {
     const selected = picker.value;
@@ -45,7 +45,7 @@
       const farm = G.loadSlot(i);
       if (farm) picker.add(new Option('Slot ' + (i+1) + ' · ' + farm.player.name, String(i)));
     }
-    picker.add(new Option('Solo trip', 'solo'));
+    picker.add(new Option('單獨玩 3D 紐約', 'solo'));
     if ([...picker.options].some(o => o.value === selected)) picker.value = selected;
     $('city-label').hidden = picker.hidden = picker.options.length === 1;
     updateInfo();
@@ -181,7 +181,7 @@
         harvest:!!farm?.flags?.firstHarvest, quiet:farm?.settings?.sound === false},
         origin, [port2]);
     }, {once:true});
-    frame.src = 'nyc/index.html?v=63#harbor';
+    frame.src = 'nyc/index.html?v=64#harbor';
     loading('Crossing the East River…');
     win.showModal();
     CS.audio.pauseForCity();
