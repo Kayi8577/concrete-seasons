@@ -1,0 +1,8471 @@
+{
+ "rivendor": {
+  "home": [
+   "shy",
+   "那疊書先別挪。阿珍拿它墊窗戶，河風才吹得進來。",
+   "Leave that pile of books. Jun props the window with them to let the river breeze in."
+  ],
+  "away": [
+   "surprised",
+   "啊，剛過去的纜車裡，有人捧著我們店的紙袋。",
+   "Oh! Someone on that tram has one of our paper bags."
+  ],
+  "work": [
+   "calm",
+   "第一位客人總會把讀完的書帶來交換。",
+   "Our first customer always brings a book to trade."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "請別摺書角",
+   "No Dog-Ears, Please"
+  ],
+  "moments": [
+   {
+    "title": [
+     "書角",
+     "The crease"
+    ],
+    "lines": [
+     [
+      "calm",
+      "借我看一下你手上那本。嗯，八十六頁。",
+      "Let me see your copy. Ah, page eighty-six."
+     ],
+     [
+      "worried",
+      "這個角我壓平三回了，怎麼又翹起來？",
+      "I've smoothed this corner three times. Why won't it lie flat?"
+     ],
+     [
+      "surprised",
+      "摺痕裡有個小字。你幫我念念……「晚安」？",
+      "There's something written in the fold. Read it to me? “Good night”?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "沒看完的那頁",
+     "Where I fell asleep"
+    ],
+    "lines": [
+     [
+      "shy",
+      "阿珍說，我每晚看到這裡就打盹。是她替我記的。",
+      "Jun says this is where I nod off every night. She marked it for me."
+     ],
+     [
+      "sad",
+      "以前我爸也替我留頁。收了他的書店，倒把這事忘了。",
+      "Dad used to save my place too. I'd forgotten that since we closed his shop."
+     ],
+     [
+      "calm",
+      "你說我固執？嗯。那個也像我爸。",
+      "Stubborn, me? Yes. Got that from him too."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "扉頁的租約",
+     "A little lease"
+    ],
+    "lines": [
+     [
+      "happy",
+      "阿珍笑到把茶灑了。我租了這本書的一個角給她。",
+      "Jun laughed so hard she spilled her tea. I leased her a corner of this book."
+     ],
+     [
+      "shy",
+      "租金寫在扉頁，你可別笑啊。",
+      "The rent's on the flyleaf. Promise you won't laugh?"
+     ],
+     [
+      "calm",
+      "一夜一句晚安。鉛筆在這兒。今晚換你。",
+      "One good night per night. Here's a pencil. Your turn tonight."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "兩個人的推理小說",
+     "A mystery for two"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我跟阿珍輪著看同一本推理小說。睡前各猜一次凶手。",
+      "Jun and I take turns reading a mystery. One guess each at bedtime."
+     ],
+     [
+      "shy",
+      "她猜中了三回。我連著兩本都猜是書店老闆。",
+      "She’s got three right. I’ve accused the bookseller two books in a row."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "扉頁上的舊地址",
+     "An old address"
+    ],
+    "lines": [
+     [
+      "sad",
+      "有人把送給摯友的書拿來換了。祝福的話還在。",
+      "Someone traded in a book meant for a dear friend. The inscription’s still there."
+     ],
+     [
+      "worried",
+      "你覺得我該把地址遮掉嗎？怕有人照著找過去。",
+      "Should I cover the address? Someone might go looking for them."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "櫻花樹下的校對",
+     "Proofreading under the cherries"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "沿河走到第三棵櫻花樹，我才想起店門口少寫了一個字！",
+      "Three cherry trees down the river it hit me. I left a word off my shop sign!"
+     ],
+     [
+      "happy",
+      "「請餵店貓」。難怪牠整個下午都趴在門口！",
+      "“Please feed the shop cat.” No wonder she spent all afternoon by the door!"
+     ]
+    ]
+   }
+  ]
+ },
+ "riseller": {
+  "home": [
+   "worried",
+   "車鈴拆了三回，還是啞的。明早怎麼跟船長打招呼呢？",
+   "Took the bell apart three times. How am I going to say hi to the captain tomorrow?"
+  ],
+  "away": [
+   "happy",
+   "船長認得我的鈴聲了。剛才那一聲長笛是回我的。",
+   "The captain knows my bike bell. That long whistle was for me."
+  ],
+  "work": [
+   "calm",
+   "我沿水邊騎來上班，每天都和同一班船打招呼。",
+   "I wave to the same boat on my ride to work."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "過河的暗號",
+   "Signals Across the River"
+  ],
+  "moments": [
+   {
+    "title": [
+     "少了一聲",
+     "One ring short"
+    ],
+    "lines": [
+     [
+      "happy",
+      "叮叮，叮！我跟早班渡輪的船長就這樣打招呼。",
+      "Ding ding, ding! That's how I say hi to the morning ferry captain."
+     ],
+     [
+      "worried",
+      "這星期換了人。按到拇指都痠了，船上也沒人揮手。",
+      "Someone new's on this week. My thumb's sore from ringing and nobody waves."
+     ],
+     [
+      "sad",
+      "連句再見都沒來得及說。",
+      "Never did get to say goodbye."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "灰色外套",
+     "The gray jacket"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "你說長椅上那個人？剛剛用拐杖敲了兩短一長？",
+      "That guy on the bench? You heard him tap twice quick and once slow?"
+     ],
+     [
+      "shy",
+      "天啊，我光認得他的帽子。他退休了。",
+      "Oh, man. I only knew him by his hat. He's retired."
+     ],
+     [
+      "calm",
+      "他說換我帶路，想看看岸上這段河。",
+      "My turn to be the guide, he says. Wants to see the river from shore."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "副船長",
+     "First mate"
+    ],
+    "lines": [
+     [
+      "worried",
+      "借來這輛雙人車，後座的人偏要掌舵。",
+      "Borrowed a tandem. Guess who wants to steer from the back."
+     ],
+     [
+      "happy",
+      "結果一上車他只顧著按鈴。整條河的人都認識他！",
+      "Turns out he just wanted the bell. The whole river knows him!"
+     ],
+     [
+      "calm",
+      "你明早站這裡。聽到兩短一長，記得揮手。",
+      "Stand here tomorrow morning. Two short, one long. Give us a wave."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "陽台限速",
+     "Balcony speed limit"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "我從陽台拿了頭盔往頭上一扣，嘩，沖了個澡！",
+      "I put on the helmet I left on the balcony and whoosh! Instant shower!"
+     ],
+     [
+      "happy",
+      "馬克說，下回我再把它擱花盆底下，他就種薄荷進去。",
+      "Marc says next time I leave it under a flowerpot he’ll plant mint in it."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "學會放手",
+     "Letting go"
+    ],
+    "lines": [
+     [
+      "worried",
+      "小孩學騎車，最難教的是後面那個大人。抓得太緊啦！",
+      "Hardest part of teaching kids to ride? Getting the grown-up to loosen up!"
+     ],
+     [
+      "shy",
+      "我懂啦。第一次替人拆輔助輪，我追了人家半條街。",
+      "I get it. First time I took a kid’s training wheels off, I ran a block after her."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "北岸的空架子",
+     "The empty rack"
+    ],
+    "lines": [
+     [
+      "calm",
+      "逛完書店我會去北岸菜園，數數架上停了幾輛車。",
+      "After the bookshop I count the bikes in the rack at the north garden."
+     ],
+     [
+      "sad",
+      "那輛綠的好久沒來了。以前車籃裡老有一把薄荷送我。",
+      "Haven’t seen the green one in ages. There was always mint in the basket for me."
+     ]
+    ]
+   }
+  ]
+ },
+ "ribaker": {
+  "home": [
+   "happy",
+   "米娜說我睡著還在數麵包。怪不得一隻羊也沒見著。",
+   "Mina says I count loaves in my sleep. No wonder I never see sheep."
+  ],
+  "away": [
+   "worried",
+   "我把酵母交給隔壁照看了。它今天特別愛往外爬。",
+   "The neighbors are minding my starter. It keeps trying to escape."
+  ],
+  "work": [
+   "calm",
+   "我在麵糰睡醒前就要起床。",
+   "I get up before the dough does."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "別叫醒星期三",
+   "Let Wednesday Sleep"
+  ],
+  "moments": [
+   {
+    "title": [
+     "會呼吸的罐子",
+     "A jar that breathes"
+    ],
+    "lines": [
+     [
+      "shy",
+      "湊近點。這罐酵種叫星期三，是我開店那天養的。",
+      "Come closer. That's Wednesday, my starter. Born the day we opened."
+     ],
+     [
+      "happy",
+      "你看，隔著玻璃它也會跟你吐泡泡。",
+      "See? It's blowing bubbles at you through the glass."
+     ],
+     [
+      "worried",
+      "我想回家過個週末。七年來沒丟下過它。",
+      "I want a weekend back home. Never left it in seven years."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "空罐",
+     "The empty jar"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "罐子洗了？等一下，裡頭那一點點呢？",
+      "You washed the jar? Wait, what about the little bit at the bottom?"
+     ],
+     [
+      "sad",
+      "我媽第一次來島上，還分了一小塊帶回家……",
+      "Mom took a little piece home on her first visit to the island…"
+     ],
+     [
+      "calm",
+      "對喔。我有多久沒問她在烤什麼了？",
+      "Of course. When did I last ask her what she's been baking?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "回程的行李",
+     "Coming back"
+    ],
+    "lines": [
+     [
+      "happy",
+      "你摸摸我的包。媽把星期三餵得胖嘟嘟的。",
+      "Feel my bag. Mom's got Wednesday good and plump."
+     ],
+     [
+      "surprised",
+      "還有一罐！標籤上寫著你的名字。",
+      "Another jar! This one's got your name on it."
+     ],
+     [
+      "shy",
+      "以後我想媽了，能請你幫我顧一天嗎？",
+      "Next time I miss her, could you take a shift?"
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "八點的麵包屑",
+     "Crumbs at eight"
+    ],
+    "lines": [
+     [
+      "worried",
+      "米娜早上剪錄音，我就連咬吐司都怕太響。",
+      "Mina edits tape in the morning. I worry even my toast is too loud."
+     ],
+     [
+      "surprised",
+      "欸？她說想拿那個聲音配踩雪的畫面！",
+      "Wait, she wants that crunch for footsteps in the snow!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "出爐後的十分鐘",
+     "Ten minutes out of the oven"
+    ],
+    "lines": [
+     [
+      "calm",
+      "麵包剛出爐，皮還會劈哩啪啦地響。靠近一點聽。",
+      "A loaf crackles as it cools. Lean in and listen."
+     ],
+     [
+      "sad",
+      "以前有人會特地等這十分鐘。現在大家都趕船。",
+      "People used to stay for those ten minutes. Now they’ve got a ferry to catch."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "半空中的試吃會",
+     "A tasting in midair"
+    ],
+    "lines": [
+     [
+      "shy",
+      "下班買顆桃子，搭纜車時偷偷聞，想想明天烤什麼。",
+      "I buy a peach after work and sneak a sniff on the tram to plan tomorrow’s bake."
+     ],
+     [
+      "happy",
+      "隔壁那位也湊過來聞。好，兩票贊成桃子派！",
+      "My seatmate leaned in too. That’s two votes for peach pie!"
+     ]
+    ]
+   }
+  ]
+ },
+ "ricook": {
+  "home": [
+   "shy",
+   "我把今天最小的蛤蜊殼洗乾淨了。想拿來做一副耳環。",
+   "I scrubbed the two smallest shells today. I might make earrings."
+  ],
+  "away": [
+   "calm",
+   "看船尾那條白線。水一平，鷗就散了。",
+   "See that white line behind the boat? The gulls leave as soon as it fades."
+  ],
+  "work": [
+   "calm",
+   "船靠岸的時候，我就在想晚餐的菜單。",
+   "I plan dinner when the boats come in."
+  ],
+  "replyMood": "calm",
+  "arc": [
+   "耳邊的小潮水",
+   "Tide at My Ear"
+  ],
+  "moments": [
+   {
+    "title": [
+     "一對小貝殼",
+     "A matching pair"
+    ],
+    "lines": [
+     [
+      "calm",
+      "你替我挑。哪兩片蛤蜊殼最像一對？",
+      "Help me pick. Which two shells make the best pair?"
+     ],
+     [
+      "shy",
+      "女兒第一次擺攤賣耳環，問我要不要當模特兒。",
+      "My daughter's selling earrings at her first market. She asked me to model."
+     ],
+     [
+      "happy",
+      "我這兩片耳垂，總算派上用場了。",
+      "Knew these earlobes would come in handy."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "一個耳洞",
+     "One piercing"
+    ],
+    "lines": [
+     [
+      "worried",
+      "她只給我打一邊耳洞的預約。另一隻給誰？",
+      "She booked me for one piercing. Who gets the other earring?"
+     ],
+     [
+      "sad",
+      "她搬出去那天，也把兩個湯碗分開了。",
+      "She split up our two soup bowls when she moved out too."
+     ],
+     [
+      "surprised",
+      "咦，照片裡她戴的……跟我的是一對！",
+      "Hang on. In that photo… she's wearing the other half!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "兩岸開張",
+     "Both banks open"
+    ],
+    "lines": [
+     [
+      "happy",
+      "她在曼哈頓擺攤，我在島上賣湯，兩邊都有人問耳環。",
+      "Her stall's in Manhattan, my soup's on the island. Both getting questions about the earrings."
+     ],
+     [
+      "calm",
+      "我把纜車怎麼搭，畫在每張菜單背面。",
+      "Drew directions to the tram on the back of every menu."
+     ],
+     [
+      "shy",
+      "你要過河的話，替我拍張照給她看。拍有戴的那邊。",
+      "Heading over? Take a picture for her. My good ear, please."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "三個人的水槽",
+     "One sink, three cooks"
+    ],
+    "lines": [
+     [
+      "worried",
+      "阿杰拿我的鍋去裝舊零件？你確定是藍的那口？",
+      "Jay’s keeping spare parts in my pot? You’re sure it’s the blue one?"
+     ],
+     [
+      "calm",
+      "哦，那口早就漏了。兩邊的把手還是他替我焊的。",
+      "Ah, that one leaked anyway. He’s the one who welded the handles back on."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "留一口湯",
+     "One spoonful left"
+    ],
+    "lines": [
+     [
+      "sad",
+      "客人把魚湯喝得一滴不剩，我有時反倒有點寂寞。",
+      "Sometimes a clean soup bowl makes me a little lonely."
+     ],
+     [
+      "shy",
+      "我喜歡看兩個人推來推去，誰都想把最後一口讓給對方。",
+      "I like seeing two people nudge the last spoonful back and forth. You first. No, you."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "碼頭的晚餐鈴",
+     "Dinner bell at the pier"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "傍晚我在碼頭打個呵欠，怎麼整排海鷗都轉頭了？",
+      "I yawned at the ferry dock one evening. A whole row of gulls turned my way!"
+     ],
+     [
+      "happy",
+      "原來車行紙袋一響，牠們就以為我要開飯。裡面只有車燈啦。",
+      "They hear a paper bag and think it’s supper. All I got at the bike shop was a light."
+     ]
+    ]
+   }
+  ]
+ },
+ "mina": {
+  "home": [
+   "worried",
+   "艾薇睡得早。可以幫我聽聽耳機有沒有漏音嗎？",
+   "Ivy goes to bed early. Can you hear anything leaking out of my headphones?"
+  ],
+  "away": [
+   "happy",
+   "噓。兩部纜車交會時，鋼索會多唱一個音。",
+   "Shh. When the trams pass each other the cable sings an extra note."
+  ],
+  "work": [
+   "calm",
+   "每天早上，圖書館還很安靜時，我會錄一些聲音。",
+   "I record the library before it gets busy."
+  ],
+  "replyMood": "shy",
+  "freeTopics": [
+   {
+    "title": [
+     "纜車交會時",
+     "When the trams pass"
+    ],
+    "lines": [
+     [
+      "calm",
+      "你聽過纜車的聲音嗎？我錄給你聽。",
+      "Ever heard the tram up close? I got it on tape."
+     ],
+     [
+      "surprised",
+      "咦，倒回去一點。剛剛有兩個音！",
+      "Wait, rewind that a little. There were two notes!"
+     ],
+     [
+      "happy",
+      "兩部車交會的那一秒，鋼索會跟自己合唱。",
+      "For one second when the cars pass, the cable sings harmony with itself."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "斷掉的錄音帶",
+     "A broken tape"
+    ],
+    "lines": [
+     [
+      "worried",
+      "鉛筆借我一下好嗎？這捲帶子又卡住了。",
+      "Can I borrow a pencil? This tape’s caught again."
+     ],
+     [
+      "sad",
+      "斷在這裡啊。後面是奶奶洗碗時哼的歌。",
+      "Oh, it snapped right here. Just before Grandma starts humming over the dishes."
+     ],
+     [
+      "calm",
+      "我把兩頭接起來試試。那首歌，她總會哼上兩遍。",
+      "I’ll try splicing it. She always hummed that tune twice."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "分你一邊耳機",
+     "One ear each"
+    ],
+    "lines": [
+     [
+      "happy",
+      "你猜我在河邊錄到誰的笑聲？",
+      "Guess whose laugh I caught down by the river?"
+     ],
+     [
+      "shy",
+      "……我們兩個。耳機分你一邊。嗯，再靠近一點。",
+      "Ours. Here, take one side of my headphones. A little closer…"
+     ]
+    ]
+   }
+  ],
+  "arc": [
+   "第零集的聽眾",
+   "The Audience for Episode Zero"
+  ],
+  "moments": [
+   {
+    "title": [
+     "一面空白",
+     "The blank side"
+    ],
+    "lines": [
+     [
+      "calm",
+      "幫我聽聽這捲帶子的 B 面。圖書館要替我們電台做口述歷史。",
+      "Listen to side B with me? The library's putting together an oral history of our station."
+     ],
+     [
+      "worried",
+      "盒子上是我的字。「第零集，請勿播出」。我怎麼一點印象也沒有？",
+      "That's my handwriting. “Episode zero. Do not air.” Why can't I remember this?"
+     ],
+     [
+      "surprised",
+      "等一下！把音量轉大。那個講了五次「各位晚安」的人……",
+      "Wait! Turn it up. That girl saying “Good evening” five times in a row…"
+     ],
+     [
+      "shy",
+      "是我。第六次還咬到舌頭。",
+      "That's me. I bit my tongue on take six."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "門外的掌聲",
+     "Outside the door"
+    ],
+    "lines": [
+     [
+      "sad",
+      "那天試音沒選上。我躲進圖書館的錄音室，想錄到自己滿意為止。",
+      "I didn't get the job. I hid in the library booth, determined to get one take I liked."
+     ],
+     [
+      "calm",
+      "後來我把稿子翻過來，念起窗外經過的船名。你聽，聲音穩多了。",
+      "Then I turned the script over and read the names of passing boats. Hear how steady I got?"
+     ],
+     [
+      "surprised",
+      "咦？結尾有掌聲。隔著門，還聽得出有人戴著手套。",
+      "Is that applause at the end? Even through the door, you can tell someone's wearing mittens."
+     ],
+     [
+      "happy",
+      "我記起來了！那天下雪，一群小朋友趴在玻璃上看我報船名。",
+      "I remember! It was snowing. A bunch of kids had their noses to the glass for my boat report."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "下一班靠岸",
+     "Next boat in"
+    ],
+    "lines": [
+     [
+      "worried",
+      "館員問我能不能公開這一段。連咬到舌頭的地方也要留嗎？",
+      "The librarian wants to share this clip. Even the bit where I bite my tongue?"
+     ],
+     [
+      "happy",
+      "你居然跟那群小孩一樣，最想知道下一艘船叫什麼。",
+      "You're just like those kids. All you want to know is the name of the next boat."
+     ],
+     [
+      "calm",
+      "好，整捲都留下。今晚重播到掌聲這裡，我就把麥克風轉向窗外。",
+      "All right, the whole tape stays. Tonight when we reach the applause, I'll turn the mic to the window."
+     ],
+     [
+      "shy",
+      "靠過來一點。下一艘的名字，我想跟你一起念。",
+      "Come a little closer. I'd like us to read the next name together."
+     ]
+    ]
+   }
+  ]
+ },
+ "jun": {
+  "home": [
+   "happy",
+   "露絲看書看到一半就睡著。我把那一頁折好，她又偷偷攤平了。",
+   "Ruth falls asleep reading. I fold her page down and she quietly smooths it back out."
+  ],
+  "away": [
+   "shy",
+   "我在口袋裡揣了顆橘子。剝開的時候就想起我媽。",
+   "I have an orange in my pocket. Peeling one always makes me think of Mom."
+  ],
+  "work": [
+   "calm",
+   "清早去店裡，剛好趕上第一車蔬果。",
+   "I catch the first produce delivery."
+  ],
+  "replyMood": "calm",
+  "arc": [
+   "剝一條長長的路",
+   "All in One Peel"
+  ],
+  "moments": [
+   {
+    "title": [
+     "掌心的地圖",
+     "A map in your palm"
+    ],
+    "lines": [
+     [
+      "calm",
+      "來，比賽剝橘子。皮不能斷，還得留個小尾巴。",
+      "Let's peel oranges. One long strip, with a little tail."
+     ],
+     [
+      "happy",
+      "我媽說，攤開來有多長，放學就能繞多遠。",
+      "Mom let me take the long way home from school. One detour for every inch."
+     ],
+     [
+      "shy",
+      "所以我專挑皮厚的。可別教壞小朋友啊。",
+      "I always picked the thick-skinned ones. Don't tell the kids."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "少掉的彎",
+     "The missing turn"
+    ],
+    "lines": [
+     [
+      "worried",
+      "幫我捏住這頭。我記得過了菜市場還有一個彎。",
+      "Hold this end. There was a turn just past the market, wasn't there?"
+     ],
+     [
+      "sad",
+      "上回回去，整條巷子都拆了。想繞路也沒得繞。",
+      "Last time I went back the whole alley was gone. No more detours."
+     ],
+     [
+      "calm",
+      "等一下，這個彎要往左。那家有隻黃狗。",
+      "Wait. Left here. That's the house with the yellow dog."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "新的尾巴",
+     "A new tail"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "哎呀，你接了一顆上去！這不是我們島上的燈塔嗎？",
+      "Oh! You added another peel! Is that our lighthouse?"
+     ],
+     [
+      "happy",
+      "那我把這段拐到露絲的書店，再轉去你那兒。",
+      "Then this bit goes by Ruth's shop and over to your place."
+     ],
+     [
+      "shy",
+      "你把手攤開。我們一人一半，吃完陪我走一趟。",
+      "Open your hand. Half each. Walk it with me when we're done."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "冰箱裡的紅點",
+     "Red dots in the fridge"
+    ],
+    "lines": [
+     [
+      "calm",
+      "冰箱裡貼紅點的，今晚得吃完。這規矩我訂的。",
+      "Red dots in our fridge mean eat it tonight. My rule."
+     ],
+     [
+      "surprised",
+      "誰把紅點貼到我藏的巧克力上了？露絲，妳倒會找！",
+      "Who put one on my secret chocolate? Ruth, how’d you find it?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "賣相差一點",
+     "A little crooked"
+    ],
+    "lines": [
+     [
+      "sad",
+      "彎成問號的小黃瓜，常常等到收攤都沒人挑。",
+      "The cucumbers shaped like question marks sit there till closing."
+     ],
+     [
+      "happy",
+      "我把兩條湊成一顆心，嘿，第一對還沒開店就賣掉了！",
+      "I paired them up into hearts. Sold the first pair before we even opened!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "公園裡的生字",
+     "New words in the park"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我在露絲那兒買了本鳥類圖鑑，去南端公園邊走邊背。",
+      "I got a bird guide from Ruth. I practice the names on my way to the south end."
+     ],
+     [
+      "worried",
+      "萬一牠飛到面前，我還在翻目錄，豈不是很失禮？",
+      "What if one lands right in front of me and I’m still in the index? How rude!"
+     ]
+    ]
+   }
+  ]
+ },
+ "theo": {
+  "home": [
+   "sad",
+   "以前一聽船笛就多擺一副碗筷。現在偶爾還是會。",
+   "I used to set another place when I heard the ferry. Sometimes I still do."
+  ],
+  "away": [
+   "calm",
+   "我試過數從這裡回家的步子。每回聞到麵包香就數丟了。",
+   "I tried counting my steps home. The smell of bread always throws me off."
+  ],
+  "work": [
+   "calm",
+   "餐廳打烊後，我喜歡沿著東河散步。",
+   "After my shift I walk by the East River."
+  ],
+  "replyMood": "happy",
+  "freeTopics": [
+   {
+    "title": [
+     "鍋底那塊",
+     "The crispy bit"
+    ],
+    "lines": [
+     [
+      "calm",
+      "第一鍋番茄湯煮好，我會煎兩片麵包。",
+      "When the first pot of tomato soup is ready, I toast two slices in the pan."
+     ],
+     [
+      "surprised",
+      "你也喜歡邊邊焦一點的？我還怕你嫌苦。",
+      "You like the burnt edges too? I thought you’d find them bitter."
+     ],
+     [
+      "happy",
+      "那下次你可得早點來。再晚一步就被我吃了！",
+      "Better get here early next time. A minute later and I’ll have eaten them!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "多一副碗筷",
+     "An extra place"
+    ],
+    "lines": [
+     [
+      "worried",
+      "聽見船笛了嗎？我剛才又多擺了一副碗筷。",
+      "Did you hear the ferry? I just set an extra place again."
+     ],
+     [
+      "sad",
+      "以前我爸下了船，總坐靠窗那一桌。現在那張椅子常常空著。",
+      "Dad always took the window seat straight off the ferry. That chair’s usually empty now."
+     ],
+     [
+      "calm",
+      "你下回來就坐那兒吧。風大的時候，窗戶會唱歌。",
+      "Take that seat next time. When the wind picks up, the window sings."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "繞路回家",
+     "The long way home"
+    ],
+    "lines": [
+     [
+      "calm",
+      "打烊後我都沿著東河走。從這裡回家，其實有條近路。",
+      "I walk along the East River after closing. There’s a shortcut home, actually."
+     ],
+     [
+      "shy",
+      "上次沒告訴你。想跟你多走一會兒。",
+      "I didn’t tell you last time. I wanted a little longer with you."
+     ]
+    ]
+   }
+  ],
+  "arc": [
+   "第八份宵夜",
+   "The Eighth Supper"
+  ],
+  "moments": [
+   {
+    "title": [
+     "算錯人頭",
+     "One too many"
+    ],
+    "lines": [
+     [
+      "calm",
+      "以前一起修鐵軌的那班人，訂了八份宵夜。你幫我數數這張單。",
+      "My old track crew ordered eight suppers. Help me count the names on this slip."
+     ],
+     [
+      "happy",
+      "三個不要洋蔥，兩個要雙份起司。還有人把酸黃瓜畫了個叉。",
+      "Three without onions, two with extra cheese. Somebody drew a pickle just to cross it out."
+     ],
+     [
+      "worried",
+      "七個名字。我離開那年就剩七個。第八份要怎麼做？",
+      "Seven names. That's how many were left when I quit. What goes on number eight?"
+     ],
+     [
+      "surprised",
+      "背面還有字？「照扳手先生的老樣子。」",
+      "There's more on the back? “Mr. Wrench's usual.”"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "扳手先生",
+     "Mr. Wrench"
+    ],
+    "lines": [
+     [
+      "shy",
+      "對啦，是我。有一次拿扳手敲冰塊，他們叫了我六年。",
+      "Yeah, that's me. I cracked ice with a wrench once. They got six years out of that joke."
+     ],
+     [
+      "sad",
+      "剛來小館那陣子，我每天都等他們打電話來，說哪裡修不好。",
+      "When I first came to the diner, I kept hoping they'd call about something they couldn't fix."
+     ],
+     [
+      "calm",
+      "後來車照開，電話也沒響。我就把工作靴收進箱底了。",
+      "The trains kept running. The phone stayed quiet. I packed my boots away."
+     ],
+     [
+      "worried",
+      "你說，他們會不會只是忘了把我從訂單上劃掉？",
+      "Think they just forgot to take me off the order?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "休息室的位子",
+     "In the break room"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "我送到休息室，七個人站成一排，硬是不肯讓我走。",
+      "I made the delivery. All seven lined up across the break room door and wouldn't let me leave."
+     ],
+     [
+      "happy",
+      "他們把第八份塞回我手裡。「你換了工作，又沒換朋友。」",
+      "They handed number eight right back. “You changed jobs, man. You didn't change friends.”"
+     ],
+     [
+      "shy",
+      "我咬了好大一口。嘴裡塞滿東西，就不用急著說話了。",
+      "I took a huge bite. When your mouth's that full, nobody expects you to say anything."
+     ],
+     [
+      "calm",
+      "下星期我做九份。第九份的酸黃瓜，你留不留？",
+      "I'm making nine next week. Pickles on number nine?"
+     ]
+    ]
+   }
+  ]
+ },
+ "mhvendor": {
+  "home": [
+   "happy",
+   "艾莉掉在桌上的花瓣，剛好能遮住這頂帽子的針腳。",
+   "The petals Ellie left on the table cover up the stitches perfectly."
+  ],
+  "away": [
+   "surprised",
+   "咦，那頂歪掉的藍帽子！我學徒時做的第一頂。",
+   "That crooked blue hat! The first one I ever made."
+  ],
+  "work": [
+   "calm",
+   "我喜歡從車窗認出自己做的帽子。",
+   "I recognize my hats through train windows."
+  ],
+  "replyMood": "shy",
+  "arc": [
+   "一頂帽子的年票",
+   "A Hat With a Season Pass"
+  ],
+  "moments": [
+   {
+    "title": [
+     "第四節車廂",
+     "Car four"
+    ],
+    "lines": [
+     [
+      "happy",
+      "又來了！第四節車廂，靠窗那頂歪歪的藍帽子。",
+      "There! Fourth car, window seat, that crooked blue hat."
+     ],
+     [
+      "calm",
+      "我學徒時做的。帽沿左低右高，隔著兩條街我都認得。",
+      "My apprentice piece. Dips on the left. I'd know it two blocks away."
+     ],
+     [
+      "worried",
+      "今天客人帶來一張照片，要我做頂一模一樣的。",
+      "Today a customer brought in a photo and asked for an exact copy."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "一點也不歪",
+     "Too straight"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我連夜做了三頂。手太熟了，每一頂都端端正正。",
+      "Three tries last night. My hands know too much now. Every brim's straight."
+     ],
+     [
+      "sad",
+      "舊的已經戴破了。他說太太住院後，遠遠就靠這頂帽子認他。",
+      "He wore the old one through. His wife spots him from her hospital window by that brim."
+     ],
+     [
+      "surprised",
+      "你說把線拆了，讓他自己拉這頭？",
+      "Unpick the seam and let him pull this end himself?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "探病時間",
+     "Visiting hours"
+    ],
+    "lines": [
+     [
+      "happy",
+      "他一拉，比我當年還歪！我們兩個笑得停不下來。",
+      "He pulled it even farther over than I did! We couldn't stop laughing."
+     ],
+     [
+      "calm",
+      "太太回了張照片。窗玻璃上貼著一彎藍紙。",
+      "His wife sent a picture. A curve of blue paper stuck to the window."
+     ],
+     [
+      "shy",
+      "你站過來看。兩個帽沿剛好湊成一顆心。",
+      "Come stand here. See how the two brims make a heart?"
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "艾莉的髮夾",
+     "Ellie’s hairpins"
+    ],
+    "lines": [
+     [
+      "worried",
+      "我有一整盒珠針，怎麼試個帽花還得借艾莉的髮夾？",
+      "I own a whole box of pins. Why am I borrowing Ellie’s hairpins to try out a trim?"
+     ],
+     [
+      "surprised",
+      "等一等。窗邊那盆仙人掌……誰替它插了一圈珍珠？",
+      "Wait. That cactus by the window. Who gave it a string of pearls?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "鏡子低一點",
+     "A lower mirror"
+    ],
+    "lines": [
+     [
+      "sad",
+      "有個小客人踮了半天腳，還是看不見自己。好掃興啊。",
+      "A little customer stood on tiptoe and still couldn’t see herself. What a letdown."
+     ],
+     [
+      "happy",
+      "我把鏡子放低，她倒好，替店裡每頂帽子辦了一場遊行！",
+      "I lowered the mirror. She put on a parade in every hat in the shop!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "請替我按著",
+     "Hold this for me"
+    ],
+    "lines": [
+     [
+      "calm",
+      "花房買來的緞帶，我都帶上眺台試風。麻煩你按著這頭。",
+      "I test ribbon from the flower shop in the wind up on the deck. Hold this end."
+     ],
+     [
+      "shy",
+      "可以再站近一點嗎？我想看看這個紫色襯不襯你。",
+      "Could you stand a little closer? I want to see how that violet looks on you."
+     ]
+    ]
+   }
+  ]
+ },
+ "mhseller": {
+  "home": [
+   "shy",
+   "室友以為我在讀詩。其實我在練習念婚禮致詞。",
+   "My roommates think I read poetry at night. I'm rehearsing a wedding toast."
+  ],
+  "away": [
+   "calm",
+   "搭地鐵就讀短篇。上回看長篇，我一路坐到了終點。",
+   "Short stories on the subway for me. My last novel took me to the end of the line."
+  ],
+  "work": [
+   "calm",
+   "舊書裡最常夾著的，你猜是什麼？乾洗店的收據。",
+   "Guess what I find most in old books. Dry-cleaning slips."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "致詞限時兩站",
+   "A Two-Stop Toast"
+  ],
+  "moments": [
+   {
+    "title": [
+     "練習的乘客",
+     "Practice audience"
+    ],
+    "lines": [
+     [
+      "shy",
+      "你願意暫時當我弟弟嗎？他星期六結婚，我得練習致詞。",
+      "Would you be my brother for a minute? He's getting married Saturday. I need to practice."
+     ],
+     [
+      "calm",
+      "從大中央車站上快車就開始念。你幫我數兩站。",
+      "I'll start when the express leaves Grand Central. Count two stops for me."
+     ],
+     [
+      "surprised",
+      "什麼，已經到布魯克林了？",
+      "Wait, we're in Brooklyn?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "刪到剩一句",
+     "One sentence left"
+    ],
+    "lines": [
+     [
+      "worried",
+      "你替我畫掉不好笑的地方。……整張？",
+      "Cross out the jokes that don't land. The whole page?"
+     ],
+     [
+      "sad",
+      "小時候弟弟總在車站等我收攤。我老是叫他先回去。",
+      "He used to wait at the station till I closed up. I kept sending him home."
+     ],
+     [
+      "calm",
+      "有一次下大雪，他把我的靴子帶來了。就講那次吧。",
+      "One snowy night he brought my boots. I'll tell them about that."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "門口那雙鞋",
+     "By the door"
+    ],
+    "lines": [
+     [
+      "happy",
+      "我講到靴子，新郎就把腳伸出桌底。還是那雙！",
+      "I got to the boots and the groom stuck his feet out. Same pair!"
+     ],
+     [
+      "shy",
+      "散場我站在門口等他。這回總算輪到我。",
+      "I waited by the door after the reception. My turn at last."
+     ],
+     [
+      "happy",
+      "他說蜜月也要我跟。你看，我致詞真的太短了。",
+      "He invited me on the honeymoon. Knew I'd made that speech too short."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "冰箱門上的連載",
+     "The fridge serial"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我們家冰箱上貼著連載小說，誰吃完最後一顆蛋，誰接著寫。",
+      "There’s a serial on our fridge. Whoever eats the last egg writes the next part."
+     ],
+     [
+      "surprised",
+      "阿健居然把主角煮了！早知道就不該寫他變成一顆蛋。",
+      "Ken boiled the hero! I knew I shouldn’t have turned him into an egg."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "半本旅遊書",
+     "Half a guidebook"
+    ],
+    "lines": [
+     [
+      "sad",
+      "這本紐約指南，翻到我小時候最愛的糖果店，後面就全撕掉了。",
+      "This New York guide ends at my favorite childhood candy store. The rest is torn out."
+     ],
+     [
+      "worried",
+      "要不要算半價？可這半本剛好是我最捨不得賣的。",
+      "Should I sell it at half price? Trouble is, that’s the half I want to keep."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "眺台上的朗讀會",
+     "Readings up high"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我上眺台念詩，風大，旁邊的人聽不見。理論上啦。",
+      "I read poetry aloud up on the deck. Too windy for anyone to hear. In theory."
+     ],
+     [
+      "happy",
+      "昨天念錯一個字，三個人同時糾正我。明天換他們念。",
+      "Yesterday I missed a word and three people corrected me. Their turn tomorrow."
+     ]
+    ]
+   }
+  ]
+ },
+ "mhbaker": {
+  "home": [
+   "worried",
+   "別開廚房那盞燈，諾拉在浴室洗照片呢。",
+   "Don't turn that light on. Nora's developing photos in the bathroom."
+  ],
+  "away": [
+   "shy",
+   "我連點果汁都差點問人家要不要加燕麥奶。",
+   "I nearly asked the juice guy if he wanted oat milk."
+  ],
+  "work": [
+   "calm",
+   "客人還沒開口，我就記得他們喝什麼。",
+   "I remember regular orders before they ask."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "今天妳喝什麼",
+   "And What Will You Have?"
+  ],
+  "moments": [
+   {
+    "title": [
+     "空白杯",
+     "Blank cup"
+    ],
+    "lines": [
+     [
+      "calm",
+      "兩杯燕麥奶，一杯少冰。你的那杯在左邊。",
+      "Two oat milks, one light on ice. Yours is on the left."
+     ],
+     [
+      "surprised",
+      "這個空杯子是給我的？誰在上面寫了「蘿拉」？",
+      "This empty cup's for me? Who wrote Laura on it?"
+     ],
+     [
+      "shy",
+      "你問我想喝什麼，我居然想不起來。",
+      "You're asking what I'd like and I can't think of a thing."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "打烊的味道",
+     "After closing"
+    ],
+    "lines": [
+     [
+      "sad",
+      "開店以前，我和姐姐總去買一杯熱巧克力，兩根吸管。",
+      "Before I opened up, my sister and I used to split a hot chocolate. Two straws."
+     ],
+     [
+      "worried",
+      "她搬去外州之後，電話裡只剩下「忙嗎」「還好」。",
+      "Since she moved away it's all “Busy?” and “Doing okay” on the phone."
+     ],
+     [
+      "calm",
+      "借我你的筆。我想在杯子背面寫幾個字，拍給她看。",
+      "Lend me a pen. I'll write on the other side and send her a picture."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "第二根吸管",
+     "The second straw"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "她回了一張照片。她公司抽屜裡有整整一盒吸管。",
+      "She sent a photo back. A whole box of straws in her desk drawer."
+     ],
+     [
+      "happy",
+      "剛才我們開著視訊喝到杯底，連泡泡都吹給對方聽。",
+      "We finished our cocoa on video and blew bubbles at each other."
+     ],
+     [
+      "shy",
+      "明天再問我一次好嗎？我想練習點自己的那杯。",
+      "Ask again tomorrow? I'd like some practice ordering for myself."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "兩個蘿拉",
+     "Two Lauras"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "我和諾拉的外帶早餐又拿反了！兩個袋子上都寫著蘿拉。",
+      "Nora and I swapped breakfasts again! Both bags say Laura."
+     ],
+     [
+      "calm",
+      "明早我報名字就說「咖啡」，她說「相機」。",
+      "Tomorrow my name is Coffee. Hers is Camera."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "一杯水的暗號",
+     "A glass of water"
+    ],
+    "lines": [
+     [
+      "worried",
+      "有人面試前喝了三杯濃縮，手抖得連領帶都打不好。",
+      "A guy had three espressos before an interview. His hands shook tying his tie."
+     ],
+     [
+      "shy",
+      "我假裝記錯，把第四杯換成水。還好他跟我眨了眨眼。",
+      "I pretended to mix up his fourth and brought water. He gave me a little wink."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "下班的花",
+     "Flowers after work"
+    ],
+    "lines": [
+     [
+      "sad",
+      "六點多上眺台，會看見一格格辦公室還亮著。好晚了呀。",
+      "Up on the deck after six I see rows of offices still lit. Such a long day."
+     ],
+     [
+      "happy",
+      "我在花房挑最亮的向日葵，舉起來揮。昨天有人揮回來了！",
+      "I wave a bright sunflower from the florist’s. Yesterday someone waved back!"
+     ]
+    ]
+   }
+  ]
+ },
+ "mhcook": {
+  "home": [
+   "happy",
+   "路易用我的湯底做了肉汁。冰箱那盒寫著你的名字。",
+   "Lou made gravy with my broth. That box in the fridge has your name on it."
+  ],
+  "away": [
+   "calm",
+   "聽過列車進站的聲音嗎？我家鄉的水壺也是那個音。",
+   "The train pulling in sounds exactly like our kettle back home."
+  ],
+  "work": [
+   "calm",
+   "我每天第一碗都先喝湯，不加任何調味。",
+   "I taste the broth plain every morning."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "慢車進站",
+   "Local Service"
+  ],
+  "moments": [
+   {
+    "title": [
+     "等水開",
+     "Waiting for the kettle"
+    ],
+    "lines": [
+     [
+      "calm",
+      "先別說話。列車進站最後那聲，跟我家水壺一樣。",
+      "Listen. That last note when the train pulls in. Just like our kettle back home."
+     ],
+     [
+      "happy",
+      "小時候一聽見，就知道爸把餛飩下鍋了。",
+      "As a kid I knew that meant Dad had dropped the wontons in."
+     ],
+     [
+      "worried",
+      "可惜這把壺寄到紐約以後，就再也沒響過。",
+      "Hasn't whistled once since it got shipped to New York."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "壺嘴裡的東西",
+     "Inside the spout"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "你照著點。裡面塞了一小團……是張車票！",
+      "Hold that light steady. There's a wad of… a train ticket!"
+     ],
+     [
+      "sad",
+      "爸送我去機場那天的。他連回程票都捨不得扔。",
+      "From the day Dad saw me off at the airport. He even kept the ticket home."
+     ],
+     [
+      "shy",
+      "我還以為那天只有我在車上掉眼淚。",
+      "I thought I was the only one who cried on the train that day."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "兩頭的晚餐",
+     "Dinner at both ends"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我把票晾乾了，壺也洗好了。你幫我撥個電話。",
+      "Ticket's dry. Kettle's clean. Dial this number for me?"
+     ],
+     [
+      "happy",
+      "爸一聽就罵我，說水都開了，餛飩還不下！",
+      "Dad heard one whistle and yelled, “Water's boiling! Get those wontons in!”"
+     ],
+     [
+      "shy",
+      "再坐一會兒吧。他要隔著電話教我們包元寶。",
+      "Stay a bit. He wants to teach us his folding trick over the phone."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "誰的鬧鐘",
+     "Whose alarm?"
+    ],
+    "lines": [
+     [
+      "worried",
+      "早上出門最晚的是我。那六點響的鬧鐘到底歸誰管？",
+      "I’m the last one out in the morning. Who’s in charge of that six o’clock alarm?"
+     ],
+     [
+      "shy",
+      "嗯……你手上那個，是我昨晚泡香菇調的，忘了關。",
+      "Ah. That one in your hand? I set it to soak the mushrooms and forgot to turn it off."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "筷子一挑",
+     "A lift of the chopsticks"
+    ],
+    "lines": [
+     [
+      "calm",
+      "麵上桌先別吹。筷子挑起一小束，聽它滑回碗裡的聲音。",
+      "Before you blow on the noodles, lift a few. Listen as they slip into the bowl."
+     ],
+     [
+      "happy",
+      "啪嗒。就這麼一聲。今天這鍋夠彈！",
+      "Plip. Just like that. Good spring in this batch!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "帶回家的地圖",
+     "A map to take home"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "下班逛舊書店，竟翻到一本家鄉的街道圖，還有我家那條巷子！",
+      "Found a map of my hometown at the used bookshop after work. Even our alley’s in it!"
+     ],
+     [
+      "sad",
+      "上了眺台才想起來。巷口那攤餛飩，地圖上不會有的。",
+      "Up on the deck it hit me. The wonton cart at the corner won’t be on any map."
+     ]
+    ]
+   }
+  ]
+ },
+ "mhhost": {
+  "home": [
+   "surprised",
+   "底片曬出來才發現，對面也有人每天在拍我這扇窗。",
+   "I developed the roll. Someone across the street has been taking pictures of my window, too."
+  ],
+  "away": [
+   "worried",
+   "今天這道光只能留一分鐘。相機偏偏沒帶。",
+   "This light lasts a minute and I left the camera at home."
+  ],
+  "work": [
+   "calm",
+   "每天同一分鐘拍一次窗外，拼起來就看得到一整年的光。",
+   "One shot a day at the same time. Together they show a year of light."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "窗裡的第三個人",
+   "The Third Person in the Window"
+  ],
+  "moments": [
+   {
+    "title": [
+     "多出來的相機",
+     "Another lens"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "拿這張底片對著燈看。對面窗戶裡也有一架相機。",
+      "Hold this negative up to the light. There's a camera across the way too."
+     ],
+     [
+      "worried",
+      "鏡頭正對著我。我在窗前穿睡衣吃過多少次麵啊。",
+      "Pointed right at me. How many times have I eaten noodles there in pajamas?"
+     ],
+     [
+      "calm",
+      "我貼了張紙問他在拍什麼。字這麼大，看得見吧？",
+      "I put up a sign asking what he's shooting. Big enough to read?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "回信",
+     "The reply"
+    ],
+    "lines": [
+     [
+      "happy",
+      "他舉了顆番茄！原來他在記錄窗台上的菜園。",
+      "He held up a tomato! He's documenting his window garden."
+     ],
+     [
+      "sad",
+      "他說房子快拆了，想給在這裡長大的孫女留個紀念。",
+      "The building's coming down. He wants a keepsake for his granddaughter who grew up there."
+     ],
+     [
+      "shy",
+      "我拍了一整年的那排窗戶，總算敢拿給他看了。",
+      "Maybe I can finally show him my year of windows."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "換一面窗",
+     "From the other side"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我們把照片背靠背黏好，一面是菜園，一面是天際線。",
+      "We mounted the photos back to back. Garden on one side, skyline on the other."
+     ],
+     [
+      "surprised",
+      "孫女一眼就認出你了。那天幫我扶梯子，玻璃上映著你！",
+      "His granddaughter spotted you. When you held my ladder, you were in the reflection!"
+     ],
+     [
+      "happy",
+      "這張留給你。總得有人記得是誰讓攝影師沒摔下來。",
+      "Keep this print. Someone should remember who kept the photographer upright."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "浴室預約表",
+     "Booking the bathroom"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我要借浴室洗照片，蘿拉說請先在門上填預約表。",
+      "Laura says I have to book the bathroom on the sign-up sheet to develop film."
+     ],
+     [
+      "happy",
+      "我看了一下，明晚八點她填的是「看諾拉的新照片」。",
+      "I checked. Her slot tomorrow at eight says “Look at Nora’s new prints.”"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "頭版下面",
+     "Below the fold"
+    ],
+    "lines": [
+     [
+      "calm",
+      "在報亭記客人，我看的是他們把報紙翻到哪一頁。",
+      "At the newsstand I remember people by the page they turn to."
+     ],
+     [
+      "surprised",
+      "那個穿全套西裝、夾著公事包的？他每天先找十個不同！",
+      "The one in the suit with the briefcase? He goes straight for Spot the Difference!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "少了一顆星",
+     "One star missing"
+    ],
+    "lines": [
+     [
+      "sad",
+      "我在眺台拍的第一張夜景裡，有顆星星後來再也沒出現。",
+      "There’s a star in my first night shot from the deck I’ve never seen again."
+     ],
+     [
+      "worried",
+      "你看這個放大版。會不會只是底片上有個小洞？",
+      "Look at this enlargement. What if it’s just a pinhole in the film?"
+     ]
+    ]
+   }
+  ]
+ },
+ "mhkeeper": {
+  "home": [
+   "shy",
+   "我把賣不掉的花倒掛在窗邊。每一束都記得日期。",
+   "I hang unsold flowers upside down by the window. I remember the date of every bunch."
+  ],
+  "away": [
+   "happy",
+   "你衣領上有一點黃。別動，是花粉，我幫你撢掉。",
+   "There's some yellow on your collar. Pollen. Here, let me get that."
+  ],
+  "work": [
+   "calm",
+   "晚班護士下班都會來挑一朵，只挑打算今天開的花。",
+   "A night nurse picks one flower after each shift, always one about to open."
+  ],
+  "replyMood": "happy",
+  "freeTopics": [
+   {
+    "title": [
+     "一朵快開的花",
+     "Just about to bloom"
+    ],
+    "lines": [
+     [
+      "calm",
+      "那位護士下夜班後，都來挑一朵今天會開的花。",
+      "A nurse stops by after every night shift to pick a flower that’ll open that day."
+     ],
+     [
+      "worried",
+      "有一次過了九點還沒看到她。我把那朵花留到關店。",
+      "Once it was past nine and she hadn’t come. I saved her flower till closing."
+     ],
+     [
+      "happy",
+      "後來她傳了張照片給我。前一天那朵，還開得好好的。",
+      "Then she sent me a photo. Yesterday’s flower was still going strong."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "折斷的玫瑰",
+     "A broken rose"
+    ],
+    "lines": [
+     [
+      "sad",
+      "這枝玫瑰運來時折了。我捨不得丟，插進了玻璃杯。",
+      "This rose snapped on the way here. I couldn’t throw it out, so I put it in a glass."
+     ],
+     [
+      "surprised",
+      "等等，你看水裡。那一小截白白的……是根耶！",
+      "Wait, look in the water. That little white bit… it’s a root!"
+     ],
+     [
+      "happy",
+      "等它長大一點，就可以搬到窗台上去了。",
+      "A little bigger and it can move out to the windowsill."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "送花的人",
+     "A flower for the florist"
+    ],
+    "lines": [
+     [
+      "calm",
+      "選好了？要送給誰？我幫你配條緞帶。",
+      "Found one? Who’s it for? I’ll pick out a ribbon."
+     ],
+     [
+      "surprised",
+      "送給我？",
+      "For me?"
+     ],
+     [
+      "shy",
+      "第一次有人來花店買花……送給我。我想自己挑緞帶。",
+      "Nobody’s ever bought me a flower from my own shop before… I’d like to choose the ribbon."
+     ]
+    ]
+   }
+  ],
+  "arc": [
+   "星期二的空地",
+   "The Tuesday Garden"
+  ],
+  "moments": [
+   {
+    "title": [
+     "一束雜草",
+     "A bunch of weeds"
+    ],
+    "lines": [
+     [
+      "happy",
+      "你來得正好！幫我看這一束，像不像第二大道轉角那塊空地？",
+      "Perfect timing! Does this bouquet remind you of the vacant lot off Second Avenue?"
+     ],
+     [
+      "calm",
+      "小時候每個星期二，媽媽下班會帶我去那裡，給野花取名字。",
+      "Every Tuesday after work, Mom took me there to make up names for the wildflowers."
+     ],
+     [
+      "shy",
+      "這朵叫「弄丟襪子的太陽」。我那時才五歲，名字有點長。",
+      "This one's “The Sun Who Lost a Sock.” I was five. Brevity came later."
+     ],
+     [
+      "worried",
+      "明天就要圍起來蓋房子了。我想趕在那之前，把它包給媽媽。",
+      "They fence it off for construction tomorrow. I want to wrap up the whole lot for Mom before then."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "少了一條路",
+     "A path missing"
+    ],
+    "lines": [
+     [
+      "sad",
+      "綁好又拆，拆了又綁。怎麼看都像櫥窗裡那幾束。",
+      "I've tied it and untied it all afternoon. It looks just like the ones in the window."
+     ],
+     [
+      "calm",
+      "我閉上眼睛，先看到的是兩道鐵絲網中間，那條窄窄的小路。",
+      "When I close my eyes, the first thing I see is that skinny path between the wire fences."
+     ],
+     [
+      "surprised",
+      "你把緞帶從花叢中間穿過去了！哎，這樣真的能走進去耶。",
+      "You threaded the ribbon right through the flowers! Oh, I could walk straight in."
+     ],
+     [
+      "happy",
+      "再折一個彎。這裡以前有個水坑，我們每次都得跳。",
+      "One more bend. There was a puddle here. We had to jump it every time."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "越過水坑",
+     "Over the puddle"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "媽媽拿到花，第一件事就是用兩根手指在緞帶上走路。",
+      "The first thing Mom did was walk two fingers along the ribbon."
+     ],
+     [
+      "shy",
+      "走到轉彎的地方，她等我把手伸過去，才牽著我跳。",
+      "At the bend she waited for my hand. Then we jumped together."
+     ],
+     [
+      "calm",
+      "今天我在花店門口放了一只木箱，種了幾株「弄丟襪子的太陽」。",
+      "I put a planter outside the shop today. Planted a few little Suns Who Lost a Sock."
+     ],
+     [
+      "happy",
+      "星期二下班，來幫我替新開的花取名字吧。越長越好。",
+      "Come by after work on Tuesday and help name the new blooms. The longer the better."
+     ]
+    ]
+   }
+  ]
+ },
+ "mhchef": {
+  "home": [
+   "calm",
+   "家裡這張桌子從來不翻桌。坐多久都行。",
+   "Nobody turns tables around here. Stay as long as you like."
+  ],
+  "away": [
+   "sad",
+   "今天沒碰上夜班司機。不曉得他有沒有吃早餐。",
+   "Missed the night driver today. Hope he got breakfast."
+  ],
+  "work": [
+   "calm",
+   "第一班車的司機和最後一場戲的演員，在這裡一起吃早餐。",
+   "The first bus driver and the last actor out share breakfast here."
+  ],
+  "replyMood": "calm",
+  "arc": [
+   "夜班的最後一杯",
+   "Last Cup on the Night Shift"
+  ],
+  "moments": [
+   {
+    "title": [
+     "空下來的高腳椅",
+     "An empty stool"
+    ],
+    "lines": [
+     [
+      "calm",
+      "窗邊第三張椅子，老司機坐了十六年。黑咖啡，兩片吐司。",
+      "Third stool, sixteen years. Our night driver. Black coffee, two slices of toast."
+     ],
+     [
+      "worried",
+      "他這星期一次也沒來。這杯我都熱三回了。",
+      "Hasn't been in all week. I've reheated this cup three times."
+     ],
+     [
+      "sad",
+      "連他叫什麼都不知道。怎麼打聽呢？",
+      "I never got his name. Who do I even ask?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "繞路",
+     "A detour"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "你帶來那張改道通知，借我看看。他現在停在第九大道？",
+      "Let me see that detour notice. His stop's on Ninth now?"
+     ],
+     [
+      "shy",
+      "我追了半條街，舉著一袋吐司，活像在攔計程車。",
+      "Ran half a block waving toast like I was hailing a cab."
+     ],
+     [
+      "happy",
+      "他開門第一句就問，路易，你的店也改道了？",
+      "He opened the doors and said, “Lou, your diner on detour too?”"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "新的站名",
+     "A new stop"
+    ],
+    "lines": [
+     [
+      "calm",
+      "他叫艾德。還有兩個夜班同事，一個喝茶，一個只吃吐司邊。",
+      "He's Ed. Two others on nights. One drinks tea, one's all about the crusts."
+     ],
+     [
+      "happy",
+      "現在我推車送早餐。他們管這站叫路易廣場。",
+      "I wheel breakfast over now. They call the stop Lou Square."
+     ],
+     [
+      "shy",
+      "你能不能在這張餐巾上簽個名？第一張路線圖歸你畫。",
+      "Sign this napkin for me? You get to draw our first route map."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "三張椅子",
+     "Three chairs"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我七點多回家，過一會兒阿健也到了。凱文早把椅子排好了。",
+      "I get home after seven, Ken a bit later. Kevin’s already set out the chairs."
+     ],
+     [
+      "shy",
+      "有時我故意在門外慢一拍。想先聽他們喊一聲「路易」。",
+      "Some nights I linger outside. I like hearing them call out “Lou” first."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "一個人的生日",
+     "A birthday for one"
+    ],
+    "lines": [
+     [
+      "sad",
+      "有位客人每年帶兩根蠟燭來，一人一根。今年只帶了一根。",
+      "Every year she brought two candles, one for each of them. This year, just one."
+     ],
+     [
+      "worried",
+      "她說路易，生日歌唱慢一點。我怕唱到一半就會哭。",
+      "She said, Lou, sing Happy Birthday real slow. I’m afraid I’ll cry halfway through."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "天邊的菜單",
+     "The skyline menu"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "從眺台往西看，那棟樓頂上，像不像有人切掉一角吐司？",
+      "Look west from the deck. Did someone take a bite out of that building?"
+     ],
+     [
+      "happy",
+      "我把它畫在菜單上。客人說，路易，我要兩片紐約，多抹點奶油。",
+      "I drew it on my menu. Now they order two slices of New York, extra butter."
+     ]
+    ]
+   }
+  ]
+ },
+ "cpvendor": {
+  "home": [
+   "worried",
+   "桌上那個碗有道裂紋。裝水不行，裝鑰匙倒剛好。",
+   "That bowl leaks. Turns out it's perfect for keys."
+  ],
+  "away": [
+   "shy",
+   "我的指甲縫裡還有泥。有時候我都忘了自己是出來玩的。",
+   "Clay under my nails again. I forget I'm off the clock."
+  ],
+  "work": [
+   "calm",
+   "每次開窯前，都猜不到釉色最後會變成什麼樣。",
+   "The glaze surprises me every time I open the kiln."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "盛海的碗",
+   "A Bowl of Sea"
+  ],
+  "moments": [
+   {
+    "title": [
+     "借你的鑰匙",
+     "Your Keys, Please"
+    ],
+    "lines": [
+     [
+      "calm",
+      "借我兩把鑰匙。對，一起丟進這個碗裡。",
+      "Lend me a couple of keys. Go on, drop them in this bowl together."
+     ],
+     [
+      "happy",
+      "喀啦、沙沙……像不像浪退下去，石子滾回海裡？",
+      "Clack, shhh… Hear the pebbles rolling back with the tide?"
+     ],
+     [
+      "shy",
+      "小時候住在康尼島，我跟姊姊最愛趴在岸邊聽這個。",
+      "My sister and I grew up on Coney Island. We’d lie on our bellies just to hear that sound."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "第七次開窯",
+     "Kiln Run Seven"
+    ],
+    "lines": [
+     [
+      "worried",
+      "姊姊搬到內陸了。我想送她一碗海，已經燒了七窯。",
+      "My sister moved inland. I wanted to send her a bowl of sea. Seven kiln loads so far."
+     ],
+     [
+      "calm",
+      "這只的藍最像。你拿鑰匙敲敲看。",
+      "This one’s just the right blue. Give it a tap with the keys."
+     ],
+     [
+      "sad",
+      "唉，還是叮的一聲。只有家裡那只裂的，才有海浪。",
+      "Another ping. The only one with waves in it is the cracked one at home."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "門一開",
+     "Coming Home"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "我傳了段錄音給姊姊。她一聽就說「我要那只裂的！」",
+      "I sent her a recording. First thing she said was “I want the cracked one!”"
+     ],
+     [
+      "shy",
+      "寄出去前，我在碗底刻了兩雙光腳印。一大一小。",
+      "I carved two sets of footprints underneath before I sent it. A big pair and a little pair."
+     ],
+     [
+      "happy",
+      "她說現在每天下班一開門，就漲潮了。",
+      "She says the tide comes in every day when she gets home from work."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "餐桌下的鳥腳",
+     "Bird feet under the table"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "我還以為餐桌又晃了。低頭一看，桌腳長了一對鳥爪！",
+      "I thought the table was wobbling again. I looked down and it had talons!"
+     ],
+     [
+      "happy",
+      "卡洛斯拿我做壞的小陶鳥墊桌腳。牠總算站穩了。",
+      "Carlos shimmed the leg with one of my wonky clay birds. It finally stands up."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "窯裡的合唱",
+     "The kiln choir"
+    ],
+    "lines": [
+     [
+      "calm",
+      "聽，剛出窯的瓷碗在唱歌。釉慢慢冷下來，就會叮一聲。",
+      "Listen. Those bowls fresh from the kiln are singing. A little ping as the glaze cools."
+     ],
+     [
+      "shy",
+      "今天這批是照你的口哨聲排的。嗯，第三只好像低了半個音。",
+      "I lined them up to match the tune you whistle. Hmm. The third one sounds a little flat."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "橋洞的顏色",
+     "Under the arch"
+    ],
+    "lines": [
+     [
+      "sad",
+      "五點半走到石拱橋，橋洞裡那一點金色，眨個眼就沒了。",
+      "At half past five I get one blink of gold under the stone bridge. Then it’s gone."
+     ],
+     [
+      "worried",
+      "要是我拿金釉把它留住，會不會反而太亮了？",
+      "If I try to keep it with a gold glaze, will it come out too bright?"
+     ]
+    ]
+   }
+  ]
+ },
+ "cpseller": {
+  "home": [
+   "shy",
+   "悠把風箏尾巴縫成茶葉的樣子。你看得出來嗎？",
+   "Those little tails are supposed to be tea leaves. Can you tell?"
+  ],
+  "away": [
+   "worried",
+   "樹頂在動，草卻不動。這種風特別會騙人。",
+   "The treetops are moving but the grass is still. Tricky wind."
+  ],
+  "work": [
+   "calm",
+   "草地上的小孩是最好的試飛員。",
+   "The kids on the lawn are the best test pilots."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "風箏舖的慢跑隊",
+   "The Kite Shop Running Club"
+  ],
+  "moments": [
+   {
+    "title": [
+     "倒數第一",
+     "Bringing Up the Rear"
+    ],
+    "lines": [
+     [
+      "happy",
+      "你看這張照片！大草坪放風箏比賽，跑最後那個就是我。",
+      "See this photo from the Great Lawn kite race? That’s me dead last!"
+     ],
+     [
+      "calm",
+      "教小朋友，得讓他們贏一兩回嘛。",
+      "You have to let the kids win a round or two."
+     ],
+     [
+      "shy",
+      "……好啦，當時我也才九歲。",
+      "…Fine. I was nine, too."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "鞋帶綁三次",
+     "Three Double Knots"
+    ],
+    "lines": [
+     [
+      "worried",
+      "有個小女孩每次起跑前都蹲下來綁鞋帶。一綁就是三次。",
+      "One girl always stops to tie her shoes at the starting line. Three times."
+     ],
+     [
+      "sad",
+      "我懂。只要大家先跑了，輸了就有個好聽的理由。",
+      "I get it. Give everyone a head start and you’ve got a good excuse for losing."
+     ],
+     [
+      "calm",
+      "明天換我蹲在她旁邊。咱倆比比誰跑得最慢。",
+      "Tomorrow I’ll crouch down beside her. Let’s see which of us can run the slowest."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "腳跟離地",
+     "Heels Up"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "她贏了！腳跟才剛離地，風箏就上去了。",
+      "She won! Her heels barely left the ground and up went her kite."
+     ],
+     [
+      "happy",
+      "現在全隊都纏著她，想學那招慢吞吞的起飛。",
+      "Now the whole team wants to learn her slow-motion takeoff."
+     ],
+     [
+      "shy",
+      "我排第一個。你幫我拿著線軸，我綁一下鞋帶。一次就好。",
+      "I’m first in line. Hold my reel while I tie my shoes? Just once."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "客廳的風向",
+     "Which way indoors?"
+    ],
+    "lines": [
+     [
+      "worried",
+      "悠想知道廚房的油煙怎麼老往臥室跑。我掛了六條紙帶找風向。",
+      "Yu wondered why cooking smells drift to the bedrooms. I put up six paper streamers."
+     ],
+     [
+      "surprised",
+      "六條都指著我的房門！難怪枕頭聞起來像炸洋蔥。",
+      "All six point to my room! No wonder my pillow smells of fried onions."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "飛不上天的鯨魚",
+     "A grounded whale"
+    ],
+    "lines": [
+     [
+      "sad",
+      "那隻大鯨魚掛在舖子裡一整年了。大家都嫌牠太沉。",
+      "That whale’s been hanging in my shop a year. Everyone thinks he’s too heavy."
+     ],
+     [
+      "happy",
+      "你掂掂看！竹骨削得這麼細，一個噴嚏就能把牠送上天。",
+      "Feel that! Bamboo ribs so thin you could launch him with a sneeze."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "傍晚的橋面",
+     "On the bridge at dusk"
+    ],
+    "lines": [
+     [
+      "calm",
+      "傍晚過石拱橋，我會把手伸出欄杆，手心朝下。",
+      "On the stone bridge at dusk, I reach over the rail, palm down."
+     ],
+     [
+      "shy",
+      "試風？嗯，有時候。小聲點，我大半時候是在假裝自己會飛。",
+      "Testing the wind? Sometimes. Keep it down. Mostly I’m pretending I can fly."
+     ]
+    ]
+   }
+  ]
+ },
+ "cpbaker": {
+  "home": [
+   "happy",
+   "菲比的望遠鏡正對著烤箱。她說麵包長得比小鳥快。",
+   "Phoebe keeps her binoculars on the oven. Says bread grows faster than birds."
+  ],
+  "away": [
+   "surprised",
+   "那隻麻雀又認出我了！今天我可沒帶麵包屑。",
+   "That sparrow knows me! Sorry, I've got no crumbs today."
+  ],
+  "work": [
+   "calm",
+   "我照著公園裡的橡果做了小圓麵包，一盤只有一顆有帽子。",
+   "I bake acorn rolls. Only one in each batch gets a cap."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "留一頂橡果帽",
+   "One Little Acorn Cap"
+  ],
+  "moments": [
+   {
+    "title": [
+     "藏在後排",
+     "Back of the Tray"
+    ],
+    "lines": [
+     [
+      "shy",
+      "偷偷跟你說，盤子最後面那顆橡果麵包才有小帽子。",
+      "Between us, the acorn roll with the little cap is hiding at the back."
+     ],
+     [
+      "happy",
+      "每天清晨都有個掃落葉的大叔，隔著玻璃跟它敬禮。",
+      "Every morning a park sweeper salutes it through the window."
+     ],
+     [
+      "calm",
+      "他挑走那一顆，我就知道該烤第二盤了。",
+      "Once he takes that one, I put the second tray in."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "涼掉的麵包",
+     "Gone Cold"
+    ],
+    "lines": [
+     [
+      "worried",
+      "第三天了。帽子還在，窗前的葉子也還在。",
+      "Third day in a row. The cap’s still here. So are the leaves outside."
+     ],
+     [
+      "sad",
+      "原來他退休了。我連他叫什麼都沒問過。",
+      "Turns out he retired. I never even asked his name."
+     ],
+     [
+      "calm",
+      "你幫我看一下字夠不夠大？「敬禮先生，早餐還替您留著。」",
+      "Big enough to read? “Mr. Salute, we’re still saving your breakfast.”"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "一整桌的帽子",
+     "Hats All Around"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "他看見窗上的字，帶了整隊老同事回來！",
+      "He saw the sign and came back with his whole old crew!"
+     ],
+     [
+      "happy",
+      "我把核桃麵糰捏成七頂帽子，七個人排成一列向我敬禮。",
+      "I pinched seven caps out of walnut dough. Seven men lined up and saluted me."
+     ],
+     [
+      "shy",
+      "他叫班尼。今天我第一次敢隔著玻璃，叫他一聲早安。",
+      "Benny. That’s his name. Today I finally got to call out “Morning, Benny!”"
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "晨間點名",
+     "Morning roll call"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我出門前，菲比總要替窗外的麻雀點名。我負責記缺席。",
+      "Before I leave, Phoebe calls roll for the sparrows. I mark the absences."
+     ],
+     [
+      "worried",
+      "奶油今天沒來。還是牠換了毛，我把牠當成酥皮了？",
+      "Butter was out today. Or did he molt and I counted him as Puff Pastry?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "歪歪的蝸牛捲",
+     "Lopsided snails"
+    ],
+    "lines": [
+     [
+      "shy",
+      "捲麵糰的時候想事情，這盤肉桂捲就都往左歪了。",
+      "I was daydreaming as I rolled the dough. This whole batch leans left."
+     ],
+     [
+      "happy",
+      "小朋友說是蝸牛在轉彎，還指定明天想看牠們往右轉。",
+      "The kids say the snails are turning a corner. They’d like a right turn tomorrow."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "橋上的空花籃",
+     "An empty basket"
+    ],
+    "lines": [
+     [
+      "sad",
+      "以前石拱橋邊有輛單車，車籃總是滿滿的雛菊。現在空蕩蕩的。",
+      "A bike by the stone bridge used to have a basket full of daisies. It’s empty now."
+     ],
+     [
+      "surprised",
+      "咦，車行裡那張婚照！新娘捧的花束上還綁著車鈴！",
+      "Oh, the wedding photo at the bike shop! There’s a bike bell tied to the bouquet!"
+     ]
+    ]
+   }
+  ]
+ },
+ "cpcook": {
+  "home": [
+   "worried",
+   "桌布洗了還有草漬。翻過來看，像不像一張公園地圖？",
+   "The grass stains won't wash out. Flip it over. Looks like a map of the park, right?"
+  ],
+  "away": [
+   "happy",
+   "榆樹下今天有場小提琴獨奏，聽眾全是松鼠。",
+   "A violin solo under the elm today. Every seat taken by a squirrel."
+  ],
+  "work": [
+   "calm",
+   "午餐前先得找塊有樹蔭的草地。",
+   "I scout the shady spots before lunch."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "一人份的樹蔭",
+   "Shade for One"
+  ],
+  "moments": [
+   {
+    "title": [
+     "籃子輕一點",
+     "A Lighter Basket"
+    ],
+    "lines": [
+     [
+      "calm",
+      "長草坪野餐屋的籃子，一直都是兩份三明治、兩顆蘋果。",
+      "Our picnic baskets always had two sandwiches and two apples."
+     ],
+     [
+      "worried",
+      "昨天有人問，自己一個人來，能不能買半籃？",
+      "Yesterday someone asked if you could buy half a basket for a picnic alone."
+     ],
+     [
+      "shy",
+      "我嘴快，說了句「朋友沒空啊？」唉，真想咬舌頭。",
+      "“Friend couldn’t make it?” I said. Wish I’d bitten my tongue."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "草漬地圖",
+     "A Grass-Stained Map"
+    ],
+    "lines": [
+     [
+      "sad",
+      "那人空手走了。我自己明明也愛一個人吃午飯。",
+      "They left empty-handed. And I love having lunch on my own."
+     ],
+     [
+      "calm",
+      "你看，桌布上這塊草漬像老榆樹。往右一點就是小提琴手。",
+      "That grass stain looks like the old elm. Just to the right is the violinist."
+     ],
+     [
+      "happy",
+      "我照著畫了張小地圖。哪裡能聽琴、哪裡最清靜，都標上了。",
+      "I drew a little map from it. Music here, peace and quiet over there."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "再來半籃",
+     "Another Half"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "那人回來了，點了新的一人野餐籃，還要了兩張地圖！",
+      "They came back for the new solo basket. Asked for two maps!"
+     ],
+     [
+      "happy",
+      "一張拿來墊蘋果，另一張畫了隻松鼠，還註明「小心這位」。",
+      "One went under the apple. On the other they drew a squirrel and wrote “Beware of this guy.”"
+     ],
+     [
+      "shy",
+      "我道歉了。還有，現在每份都放兩顆蘋果。你懂的。",
+      "I said I was sorry. Oh, and the solo basket gets two apples now. You know why."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "夜裡的刀工",
+     "Knife skills after dark"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我八點多才回畫室。要是睡不著，就起來切小黃瓜。",
+      "I get back to the studio after eight. If I can’t sleep I slice cucumbers."
+     ],
+     [
+      "surprised",
+      "昨天一轉身，兩個室友都站在背後，一人端一碗醋！",
+      "I turned around last night. Both roommates lined up, each with a bowl of vinegar!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "三明治的順序",
+     "Sandwich order"
+    ],
+    "lines": [
+     [
+      "calm",
+      "濕的夾中間，最外面墊生菜。這樣走到湖邊，麵包還有點脆。",
+      "Wet stuff in the middle, lettuce either side. Still crisp when you reach the lake."
+     ],
+     [
+      "happy",
+      "要是你打算邊走邊吃，那我多放兩片番茄。接好喔！",
+      "Eating on the way? Two extra slices of tomato for you. Catch!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "天上的紅點",
+     "A red dot overhead"
+    ],
+    "lines": [
+     [
+      "worried",
+      "我從風箏舖走到橋上，總想找天上那個紅點。你看到了嗎？",
+      "I look for a red dot on my walk from the kite shop to the bridge. See anything?"
+     ],
+     [
+      "sad",
+      "以前有個人放紅風箏，替草坪上迷路的朋友指路。我也靠它。",
+      "Someone flew a red kite to guide lost friends across the lawn. I followed it too."
+     ]
+    ]
+   }
+  ]
+ },
+ "cphost": {
+  "home": [
+   "calm",
+   "窗邊那張椅子留給你。等一會兒，就能看見鳥媽媽回來。",
+   "The window seat is yours. Wait a bit and you'll see the mother bird come back."
+  ],
+  "away": [
+   "surprised",
+   "你也聽到了？我等這聲口哨等了整整一季。",
+   "You heard that too? I've waited all season for that whistle."
+  ],
+  "work": [
+   "calm",
+   "窗台的毛線我都剪得很短，方便牠們叼走。",
+   "I cut the yarn into tiny pieces so the birds can carry it."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "留白的那一行",
+   "One Line Left Blank"
+  ],
+  "moments": [
+   {
+    "title": [
+     "春天的口哨",
+     "The Spring Whistle"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我在中央公園記了四十年的鳥。這頁每到春天就添一行。",
+      "I’ve kept bird lists in Central Park for forty years. One new line here each spring."
+     ],
+     [
+      "happy",
+      "第一隻林鶯開口的日子。你看，有一年竟早了十二天。",
+      "The first warbler song. Look, one year it came twelve days early."
+     ],
+     [
+      "worried",
+      "今年，露比說聽見了兩回。我坐在她身邊，一聲也沒聽清。",
+      "Ruby’s heard it twice this year. I was right beside her. Couldn’t make out a note."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "兩張椅子",
+     "Two Chairs"
+    ],
+    "lines": [
+     [
+      "sad",
+      "高音一年比一年遠。我差點把那本筆記收進抽屜。",
+      "Those high notes get farther away each year. I nearly put the book away."
+     ],
+     [
+      "shy",
+      "陪我坐一會兒好嗎？聽到短短三聲，就在我手背點三下。",
+      "Would you sit with me a while? If you hear three little notes, tap three times on my hand."
+     ],
+     [
+      "surprised",
+      "啊，在那裡！看牠喉頭那撮黃毛，跟你的手指一起動！",
+      "There! See that little yellow throat? It’s moving in time with your fingers!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "兩個署名",
+     "Two Signatures"
+    ],
+    "lines": [
+     [
+      "calm",
+      "今年這一行，我寫了「湖邊，三聲，柳枝下」。",
+      "This year’s entry reads “Lakeside. Three notes. Under the willow.”"
+     ],
+     [
+      "shy",
+      "旁邊空著的地方，勞駕你簽個名。",
+      "Would you be so kind as to sign in that space beside it?"
+     ],
+     [
+      "happy",
+      "四十年了，這本觀鳥簿總算有兩個作者。",
+      "Forty years, and at last this field journal has two authors."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "借我一撮麵粉",
+     "A pinch of flour"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我向露比討了一撮麵粉，薄薄撒在窗台上。",
+      "I asked Ruby for a pinch of flour and dusted the windowsill."
+     ],
+     [
+      "surprised",
+      "你看這腳印，足足五根趾頭！偷看我寫筆記的是浣熊。",
+      "Look at that print. Five toes! A raccoon’s been reading over my shoulder."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "借望遠鏡的人",
+     "Borrowing binoculars"
+    ],
+    "lines": [
+     [
+      "sad",
+      "有個孩子來觀鳥站三次了。輪到他拿望遠鏡，鳥總是剛好飛走。",
+      "Three visits. Each time it’s that boy’s turn with the binoculars, off goes the bird."
+     ],
+     [
+      "happy",
+      "今天他先找好了樹枝。鳥一來，第一個看見的就是他。",
+      "Today he picked out the branch first. He saw the bird before any of us."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "橋上的大紅鳥",
+     "A scarlet bird"
+    ],
+    "lines": [
+     [
+      "shy",
+      "昨晚在橋上，我記下一隻紅得不得了的大鳥，還畫了尾羽。",
+      "Logged a huge scarlet bird on the bridge last night. Even sketched the tail."
+     ],
+     [
+      "worried",
+      "勞駕你去問問修，他最近是不是進了一批長尾巴的風箏？",
+      "Would you mind asking Hugh if he’s had a shipment of long-tailed kites?"
+     ]
+    ]
+   }
+  ]
+ },
+ "cpkeeper": {
+  "home": [
+   "happy",
+   "我把舊輪圈掛在牆上。珊娜每個月都在上面換一批小陶鳥。",
+   "That's a spare rim on the wall. It gets a new flock of clay birds every month."
+  ],
+  "away": [
+   "worried",
+   "有個小孩今天只拆了一邊輔助輪。我答應不偷看。",
+   "A kid took one training wheel off today. I promised I wouldn't peek."
+  ],
+  "work": [
+   "calm",
+   "上坡前要先換檔。來，我教你聽鏈條的聲音。",
+   "Shift before the hill. Listen to the chain with me."
+  ],
+  "replyMood": "calm",
+  "arc": [
+   "誰扶著車後座",
+   "Who’s Holding On?"
+  ],
+  "moments": [
+   {
+    "title": [
+     "半邊的勇氣",
+     "One Wheel at a Time"
+    ],
+    "lines": [
+     [
+      "happy",
+      "那孩子自己拆掉第二個輔助輪了！我照約定，背對著他。",
+      "The kid took off his second training wheel! I kept my back turned, just like I promised."
+     ],
+     [
+      "surprised",
+      "他媽媽忽然小聲問我，打烊以後還教不教大人騎車。",
+      "Then his mom whispered, “Do you teach grown-ups after closing?”"
+     ],
+     [
+      "calm",
+      "我說當然。先挑一輛雙腳都踩得到地的。",
+      "Of course. First we picked a bike she could put both feet down on."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "車行的老照片",
+     "The Shop Photograph"
+    ],
+    "lines": [
+     [
+      "worried",
+      "她說怕兒子看見自己摔。你幫我把牆上那張照片拿下來。",
+      "She’s afraid he’ll see her fall. Could you get that photo off the wall?"
+     ],
+     [
+      "shy",
+      "膝蓋上貼兩塊膠布的，是二十六歲的我。",
+      "That’s me with the two bandages on my knee. Age twenty-six."
+     ],
+     [
+      "sad",
+      "剛來紐約時，我天天替人修車。朋友約我騎一圈，我只能說忙。",
+      "I fixed bikes all day in New York. When friends asked me to ride, I always said I was busy."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "背過身去",
+     "Facing Away"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "今天她在公園騎過第一個彎。你猜誰站在終點，背對著她？",
+      "Today she made her first turn in the park. Guess who was waiting at the finish with his back turned?"
+     ],
+     [
+      "happy",
+      "她按了一下車鈴，兒子才回頭。兩人笑得差點坐到地上。",
+      "She rang the bell once. Her son turned around. They both nearly fell over laughing."
+     ],
+     [
+      "shy",
+      "對了……你有空陪我繞公園一圈嗎？今天我不忙。",
+      "Hey… got time for a lap around the park with me? I’m free today."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "門口的油印",
+     "A greasy handprint"
+    ],
+    "lines": [
+     [
+      "worried",
+      "我一進門就看見白牆上有個黑手印。明明在車行洗過手了呀。",
+      "Black handprint by our door! I swear I washed my hands at the bike shop."
+     ],
+     [
+      "surprised",
+      "伸手一比，印子小了一圈。珊娜，妳今天用黑泥？",
+      "The print’s a size smaller than my hand! Sana, did you use black clay today?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "車座那條線",
+     "The line on the seatpost"
+    ],
+    "lines": [
+     [
+      "calm",
+      "租車前，我替常客在車座下面貼一小截膠帶，記住高度。",
+      "I mark the saddle height with tape for my regulars when they rent a bike."
+     ],
+     [
+      "sad",
+      "有輛車貼了五種顏色。那孩子都長到能騎大車了，還真捨不得撕。",
+      "Five colors on one bike. That kid’s on an adult frame now. I can’t peel them off."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "橋下的回音",
+     "Echo under the bridge"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我從陶坊回來經過石拱橋，偶爾會停下來，學一聲鴨叫。",
+      "On the way back from the pottery I sometimes stop at the stone bridge and quack."
+     ],
+     [
+      "happy",
+      "你試試！橋下回你一聲，湖裡還會多送你兩聲。",
+      "Try it! The bridge gives you one back and the lake throws in two more."
+     ]
+    ]
+   }
+  ]
+ },
+ "cpchef": {
+  "home": [
+   "sad",
+   "以前我們三個都在家喝第一壺茶。現在總得留一杯。",
+   "We used to share the first pot. Now I always have to set a cup aside."
+  ],
+  "away": [
+   "shy",
+   "我今天偷偷帶了一包咖啡。別跟茶亭的人說。",
+   "I snuck a little coffee out with me. Don't tell anyone at the tea house."
+  ],
+  "work": [
+   "calm",
+   "風把水面吹皺時，船夫會把槳架起來喝口茶。",
+   "When the wind ruffles the lake, the rowers put up their oars for tea."
+  ],
+  "replyMood": "calm",
+  "arc": [
+   "第三杯茶",
+   "The Third Cup"
+  ],
+  "moments": [
+   {
+    "title": [
+     "杯底的一圈",
+     "A Ring in the Cup"
+    ],
+    "lines": [
+     [
+      "calm",
+      "以前湖畔畫室的早晨，山姆切蘋果，修開窗，我泡茶。",
+      "At the studio, Sam used to slice apples, Hugh opened the window, and I made tea."
+     ],
+     [
+      "sad",
+      "現在三個人輪不同的班。留到最後那杯，總有一圈茶漬。",
+      "Now we all work different shifts. The last cup always gets that dark ring."
+     ],
+     [
+      "shy",
+      "我每天還是擺三只杯子。改不掉。",
+      "I still set out three cups. Can’t seem to stop."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "偷喝一口",
+     "A Secret Sip"
+    ],
+    "lines": [
+     [
+      "worried",
+      "昨晚我偷偷買了咖啡，今天提早兩個鐘頭起床，想給他們個驚喜。",
+      "I bought coffee on the sly last night. Got up two hours early today to surprise them."
+     ],
+     [
+      "surprised",
+      "一推開廚房門，山姆在削蘋果，修抱著一壺熱水。兩個人都打著呵欠。",
+      "I opened the kitchen door. Sam was peeling an apple, Hugh was hugging a hot kettle. Both yawning."
+     ],
+     [
+      "happy",
+      "他們也想給我驚喜！三個人各自調了鬧鐘，誰也沒告訴誰。",
+      "They wanted to surprise me, too! Three secret alarms in one apartment."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "湖邊的約定",
+     "Tea by the Lake"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我們找出三張班表，用紅筆圈了一小格。星期三，下午三點十分。",
+      "We lined up three schedules and circled one little square in red. Wednesday, 3:10."
+     ],
+     [
+      "happy",
+      "有十二分鐘。夠在柳蔭茶亭喝完一整壺蘋果茶。",
+      "Twelve minutes. Plenty for a whole pot of apple tea at the Willow."
+     ],
+     [
+      "shy",
+      "你也來吧。第四只杯子，我這次是故意多擺的。",
+      "Come join us. That fourth cup is there on purpose."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "杯底的記號",
+     "Marks on the bottom"
+    ],
+    "lines": [
+     [
+      "calm",
+      "修的杯底畫了雲，山姆的畫了樹。我的，我留了一片白。",
+      "A cloud under Hugh’s cup, a tree under Sam’s. I left mine plain."
+     ],
+     [
+      "surprised",
+      "早上洗杯子才看見，他們在我那只下面畫了個打呵欠的太陽！",
+      "Washing up this morning I found a yawning sun on mine!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "船夫的那壺茶",
+     "Tea for the boatman"
+    ],
+    "lines": [
+     [
+      "worried",
+      "有位船夫最近總喝不完一杯茶。是不是我泡得太濃了？",
+      "One boatman hardly finishes his cup these days. Am I brewing it too strong?"
+     ],
+     [
+      "sad",
+      "他說等船的人排到柳樹外頭了。唉，連吹涼的空都沒了。",
+      "He says the line for boats goes past the willows. Barely time to let the tea cool."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "橋上的小秘密",
+     "A secret on the bridge"
+    ],
+    "lines": [
+     [
+      "shy",
+      "傍晚走到石拱橋，我會從風箏舖的紙袋裡拿一顆薄荷糖。",
+      "At dusk on the stone bridge I take a mint from a little kite shop bag."
+     ],
+     [
+      "happy",
+      "含著它迎風吸一口氣。嗯，整座中央公園都變薄荷的了。",
+      "Breathe in against the wind. Mmm. All of Central Park tastes like mint."
+     ]
+    ]
+   }
+  ]
+ },
+ "tsvendor": {
+  "home": [
+   "happy",
+   "奧茲在我唱片袋裡變出一張票。這回我可不問手法。",
+   "A ticket appeared inside my record sleeve. I'm not asking how this time."
+  ],
+  "away": [
+   "shy",
+   "我記得每張唱片的年份，朋友的生日倒是常弄錯。",
+   "I know the year of every record and still get birthdays wrong."
+  ],
+  "work": [
+   "calm",
+   "開店前我會聽完一整張唱片，才決定今天放什麼。",
+   "I play a whole record before I open."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "唱片上的生日",
+   "Birthdays on Vinyl"
+  ],
+  "moments": [
+   {
+    "title": [
+     "首版的日期",
+     "First Pressing"
+    ],
+    "lines": [
+     [
+      "happy",
+      "你抽一張，隨便哪張。我閉著眼都能說出發行年份。",
+      "Pick a record. Any record. I can tell you the year with my eyes shut."
+     ],
+     [
+      "surprised",
+      "這張？一九六八年六月九號。……等一下，今天幾號？",
+      "That one? June ninth, 1968. …Hang on. What’s today?"
+     ],
+     [
+      "worried",
+      "糟了，昨天是奧茲生日。又來了。",
+      "Oh no. Oz’s birthday was yesterday. I did it again."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "紙套上的圈",
+     "Circles on the Sleeve"
+    ],
+    "lines": [
+     [
+      "sad",
+      "他說沒關係。我回到家，看見鋼琴上那兩張過期的戲票。",
+      "He said it was fine. Then I got home and saw two tickets on the piano. Last night’s show."
+     ],
+     [
+      "shy",
+      "我去敲他的門，問他肯不肯幫我挑張六月八號發行的唱片。",
+      "I knocked on his door and asked if he’d help me find a record that came out on June eighth."
+     ],
+     [
+      "calm",
+      "他挑了張踢踏舞的，用紅筆在紙套上畫了個大圈。",
+      "He picked a tap dance record and drew a big red circle around the date."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "遲到的雙人舞",
+     "A Belated Duet"
+    ],
+    "lines": [
+     [
+      "happy",
+      "昨晚打烊後，我們跟著那張唱片跳到唱針滑回去三次。",
+      "After closing we danced through that record three times, right down to the runout groove."
+     ],
+     [
+      "shy",
+      "我欠他一場百老匯。先拿兩雙皮鞋和一塊木地板抵利息。",
+      "I still owe him a Broadway show. Two pairs of shoes and a wood floor covered the interest."
+     ],
+     [
+      "calm",
+      "換你了。你生日幾號？我去翻翻後面那箱。",
+      "Your turn. When’s your birthday? Let me check the crate in back."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "鋼琴上的杯墊",
+     "A coaster on the piano"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "奧茲拿我那張絕版單曲墊咖啡！你看這一圈水印！",
+      "Oz set his coffee on my out-of-print single! Look at that ring!"
+     ],
+     [
+      "shy",
+      "啊，軟木做的。連標籤都仿得這麼像……剛剛我有吼很大聲嗎？",
+      "Oh. Cork. He even copied the label. Did I yell very loud just now?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "試聽的規矩",
+     "Listening booth rules"
+    ],
+    "lines": [
+     [
+      "calm",
+      "客人試聽的時候，我背過去整理唱片，一張一張慢慢來。",
+      "When someone tries a record I turn my back and sort the sleeves, nice and slow."
+     ],
+     [
+      "sad",
+      "我第一次聽那齣戲的終曲，哭得連唱片正反面都看不清。",
+      "First time I heard that finale I cried so hard I couldn’t tell side A from B."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "跟著招牌唱",
+     "Singing to the signs"
+    ],
+    "lines": [
+     [
+      "worried",
+      "招牌廊有盞燈老慢半拍。害我每次經過，唱到副歌就搶拍。",
+      "One neon sign lags half a beat. I keep coming in early on the chorus walking by."
+     ],
+     [
+      "happy",
+      "你走左邊，替我拍兩下手。好，這回輪到整條百老匯跟著我們！",
+      "Take the left and clap twice for me. Good. Now Broadway’s keeping time with us!"
+     ]
+    ]
+   }
+  ]
+ },
+ "tsseller": {
+  "home": [
+   "worried",
+   "房裡那排面具，我睡前都把它們轉過去。",
+   "I turn all the masks around before I go to sleep."
+  ],
+  "away": [
+   "shy",
+   "離開劇院我就很少抬頭，怕碰見認得我的人。",
+   "I keep my head down away from the theater. Someone might recognize me."
+  ],
+  "work": [
+   "calm",
+   "我把演員的名字寫在面具內側。",
+   "I write each actor’s name inside the mask."
+  ],
+  "replyMood": "calm",
+  "arc": [
+   "狐狸的左耳",
+   "The Fox’s Left Ear"
+  ],
+  "moments": [
+   {
+    "title": [
+     "戴上試試",
+     "Try It On"
+    ],
+    "lines": [
+     [
+      "calm",
+      "這張狐狸面具要給兒童劇團。你戴上，朝我皺一下眉頭。",
+      "This fox is for a children’s theater. Try it on and frown at me."
+     ],
+     [
+      "worried",
+      "看不出來呀。演狐狸的女孩說，最後一排總以為她在笑。",
+      "I can’t tell. The girl playing the fox says the back row always thinks she’s smiling."
+     ],
+     [
+      "sad",
+      "那一幕，她其實在等一個再也不回來的朋友。",
+      "In that scene she’s waiting for a friend who’s never coming back."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "鏡子裡的耳朵",
+     "Ears in the Mirror"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我在閣樓對著鏡子演了一整晚的狐狸。班差點叫我去睡覺。",
+      "I played a fox in the loft mirror all night. Ben nearly sent me to bed."
+     ],
+     [
+      "surprised",
+      "咦，你剛把耳朵往下摺了？再摺一次。這回我看懂了！",
+      "Wait, did you just fold an ear down? Do that again. Now I get it!"
+     ],
+     [
+      "happy",
+      "我把左耳縫上細繩，末端藏進袖口。她想什麼時候垂耳朵都行。",
+      "I stitched a cord to the left ear and ran it down her sleeve. Now she can droop it on cue."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "最後一排",
+     "The Back Row"
+    ],
+    "lines": [
+     [
+      "calm",
+      "今天我坐在最後一排。狐狸等了好久，左耳一點一點垂下來。",
+      "I sat in the back today. The fox waited and waited. One ear slowly sank."
+     ],
+     [
+      "surprised",
+      "旁邊的小男孩把兩隻手放在頭頂上，也慢慢垂了一隻。",
+      "The little boy beside me put both hands on his head and let one droop, too."
+     ],
+     [
+      "shy",
+      "散場時我跟他打招呼。嗯，用左手。",
+      "I said hello to him as we left. With my left hand, of course."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "閣樓裡的假髮",
+     "Wigs in the loft"
+    ],
+    "lines": [
+     [
+      "shy",
+      "在家我得替假髮梳頭。一邊梳，一邊跟它們說今天的事。",
+      "At home I brush out the wigs and tell them about my day."
+     ],
+     [
+      "surprised",
+      "有一頂回我「嗯」。班，你在桌子底下躲多久了？",
+      "One went “Mm-hmm.” Ben, how long have you been under that table?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "小丑的鼻子",
+     "A clown’s nose"
+    ],
+    "lines": [
+     [
+      "calm",
+      "小丑的紅鼻子，得留夠空間讓演員能皺皺鼻頭。",
+      "A clown needs a little room to wrinkle their nose inside the red one."
+     ],
+     [
+      "worried",
+      "你替我試戴一下好嗎？上一個人連打了五個噴嚏。",
+      "Could you try it on? The last person sneezed five times in a row."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "霓虹燈下的臉",
+     "Faces in neon"
+    ],
+    "lines": [
+     [
+      "sad",
+      "有時我會在招牌廊等紅燈變藍。那一瞬，誰看起來都像剛哭過。",
+      "I wait for the signs to go from red to blue. For a second everyone looks tearful."
+     ],
+     [
+      "happy",
+      "然後唱片行那塊金色招牌一亮，瞧，人人臉上都有了雀斑。",
+      "Then the gold record shop sign lights up and look, freckles on every face."
+     ]
+    ]
+   }
+  ]
+ },
+ "tsbaker": {
+  "home": [
+   "happy",
+   "薇拉拿舊戲服車了一條圍裙給我。你摸，是天鵝絨。",
+   "My apron used to be a costume. Feel that velvet."
+  ],
+  "away": [
+   "worried",
+   "開演前我能端六杯咖啡。要我上台端一杯，手就抖了。",
+   "I can carry six coffees before curtain. Onstage I'd shake carrying one."
+  ],
+  "work": [
+   "calm",
+   "中場休息只有一刻鐘。你可以慢慢喝，我幫你留門。",
+   "Intermission is fifteen minutes. Take your time. I'll hold the door."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "六杯咖啡的戲",
+   "Six Coffees and a Cue"
+  ],
+  "moments": [
+   {
+    "title": [
+     "臨時上場",
+     "The Stand-In"
+    ],
+    "lines": [
+     [
+      "worried",
+      "隔壁劇院臨時缺一個咖啡店員，薇拉把我推去試了。",
+      "The theater next door needed a café guy at short notice. Vera talked me into trying out."
+     ],
+     [
+      "shy",
+      "我穿著她縫的天鵝絨圍裙，走了三步，杯子就開始打鼓。",
+      "Three steps in that velvet apron she made me and my cup started playing drums."
+     ],
+     [
+      "sad",
+      "導演說「你只要像平常一樣就好」。我怎麼連自己都演不像？",
+      "“Just be yourself,” said the director. How come I can’t even play me?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "六張單子",
+     "Six Orders"
+    ],
+    "lines": [
+     [
+      "calm",
+      "陪我排一下。你坐在第一排，點榛果摩卡，照平常那樣。",
+      "Run it with me? Sit in the front row and order a hazelnut mocha. Like any other day."
+     ],
+     [
+      "surprised",
+      "奇怪，手不抖了。只要知道這杯是給誰的，我就端得穩。",
+      "Hey, my hands stopped shaking. All I need to know is who the cup is for."
+     ],
+     [
+      "happy",
+      "我把台上那六個人的名字都問來了。明天，讓他們點真的！",
+      "I got the names of all six actors. Tomorrow they get to order for real!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "多出來的台詞",
+     "An Extra Line"
+    ],
+    "lines": [
+     [
+      "happy",
+      "昨晚六杯全送對了。男主角拿起杯子，忽然看著我。",
+      "Six cups, six correct orders. Then the leading man picked his up and looked right at me."
+     ],
+     [
+      "worried",
+      "他問「明天你也來嗎？」劇本裡可沒這句。",
+      "“Will you be here tomorrow?” That wasn’t in the script."
+     ],
+     [
+      "shy",
+      "我說「照舊嗎？」……他點點頭。明晚還是我上。",
+      "I said, “The usual?” …He nodded. I’m on again tomorrow night."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "廚房裡的彩排",
+     "Kitchen rehearsal"
+    ],
+    "lines": [
+     [
+      "worried",
+      "薇拉在廚房地上貼了好多記號。我切個麵包會不會擋到她排戲？",
+      "Vera taped marks all over our kitchen floor. Am I in the way if I slice bread?"
+     ],
+     [
+      "surprised",
+      "她說這是我每天早上走的路線。咦，我會原地轉兩圈？",
+      "She says that’s my morning route. I do two full spins?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "最後一聲鈴",
+     "The last bell"
+    ],
+    "lines": [
+     [
+      "calm",
+      "中場最後一聲鈴響，杯子裡剩的咖啡，總有那麼一口。",
+      "When the last intermission bell rings there’s always a sip of coffee left."
+     ],
+     [
+      "sad",
+      "我最捨不得倒掉有兩道唇印的那杯。剛才還聊得那麼起勁。",
+      "I hate tossing the one with two lipstick marks. They were having such a good talk."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "變走一枚硬幣",
+     "A vanishing coin"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我在紅幕學了個小魔術，沿著招牌廊走一路，就練一路。",
+      "I learned a trick at Red Curtain. I practice it all the way down the neon arcade."
+     ],
+     [
+      "happy",
+      "給你看。硬幣不見了！明天我再去學怎麼把它變回來。",
+      "Watch. The coin’s gone! Tomorrow I’ll go learn how to bring it back."
+     ]
+    ]
+   }
+  ]
+ },
+ "tscook": {
+  "home": [
+   "shy",
+   "窗簾拉起來還是亮得能看食譜。這條街真不肯睡。",
+   "Even with the curtains shut there's enough light to read a recipe."
+  ],
+  "away": [
+   "happy",
+   "有個舞者教我用八拍翻漢堡。現在等紅燈都在數拍子。",
+   "A dancer taught me to flip burgers in eight counts. Now I count at every light."
+  ],
+  "work": [
+   "calm",
+   "午餐時段，整條街都聞得到烤洋蔥的味道。",
+   "The whole block smells of onions by noon."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "留給夜班的洋蔥",
+   "Onions for the Night Shift"
+  ],
+  "moments": [
+   {
+    "title": [
+     "最後一個漢堡",
+     "Last Burger"
+    ],
+    "lines": [
+     [
+      "calm",
+      "每天散場後，我都留一個雙層起司堡。洋蔥煎焦一點，酸黃瓜另放。",
+      "After curtain I save one double cheeseburger. Onions nearly burnt, pickles on the side."
+     ],
+     [
+      "happy",
+      "擦招牌的兩位老師傅，一人一半。連酸黃瓜都分得一樣厚。",
+      "Two old pals who wash the billboards split it. Even the pickle slices have to match."
+     ],
+     [
+      "worried",
+      "這禮拜只來了一個。他還是叫我切兩半。",
+      "Only one’s come in this week. Still asks me to cut it in half."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "另一頭的燈",
+     "Lights Across Town"
+    ],
+    "lines": [
+     [
+      "sad",
+      "另一個調去城東了。二十年來，這是他們頭一回分開吃飯。",
+      "His buddy got moved to the East Side. First time in twenty years they’ve eaten apart."
+     ],
+     [
+      "shy",
+      "我知道這聽起來有點傻。你說，漢堡坐一趟跨城公車，還會熱嗎？",
+      "Might sound silly, but do you think a burger would stay hot on a crosstown bus?"
+     ],
+     [
+      "calm",
+      "我搭 M42 試了一趟。麵包會濕。洋蔥得另外包。",
+      "I tried the M42. The bun got soggy. Got to wrap the onions separately."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "同時開動",
+     "On Three"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "昨晚我把半個送到東邊，那大叔掏出手機，打給店裡那位。",
+      "I delivered his half last night. He got out his phone and called his pal at the shop."
+     ],
+     [
+      "happy",
+      "他們一起喊「三、二、一」，然後我聽見兩邊同時咬下去！",
+      "They counted down together. Three, two, one… I heard a crunch in stereo!"
+     ],
+     [
+      "shy",
+      "現在每週五我都搭那班車。嗯，順便也給自己帶半個。",
+      "Now I ride that bus on Fridays. Yeah, I pack a half for myself, too."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "閣樓的宵夜守則",
+     "Loft snack rules"
+    ],
+    "lines": [
+     [
+      "calm",
+      "八點過後才回到閣樓的人，有權決定宵夜吃什麼。",
+      "Whoever gets back to the loft after eight gets to pick the midnight snack."
+     ],
+     [
+      "shy",
+      "嗯，是我訂的。我知道她們兩個都七點多就到家。",
+      "Yeah, my rule. I know the other two are both home by half past seven."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "酸黃瓜的位置",
+     "Pickle placement"
+    ],
+    "lines": [
+     [
+      "worried",
+      "有人點漢堡要拿掉酸黃瓜，結帳卻問我，怎麼少了兩個輪子？",
+      "A guy said hold the pickles. Then at checkout he asked where the wheels went."
+     ],
+     [
+      "surprised",
+      "原來他女兒拿了兩根薯條當車軸，打算把漢堡開回家！",
+      "His daughter had two fries for axles. She planned on driving the burger home!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "廣告裡的舞步",
+     "Steps on a billboard"
+    ],
+    "lines": [
+     [
+      "sad",
+      "每天從假面工房走去看招牌，那支跳舞的廣告，昨天換掉了。",
+      "I used to watch that dance ad after my stop at the mask shop. They took it down."
+     ],
+     [
+      "happy",
+      "還好我記得。先退兩步，再轉身。來，這裡要你跟我擊掌！",
+      "Good thing I know it. Two steps back, then turn. Now we high-five!"
+     ]
+    ]
+   }
+  ]
+ },
+ "tshost": {
+  "home": [
+   "sad",
+   "最後一場演完，我最捨不得拆掉的總是衣領裡的名牌。",
+   "After closing night I hate taking the names out of the collars."
+  ],
+  "away": [
+   "surprised",
+   "你袖口的扣子快掉了。我有線，你等我一下。",
+   "That cuff button's hanging by a thread. Hold on, I've got my kit."
+  ],
+  "work": [
+   "calm",
+   "我把每一場首演的日期都繡在口袋裡。",
+   "I sew opening dates inside every pocket."
+  ],
+  "replyMood": "shy",
+  "arc": [
+   "內襯上的星星",
+   "Stars in the Lining"
+  ],
+  "moments": [
+   {
+    "title": [
+     "拆線的晚上",
+     "Closing Night"
+    ],
+    "lines": [
+     [
+      "calm",
+      "替我拉住這件大衣的下襬。最後一場演完，得把名牌拆了。",
+      "Hold this hem for me, dear. The show’s closed. Time to take the name tags out."
+     ],
+     [
+      "sad",
+      "這一排是替補演員。有個姑娘跟了兩年，沒等到一次上場。",
+      "These are the understudies. One girl stayed two years and never went on."
+     ],
+     [
+      "worried",
+      "明天大衣就得交回倉庫。拆掉這塊布，誰還知道她來過？",
+      "The coat goes back into stock tomorrow. Once I unpick this, who’ll know she was here?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "一顆小星",
+     "A Tiny Star"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "哎，翻過來瞧。她在名牌背後繡了一顆歪歪的小星星。",
+      "Oh, look on the back. She embroidered a little crooked star behind her name."
+     ],
+     [
+      "shy",
+      "第一天排練我教她繡的。當時還嫌她針腳太鬆。",
+      "I taught her that stitch at our first rehearsal. I fussed over her loose stitches."
+     ],
+     [
+      "calm",
+      "把那盒銀線遞給我。今晚我要趕一件自己的活。",
+      "Pass me that silver thread. I’ve got a little job of my own tonight."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "側門的星空",
+     "A Sky at the Stage Door"
+    ],
+    "lines": [
+     [
+      "happy",
+      "拆下來的名牌，我全縫在工作外套的內襯了。每人配一顆星。",
+      "I sewed all the old tags into the lining of my work coat. A star for every name."
+     ],
+     [
+      "surprised",
+      "今天那姑娘帶著爸媽來劇院側門，問我能不能把外套打開。",
+      "Today that girl brought her parents to the stage door and asked if I’d open my coat."
+     ],
+     [
+      "shy",
+      "她指著那顆歪的說「看，我排第一個。」",
+      "She pointed to the crooked one and said, “See? I get top billing.”"
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "早晨的線頭",
+     "Loose ends at breakfast"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "早上替梅兒剪掉圍裙上的線頭，一拉，竟然連到我身上！",
+      "I went to snip a thread on Mel’s apron this morning. Gave it a tug. It led to me!"
+     ],
+     [
+      "shy",
+      "我昨晚補口袋，順手把自己的睡衣也縫進去了。",
+      "I mended her pocket last night and sewed my pajamas right into it."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "側門的小板凳",
+     "The stage door stool"
+    ],
+    "lines": [
+     [
+      "calm",
+      "側門那張小板凳，給臨上場前鞋帶斷掉的人坐。",
+      "The little stool by the stage door is for actors whose laces snap before a cue."
+     ],
+     [
+      "sad",
+      "以前那兒坐著位老鞋匠。他走以後，再沒人肯把凳子搬進去。",
+      "An old cobbler used to sit there. Since he left, nobody wants to move it inside."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "五點多的布樣",
+     "Fabric at five"
+    ],
+    "lines": [
+     [
+      "worried",
+      "在假面工房挑的這塊布，拿到招牌廊一照，會不會太花了？",
+      "Does this fabric from the mask shop look too busy under the neon signs?"
+     ],
+     [
+      "happy",
+      "你看！轉個身，整片羽毛就從黑色變成孔雀綠。我要多買兩碼。",
+      "Look! One turn and the feathers go from black to peacock green. Two more yards!"
+     ]
+    ]
+   }
+  ]
+ },
+ "tskeeper": {
+  "home": [
+   "worried",
+   "我把鑰匙變不見了。這次是真的。",
+   "I made my keys disappear. For real this time."
+  ],
+  "away": [
+   "happy",
+   "剛才那個小孩看穿我了，還特地等人走光才告訴我。",
+   "A kid figured me out today. Waited for the crowd to leave before telling me."
+  ],
+  "work": [
+   "calm",
+   "看著我的袖子。很好，你就錯過了另一隻手。",
+   "Watch my sleeve. Good, you missed my other hand."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "魔術師的空口袋",
+   "The Magician’s Empty Pocket"
+  ],
+  "moments": [
+   {
+    "title": [
+     "請盯緊一點",
+     "Watch Closely"
+    ],
+    "lines": [
+     [
+      "happy",
+      "來，選一顆星星。你的紙牌三秒鐘後就會出現在我口袋裡。",
+      "Pick a star. In three seconds your card will be right here in my pocket."
+     ],
+     [
+      "surprised",
+      "……我的鑰匙？這把我找了三天！",
+      "…My keys? I’ve been looking for these for three days!"
+     ],
+     [
+      "shy",
+      "麻煩你先別鼓掌。我完全不知道它們怎麼跑進去的。",
+      "Hold the applause, please. I have absolutely no idea how they got there."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "拆穿我的小孩",
+     "The Kid Who Knew"
+    ],
+    "lines": [
+     [
+      "worried",
+      "有個常來店裡的孩子看穿了我每一招。我一伸手，他就盯著袖子。",
+      "There’s a kid at the shop who knows all my tricks. The second I move, he watches my sleeve."
+     ],
+     [
+      "sad",
+      "我以為他肯定看膩了。這幾天乾脆把紅幕拉上，沒演。",
+      "I figured I’d bored him silly. I’ve kept the red curtain shut for days."
+     ],
+     [
+      "surprised",
+      "他今天塞了張紙條進來。「換你坐下面好不好？」",
+      "Today a note slid under it. “Can you be the audience this time?”"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "第一排一號",
+     "Row A, Seat One"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我坐好，兩隻手放在膝上。他叫我把剛才那串鑰匙借給他。",
+      "I sat down, hands on my knees. He asked to borrow those keys."
+     ],
+     [
+      "happy",
+      "紅幕一開，鑰匙回到我口袋裡。圈上還多了你的星星牌！",
+      "Up went the curtain. Keys back in my pocket. And your star card on the ring!"
+     ],
+     [
+      "shy",
+      "我特地等人都走光才問他……能不能收我當徒弟？",
+      "I waited till everyone had left. Then I asked… is he taking apprentices?"
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "消失的早餐",
+     "The vanishing breakfast"
+    ],
+    "lines": [
+     [
+      "calm",
+      "每天早上，把一片吐司放在鋼琴旁，蓋上白手帕。",
+      "Each morning I place a slice of toast by the piano and cover it with a white hanky."
+     ],
+     [
+      "happy",
+      "等薩爾經過，掀開。看！只剩吐司邊。這招百試百靈。",
+      "Wait for Sal to walk by. Lift. Nothing but crusts! Works every time."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "買一副牌",
+     "Buying a deck"
+    ],
+    "lines": [
+     [
+      "sad",
+      "有個客人要買牌。說他爸最近老忘事，連拿手的牌戲都忘了。",
+      "A customer wanted cards. His dad’s forgetting things, even his favorite trick."
+     ],
+     [
+      "shy",
+      "我悄悄塞了張小抄。就說是我想學，請他爸教教我。",
+      "I slipped in a cheat sheet. Tell him it’s for me. I’d love a lesson from his dad."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "魔術師的死角",
+     "A magician’s blind spot"
+    ],
+    "lines": [
+     [
+      "worried",
+      "我不敢在招牌廊表演。左邊是鏡子，右邊是整排玻璃。",
+      "I dread doing magic under those signs. Mirrors to my left, windows to my right."
+     ],
+     [
+      "surprised",
+      "咦？你剛剛是看我手上的唱片封套反光，才猜中的？",
+      "What? You guessed from the reflection on my record sleeve?"
+     ]
+    ]
+   }
+  ]
+ },
+ "tschef": {
+  "home": [
+   "shy",
+   "我把旋律哼進冰箱，怕吵醒隔壁。結果隔壁跟著唱了。",
+   "I hum into the fridge to spare the neighbors. They sang along anyway."
+  ],
+  "away": [
+   "calm",
+   "這條街最安靜的時候，是散場前那一口氣。",
+   "The quietest sound on this street is that breath before the applause."
+  ],
+  "work": [
+   "calm",
+   "演員散場才來吃飯，所以我們的晚餐從十一點開始。",
+   "Actors eat after curtain call. Supper starts at eleven."
+  ],
+  "replyMood": "calm",
+  "arc": [
+   "冰箱裡的二重唱",
+   "Duet in the Fridge"
+  ],
+  "moments": [
+   {
+    "title": [
+     "十一點以後",
+     "After Eleven"
+    ],
+    "lines": [
+     [
+      "calm",
+      "最後一盤燉飯端出去，我腦子裡就會冒出一小段旋律。",
+      "As soon as the last risotto goes out, a little tune pops into my head."
+     ],
+     [
+      "shy",
+      "回家怕吵醒室友，我都開著冰箱門，對著那排雞蛋哼。",
+      "At home I sing into the fridge so I won’t wake my roommates. Just me and a row of eggs."
+     ],
+     [
+      "surprised",
+      "昨晚我停在半拍上。牆那頭，有人把下一句唱完了！",
+      "Last night I stopped halfway through a beat. Someone through the wall finished the phrase!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "休止符",
+     "A Rest"
+    ],
+    "lines": [
+     [
+      "happy",
+      "一連五個晚上，我唱前半，他接後半。連冰箱都會哼低音。",
+      "Five nights running, I’d sing the first half and he’d take the second. The fridge sang bass."
+     ],
+     [
+      "worried",
+      "第六晚，沒有人接。我去敲門，門牌上貼了招租廣告。",
+      "On the sixth night, silence. I went to knock. There was a “For Rent” sign on the door."
+     ],
+     [
+      "sad",
+      "我連他叫什麼都不知道。剩下的半首，怎麼彈都不像。",
+      "I didn’t even know his name. I tried his half on the piano. It never sounded right."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "靠牆的位子",
+     "A Seat by the Wall"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "昨晚爵士廳有人點歌。紙條上寫著「雞蛋聽過的那首」。",
+      "Someone sent up a request at the club last night. “Play the one the eggs know.”"
+     ],
+     [
+      "happy",
+      "我彈到一半，靠牆那桌就接上了。他搬去了皇后區，特地搭七號線回來。",
+      "A voice by the wall took the second half. He’d come back from Queens on the 7."
+     ],
+     [
+      "calm",
+      "曲名定了，叫《薄牆》。作曲，朱恩和艾德。這回我有問。",
+      "We’re calling it “Thin Walls.” By Jules and Ed. I asked this time."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "閣樓的低音手",
+     "Bass player in the loft"
+    ],
+    "lines": [
+     [
+      "worried",
+      "回家一踩到第三塊地板，它就吱一聲。會不會吵到樓下？",
+      "When I come home the third floorboard squeaks. Think it bothers the neighbors below?"
+     ],
+     [
+      "surprised",
+      "昨晚我跳過那一塊，樓下敲了兩聲。他們在等我進拍！",
+      "I skipped it last night. Two knocks from downstairs. They were waiting for my cue!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "點菜也要切分音",
+     "Syncopated orders"
+    ],
+    "lines": [
+     [
+      "calm",
+      "在爵士廳，點菜單要夾在琴譜外面。這是我定的規矩。",
+      "At the jazz club we clip the orders outside the sheet music. My rule."
+     ],
+     [
+      "shy",
+      "有一回我把「兩份燉飯，加起司」唱進了情歌裡。",
+      "Once I sang “two risottos, extra cheese” right into a love song."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "六點的招牌廊",
+     "The signs at six"
+    ],
+    "lines": [
+     [
+      "sad",
+      "六點走過招牌廊，總有人站在戲院門口，手上多一張票。",
+      "At six under the neon I always see somebody outside a theater with a spare ticket."
+     ],
+     [
+      "happy",
+      "我試過把多的票換成一段即興演奏。那晚我坐第一排！",
+      "Once I traded a little improvised tune for that spare seat. Front row!"
+     ]
+    ]
+   }
+  ]
+ },
+ "bkvendor": {
+  "home": [
+   "happy",
+   "我們拿碎瓷片拼了門牌。看，中間那塊是我第一個碗。",
+   "We made our house number from shards. The middle bit is my first bowl."
+  ],
+  "away": [
+   "surprised",
+   "磚牆上那塊紅！我調了三個月的釉就想要這個顏色。",
+   "That brick red! I've spent three months trying to mix that glaze."
+  ],
+  "work": [
+   "calm",
+   "這個杯子的把手特別大。戴著工作手套也能喝。",
+   "I made that handle big enough for a work glove."
+  ],
+  "replyMood": "shy",
+  "arc": [
+   "磚牆上的紅",
+   "A Brick's Worth of Red"
+  ],
+  "moments": [
+   {
+    "title": [
+     "半塊樣本",
+     "Half a Swatch"
+    ],
+    "lines": [
+     [
+      "calm",
+      "手指放這兒，遮住磚縫。看，這個紅。",
+      "Put a finger over the mortar. See that red?"
+     ],
+     [
+      "worried",
+      "我照著它調了三個月的釉，出窯全像番茄湯。",
+      "Three months matching it. Every pot comes out tomato soup."
+     ],
+     [
+      "sad",
+      "房東週末要把這面牆刷白。我只剩一次機會。",
+      "The landlord's painting over it this weekend. One firing left."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "退後三步",
+     "Three Steps Back"
+    ],
+    "lines": [
+     [
+      "shy",
+      "這碟子……能替我舉遠一點嗎？我看得眼睛都花了。",
+      "Would you hold this saucer at arm's length? My eyes are going funny."
+     ],
+     [
+      "surprised",
+      "咦，你的手指挪開，顏色就對了！",
+      "Wait. You moved your finger and the color's right!"
+     ],
+     [
+      "calm",
+      "原來我連那道灰灰的磚縫都喜歡。",
+      "Turns out I like the gray line between the bricks just as much."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "新牆",
+     "Fresh Paint"
+    ],
+    "lines": [
+     [
+      "happy",
+      "快看這一窯！我拿細筆，沿著每只碟邊畫了一圈灰。",
+      "Look at this batch! A fine gray rim on every saucer."
+     ],
+     [
+      "calm",
+      "牆刷好了。我把小碟一排排掛上去試了試。",
+      "The paint's dry. I hung the saucers up in rows, just to see."
+     ],
+     [
+      "shy",
+      "右下角少一塊。那塊磚，想請你帶回家。",
+      "One brick missing, bottom right. I'd like you to take that one home."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "杯底的凹痕",
+     "The dent in my mug"
+    ],
+    "lines": [
+     [
+      "calm",
+      "伊基洗碗會把杯子全倒扣。我早上摸杯底，摸到凹下去一小塊的就是我的。",
+      "Iggy dries our mugs upside down. In the morning I feel for the little dent in the base of mine."
+     ],
+     [
+      "shy",
+      "那是鼻尖。我趴在桌上看它乾，睡著了。",
+      "It's a nose print. I fell asleep at the table watching it dry."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "捏一隻耳朵",
+     "An ear for a mug"
+    ],
+    "lines": [
+     [
+      "worried",
+      "客人想訂一對杯子，兩個人手差這麼大。做一樣的，總有一個人握不舒服呀。",
+      "A couple wants matching mugs, but look how different their hands are. One of them's going to have a miserable grip."
+     ],
+     [
+      "happy",
+      "我想好了！杯身一樣，把手一大一小。擺在一起像母象帶著小象。",
+      "I've got it! Same cups, different handles. Side by side they'll look like an elephant and her calf."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "吊車台的藍",
+     "Blue by the cranes"
+    ],
+    "lines": [
+     [
+      "sad",
+      "下班走到吊車台，水面那層藍才剛浮出來，一艘船過去就碎了。",
+      "Down by the cranes after work, there's a blue that comes up through the water. One boat and it's gone."
+     ],
+     [
+      "surprised",
+      "咦，你看船尾！每朵白浪底下都藏著一點。",
+      "Oh, look behind the boat! A bit of it under every curl of white."
+     ]
+    ]
+   }
+  ]
+ },
+ "bkseller": {
+  "home": [
+   "worried",
+   "鼓棒又滾到沙發底下了。幫我扶一下手電筒好嗎？",
+   "Drumsticks under the couch again. Hold the light for me?"
+  ],
+  "away": [
+   "happy",
+   "我愛聽單車滑下橋的聲音，像一罐豆子嘩啦啦。",
+   "Bikes coasting down the bridge sound like a jar of beans."
+  ],
+  "work": [
+   "calm",
+   "這裡修車不叫號。聽到自己的鈴響，就可以牽走啦。",
+   "We ring your own bell when your bike is ready."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "推車過橋",
+   "The Long Way Across"
+  ],
+  "moments": [
+   {
+    "title": [
+     "鈴響了",
+     "Ring Twice"
+    ],
+    "lines": [
+     [
+      "happy",
+      "叮叮！修好啦。煞車、鏈條、車鈴，全過關。",
+      "Ring ring! Brakes, chain, bell. Good as new."
+     ],
+     [
+      "shy",
+      "這台是我自己的。已經修好兩個月了。",
+      "It's my bike. Been good as new for two months."
+     ],
+     [
+      "worried",
+      "上次在橋上摔了一跤。每次要上坡，腳就踩不下去。",
+      "I wiped out on the bridge. My foot freezes at the first incline."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "並排走",
+     "Side by Side"
+    ],
+    "lines": [
+     [
+      "sad",
+      "我都快忘了，從橋上看下去，船有多小了。",
+      "I can barely remember how tiny the boats look from up there."
+     ],
+     [
+      "calm",
+      "陪我推一段好嗎？走到第一根橋柱就好。",
+      "Walk it with me? Just as far as the first tower."
+     ],
+     [
+      "surprised",
+      "咦？第一根？……在我們後頭啦！",
+      "The first tower? Wait, it's behind us!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "半圈",
+     "Half a Turn"
+    ],
+    "lines": [
+     [
+      "calm",
+      "這趟我挑了塊平地，先把右腳擱上去。",
+      "I picked a flat stretch this time. Right foot up first."
+     ],
+     [
+      "happy",
+      "左腳剛離地，車輪就嘩啦啦地響，跟搖一罐豆子一樣！",
+      "Left foot up, and there's that sweet wheel noise. Like shaking a can of beans!"
+     ],
+     [
+      "shy",
+      "你走多快，我就騎多快。先陪我慢慢來吧。",
+      "I'll ride at your walking speed. Go easy on me, okay?"
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "閣樓的靜音時段",
+     "Quiet hours"
+    ],
+    "lines": [
+     [
+      "worried",
+      "早上怕把琪拉吵醒，我穿著毛拖鞋，墊著厚枕頭練踩大鼓的節拍。",
+      "I practice my kick drum rhythms on a thick pillow in fuzzy slippers. I'd hate to wake Kira."
+     ],
+     [
+      "surprised",
+      "她說樓下還是聽得見。兩個枕頭都疊上去了耶！",
+      "She says they can still hear it downstairs. Even with a second pillow!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "坐墊底下的信",
+     "Mail under the saddle"
+    ],
+    "lines": [
+     [
+      "calm",
+      "修小朋友的車，我會先翻翻坐墊底下。有人拿那兒當信箱。",
+      "First thing with a kid's bike, check under the seat. Some kids use it as a mailbox."
+     ],
+     [
+      "shy",
+      "上回有張紙條寫「車車，妳還好嗎？」我就替車回了信。",
+      "One note said, “How are you feeling, Bike?” I wrote back on the bike's behalf."
+     ],
+     [
+      "happy",
+      "「補好啦！好想去公園！」還蓋了一個輪胎印。",
+      "“All patched up! Let's go to the park!” With a little tire stamp."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "買個碗來聽",
+     "Shopping by ear"
+    ],
+    "lines": [
+     [
+      "sad",
+      "我最愛的陶碗磕了一角。湯還裝得住，敲起來卻啞了。",
+      "I chipped my favorite bowl. Still holds soup, but it's lost its ring."
+     ],
+     [
+      "happy",
+      "五點多去找諾艾挑新的。帶根筷子，一路叮叮叮，敲到對的音就買！",
+      "A little after five I go see Noel with a chopstick. Ping, ping, ping till I find one in tune!"
+     ]
+    ]
+   }
+  ]
+ },
+ "bkbaker": {
+  "home": [
+   "shy",
+   "我把麵種裝進玻璃瓶。半夜它咕嚕咕嚕，室友還以為是我。",
+   "My starter gurgles all night in its jar. My roommate thought it was me."
+  ],
+  "away": [
+   "calm",
+   "這裡有家店總在後門擺一桶花，我每次都繞過去聞聞。",
+   "I detour for the bucket of flowers someone keeps by the back door."
+  ],
+  "work": [
+   "calm",
+   "在這裡，麵包出爐得先聽一聽。外皮裂開時，像唱針剛落下。",
+   "Listen to that crust crackle. It's like a needle settling on a record."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "清晨的花桶",
+   "The Five O'Clock Bouquet"
+  ],
+  "moments": [
+   {
+    "title": [
+     "繞個遠路",
+     "A Detour"
+    ],
+    "lines": [
+     [
+      "calm",
+      "天還黑著，我就靠那桶花的香味，知道該轉彎了。",
+      "It's dark when I walk to work. The flowers tell me where to turn."
+     ],
+     [
+      "worried",
+      "今早後門只剩個空桶。店裡連架子都搬走了。",
+      "Just an empty bucket at the back door today. Even the shelves are gone."
+     ],
+     [
+      "sad",
+      "天天借人家的花聞，連句謝謝都沒當面說過。",
+      "All those mornings smelling their flowers. I never thanked them."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "麵粉花",
+     "Flour Petals"
+    ],
+    "lines": [
+     [
+      "shy",
+      "你說這團麵像玫瑰嗎？露比猜了三次，最後說是蒜頭。",
+      "Does this look like a rose? Ruby took three guesses and settled on garlic."
+     ],
+     [
+      "happy",
+      "幫我捏住花心。對！這下花瓣就不會散開了。",
+      "Pinch the middle for me. Yes! Now the petals will stay together."
+     ],
+     [
+      "calm",
+      "我把花麵包送去隔壁，請他們轉交花店老闆。",
+      "I took the bread next door. They'll pass it on to the florist."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "熟悉的轉角",
+     "A Familiar Corner"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "今早我在自家店門口就轉彎了。差點撞上玻璃。",
+      "I turned too early this morning. Nearly walked into my own window."
+     ],
+     [
+      "happy",
+      "那個桶，滿滿的玫瑰！上面還綁了張新店的地圖。",
+      "The bucket! Full of roses, with a map to the new shop tied on."
+     ],
+     [
+      "shy",
+      "明早要多走兩條街。一起嗎？我準備了兩朵蒜頭。",
+      "Two extra blocks tomorrow. Coming? I baked a pair of garlic bulbs."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "唱片架的空位",
+     "The gap on the record shelf"
+    ],
+    "lines": [
+     [
+      "calm",
+      "露比留了張空唱片套給我，剛好放得下我的食譜。",
+      "Ruby gave me an empty record sleeve. Just the size of my recipe sheets."
+     ],
+     [
+      "surprised",
+      "昨天她來問我，誰是「裸麥四重奏」？我哪知道她真會拿去播！",
+      "Yesterday she asked who the Rye Quartet were. I didn't think she'd actually try to play it!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "麵包的兩頭",
+     "The heels"
+    ],
+    "lines": [
+     [
+      "sad",
+      "有個老客人搬走後，切剩的兩個麵包頭就沒人搶了。",
+      "Since a regular moved away, nobody fights me for the heels of a loaf."
+     ],
+     [
+      "shy",
+      "以前嘴上都說要跟他平分。每回切到他那頭，我就偷偷切厚點。",
+      "I always said we'd go halves. I'd sneak the knife back a little on his end."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "圍裙上的字",
+     "Apron lettering"
+    ],
+    "lines": [
+     [
+      "worried",
+      "五點半到工坊訂圍裙，伊基問要印什麼。我一緊張說了「小心，會咬人」。",
+      "At five thirty I went to order an apron. Iggy asked what to print. I panicked and said, “Careful, I bite.”"
+     ],
+     [
+      "happy",
+      "他在旁邊印了顆長牙的餐包。還好，客人知道是誰會咬了。",
+      "He added a dinner roll with fangs. Now customers know who to watch out for."
+     ]
+    ]
+   }
+  ]
+ },
+ "bkcook": {
+  "home": [
+   "happy",
+   "我把鼓手那份洋蔥切成一圈一圈，好讓她套在指頭上。",
+   "I cut our drummer's onions into rings she can wear on her fingers."
+  ],
+  "away": [
+   "shy",
+   "這身衣服走到哪都帶著烤肉味。狗狗倒是很歡迎我。",
+   "I smell like the grill everywhere I go. Dogs love me."
+  ],
+  "work": [
+   "calm",
+   "高架橋一震我就把火關小，等車過了再翻面。",
+   "When the tracks shake, I turn the heat down. Flip when the train passes."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "街角的最後一桌",
+   "Last Table on the Block"
+  ],
+  "moments": [
+   {
+    "title": [
+     "下班的儀仗隊",
+     "Honor Guard"
+    ],
+    "lines": [
+     [
+      "happy",
+      "我一收工，半條街的狗都想跟我回家。烤肉香嘛！",
+      "Half the dogs on the block want to follow me home. Eau de Grill!"
+     ],
+     [
+      "worried",
+      "只有老班尼，最近連頭都懶得抬了。",
+      "Except old Benny. He hardly lifts his head anymore."
+     ],
+     [
+      "sad",
+      "以前我還在高架橋那頭，牠就開始搖尾巴了。",
+      "His tail used to start up when I was still under the tracks."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "低一點",
+     "Down Here"
+    ],
+    "lines": [
+     [
+      "calm",
+      "牠主人說，班尼老了，站起來得花點力氣。",
+      "His human says it takes Benny a while to get to his feet these days."
+     ],
+     [
+      "shy",
+      "幫我拿一下圍裙。我要趴下去跟一條狗打招呼。",
+      "Hold my apron. I'm about to lie down to say hi to a dog."
+     ],
+     [
+      "surprised",
+      "哎唷！你看見沒？牠把下巴擱我手背上了。",
+      "Oh! Did you see that? He put his chin on my hand."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "便服日",
+     "Day Off"
+    ],
+    "lines": [
+     [
+      "worried",
+      "今天休假，身上一點烤肉味都沒有。班尼還認得我嗎？",
+      "It's my day off. Not a whiff of burgers. Will he know me?"
+     ],
+     [
+      "happy",
+      "你聽！尾巴敲在人行道上，噠噠噠的。",
+      "Listen to that tail drumming on the sidewalk!"
+     ],
+     [
+      "shy",
+      "原來我只要人來就好。嗯……你也是。",
+      "So I can just show up as myself. You can too, you know."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "半夜的夾心",
+     "A midnight sandwich"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我們閣樓冰箱有三層，一人一層。我的是中間那層。",
+      "Three shelves in the loft fridge, one each. Mine's in the middle."
+     ],
+     [
+      "happy",
+      "上頭是蘇菲的吐司，底下是露西亞的吐司。你說這算不算全區最大的三明治？",
+      "Sofie's bread above, Lucia's bread below. Biggest sandwich in Brooklyn, right?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "洋蔥切給誰",
+     "Onion duty"
+    ],
+    "lines": [
+     [
+      "sad",
+      "每回切完一整袋洋蔥，我得躲到高架橋底下哭一會。",
+      "After a sack of onions I have to go cry under the tracks for a minute."
+     ],
+     [
+      "shy",
+      "有個送貨的以為我失戀。現在來送菜，都多帶一小包面紙。",
+      "A delivery guy thought I'd had my heart broken. Now my produce comes with a little pack of tissues."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "六點前的鈴聲",
+     "A bell before six"
+    ],
+    "lines": [
+     [
+      "worried",
+      "快六點，我去單車房挑車鈴。有些小狗聽見尖尖的鈴聲會發抖。",
+      "Just before six I go bell shopping. Some little dogs on the sidewalk shake at a high ding."
+     ],
+     [
+      "surprised",
+      "蘇菲給我試了一個。噗啾！這不就是班尼最愛咬的鴨子嗎？",
+      "Sofie let me try one. Squeak! That's Benny's favorite chew duck!"
+     ]
+    ]
+   }
+  ]
+ },
+ "bkhost": {
+  "home": [
+   "worried",
+   "米洛說我的低音會把麵糰震扁。要不，耳機借我一下？",
+   "Milo says the bass flattens his dough. Can I borrow your headphones?"
+  ],
+  "away": [
+   "happy",
+   "我在跳蚤市場撿到自己的第一張唱片，只要一塊錢！",
+   "Found our very first record at the flea market. A dollar!"
+  ],
+  "work": [
+   "calm",
+   "以前這裡是紡織廠，排練時還聽得到樓下的機器。",
+   "This used to be a mill. We still hear machinery during practice."
+  ],
+  "replyMood": "shy",
+  "arc": [
+   "一塊錢的首張唱片",
+   "My Dollar Debut"
+  ],
+  "moments": [
+   {
+    "title": [
+     "特價箱",
+     "Bargain Bin"
+    ],
+    "lines": [
+     [
+      "happy",
+      "瞧，跳蚤市場一塊錢買的。這可是我的首張唱片！",
+      "Look what a dollar got me at the flea market. My very first record!"
+     ],
+     [
+      "sad",
+      "我在攤子前笑了半天。回家才覺得有點疼。",
+      "I laughed about it at the stall. Didn't sting till I got home."
+     ],
+     [
+      "worried",
+      "你說，有人把它聽完過嗎？",
+      "Think anybody ever got all the way through it?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "唱針落下",
+     "Needle Drop"
+    ],
+    "lines": [
+     [
+      "calm",
+      "幫我把針放在最後一首。那時候我還敢自己唱。",
+      "Drop the needle on the last track. Back then I sang my own songs."
+     ],
+     [
+      "surprised",
+      "等等，怎麼副歌那圈都磨白了？",
+      "Hang on. The groove on the chorus is worn gray!"
+     ],
+     [
+      "shy",
+      "那句高音明明破了。是誰把它聽了這麼多遍啊？",
+      "My voice cracks on that note. Who played it that many times?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "再唱一遍",
+     "One More Take"
+    ],
+    "lines": [
+     [
+      "calm",
+      "昨晚我把那首歌排進了河邊的演出。",
+      "Last night I put that song in our set down by the river."
+     ],
+     [
+      "happy",
+      "唱到那句，前排有個人跟我一起破音。連地方都一樣！",
+      "A voice in the front row cracked right along with mine. Same spot!"
+     ],
+     [
+      "shy",
+      "散場後我送了他一張新的。那張舊的，我想留著。",
+      "I gave him a fresh copy after the show. Think I'll keep the old one."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "早場點歌",
+     "Morning requests"
+    ],
+    "lines": [
+     [
+      "shy",
+      "早上米洛在廚房哼歌，我就在房裡偷偷幫他配和聲。",
+      "When Milo hums in the kitchen in the morning, I sneak in a harmony from my room."
+     ],
+     [
+      "surprised",
+      "今早他停了整整四拍。等我獨唱欸。",
+      "This morning he left four whole beats open. For my solo!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "藏在唱片裡的雨",
+     "A shower on vinyl"
+    ],
+    "lines": [
+     [
+      "calm",
+      "河邊擺攤，我習慣先放一張有雨聲的唱片。聽到第三聲雷就該搭好棚子。",
+      "At the river market I put on a record of a rainstorm. My awning goes up by the third clap of thunder."
+     ],
+     [
+      "sad",
+      "上次那聲雷是真的。唉，整箱爵士樂，晾了三天。",
+      "Last time the thunder was real. Took me three days to dry out a whole crate of jazz."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "河風裡的副歌",
+     "A chorus in the wind"
+    ],
+    "lines": [
+     [
+      "worried",
+      "五點半河邊風好大，手機收進去的全是呼呼聲。白唱一趟。",
+      "The wind off the river at five thirty is brutal. My phone picked up nothing but a roar. Wasted a whole take."
+     ],
+     [
+      "happy",
+      "戴上耳機，左耳那邊！有艘船拖了個長音，剛好接進下一首。",
+      "Headphones on. Left ear! Hear that long note from the boat? Perfect lead-in to the next track."
+     ]
+    ]
+   }
+  ]
+ },
+ "bkkeeper": {
+  "home": [
+   "shy",
+   "印壞的海報我都貼在床底下。滿了就得換張大床。",
+   "I paste misprints under my bed. Soon I'll need a bigger bed."
+  ],
+  "away": [
+   "calm",
+   "橋底下那一小段陰影，怎麼印都沒有親眼看好。",
+   "No print does that little patch of shade under the bridge justice."
+  ],
+  "work": [
+   "calm",
+   "橋的影子總是印歪一點，大家卻最喜歡那張。",
+   "The bridge shadow always slips. People love that print."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "橋影往哪裡跑",
+   "Chasing a Shadow"
+  ],
+  "moments": [
+   {
+    "title": [
+     "第一百零一張",
+     "Print 101"
+    ],
+    "lines": [
+     [
+      "worried",
+      "印了一百張，客人還拿最歪那張來問，能不能再印一張。",
+      "A hundred prints and they want another of the crooked one."
+     ],
+     [
+      "shy",
+      "我說那叫限量。其實我根本不知道當時怎麼歪的。",
+      "I called it a limited edition. Truth is, I have no idea how I slipped."
+     ],
+     [
+      "sad",
+      "從那天起，好好印一座橋，反倒沒人看了。",
+      "Since then, nobody gives a straight bridge a second look."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "床底下",
+     "Under the Bed"
+    ],
+    "lines": [
+     [
+      "calm",
+      "來，幫我抽一張床底下的廢稿。小心，那邊有釘子。",
+      "Pull a reject from under the bed for me. Watch out for the tack."
+     ],
+     [
+      "surprised",
+      "咦，你把兩張疊在窗前，橋沒動，影子動了！",
+      "Hey, hold those two up to the window again. Only the shadow moved!"
+     ],
+     [
+      "happy",
+      "再抽一張。對，從右邊那疊抽，讓它往岸上跑！",
+      "Grab another. From the right pile. Let's send it up the bank!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "拇指放這裡",
+     "Thumb Here"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我把廢稿按影子長短排好，裁小，釘成一本。",
+      "I sorted the rejects by shadow length, trimmed them and bound them."
+     ],
+     [
+      "happy",
+      "用拇指這樣一撥，威廉斯堡的下午就過完了。",
+      "One flick of a thumb and there's an afternoon in Williamsburg."
+     ],
+     [
+      "shy",
+      "封底印了兩個名字。你負責讓太陽動起來嘛。",
+      "Two names on the back. You're the one who got the sun moving."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "抱枕也有版次",
+     "Limited edition pillows"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "我一睡醒，抱枕上多了一隻黑手印。再一翻，背面也有！",
+      "Woke up to a black handprint on my pillow. Flipped it over. Another one!"
+     ],
+     [
+      "shy",
+      "諾艾問我要不要簽名。我說等湊滿一套再簽。",
+      "Noel asked if I wanted to sign it. I said I'd wait till I had a full set."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "印一張給自己",
+     "One for me"
+    ],
+    "lines": [
+     [
+      "worried",
+      "交貨我都多印一張。萬一前面有個錯字，起碼……",
+      "I always print a spare for delivery day. In case there's a typo, at least…"
+     ],
+     [
+      "sad",
+      "唉，對。那張也會有。",
+      "Yeah. That one'll have it too."
+     ],
+     [
+      "happy",
+      "所以我自己留。門口那張「歡迎光林」，旁邊補兩棵樹就挺好。",
+      "I keep it. My sign says “Welcome to the print chop.” Added an axe. Looks great."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "買個白盤",
+     "Shopping for white plates"
+    ],
+    "lines": [
+     [
+      "calm",
+      "四點多我常去諾艾那裡買白盤，回去裝油墨。",
+      "Most afternoons after four I go to Noel's for plain white plates to mix ink on."
+     ],
+     [
+      "happy",
+      "白盤最好玩。點一點圓圓的黃墨，誰來都問我早餐怎麼還沒吃。",
+      "One round dab of yellow on a white plate and everybody asks why I haven't touched my breakfast."
+     ]
+    ]
+   }
+  ]
+ },
+ "bkchef": {
+  "home": [
+   "sad",
+   "牆上那張照片還聞得到煙。爺爺第一次把餅烤焦那天拍的。",
+   "That photo still smells of smoke. Grandpa's first burnt pie."
+  ],
+  "away": [
+   "happy",
+   "我學會單手撐傘了。另一手嘛，當然拿著披薩。",
+   "I've mastered the one-handed umbrella. The other hand is for pizza."
+  ],
+  "work": [
+   "calm",
+   "我爺爺把第一把披薩鏟掛在牆上，那時候店還只有兩張桌子。",
+   "Granddad hung his first peel here when we had only two tables."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "披薩鏟上的刻度",
+   "Marks on the Peel"
+  ],
+  "moments": [
+   {
+    "title": [
+     "那兩張桌子",
+     "Two Tables"
+    ],
+    "lines": [
+     [
+      "calm",
+      "爺爺開店時只有兩張桌子。小孩都擠在窯邊看他轉餅。",
+      "Granddad had two tables. The kids crowded round to see him spin dough."
+     ],
+     [
+      "happy",
+      "我那時還得踩著番茄罐頭，才看得見檯面。",
+      "I had to stand on tomato cans just to see the counter."
+     ],
+     [
+      "worried",
+      "明天學校要帶人來。我連試轉三張，全摔了。",
+      "A school group's coming tomorrow. Three practice spins, three flops."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "木柄背面",
+     "Behind the Handle"
+    ],
+    "lines": [
+     [
+      "sad",
+      "他走了以後，就沒人站在旁邊接住我丟歪的餅了。",
+      "Since he died there's been nobody to catch my wild throws."
+     ],
+     [
+      "calm",
+      "幫我把牆上那把鏟子翻過來。我記得背面有字。",
+      "Turn that old peel over for me. I remember writing on the back."
+     ],
+     [
+      "surprised",
+      "「露西亞，七歲，飛到燈上。」怎麼連這個都記？",
+      "“Lucia, age seven. Hit the light.” He kept score?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "落點",
+     "Landing Zone"
+    ],
+    "lines": [
+     [
+      "shy",
+      "第一張還是歪了。落在我肩上，像條大披肩。",
+      "First one went sideways. Landed on my shoulders like a cape."
+     ],
+     [
+      "happy",
+      "孩子們搶著要試。你猜誰接住最多張？我！",
+      "The kids all wanted a turn. Guess who caught the most? Me!"
+     ],
+     [
+      "calm",
+      "我也找了支鉛筆。「今天，二十個人，一盞燈都沒撞。」",
+      "I found a pencil too. “Twenty kids today. Didn't hit a single light.”"
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "最後一片的公約",
+     "The last slice pact"
+    ],
+    "lines": [
+     [
+      "calm",
+      "閣樓有條規矩，最後一片要留給最晚回家的人。",
+      "Loft rule. Last slice goes to whoever gets home last."
+     ],
+     [
+      "worried",
+      "最近蘇菲老在樓梯上綁鞋帶。我只好再下去跑一圈。不能每次都讓琪拉吃呀！",
+      "Sofie's tying her shoes on the stairs again. Time for one more lap around the block. Can't let Kira win every night!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "羅勒的花",
+     "Basil blossoms"
+    ],
+    "lines": [
+     [
+      "sad",
+      "屋頂送來的羅勒開了花，摘掉就可惜了。",
+      "The rooftop basil came in covered in flowers. Seems a shame to pinch them off."
+     ],
+     [
+      "shy",
+      "就讓它在窗邊開一天吧。你坐那桌的話，算我送你的花。",
+      "I'll give it a day in the window. Sit at that table and you can say I got you flowers."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "河邊的量尺",
+     "Measuring the river"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "六點多在吊車台往橋上一看，車燈一顆一顆的，跟窯裡的炭一樣亮。",
+      "A little after six, look up from the cranes. Every light on the bridge glows like a coal in my oven."
+     ],
+     [
+      "happy",
+      "我試過數，一張餅烤好的工夫，差不多能過去八輛黃計程車。",
+      "I've counted. In the time it takes to bake a pie, eight yellow cabs go by."
+     ]
+    ]
+   }
+  ]
+ },
+ "qnvendor": {
+  "home": [
+   "happy",
+   "明叔把最後一盞燈留在桌上，說這樣才看得清茶色。",
+   "Ming left his last lantern on the table so we could see the color of the tea."
+  ],
+  "away": [
+   "shy",
+   "你也會在口袋裡放一小撮茶葉嗎？我緊張就聞一聞。",
+   "Do you keep leaves in your pocket too? I smell mine when I'm nervous."
+  ],
+  "work": [
+   "calm",
+   "茶葉得等水涼一點才會甜。",
+   "Let the water cool for a sweeter cup."
+  ],
+  "replyMood": "calm",
+  "arc": [
+   "口袋裡的茶席",
+   "Tea in My Pocket"
+  ],
+  "moments": [
+   {
+    "title": [
+     "八張椅子",
+     "Eight Chairs"
+    ],
+    "lines": [
+     [
+      "worried",
+      "街坊請我到圖書館，教大家泡桂花烏龍。得站著講。",
+      "The library wants me to teach an osmanthus tea class. Standing up."
+     ],
+     [
+      "shy",
+      "坐著，我跟你能聊到天黑。站起來，連茶名都忘了。",
+      "Sitting down, I can talk to you till dark. On my feet I forget the tea's name."
+     ],
+     [
+      "sad",
+      "上回我一緊張就說水開了，忙著收杯子。客人都沒喝到。",
+      "Last time I panicked and cleared the cups before anyone got a sip."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "替我聞聞",
+     "Take a Breath"
+    ],
+    "lines": [
+     [
+      "calm",
+      "先拿一小撮，放在手心裡，輕輕合上。",
+      "A pinch of leaves in your palm. Close your hand gently."
+     ],
+     [
+      "surprised",
+      "你說像曬過太陽的被子？我小時候也這麼說！",
+      "A quilt fresh off the line? That's what I said as a little girl!"
+     ],
+     [
+      "happy",
+      "好，就這麼教。先讓每個人說說，自己聞到了什麼。",
+      "That's my opening! I'll ask what everyone smells first."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "第九個位子",
+     "One More Chair"
+    ],
+    "lines": [
+     [
+      "calm",
+      "有人聞到外婆的髮油，有人聞到法拉盛麵包店的早晨。",
+      "One smelled Grandma's hair oil. Another, a Flushing bakery at dawn."
+     ],
+     [
+      "shy",
+      "我說我聞到了剛曬好的被子。大家挪了個位子給我。",
+      "I told them about the quilt. They made room at the table for me."
+     ],
+     [
+      "happy",
+      "圖書館都要關門了，還有人把手伸過來，想再聞一次。",
+      "At closing time, a hand still reached out for one more pinch."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "窗台那把小剪刀",
+     "The tiny scissors"
+    ],
+    "lines": [
+     [
+      "worried",
+      "窗台上的蘭花，一根根的，都往明叔那盞燈靠。再長就要碰到紙了。",
+      "All the orchid stems on the sill lean toward Ming's lamp. Another inch and they'll touch the paper."
+     ],
+     [
+      "shy",
+      "剪刀拿在手上好半天……後來我把燈挪了。",
+      "I stood there with those tiny scissors for ages… Then I moved the lamp."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "一壺白開水",
+     "A pot of plain water"
+    ],
+    "lines": [
+     [
+      "calm",
+      "第一壺我總泡白開水。杯子擺一排，挨個兒聞。",
+      "My first pot of the day is plain hot water. I line up the cups and sniff each in turn."
+     ],
+     [
+      "surprised",
+      "有一杯明明洗過，還留著昨兒的桂花。跟你借個鼻子，聞得出是哪杯嗎？",
+      "One still smells of yesterday's osmanthus, even after a wash. Lend me your nose. Which one is it?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "月門裡的圓桌",
+     "A table through the moon gate"
+    ],
+    "lines": [
+     [
+      "sad",
+      "快六點到花園，石桌常讓人佔了。我帶著茶，只好坐到樹底下。",
+      "Near six the stone table in the garden is usually taken. I end up under a tree with my tea."
+     ],
+     [
+      "happy",
+      "有天樹上飄下來一朵小白花，穩穩落在壺蓋上。現在我都先去樹下。",
+      "One day a tiny white blossom drifted down and landed right on the lid. Now I try the tree first."
+     ]
+    ]
+   }
+  ]
+ },
+ "qnseller": {
+  "home": [
+   "worried",
+   "陳師傅借走我的字典兩星期了。我懷疑他在壓豆腐。",
+   "Chef's had my dictionary two weeks. I suspect he's pressing tofu."
+  ],
+  "away": [
+   "surprised",
+   "你聽得出來嗎？這一站報站的人換了。",
+   "Can you tell? That's a new voice announcing our stop."
+  ],
+  "work": [
+   "calm",
+   "英文童書擺左邊，中文的擺右邊。小朋友自己把椅子搬到中間。",
+   "English books on the left, Chinese on the right. The kids dragged a chair right between them."
+  ],
+  "replyMood": "happy",
+  "freeTopics": [
+   {
+    "title": [
+     "字典借給誰了？",
+     "The missing dictionary"
+    ],
+    "lines": [
+     [
+      "worried",
+      "陳師傅借走我的字典兩星期了。我懷疑他在壓豆腐。",
+      "Chef Chen’s had my dictionary for two weeks. I think he’s pressing tofu with it."
+     ],
+     [
+      "surprised",
+      "你說他在翻譯菜單？連「蔥油餅」都查了？",
+      "He’s translating the menu? He even looked up “scallion pancake”?"
+     ],
+     [
+      "happy",
+      "我去幫他吧。順便把書套換成防水的。",
+      "I’ll give him a hand. And put a waterproof cover on the book, just in case."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "書架中間的小椅子",
+     "The little chair"
+    ],
+    "lines": [
+     [
+      "calm",
+      "英文童書在左邊，中文的在右邊。有個孩子總把椅子搬到正中間。",
+      "English books on the left, Chinese on the right. One kid always put his chair exactly in the middle."
+     ],
+     [
+      "sad",
+      "他搬走了。我每天關店，還是會把小椅子擺回那個位置。",
+      "He moved away. Every night when I close up, I still put his little chair back there."
+     ],
+     [
+      "happy",
+      "昨天來了兩個小讀者。看來我得再添一張了。",
+      "Two little readers came in yesterday. I think I need another chair."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "扉頁上的字",
+     "Inside the cover"
+    ],
+    "lines": [
+     [
+      "calm",
+      "這本我讀完了。送你。",
+      "I finished this one. It’s yours."
+     ],
+     [
+      "shy",
+      "扉頁上那句話……書店裡其他的都沒有。只寫給你。",
+      "That line inside the cover… you won’t find it in any other copy. I wrote it for you."
+     ]
+    ]
+   }
+  ],
+  "arc": [
+   "七號線上，請翻頁",
+   "Turn the Page on the 7"
+  ],
+  "moments": [
+   {
+    "title": [
+     "一本倒著看的書",
+     "Back to front"
+    ],
+    "lines": [
+     [
+      "calm",
+      "這本先別放回架上。平常從左邊翻，今天想請你從右邊開始。",
+      "Leave that one out. You usually read from the left. Today, try starting on the right."
+     ],
+     [
+      "surprised",
+      "你認得那段高架橋？我只畫了三根柱子，你就看出是七號線了。",
+      "You recognize the elevated tracks? Three pillars and you knew it was the 7."
+     ],
+     [
+      "shy",
+      "嗯，是我畫的。左邊是孩子第一次自己搭車，右邊是來接他的爸爸。",
+      "Yes, I drew it. From the left, a kid rides alone for the first time. From the right, Dad comes to meet him."
+     ],
+     [
+      "worried",
+      "兩個人到了法拉盛，偏偏卡在正中間這一頁。",
+      "They both get to Flushing. Now I'm stuck on the very middle page."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "刪掉的那句話",
+     "The line I erased"
+    ],
+    "lines": [
+     [
+      "sad",
+      "小時候我走錯地鐵出口，爸爸找到我，第一句就是「你跑去哪裡了？」",
+      "Once, as a kid, I took the wrong exit. When Dad found me, the first thing he said was “Where did you go?”"
+     ],
+     [
+      "calm",
+      "我把這句翻成英文，又翻回中文。哪一種讀起來都像在罵人。",
+      "I translated it into English and back into Chinese. It sounded like a scolding either way."
+     ],
+     [
+      "worried",
+      "可我記得他蹲下來，手抖得連我的鞋帶都綁不好。",
+      "But I remember him kneeling down. His hands shook so much he couldn't tie my shoe."
+     ],
+     [
+      "surprised",
+      "你說，把鏡頭移到鞋子那麼低？那就只能看見兩雙手了。",
+      "Draw it from shoe level? Then all you'd see would be two pairs of hands."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "正中間那一頁",
+     "The middle spread"
+    ],
+    "lines": [
+     [
+      "happy",
+      "今天兩個孩子一人翻一邊，讀到中間，一起把頭埋到桌子底下。",
+      "Two kids started at opposite ends today. When they met in the middle, both ducked under the table."
+     ],
+     [
+      "calm",
+      "他們在試，兩個人各拉一邊鞋帶，能不能綁出一個蝴蝶結。",
+      "They wanted to see if two people could tie a bow, each holding one lace."
+     ],
+     [
+      "shy",
+      "我沒寫半個字。他們倒是把那一頁讀得最久。",
+      "I didn't write a single word. They spent the longest on that page."
+     ],
+     [
+      "happy",
+      "來，把腳伸過來。書裡那個結，我們兩個還沒試過。",
+      "Here, give me your foot. We haven't tried the knot in the book yet."
+     ]
+    ]
+   }
+  ]
+ },
+ "qnbaker": {
+  "home": [
+   "shy",
+   "我們家每個人的杯子都不同。你想用哪一個？",
+   "Everyone here has a different cup. Which one do you like?"
+  ],
+  "away": [
+   "happy",
+   "七號線開過去，杯底的珍珠也會跳一下。",
+   "Even the pearls in my cup jump when the 7 goes by."
+  ],
+  "work": [
+   "calm",
+   "我會在珍珠煮好前五分鐘把茶泡開。",
+   "I steep the tea five minutes before the pearls are ready."
+  ],
+  "replyMood": "calm",
+  "arc": [
+   "第六杯的甜度",
+   "Sweetness for Six"
+  ],
+  "moments": [
+   {
+    "title": [
+     "記在杯底",
+     "On the Bottom"
+    ],
+    "lines": [
+     [
+      "happy",
+      "我家五個人的甜度都寫在杯底。倒過來，考考我！",
+      "Five cups at home, sugar levels underneath. Flip one over and quiz me!"
+     ],
+     [
+      "surprised",
+      "咦，我那杯怎麼寫著「剩多少算多少」？",
+      "Wait, mine says “whatever's left”?"
+     ],
+     [
+      "shy",
+      "好像每次輪到自己，鍋裡都只剩一點點了。",
+      "By the time I get to mine, there's usually just a spoonful."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "第一杯歸誰",
+     "First Pour"
+    ],
+    "lines": [
+     [
+      "worried",
+      "今天先做自己的。我盯著那罐黑糖看了五分鐘。",
+      "I made mine first today. Spent five minutes staring at the syrup."
+     ],
+     [
+      "sad",
+      "天天幫人調甜度，輪到我，竟然連喜歡什麼都說不出來。",
+      "I do this all day for people. I couldn't even tell you what I like."
+     ],
+     [
+      "calm",
+      "幫我喊停好嗎？三分糖先嚐一口，再慢慢往上加。",
+      "Call a pause for me at thirty percent. I'll taste as I go."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "黑糖一圈半",
+     "A Swirl and a Half"
+    ],
+    "lines": [
+     [
+      "happy",
+      "找到了！杯壁轉一圈半，最後幾顆珍珠要沾到糖。",
+      "Got it! A swirl and a half. The last few pearls need a coat of syrup."
+     ],
+     [
+      "shy",
+      "我在杯底寫好啦。旁邊那個空白的杯子，是給你的。",
+      "It's written under my cup. The blank one's for you."
+     ],
+     [
+      "calm",
+      "別急著填。七號線過了，等珍珠都落回去，再喝一口。",
+      "No rush. Let the 7 go by and the pearls settle. Try another sip."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "浴室的五分鐘",
+     "Five minutes in the bathroom"
+    ],
+    "lines": [
+     [
+      "worried",
+      "早上我們五個排著隊刷牙。輪到小琪，鏡子起霧，她就忍不住練字。",
+      "Five of us line up to brush our teeth. Give Qi a foggy mirror and she'll start practicing calligraphy."
+     ],
+     [
+      "happy",
+      "我一邊刷一邊猜。猜中了，她得幫我擠明天的牙膏！",
+      "I guess the characters while I brush. If I get one right, she has to put the toothpaste on my brush tomorrow!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "封膜的小祕密",
+     "Under the seal"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我會把封膜上的小太陽轉到正對客人，才把飲料遞出去。",
+      "I turn the little sun on the seal to face the customer before I hand over a drink."
+     ],
+     [
+      "sad",
+      "好多人一拿到就往太陽臉上戳。",
+      "Most people stick the straw right through its face."
+     ],
+     [
+      "surprised",
+      "有個小弟弟叫我多封一張，說要給它戴安全帽！",
+      "One little boy asked for a second seal so it could wear a helmet!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "珍珠排成一串",
+     "A string of pearls"
+    ],
+    "lines": [
+     [
+      "shy",
+      "五點半以後去燈籠舖，我都會先瞄一眼櫥窗。怕明叔又拿我開玩笑。",
+      "When I go to the lantern shop after five thirty, I peek in the window first. Ming likes to tease me."
+     ],
+     [
+      "surprised",
+      "你看那串黑色小圓燈！他居然連粗吸管都做出來了。",
+      "Look at those little round black lanterns! He even made the fat straw."
+     ]
+    ]
+   }
+  ]
+ },
+ "qncook": {
+  "home": [
+   "calm",
+   "家裡這雙筷子長一根短一根，偏偏用著最順手。",
+   "These chopsticks don't match. Still my favorite pair."
+  ],
+  "away": [
+   "worried",
+   "手上沾了麵粉，輕輕一拍都是白的。你外套沒事吧？",
+   "I've got flour all over my hands. Did I get your coat?"
+  ],
+  "work": [
+   "calm",
+   "客人說要吃小時候的味道。我問了半天，原來是要多放蔥。",
+   "He asked for the taste of childhood. Turns out he meant extra scallions."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "借來的字典",
+   "A Borrowed Dictionary"
+  ],
+  "moments": [
+   {
+    "title": [
+     "那本厚的",
+     "The Thick One"
+    ],
+    "lines": [
+     [
+      "shy",
+      "阿哲老問我，是不是拿他那本字典壓豆腐。",
+      "Zhe keeps asking if I'm pressing tofu with his dictionary."
+     ],
+     [
+      "calm",
+      "我想把我爸那張老菜單譯成英文。中英兩張，並排貼。",
+      "I'm translating Dad's noodle menu for the window. Both languages."
+     ],
+     [
+      "worried",
+      "你來得好。「蔥花隨意」好辦，「湯看人」怎麼翻？",
+      "You'll know. “Scallions to taste” is easy. What about “soup depends on you”?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "碗裡的話",
+     "In the Bowl"
+    ],
+    "lines": [
+     [
+      "sad",
+      "字典翻到封底也沒用。我爸走那年，沒人想到要問。",
+      "The dictionary's no help. Nobody thought to ask before Dad died."
+     ],
+     [
+      "surprised",
+      "嗯？你說我也會？你剛進門，我就把湯舀到小碗裡了？",
+      "Hm? I do it too? I ladled yours into a small bowl as you came in?"
+     ],
+     [
+      "calm",
+      "你趕時間嘛，分兩碗涼得快……噢，原來是這樣。",
+      "You're in a hurry. Two small bowls cool faster… Oh. There it is."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "門口貼好了",
+     "In the Window"
+    ],
+    "lines": [
+     [
+      "happy",
+      "我寫「趕車嗎？跟我說一聲。」阿哲看了，說這句行。",
+      "“Train to catch? Tell me.” Zhe says that works."
+     ],
+     [
+      "shy",
+      "字典也還了。那兩頁有點皺，湯濺的。",
+      "Gave the dictionary back. Couple of wrinkly pages. Broth."
+     ],
+     [
+      "calm",
+      "今天有空？那就一大碗，坐下慢慢吃。",
+      "Got time today? One big bowl, then. Pull up a chair."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "誰先摸到鍋蓋",
+     "First to the lid"
+    ],
+    "lines": [
+     [
+      "happy",
+      "美玲跟我搶著做早飯。誰先摸到鍋蓋誰就贏，阿哲作證。",
+      "Mei and I race to cook breakfast. First hand on the lid wins. Zhe's the referee."
+     ],
+     [
+      "surprised",
+      "今早鍋蓋沒了。阿哲端著粥出來，說我們兩個都輸了。",
+      "This morning, no lid. Out comes Zhe with a pot of congee. Says we both lost."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "一根長長久久",
+     "One long noodle"
+    ],
+    "lines": [
+     [
+      "worried",
+      "有人訂壽麵，非得一根到底。出鍋前我連個噴嚏都不敢打。",
+      "Got an order for birthday noodles. One unbroken strand. I don't dare sneeze till it's in the bowl."
+     ],
+     [
+      "shy",
+      "唱生日歌我就不去了，聽過的人都知道，我這口氣只夠吹蠟燭。",
+      "I'll sit out the song. Anyone who's heard me sing knows I've just enough air to blow out the candles."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "書店的香味",
+     "The smell of the bookshop"
+    ],
+    "lines": [
+     [
+      "sad",
+      "六點去書店，看到新出的食譜，全是彩照。我爸那本，油點子倒是挺多。",
+      "At six I browse the new cookbooks. All color photos. Dad's book had plenty of spots, mostly grease."
+     ],
+     [
+      "calm",
+      "問我哪頁最好吃？把書立起來，自己翻開那頁就是。",
+      "Want the tastiest page? Stand the book on its spine and let it fall open."
+     ]
+    ]
+   }
+  ]
+ },
+ "qnhost": {
+  "home": [
+   "happy",
+   "大家拍照總擠在這邊，因為另一邊的牆還沒刷完。",
+   "We crowd this side for photos. Nobody's finished painting the other wall."
+  ],
+  "away": [
+   "shy",
+   "我媽每次打電話都問我吃飽了沒。今天我先問了她。",
+   "Mom always calls to ask if I've eaten. Today I asked her first."
+  ],
+  "work": [
+   "calm",
+   "家裡每次拍照，都會多擠進來一個新朋友。",
+   "Somehow every family picture has one extra friend."
+  ],
+  "replyMood": "shy",
+  "arc": [
+   "照片外的那面牆",
+   "Beyond the Frame"
+  ],
+  "moments": [
+   {
+    "title": [
+     "再靠過來",
+     "Squeeze In"
+    ],
+    "lines": [
+     [
+      "happy",
+      "看我們家這三年的合照。每年都多一個人，神奇吧？",
+      "Three years of family photos. One more face every year. Magic, right?"
+     ],
+     [
+      "worried",
+      "偏偏今年刷到一半的牆遮不住了。你站哪兒好呢？",
+      "This year we can't hide that half-painted wall. Where will you stand?"
+     ],
+     [
+      "sad",
+      "媽說她來拍就好。去年她也這麼說，照片裡沒她。",
+      "Mom volunteered to take it. She did that last year. She's missing."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "練字紙",
+     "Practice Sheets"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我把攤子上寫壞的字拿回家了。這個「福」胖得很。",
+      "I brought home the practice sheets. Look how plump this 福 is."
+     ],
+     [
+      "calm",
+      "幫我舉高一點，蓋住油漆那條線。左邊再高一點。",
+      "Hold it up over the paint line. A little higher on the left."
+     ],
+     [
+      "surprised",
+      "媽！妳怎麼也拿筆來了？……她說每人都該寫一張。",
+      "Mom! You brought a brush too? She says we should all write one."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "十秒鐘",
+     "Ten Seconds"
+    ],
+    "lines": [
+     [
+      "calm",
+      "牆貼滿了。相機架在茶罐上，按下去有十秒。",
+      "Wall's covered. Camera's balanced on a tea tin. Ten seconds to get in."
+     ],
+     [
+      "happy",
+      "你看，媽寫的「飽」剛好在我頭上。她笑得眼睛都沒了！",
+      "Mom's 飽, “well fed,” is right above my head. Look at her eyes crinkle!"
+     ],
+     [
+      "shy",
+      "你的字明年還留著。站在它前面，我就找得到你了。",
+      "I'm keeping your word up next year. Stand by it so I can find you."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "冰箱上的一撇",
+     "A stroke on the fridge"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我把買菜單寫在冰箱白板上。紙條會跑，白板總跑不了吧。",
+      "I write our shopping list on the fridge whiteboard. A scrap of paper can wander off. Surely a whiteboard can't."
+     ],
+     [
+      "surprised",
+      "小葵往「一包米」上多畫了一豎。去買菜的人居然真扛了十包回來！",
+      "Kui added a line to change 一 to 十. Whoever did the shopping actually lugged ten bags of rice home!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "寫小名",
+     "Pet names in ink"
+    ],
+    "lines": [
+     [
+      "sad",
+      "有位太太想把小名寫在扇子上，說好久沒人這樣喊她了。",
+      "A woman wanted her childhood nickname on a fan. Said nobody called her that anymore."
+     ],
+     [
+      "shy",
+      "她走的時候，我試著喊了一聲「阿桃」。她笑得要拿扇子遮臉。",
+      "I tried calling out “Peach!” as she left. She had to hide her smile behind the fan."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "月門的筆順",
+     "Writing the moon gate"
+    ],
+    "lines": [
+     [
+      "worried",
+      "五點半從花園門口過，有時會看見我在空中比畫。小心點，別撞上我的手肘。",
+      "Around five thirty you might catch me drawing in the air by the garden gate. Watch out for my elbow."
+     ],
+     [
+      "happy",
+      "把圓門當個大口字，往中間加個你，這就是「囚」……哎，快出來！",
+      "See that big circle? Put a little person like you inside and you've written 囚, “prisoner”… Quick, get out!"
+     ]
+    ]
+   }
+  ]
+ },
+ "qnkeeper": {
+  "home": [
+   "calm",
+   "燈籠紙怕潮。茶壺一開我就抱著它們往屋裡跑。",
+   "Steam ruins lantern paper. When the kettle whistles I scoop them up and run."
+  ],
+  "away": [
+   "surprised",
+   "那扇窗還掛著我十年前做的燈。連穗子都沒換過。",
+   "I made the light in that window ten years ago. Same tassel and all!"
+  ],
+  "work": [
+   "calm",
+   "小時候我做的第一盞燈像一顆歪歪的梨。",
+   "My first lantern looked like a crooked pear."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "十年的穗子",
+   "A Ten-Year Tassel"
+  ],
+  "moments": [
+   {
+    "title": [
+     "老客人",
+     "An Old Customer"
+    ],
+    "lines": [
+     [
+      "calm",
+      "街口那盞兔子燈，我做的。十年沒換過穗子。",
+      "That rabbit lantern on the corner is mine. Same tassel for ten years."
+     ],
+     [
+      "happy",
+      "我每次經過都跟徒弟說，瞧，明叔的結打得牢吧！",
+      "Every time we pass, I tell my apprentice, “See how my knots hold?”"
+     ],
+     [
+      "surprised",
+      "今早人家拿來修，一翻開，裡頭綁了十幾根橡皮筋。",
+      "Came in for repair today. A dozen rubber bands holding it together!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "拆不拆",
+     "Leave It Be?"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我把徒弟支去買線了。唉，這張老臉。",
+      "Sent my apprentice out for thread. Oh, my poor pride."
+     ],
+     [
+      "sad",
+      "客人說，每次穗子掉下來，都是她兒子爬上椅子替她綁。",
+      "She says every time it fell, her boy climbed on a chair to tie it back."
+     ],
+     [
+      "worried",
+      "孩子搬遠了。她捨不得拆，我又怕它掉。你幫我托著。",
+      "He's moved away. She wants to keep it. Can you hold it steady?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "兩條線",
+     "Two Threads"
+    ],
+    "lines": [
+     [
+      "calm",
+      "穿根新線，順著原來的圈繞一趟。舊的就好好留著。",
+      "A new cord through the old loops. We can leave his work right there."
+     ],
+     [
+      "happy",
+      "徒弟說，這招得記起來。還給它起了個名，叫母子結。",
+      "My apprentice wrote it down. Even gave it a name. The mother-and-son knot."
+     ],
+     [
+      "shy",
+      "以後路過那扇窗啊，這故事換你講。我怕我又吹牛。",
+      "Next time we pass that window, you tell it. I might start bragging again."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "蘭花的支架",
+     "Orchid stakes"
+    ],
+    "lines": [
+     [
+      "calm",
+      "做燈籠剩的竹篾，我都帶回家給秀蓮撐蘭花。",
+      "I take the spare bamboo strips home from the lantern shop to prop up Xiulian's orchids."
+     ],
+     [
+      "shy",
+      "最直那根，她擺在我桌上。說我做燈的時候，背要是也這麼直就好了。",
+      "She put the straightest one on my workbench. Said she wished my back looked like that when I made lanterns."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "燈還沒亮",
+     "Before the light comes on"
+    ],
+    "lines": [
+     [
+      "worried",
+      "新來的徒弟畫龍，兩個眼珠一邊高一邊低。點了燈還得了？",
+      "My apprentice painted a dragon with one eye higher than the other. Imagine that lit up!"
+     ],
+     [
+      "surprised",
+      "嘿，點起來，那條龍正歪著頭看我呢！",
+      "Well, would you look at that. Lit up, he's cocking his head at me!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "少坐一班車",
+     "Let one train go"
+    ],
+    "lines": [
+     [
+      "sad",
+      "不到五點我就進茶莊。七號線一響，喝茶的人都急著走，椅子一下子空了一排。",
+      "I get to the tea shop just before five. One rumble from the 7 and a whole row of chairs goes empty."
+     ],
+     [
+      "happy",
+      "我嘛，等它再響兩趟。秀蓮說，這壺茶第三泡才好喝。",
+      "Me, I stay for two more trains. Xiulian says the third steep's the good one."
+     ]
+    ]
+   }
+  ]
+ },
+ "qnchef": {
+  "home": [
+   "worried",
+   "我把新菜名寫在冰箱上，怎麼每回都有人添個「大」字？",
+   "Who keeps adding “jumbo” to the menu I pin to the fridge?"
+  ],
+  "away": [
+   "happy",
+   "今天輪到我被人問幾位了。兩位，好嗎？",
+   "My turn to hear “How many?” Table for two?"
+  ],
+  "work": [
+   "calm",
+   "轉盤先讓長輩挑，下一籠才輪到我。",
+   "The elders get the first turn. My basket comes next."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "大大一籠",
+   "An Extra-Large Basket"
+  ],
+  "moments": [
+   {
+    "title": [
+     "冰箱上的字",
+     "Fridge Graffiti"
+    ],
+    "lines": [
+     [
+      "worried",
+      "我在冰箱貼了三個新菜名。今早一看，又多了三個「大」。",
+      "I put three new dishes on the fridge. This morning all three said “large.”"
+     ],
+     [
+      "happy",
+      "「大珍珠雞」也就算了。「大迷你叉燒包」算什麼？",
+      "Fine, “large sticky rice parcel.” But “large mini pork buns”?"
+     ],
+     [
+      "shy",
+      "我還真試著包了一個。蒸籠的蓋子都合不上。",
+      "I actually tried making one. Couldn't get the lid on."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "宵夜時間",
+     "Late Supper"
+    ],
+    "lines": [
+     [
+      "calm",
+      "昨晚我提早收工，想看看誰又在改菜單。",
+      "I got home early to catch my menu editor."
+     ],
+     [
+      "surprised",
+      "阿哲居然把一顆蝦餃切成三份，還拿尺量！",
+      "Zhe was cutting a shrimp dumpling in thirds. With a ruler!"
+     ],
+     [
+      "sad",
+      "我總說會帶宵夜回去，收工時常常只剩一顆。",
+      "I always promise them supper. By closing time there's often just one left."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "留起第一籠",
+     "First Basket Aside"
+    ],
+    "lines": [
+     [
+      "calm",
+      "今天第一籠我就留了四顆。你幫忙把轉盤轉過來。",
+      "I set aside four from the first batch. Give that lazy Susan a spin."
+     ],
+     [
+      "happy",
+      "一人一整顆！那把尺可以收回書店了。",
+      "One whole dumpling each! That ruler can go back to the bookstore."
+     ],
+     [
+      "shy",
+      "冰箱上又添了一行。「大廚，明天換我們煮。」",
+      "New note on the fridge. “Big Chef, tomorrow we cook for you.”"
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "三個人的鬧鐘",
+     "Three alarms"
+    ],
+    "lines": [
+     [
+      "worried",
+      "我早上做夢都在喊「蝦餃來了」。牆這麼薄，隔壁聽得一清二楚吧。",
+      "I call out “Shrimp dumplings!” in my sleep some mornings. With walls this thin, the neighbors must hear every word."
+     ],
+     [
+      "shy",
+      "阿哲說有次他還沒醒就回了「兩籠」。陳師傅在另一頭說「記我帳上」。",
+      "Zhe says he once ordered two baskets in his sleep. From the other room Chen said, “Put it on my tab.”"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "推車的轉彎",
+     "Taking the corner"
+    ],
+    "lines": [
+     [
+      "calm",
+      "點心車推到第三桌得往裡拐半步，那桌老伯喜歡把腳伸直。",
+      "At table three I steer the dim sum cart half a step in. The gentleman there likes to stretch his legs."
+     ],
+     [
+      "sad",
+      "他搬走快一年了，我還在那兒拐彎。",
+      "He moved away nearly a year ago. I still take that turn."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "吃書的胃口",
+     "An appetite for books"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "五點多去書屋，我在童書裡看到一隻小熊，一口吞了八個包！",
+      "At the bookshop after five I saw a bear in a picture book swallow eight buns in one bite!"
+     ],
+     [
+      "happy",
+      "我買了。下回有小客人嫌等太久，就請他幫我數數小熊吃掉幾籠。",
+      "Bought it. Next little guest who gets tired of waiting can help me count how many baskets that bear put away."
+     ]
+    ]
+   }
+  ]
+ },
+ "bxvendor": {
+  "home": [
+   "shy",
+   "我練了好久才敢放自己的唱片。安德烈一聽就跟著唱。",
+   "It took guts to play my own record. Andre sang along right away."
+  ],
+  "away": [
+   "happy",
+   "有人在車裡放我爸的老歌，紅燈再久一點也好。",
+   "That's Dad's old song in that car. I hope the light stays red."
+  ],
+  "work": [
+   "calm",
+   "球賽那天，來店裡找鼓點的人特別多。",
+   "On game days people come in looking for a beat."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "紅燈還有幾秒",
+   "Till the Light Changes"
+  ],
+  "moments": [
+   {
+    "title": [
+     "車窗搖下來",
+     "Windows Down"
+    ],
+    "lines": [
+     [
+      "happy",
+      "剛才路口那輛車放我爸的歌。低音一響，連招牌都抖！",
+      "That car at the light was blasting Dad's song. The bass shook our sign!"
+     ],
+     [
+      "shy",
+      "副歌後面那個小孩喊「再來」，是五歲的我。",
+      "That kid yelling “again” after the chorus? Me at five."
+     ],
+     [
+      "sad",
+      "二十年過去了，大家還是只認得我那兩個字。",
+      "Twenty years on, that's still the only thing they know me for."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "試壓片",
+     "Test Pressing"
+    ],
+    "lines": [
+     [
+      "calm",
+      "這張試壓片上，正面是我爸那首，背面換我唱。",
+      "This test pressing has Dad on one side. Flip it over and it's me."
+     ],
+     [
+      "worried",
+      "我把開頭剪了七次。客人聽到陌生的聲音會不會就走了？",
+      "Seven cuts of the intro. Will people walk out when they hear a new voice?"
+     ],
+     [
+      "shy",
+      "你去門外假裝在等紅燈。想走的時候，真的可以走。",
+      "Go outside. Pretend you're waiting at the light. Leave when you feel like it."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "換燈了",
+     "Green Light"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "綠燈都過兩次了。你還在？",
+      "Two green lights. You're still here?"
+     ],
+     [
+      "happy",
+      "還有後頭那輛腳踏車！他問能不能從頭再放一遍。",
+      "And the guy on the bike behind you! He's asking for another spin."
+     ],
+     [
+      "calm",
+      "今天開門第一首就放這面。我也想再來一次。",
+      "This side opens the shop today. I want to hear it again too."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "沖澡也要伴奏",
+     "Shower percussion"
+    ],
+    "lines": [
+     [
+      "shy",
+      "浴室回音好。我一唱到副歌，安德烈就敲門替我伴奏。",
+      "The bathroom has great reverb. When I hit the chorus, Andre drums along on the door."
+     ],
+     [
+      "surprised",
+      "什麼？敲這麼急是因為他也要進去？",
+      "What? He's playing that fast because he needs to get in?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "只記得那聲嘿",
+     "One little hey"
+    ],
+    "lines": [
+     [
+      "worried",
+      "客人要找一首進球場時聽到的歌。只記得一個「嘿」。你知道我店裡有多少個「嘿」嗎？",
+      "A fan wanted the song playing at the stadium gate. All I got was a “hey.” Know how many “heys” I've got in stock?"
+     ],
+     [
+      "happy",
+      "還好他連那個甩肩膀的動作都記得。第二排，黃封套，第三首！",
+      "Lucky he remembered the shoulder move too. Second row, yellow sleeve, track three!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "台階上留一拍",
+     "A beat on the steps"
+    ],
+    "lines": [
+     [
+      "sad",
+      "六點到彩繪門階，小孩多半回家吃飯了。少了他們跺腳，鼓聲聽著薄薄的。",
+      "By six most kids on the painted steps have gone home for supper. My drum sounds thin without their stomping."
+     ],
+     [
+      "calm",
+      "你坐這裡就好。等我手一抬，鞋跟往下踩。對，這樣就夠了。",
+      "Sit right here. When my hand comes up, drop your heel. Yeah. That's all it takes."
+     ]
+    ]
+   }
+  ]
+ },
+ "bxseller": {
+  "home": [
+   "surprised",
+   "我數到第十四頂，才發現自己頭上還戴著一頂。",
+   "I counted fourteen before I remembered the one on my head."
+  ],
+  "away": [
+   "shy",
+   "那個球迷每次都把帽簷壓得特低。其實我早認出他了。",
+   "That fan pulls his brim so low. I'd know him anywhere."
+  ],
+  "work": [
+   "calm",
+   "帽沿下面可以繡字。有人繡了整個先發名單。",
+   "I stitch names under brims. Someone ordered the whole starting lineup."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "帽簷下的先發名單",
+   "The Lineup Under the Brim"
+  ],
+  "moments": [
+   {
+    "title": [
+     "那位老客人",
+     "Low Profile"
+    ],
+    "lines": [
+     [
+      "shy",
+      "有個客人每次把帽簷壓得低低的，以為我認不出來。",
+      "One regular pulls his cap so low he thinks I don't know him."
+     ],
+     [
+      "happy",
+      "他要我把整個先發名單繡在帽簷底下。九個名字，夠嗆！",
+      "He wants the whole lineup under the brim. Nine names. Quite a squeeze!"
+     ],
+     [
+      "worried",
+      "今天又說要加一個。你看，連一個句點都塞不下。",
+      "Now he wants a tenth. See? I haven't got room for a period."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "第十個名字",
+     "Name Ten"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我把線拆了半圈，問他第十個人打哪個位置。",
+      "I unpicked half a row and asked what position the tenth player had."
+     ],
+     [
+      "surprised",
+      "「坐我隔壁。」他說的是他女兒。",
+      "“Next seat over.” He meant his daughter."
+     ],
+     [
+      "sad",
+      "孩子跟著媽媽搬家了。以前每一局都是她替他記分。",
+      "She moved away with her mom. She used to keep score for him every inning."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "靠近耳朵",
+     "Close to His Ear"
+    ],
+    "lines": [
+     [
+      "calm",
+      "你戴一下這頂。對，帽簷往左。這裡剛好貼著耳朵吧？",
+      "Try this on. Tip it left. This bit sits right by your ear, doesn't it?"
+     ],
+     [
+      "happy",
+      "我把她的名字繡在那兒，後頭還繡了個小小的記分板。",
+      "That's where I put her name, with a tiny scoreboard beside it."
+     ],
+     [
+      "shy",
+      "今天他進店，頭一次抬高帽簷。原來他笑起來有酒窩。",
+      "Today he tipped his brim up for once. Turns out he's got dimples."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "我的帽子會走路",
+     "A hat on the move"
+    ],
+    "lines": [
+     [
+      "worried",
+      "睡前我把帽子掛在門邊，早上總少一頂。今天出門記得提醒我找。",
+      "I hang my caps by the door at night. Come morning, one's always missing. Remind me to look before I head out."
+     ],
+     [
+      "surprised",
+      "啊，壁畫裡那個人！瑪雅又把帽子掛在他頭上了！",
+      "Oh, the guy in the mural! Maya's hung it on his head again!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "內襯裡的星座",
+     "A sky in the lining"
+    ],
+    "lines": [
+     [
+      "calm",
+      "帽簷磨破了就拿來補。我用同色的線，針腳藏在內襯裡。",
+      "Bring me that worn brim. I'll match the thread and hide the stitches in the lining."
+     ],
+     [
+      "happy",
+      "每補一回，多繡一顆星。有個小孩已經湊齊北斗七星了。",
+      "One new star per repair. One kid's got the whole Big Dipper."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "挑一張藍的",
+     "Something blue"
+    ],
+    "lines": [
+     [
+      "sad",
+      "我常用的深藍線停產了。找遍附近的舖子，總差一點。",
+      "They stopped making my navy thread. Every shade in the neighborhood is a little off."
+     ],
+     [
+      "shy",
+      "五點二十我就去多米那裡翻唱片。有張封套剛好是那個藍。想多看兩眼嘛。",
+      "At five twenty I go flipping through Domi's records. One sleeve's that exact blue. I just like to look."
+     ]
+    ]
+   }
+  ]
+ },
+ "bxbaker": {
+  "home": [
+   "calm",
+   "家裡沒咖啡機。我喜歡聽水一滴一滴落下去。",
+   "No machine here. I like the sound of water dripping through."
+  ],
+  "away": [
+   "worried",
+   "糟糕，我還拿著客人的鉛筆。明天得記著還。",
+   "Oh no, I've still got a customer's pencil. Remind me to give it back."
+  ],
+  "work": [
+   "calm",
+   "這杯先別加糖。聽完球賽結果，他才知道要放幾匙。",
+   "No sugar yet. He waits for the score to decide how many spoons."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "今天也照舊嗎",
+   "The Usual?"
+  ],
+  "moments": [
+   {
+    "title": [
+     "鉛筆的主人",
+     "One Pencil"
+    ],
+    "lines": [
+     [
+      "worried",
+      "我把客人的鉛筆帶回家三天了。天天來的人，忽然沒來。",
+      "I've had a regular's pencil for three days. She never misses a morning."
+     ],
+     [
+      "calm",
+      "肉桂奶咖，奶泡薄一點。拿到手，就往窗邊填字去。",
+      "Cinnamon latte, light foam. Then straight to the window with her crossword."
+     ],
+     [
+      "sad",
+      "真要去找她，我卻連她的名字都不知道。",
+      "If I went looking for her, I wouldn't even know what name to ask for."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "橫的四個字母",
+     "Four Across"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "她回來啦！手上打著石膏，拿不了筆。",
+      "She's back! Arm in a cast. Can't hold a pencil."
+     ],
+     [
+      "shy",
+      "她要我代筆。老實說，我只會填咖啡豆產地。",
+      "She wants me to write for her. I'm only good for coffee-growing countries."
+     ],
+     [
+      "worried",
+      "幫個忙。橫的四個字母，「每天替我留窗邊位子的人」。",
+      "Help me out. Four across. “Saves me the window seat every morning.”"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "第一格是 J",
+     "Starts with J"
+    ],
+    "lines": [
+     [
+      "happy",
+      "胡安！你怎麼比我還快猜到是我？",
+      "JUAN! How did you get my name before I did?"
+     ],
+     [
+      "calm",
+      "原來那張是她自己畫的。直的第一題，是她的名字。",
+      "She drew the puzzle herself. First clue down was her name."
+     ],
+     [
+      "shy",
+      "明天我想試試這樣說。「早啊，瓊。今天也照舊嗎？」",
+      "Let me try this for tomorrow. “Morning, June. The usual?”"
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "手沖的秒數",
+     "Coffee by the beat"
+    ],
+    "lines": [
+     [
+      "calm",
+      "早上沖咖啡，祖伊會替我數拍。水繞一圈，她數到八。",
+      "Zoey counts me in for the morning pour. One circle of water for every eight beats."
+     ],
+     [
+      "worried",
+      "哪天她換成快一倍的曲子，我這壺可就糟了。",
+      "If she ever puts on a song at double speed, my coffee's in trouble."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "杯子先坐下",
+     "A seat for a cup"
+    ],
+    "lines": [
+     [
+      "sad",
+      "一個人看球的客人，輸了常常就盯著杯底。再添一杯也沒用。",
+      "People who watch a game alone tend to stare into their empty cups after a loss. Refills don't help."
+     ],
+     [
+      "shy",
+      "我拿自己的杯子過去，坐一下。反正我也想罵兩句裁判。",
+      "I bring my own cup over and sit awhile. I've got a few things to say about that ump too."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "接球的手感",
+     "A good catch"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "快六點到球具行，安德烈叫我接一下，丟過來的居然是一袋咖啡豆！",
+      "At the sporting goods shop just before six, Andre yelled “Catch!” and threw me a bag of coffee beans!"
+     ],
+     [
+      "happy",
+      "接穩啦。你以為吧檯上一整排杯子，平常是誰接住的？",
+      "Didn't drop a bean. Who do you think saves all those cups behind the counter?"
+     ]
+    ]
+   }
+  ]
+ },
+ "bxcook": {
+  "home": [
+   "happy",
+   "陽台那盆辣椒結了第一顆果子。拍張照給我外婆吧。",
+   "First pepper on the balcony! Let's take a photo for Grandma."
+  ],
+  "away": [
+   "shy",
+   "我練習用左手拍餅，右手就能跟著音樂打拍子了。",
+   "I'm learning to pat dough left-handed so my right can keep time."
+  ],
+  "work": [
+   "calm",
+   "我跟隔壁攤用玉米餅換辣椒。",
+   "I trade tortillas for peppers next door."
+  ],
+  "replyMood": "shy",
+  "arc": [
+   "第一顆辣椒",
+   "The First Pepper"
+  ],
+  "moments": [
+   {
+    "title": [
+     "陽台上的冠軍",
+     "Balcony Champion"
+    ],
+    "lines": [
+     [
+      "happy",
+      "看！我陽台上第一顆辣椒。外婆寄來的種子，總算結果了。",
+      "Look! First pepper on the balcony. Grandma's seeds finally took."
+     ],
+     [
+      "calm",
+      "往左一點，幫我拍張照。她想看後面那幅壁畫。",
+      "A little to the left for the photo. She wants the mural in it."
+     ],
+     [
+      "surprised",
+      "等一下，外婆回我了。「妳這顆怎麼是圓的？」",
+      "Wait, she wrote back already. “Why is yours round?”"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "一口見真章",
+     "Bite Test"
+    ],
+    "lines": [
+     [
+      "worried",
+      "隔壁攤等著跟我換辣椒。要是種錯了，拿什麼換？",
+      "The next stall's expecting hot peppers in trade. What if I grew the wrong kind?"
+     ],
+     [
+      "shy",
+      "我把牛奶都倒好了，咬下去……跟蘋果一樣甜。",
+      "Had a glass of milk all ready, took a bite… sweet as an apple."
+     ],
+     [
+      "sad",
+      "盼了整個夏天，我還想做一罐外婆的辣醬寄回去。",
+      "All summer I was going to send her a jar of her own hot sauce."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "左手拍餅",
+     "One Hand Free"
+    ],
+    "lines": [
+     [
+      "calm",
+      "隔壁攤給了我兩顆辣的，換一顆甜的。他說烤過更香。",
+      "My neighbor traded two hot ones for a sweet one. Says to try roasting it."
+     ],
+     [
+      "happy",
+      "你嚐嚐。先甜，後辣！外婆一聽就管我要食譜。",
+      "Have a taste. Sweet first, then heat! Grandma's asking for the recipe."
+     ],
+     [
+      "shy",
+      "我在用左手拍餅了。右手得拿著電話，慢慢教她。",
+      "I'm patting tortillas left-handed now. Need my right hand to talk her through it."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "陽台的早安",
+     "Balcony greetings"
+    ],
+    "lines": [
+     [
+      "shy",
+      "早上我會跟陽台每一盆菜說早安。妮娜一出來我就假裝在講電話。",
+      "I say good morning to every pot on the balcony. If Nina comes out I pretend I'm on the phone."
+     ],
+     [
+      "surprised",
+      "她今天把手機遞給我，說「香菜找妳」。",
+      "Today she handed me her phone. “Cilantro. For you.”"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "第一張歪的",
+     "The crooked first one"
+    ],
+    "lines": [
+     [
+      "sad",
+      "我小時候拍的第一張玉米餅，邊邊全裂開。那天說什麼都不肯再拍了。",
+      "My first tortilla as a kid split all around the edge. I refused to pat out another one that day."
+     ],
+     [
+      "happy",
+      "現在店裡小朋友拍歪了，我就摺個尾巴給它。瞧，魟魚！",
+      "Now when a kid at my stand makes a crooked one, I pinch it a tail. Look, a stingray!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "幫辣椒遮陽",
+     "A little shade"
+    ],
+    "lines": [
+     [
+      "worried",
+      "下午太陽斜斜照進陽台，辣椒葉子都垂下來了。",
+      "That slant of afternoon sun hits the balcony and all the pepper leaves start to droop."
+     ],
+     [
+      "calm",
+      "四點多收工，我就去帽舖挑頂舊草帽。剪開帽頂，套在盆邊，剛好一圈陰影。",
+      "After four I pick out an old straw hat. Cut out the crown, slip the brim around the pot. A neat ring of shade."
+     ]
+    ]
+   }
+  ]
+ },
+ "bxhost": {
+  "home": [
+   "sad",
+   "對面三樓搬走了。少一盞燈，這條街就少一個節拍。",
+   "The third floor across the way moved out. One light gone, one beat missing."
+  ],
+  "away": [
+   "happy",
+   "今天連公車煞車的聲音都剛好合拍。",
+   "Even the bus brakes are in time today."
+  ],
+  "work": [
+   "calm",
+   "我最早的觀眾是對面樓的鄰居，他們用開關燈來點歌。",
+   "My first audience lived across the street. They flashed their lights for requests."
+  ],
+  "replyMood": "shy",
+  "arc": [
+   "三樓那盞燈",
+   "Third Floor, Front"
+  ],
+  "moments": [
+   {
+    "title": [
+     "少了一拍",
+     "Missing Beat"
+    ],
+    "lines": [
+     [
+      "sad",
+      "對面三樓搬走了。以前我一收尾，那扇窗就閃三下。",
+      "Third floor across the street moved out. Three flashes every time I finished."
+     ],
+     [
+      "calm",
+      "那是安可。碰上他們家小孩還沒睡，就閃個沒完。",
+      "That meant encore. If the kids were up, the flashes never stopped."
+     ],
+     [
+      "worried",
+      "最近我都提早把歌切掉。怕唱完，又得望著那扇窗。",
+      "I cut tracks short now. I'm scared I'll look up at that window when they end."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "街舞圈外",
+     "Outside the Circle"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我想試著放完一整首。最後幾拍，你能留在旁邊嗎？",
+      "I want to play a whole song. Stick around for the last few beats?"
+     ],
+     [
+      "surprised",
+      "聽到沒？公車煞車的時候，剛好有三聲！",
+      "Did you catch that? The bus brakes squeaked three times!"
+     ],
+     [
+      "happy",
+      "好啦好啦，司機大哥，安可就安可！",
+      "Okay, driver, you got it! One encore coming up!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "首班車",
+     "First Bus"
+    ],
+    "lines": [
+     [
+      "happy",
+      "我把那三聲錄下來了。現在整個舞圈都知道什麼時候跳。",
+      "I sampled those squeaks. Now the whole circle knows when to jump in."
+     ],
+     [
+      "calm",
+      "昨晚三樓終於又亮燈了。新鄰居在裝窗簾。",
+      "A light came on up there last night. New neighbors hanging curtains."
+     ],
+     [
+      "shy",
+      "我先朝他們閃了三下。就當是打招呼吧。",
+      "I gave them three flashes first. Just saying hi."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "走廊的轉身",
+     "Hallway turns"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我們家走廊四步就到底。第五步得轉身，否則就得學會穿牆。",
+      "Four steps down our hall. On five, turn or learn to walk through walls."
+     ],
+     [
+      "shy",
+      "胡安在牆上貼了塊軟墊。第五步我還在練。",
+      "Juan stuck a cushion on the wall. Still working on five."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "舞圈最外面",
+     "Outside the circle"
+    ],
+    "lines": [
+     [
+      "worried",
+      "第一回站在舞圈外，我怕一走進去，大家就停下來看我。",
+      "My first time at the edge of a dance circle, I was scared everyone would stop and stare if I stepped in."
+     ],
+     [
+      "sad",
+      "我等了整首歌。歌停了，誰都走了。",
+      "I waited a whole song. When the music stopped, everyone went home."
+     ],
+     [
+      "happy",
+      "現在我會把舞圈往旁邊挪。你看，連站著不動的你也進來啦！",
+      "Now I slide the whole circle sideways. See? You haven't moved an inch and you're in!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "帽簷要朝哪邊",
+     "Which way to wear it"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "四點多去試帽子，才轉了兩圈，帽子先飛去收銀台了！",
+      "Tried on a cap after four. Two spins and the cap beat me to the register!"
+     ],
+     [
+      "happy",
+      "妮娜說它自己想結帳。好吧，我帶它回家。",
+      "Nina said it wanted to check itself out. All right, it's coming home with me."
+     ]
+    ]
+   }
+  ]
+ },
+ "bxkeeper": {
+  "home": [
+   "worried",
+   "針掉進地毯裡了。先把拖鞋穿上，我慢慢找。",
+   "Lost a needle in the rug. Slippers on until I find it."
+  ],
+  "away": [
+   "calm",
+   "球場外那面牆上，每一道粉筆線都是孩子自己量的身高。",
+   "Those chalk marks outside the field? Kids measuring how much they've grown."
+  ],
+  "work": [
+   "calm",
+   "我幫街坊球隊縫過每一件背號，連替補的都記得。",
+   "I sewed every number on the block team. I know the reserves too."
+  ],
+  "replyMood": "calm",
+  "arc": [
+   "粉筆線往上長",
+   "Chalk Marks"
+  ],
+  "moments": [
+   {
+    "title": [
+     "牆上的刻度",
+     "On the Wall"
+    ],
+    "lines": [
+     [
+      "calm",
+      "球場外那面牆，從我爸帶隊起，孩子每年都去量身高。",
+      "Since Dad coached, kids have marked their heights on the wall by the field."
+     ],
+     [
+      "happy",
+      "看最底下那一道。安德烈，六歲。頭髮還算進去了！",
+      "That bottom line? Andre, six. They even counted my hair!"
+     ],
+     [
+      "worried",
+      "下週要補牆了。這麼多年的線，一場球的工夫就能抹平。",
+      "Repairs next week. A whole childhood gone in less than an inning."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "捲尺不夠長",
+     "Out of Tape"
+    ],
+    "lines": [
+     [
+      "sad",
+      "我量到第三個名字就停了。有幾個孩子，早就搬走了。",
+      "I stopped measuring at the third name. Some of those kids moved away years ago."
+     ],
+     [
+      "shy",
+      "借你一雙手好嗎？幫我把這卷縫背號的布攤在牆上。",
+      "Can I borrow your hands? Hold this roll of jersey fabric against the wall."
+     ],
+     [
+      "surprised",
+      "嘿，陽光一照，名字全透過來了！我能照著描。",
+      "Hey, the sun's shining right through! I can trace every name!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "全隊的球衣",
+     "One Big Jersey"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我把每條線都繡上去了。新牆一乾，就把布掛回原處。",
+      "I stitched every line. When the wall dried we hung the cloth right back up."
+     ],
+     [
+      "happy",
+      "今天多了三個小不點。最矮那個，踮著腳都沒我六歲高。",
+      "Three new little ones today. Smallest on tiptoe still can't beat six-year-old me."
+     ],
+     [
+      "shy",
+      "你也靠過來吧。放心，你的頭髮我也算。",
+      "Back up against the wall. Don't worry, I'll count your hair too."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "一桌子的背號",
+     "Numbers for breakfast"
+    ],
+    "lines": [
+     [
+      "worried",
+      "早飯前，餐桌上的背號得先收好。多米喝果汁的時候也在打拍子。",
+      "I clear the jersey numbers off the table before breakfast. Domi keeps time even while pouring juice."
+     ],
+     [
+      "shy",
+      "上回那塊橘色的六號……原本是白的。",
+      "That orange six last week… it used to be white."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "板凳最裡面",
+     "The end of the bench"
+    ],
+    "lines": [
+     [
+      "sad",
+      "我小時候坐板凳，最怕球衣乾乾淨淨地帶回家。",
+      "When I was a bench kid, I hated going home in a spotless jersey."
+     ],
+     [
+      "calm",
+      "來店裡領球衣的孩子，我都陪他們去門口傳兩球。穿過了，才知道袖口要改多少。",
+      "When kids pick up uniforms I play catch with them out front. Only way to see how much sleeve to take up."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "五點的出場曲",
+     "Walk-up music at five"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "五點過去找多米試唱片，有個孩子竟然挑了首搖籃曲當出場曲。",
+      "At five I head to Domi's to try out walk-up songs. One kid picked a lullaby!"
+     ],
+     [
+      "happy",
+      "他說先讓投手打個呵欠，第一球就好打啦。這點子我得記下來。",
+      "Says if he gets the pitcher yawning, that first pitch'll be a cinch. I'm writing that down."
+     ]
+    ]
+   }
+  ]
+ },
+ "bxchef": {
+  "home": [
+   "happy",
+   "我煮了一鍋飯。冰箱裡那盒是給明天半夜餓醒的我。",
+   "That rice in the fridge is for me when I wake up hungry at midnight."
+  ],
+  "away": [
+   "surprised",
+   "今天第一個來排隊的竟然是客隊教練。",
+   "The other team's coach was first in line today!"
+  ],
+  "work": [
+   "calm",
+   "球賽結束前我就會多煮一鍋飯。",
+   "I start an extra pot of rice before the game ends."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "客隊那鍋飯",
+   "A Pot for the Visitors"
+  ],
+  "moments": [
+   {
+    "title": [
+     "穿錯隊服",
+     "Wrong Colors"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "今天第一個排隊的是客隊教練，還問我能不能訂二十份飯。",
+      "Visiting coach was first in line. Asked if I could do twenty dinners."
+     ],
+     [
+      "worried",
+      "我們這邊剛輸了一分。店裡一桌人全在看我。",
+      "We'd just lost by a run. A whole table turned to look at me."
+     ],
+     [
+      "calm",
+      "我問他要幾點的。他說，等你們的人都吃完再來。",
+      "I asked what time. He said he'd wait till our boys finished."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "空巴士",
+     "Empty Seats"
+    ],
+    "lines": [
+     [
+      "sad",
+      "都快收桌了，他一個人坐在門口。車上那群孩子不敢進來。",
+      "Last table left. Coach all alone by the door. The kids were scared to come in."
+     ],
+     [
+      "shy",
+      "唉，我剛看完球，切洋蔥那張臉大概是兇了點。",
+      "All right, I was still sore about the game. I may have scowled at an onion."
+     ],
+     [
+      "calm",
+      "你替我開門。我把鍋蓋掀了，看誰還坐得住。",
+      "Hold the door. I'll lift the lid. Let's see who can stay on that bus."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "第二碗",
+     "Seconds"
+    ],
+    "lines": [
+     [
+      "happy",
+      "最先衝進來的是打出致勝分的那個。還搶著幫我盛飯！",
+      "First one in drove in the winning run. Grabbed a spoon and served everybody!"
+     ],
+     [
+      "surprised",
+      "他把第二碗端給我們的投手。兩個人竟然是表兄弟。",
+      "Took the second bowl to our pitcher. Turns out they're cousins."
+     ],
+     [
+      "happy",
+      "你也拿個盤子來。球可以慢慢吵，飯得趁熱吃。",
+      "Grab a plate. We can argue baseball all night. The rice is hot now."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "給半夜的我",
+     "For my midnight self"
+    ],
+    "lines": [
+     [
+      "calm",
+      "冰箱裡那盒飯，蓋子上我會寫「記得喝水」。半夜醒來的人，腦袋還睡著。",
+      "I write “Drink some water” on the lid of my midnight rice. When I wake up hungry, my brain's still asleep."
+     ],
+     [
+      "shy",
+      "瑪雅在底下添了「也記得放輕腳步」。好，我記住了。",
+      "Maya added “And tread lightly.” Fair enough."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "鍋底的聲音",
+     "A little crackle"
+    ],
+    "lines": [
+     [
+      "worried",
+      "球賽最後一局，店裡再吵我也得聽見飯鍋底下那點細響。",
+      "Last inning. Even over the crowd, I need to hear that little crackle at the bottom of the pot."
+     ],
+     [
+      "happy",
+      "喀啦，喀啦。你拿盤子來，我把最脆的那圈鍋巴整片鏟給你。",
+      "Crackle, crackle. Bring your plate. I'll lift that whole ring of crispy rice out for you."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "找一頂客隊帽",
+     "An away cap"
+    ],
+    "lines": [
+     [
+      "sad",
+      "散場時我看過一個小孩，把客隊帽藏在外套裡才敢上車。",
+      "I once saw a kid tuck an away cap inside a jacket before daring to get on the train."
+     ],
+     [
+      "surprised",
+      "五點半我去問妮娜有沒有雙面的帽子。她從櫃檯底下拿出整整一箱！",
+      "I went to Nina's around five thirty to ask about reversible caps. Out came a whole crate from under the counter!"
+     ]
+    ]
+   }
+  ]
+ },
+ "sivendor": {
+  "home": [
+   "shy",
+   "床頭那張海圖是我小時候畫的。那座島是顆荷包蛋。",
+   "I drew that chart as a kid. That island is a fried egg."
+  ],
+  "away": [
+   "happy",
+   "今天在碼頭見到一艘新船，口袋裡正好有筆。",
+   "A new boat at the dock, and I've got a pencil!"
+  ],
+  "work": [
+   "calm",
+   "這些船都是我坐渡輪時畫下來的。",
+   "I sketch these boats on my ferry rides."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "開往荷包蛋島",
+   "Bound for Fried Egg Island"
+  ],
+  "moments": [
+   {
+    "title": [
+     "最早的海圖",
+     "My First Chart"
+    ],
+    "lines": [
+     [
+      "shy",
+      "這是我小時候畫的海圖。那顆荷包蛋，是史泰登島。",
+      "My first chart. That fried egg is Staten Island."
+     ],
+     [
+      "happy",
+      "聖喬治就在蛋黃邊上。我還畫了一條橘色的渡輪線。",
+      "St. George is right by the yolk. I even drew an orange ferry route."
+     ],
+     [
+      "worried",
+      "外甥要我照圖做艘船。偏偏那條線，開到一半就斷了。",
+      "My nephew wants a boat for this map. But the line stops halfway across."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "那天的霧",
+     "Fogbound"
+    ],
+    "lines": [
+     [
+      "calm",
+      "那天起大霧。我趴在玻璃上，畫到連水都看不見了。",
+      "Fog that day. I drew against the glass until I couldn't see the water."
+     ],
+     [
+      "sad",
+      "大人只說快到了。那段白白的海，我一個人怕了好久。",
+      "The grown-ups kept saying “nearly there.” I was scared in that blank sea for ages."
+     ],
+     [
+      "surprised",
+      "咦，你拿磁鐵在紙底下一滑，船就跟著跑了！",
+      "Hey, the boat follows that magnet you're sliding under the map!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "船底的秘密",
+     "Under the Hull"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我把船底的鐵片黏牢，又做了支磁棒交給外甥。",
+      "I secured the steel strip under the hull and made him a magnetic wand."
+     ],
+     [
+      "happy",
+      "一進霧裡，他就把船掉了個頭。說要回去接小時候的我。",
+      "He turned right around in the fog. Said he'd pick up little me."
+     ],
+     [
+      "shy",
+      "下趟你也來吧。這艘小船，擠一擠坐得下三個人。",
+      "Come on the next trip. I bet we could squeeze three aboard."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "棉被以北",
+     "North of the quilt"
+    ],
+    "lines": [
+     [
+      "calm",
+      "雷伊船長床邊的海圖，一直以來北方都朝著冰箱。",
+      "On Captain Ray's bedside chart, north has always been the fridge."
+     ],
+     [
+      "shy",
+      "半夜餓醒，閉著眼也能靠岸。那條航線就別告訴芬恩了。",
+      "I can dock there with my eyes shut for a midnight snack. Let's keep that route from Finn."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "小一號的乘客",
+     "Passengers in miniature"
+    ],
+    "lines": [
+     [
+      "worried",
+      "模型船的乘客只有一粒米那麼大。打個噴嚏，得趴在地上找一下午。",
+      "The passengers on my models are the size of rice grains. One sneeze and I'm on my knees all afternoon."
+     ],
+     [
+      "surprised",
+      "等等，你袖口那一點橘色……船長！",
+      "Wait, that speck of orange on your cuff… Captain!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "看不見的那條線",
+     "The invisible line"
+    ],
+    "lines": [
+     [
+      "sad",
+      "六點到瞭望台，渡輪拖出來那條白線好長。等我畫好船，線就淡了。",
+      "From the lookout at six there's such a long white wake behind the ferry. By the time I've drawn the boat it's faded."
+     ],
+     [
+      "happy",
+      "下次一起畫吧。你畫船，我來追那條線，咱們在船尾碰頭。",
+      "Let's draw it together next time. You take the boat, I'll chase the wake. Meet you at the stern."
+     ]
+    ]
+   }
+  ]
+ },
+ "siseller": {
+  "home": [
+   "sad",
+   "那只少了耳朵的杯子別丟。是我跟姐姐第一次一起拉的坯。",
+   "Keep that broken mug. My sister and I threw it together."
+  ],
+  "away": [
+   "calm",
+   "海邊的碎瓷片都被磨圓了。放在掌心好舒服。",
+   "The tide rounds the edges of broken china. Feels nice in my palm."
+  ],
+  "work": [
+   "calm",
+   "貝殼輕輕壓在濕陶土上，退潮的模樣就留下來了。",
+   "Press a shell into wet clay and you get to keep low tide."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "少了一隻耳朵",
+   "One Ear Missing"
+  ],
+  "moments": [
+   {
+    "title": [
+     "別替它補上",
+     "Leave It Off"
+    ],
+    "lines": [
+     [
+      "worried",
+      "那只沒把手的杯子呢？剛才還在架子上。",
+      "Where's the cup with the missing handle? It was on the shelf."
+     ],
+     [
+      "calm",
+      "啊，在你手上。那是我跟姊姊第一次一起拉的坯。",
+      "Oh, you've got it. First cup my sister and I ever threw together."
+     ],
+     [
+      "sad",
+      "她後來不碰陶土了。老說我嫌她做的杯耳歪。",
+      "She gave up clay after that. Says I was always picking on her crooked handles."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "手心的弧度",
+     "In Your Palm"
+    ],
+    "lines": [
+     [
+      "shy",
+      "我確實說過。我還偷偷做了八個，想換掉她的。",
+      "I did say that. I even made eight handles in secret to replace hers."
+     ],
+     [
+      "calm",
+      "你摸摸，掉下來的那隻我留著。拇指放進凹下去的地方。",
+      "Here, I kept the one that fell off. Rest your thumb in that dip."
+     ],
+     [
+      "surprised",
+      "左手握正好？……天啊，我姊是左撇子！",
+      "Perfect in your left hand? Oh, my sister's a lefty!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "左手的花瓶",
+     "A Left-Handed Vase"
+    ],
+    "lines": [
+     [
+      "worried",
+      "我打去道歉。電話那頭安靜得只聽到她在洗碗。",
+      "I called to say sorry. All I could hear was her doing the dishes."
+     ],
+     [
+      "happy",
+      "然後她問，這週末還有沒有空的拉坯機。",
+      "Then she asked if I had a free wheel this weekend."
+     ],
+     [
+      "shy",
+      "我們約好做一對花瓶。她做兩邊的耳朵，我負責誇。",
+      "We're making a pair of vases. She'll do the handles. I'm on compliments."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "收音機上的小魚",
+     "Fish on the radio"
+    ],
+    "lines": [
+     [
+      "sad",
+      "閣樓那台老收音機，旋鈕掉了一顆。好久沒人轉到我愛聽的那一台。",
+      "Our old radio lost a knob. Nobody's tuned to my favorite station in ages."
+     ],
+     [
+      "happy",
+      "我捏了隻小陶魚裝上去。魚頭一指著港口，就聽得到爵士樂。",
+      "I made it a little clay fish. Point its nose at the harbor and you get jazz."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "給你留的貝殼印",
+     "Two shells for your thumbs"
+    ],
+    "lines": [
+     [
+      "calm",
+      "來試一下這只湯碗，兩手捧好。大拇指就放在兩個小貝殼印上。",
+      "Try holding this soup bowl in both hands. Rest your thumbs on the two shell prints."
+     ],
+     [
+      "shy",
+      "我做的時候，把自己的手往外挪了一點。記得你的手比我大。",
+      "I moved my hands a little farther apart when I made it. I remembered yours were bigger."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "船要停在哪兒",
+     "A place to dock"
+    ],
+    "lines": [
+     [
+      "worried",
+      "五點半去模型店，我得忍住別再買小帆船了。窗台快擺不下了。",
+      "I have to be strong at the model shop around five thirty. My windowsill's nearly out of room for sailboats."
+     ],
+     [
+      "surprised",
+      "你說把藍盤子疊高一點，當成第二個港口？……你也想買一艘吧！",
+      "Stack the blue plates a bit higher and make a second harbor? …You want one too, don't you!"
+     ]
+    ]
+   }
+  ]
+ },
+ "sibaker": {
+  "home": [
+   "worried",
+   "我把鬧鐘藏在麵粉罐裡。這回總得下床才關得掉吧。",
+   "I hid my alarm in the flour tin. Now I have to get out of bed."
+  ],
+  "away": [
+   "happy",
+   "海風吹過來，連甜麵包都像撒了鹽。",
+   "In this breeze even the sweet rolls taste salted."
+  ],
+  "work": [
+   "calm",
+   "第一盤總在船靠岸前賣完。還好船長喜歡第二盤烤深一點的。",
+   "The first tray goes before docking. Good thing the captain likes the darker second batch."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "船長的第二盤",
+   "The Captain's Batch"
+  ],
+  "moments": [
+   {
+    "title": [
+     "烤深一點",
+     "Extra Brown"
+    ],
+    "lines": [
+     [
+      "happy",
+      "船長都挑第二盤，顏色最深、咬起來最大聲的那個。",
+      "Captain always picks from tray two. Darkest roll, loudest crunch."
+     ],
+     [
+      "surprised",
+      "今天她說，下週起可以跟大家一起搶第一盤了。",
+      "Today she said next week she'll race everybody else to the first tray."
+     ],
+     [
+      "sad",
+      "她要退休了。以後誰來把我烤過頭的都吃光啊？",
+      "She's retiring. Who's going to eat all my overdone rolls?"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "告別的份量",
+     "A Proper Send-Off"
+    ],
+    "lines": [
+     [
+      "worried",
+      "我想烤艘渡輪送她。試了兩次，煙囪都倒進海裡。",
+      "I want to bake her a ferry. Two tries and both smokestacks fell overboard."
+     ],
+     [
+      "shy",
+      "別笑。這盤扁扁的，剛才還有三層甲板。",
+      "Don't laugh. That flat thing had three decks a minute ago."
+     ],
+     [
+      "calm",
+      "幫我把小麵捲排在旁邊，一人一個，當成碼頭上的乘客。",
+      "Line up the little rolls for me. One per person, like passengers on the pier."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "準時登船",
+     "All Aboard"
+    ],
+    "lines": [
+     [
+      "happy",
+      "船長一看就拿起夾子，把乘客一個個夾上船。",
+      "Captain grabbed the tongs and loaded every last passenger aboard."
+     ],
+     [
+      "surprised",
+      "還剩一個烤得最深的。她塞進我手裡，說輪到我了。",
+      "One left, the darkest. She tucked it in my hand and said it was my turn."
+     ],
+     [
+      "shy",
+      "明早有人替我顧店。我要跟船長一起坐在窗邊吃早餐。",
+      "Got the shop covered tomorrow. Breakfast by the ferry window with the captain."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "麵粉罐的腳印",
+     "Tracks in the flour"
+    ],
+    "lines": [
+     [
+      "worried",
+      "早上找鬧鐘，麵粉灑了一地。艾達要是看見這串腳印……",
+      "Spilled flour all over the floor looking for my alarm. If Ada sees this trail of footprints…"
+     ],
+     [
+      "surprised",
+      "咦，怎麼多了一雙？一路走到我放餅乾的地方！",
+      "Hang on. Two sets of tracks? All the way to my cookie tin!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "窗邊的甜甜圈",
+     "Doughnuts in the window"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我把甜甜圈掛在櫥窗裡，每個圈正中間都看得見海。",
+      "I hang doughnuts in the window. You can see the harbor through every hole."
+     ],
+     [
+      "happy",
+      "有小孩專挑套得住整艘渡輪的那個。船一靠岸，他得倒退好幾步！",
+      "One kid always picks the one that fits a whole ferry. When it docks he has to back way up!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "海風的那一口",
+     "A bite of sea air"
+    ],
+    "lines": [
+     [
+      "sad",
+      "快七點到瞭望台，帶來的麵包早涼了。我一直想讓你吃到剛出爐的。",
+      "By the time I reach the lookout near seven the bread's cold. I keep hoping to get you a warm one."
+     ],
+     [
+      "shy",
+      "這個我一路揣在外套裡。還熱嗎？掰一半給我試試。",
+      "This one rode inside my jacket the whole way. Still warm? Break me off half and I'll check."
+     ]
+    ]
+   }
+  ]
+ },
+ "sicook": {
+  "home": [
+   "shy",
+   "我用貝殼排了張菜單。室友以為那是副棋，挪了兩步。",
+   "I laid out a menu in shells. My roommate thought it was a board game."
+  ],
+  "away": [
+   "surprised",
+   "今天的渡輪晚了一點。原來我平常都靠它看時間。",
+   "The ferry's a little late. I hadn't realized it was my watch."
+  ],
+  "work": [
+   "calm",
+   "先嚐一口湯再加鹽。今早這批蛤蜊帶了半個海灣回來。",
+   "Taste it before you salt it. These clams brought half the bay with them."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "貝殼開局",
+   "The Opening Move"
+  ],
+  "moments": [
+   {
+    "title": [
+     "誰動了晚餐",
+     "Who Moved Dinner?"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "你看，今晚的菜單又被移了兩步！蛤蜊跑到檸檬旁邊。",
+      "Dinner's moved two spaces again! The clam's next to the lemon."
+     ],
+     [
+      "happy",
+      "我用貝殼排菜單，室友一直以為那是副棋。",
+      "I plan menus with shells. My roommate thinks we're playing a board game."
+     ],
+     [
+      "calm",
+      "她把小海螺擺到正中央。好，我就試試她這道菜。",
+      "A little conch right in the middle. Fine, I'll try her recipe."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "兩副碗筷",
+     "Set for Two"
+    ],
+    "lines": [
+     [
+      "worried",
+      "我做了兩份。等到湯都結一層皮了，還不見人。",
+      "I made enough for two. A skin formed on the soup. No sign of her."
+     ],
+     [
+      "sad",
+      "同個屋簷下住了大半年，連她哪天休假都不知道。",
+      "Six months under one roof and I don't even know her day off."
+     ],
+     [
+      "shy",
+      "你陪我練習問一句好嗎？「黛西，妳什麼時候有空？」",
+      "Can I practice on you? “Daisy, when are you free?”"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "和棋",
+     "A Draw"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "黛西說，她把海螺推到中間，是問我要不要一起吃飯。",
+      "Daisy says moving the conch to the middle means “Dinner together?”"
+     ],
+     [
+      "happy",
+      "她還做了個小陶鐘，指針轉到七點。這次我看懂啦！",
+      "She made a tiny clay clock, too. Hands set to seven. I get it now!"
+     ],
+     [
+      "calm",
+      "我在旁邊排了三只扇貝。你知道第三只是誰的吧？",
+      "I set out three scallop shells. Bet you know who the third one's for."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "窗台的白帆",
+     "White sails on the sill"
+    ],
+    "lines": [
+     [
+      "worried",
+      "洛莎的大難題。早上曬三條白圍裙，傍晚怎麼認得哪條是自己的？",
+      "Here's a puzzle. Hang three white aprons out in the morning. How do you tell which one's yours by evening?"
+     ],
+     [
+      "happy",
+      "聞聞口袋。黛西的有泥土香，瑪戈的是月桂葉。剩下那條有半顆檸檬！",
+      "Sniff the pockets. Daisy's smells of clay, Margo's of bay leaves. That leaves the one with half a lemon in it!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "一把小叉子",
+     "One little fork"
+    ],
+    "lines": [
+     [
+      "calm",
+      "小叉子拿這裡，虎口抵住。這麼一轉，螺肉就出來了。",
+      "Hold the little fork here, snug against your thumb. One twist and the snail slips out."
+     ],
+     [
+      "shy",
+      "我頭一回示範，螺肉飛到客人的帽子上。這回我先把帽子收好了。",
+      "My first demonstration landed one on a guest's hat. I've put the hats away this time."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "向海借個盤子",
+     "A plate from the sea"
+    ],
+    "lines": [
+     [
+      "sad",
+      "那只藍盤子摔破了。我每天下午四點多都去陶舍問，看還有沒有一樣的。",
+      "I broke my blue plate. I stop by the pottery studio after four every day to see if there's another like it."
+     ],
+     [
+      "surprised",
+      "黛西把碎片排成一尾魚，問我要不要掛在店裡。嘿，連魚鰓都有！",
+      "Daisy laid the pieces out in a fish shape and asked if I'd hang it in the restaurant. Look, even gills!"
+     ]
+    ]
+   }
+  ]
+ },
+ "sihost": {
+  "home": [
+   "calm",
+   "爸爸的工具箱我一直沒換鎖。蓋子得往左推一下才開。",
+   "I kept Dad's old toolbox latch. Push the lid a little to the left."
+  ],
+  "away": [
+   "happy",
+   "看那艘藍船，補過的地方都在水線下。看不出來吧？",
+   "See that blue boat? My patches are below the waterline. Can't tell, can you?"
+  ],
+  "work": [
+   "calm",
+   "我會把修過的每艘船都做成模型，連補丁也要一模一樣。",
+   "I model every boat I mend, right down to the patches."
+  ],
+  "replyMood": "shy",
+  "arc": [
+   "工具箱往左推",
+   "Slide to the Left"
+  ],
+  "moments": [
+   {
+    "title": [
+     "老毛病",
+     "Old Trick"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我爸的工具箱，蓋子得往左推一下才打得開。",
+      "Dad's toolbox. Slide the lid left a little and it opens."
+     ],
+     [
+      "happy",
+      "修船場誰學會這一招，就算正式出師了。",
+      "At the yard we say the day you learn that trick, you're a shipwright."
+     ],
+     [
+      "surprised",
+      "哎，怎麼回事？這回整個鎖都掉下來了！",
+      "Oh! What in the world? The whole latch came off!"
+     ]
+    ]
+   },
+   {
+    "title": [
+     "一聲喀噠",
+     "That Little Click"
+    ],
+    "lines": [
+     [
+      "worried",
+      "備用的新鎖就在抽屜裡。換上去，誰都能輕鬆打開。",
+      "There's a new latch in the drawer. Fit it and anyone can open the box."
+     ],
+     [
+      "sad",
+      "從前我趴在床上，聽到那聲喀噠，就知道爸爸收工回來了。",
+      "In bed at night, I'd hear that click and know Dad was home from the yard."
+     ],
+     [
+      "shy",
+      "能替我聽聽嗎？我用兩塊碎木頭做了個小東西。",
+      "Would you listen to something? I made a little thing out of scrap wood."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "最小的工具箱",
+     "A Tiny Toolbox"
+    ],
+    "lines": [
+     [
+      "calm",
+      "大箱子裝新鎖。舊鎖還有一小片彈簧，剛好能放進模型裡。",
+      "New latch for the big box. A little spring from the old one fits in my model."
+     ],
+     [
+      "happy",
+      "把船艙往左推。喀噠！就這一聲，一模一樣。",
+      "Slide the cabin to the left. Click! That's it. Exactly right."
+     ],
+     [
+      "shy",
+      "爸爸那艘船，這下連收工的聲音都有了。",
+      "Dad's boat. Now it even sounds like coming home."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "會晃的餐桌",
+     "The wobbling table"
+    ],
+    "lines": [
+     [
+      "shy",
+      "修船的人，家裡桌腳晃了三個月。這事留在屋裡說就好。",
+      "I fix boats for a living and my table's wobbled for three months. Let's keep that between us."
+     ],
+     [
+      "happy",
+      "奧利說這樣吃早飯才像在船上。行，那我下個月再修。",
+      "Ollie says breakfast feels just like being at sea. Fine. I'll fix it next month."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "船肚上的名字",
+     "A name on the hull"
+    ],
+    "lines": [
+     [
+      "sad",
+      "有些船換了主人，頭一件事就是請我磨掉舊名字。",
+      "Sometimes the first thing a new owner asks me to do is sand the old name off a boat."
+     ],
+     [
+      "calm",
+      "我先拿紙拓一份，夾進工單裡。哪天有人來問，我就知道哪艘是哪艘。",
+      "I take a rubbing first and file it with the job sheet. If anyone ever asks, I know which boat was which."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "找一塊平的海",
+     "A patch of calm water"
+    ],
+    "lines": [
+     [
+      "worried",
+      "快五點我去陶舍找大淺盤。試模型用的，盤底歪一點，船底就卡住。",
+      "Near five I go looking for big shallow dishes to test models in. One high spot and a hull can catch."
+     ],
+     [
+      "surprised",
+      "今天黛西端出一個，連入水的斜坡都做好了！",
+      "Today Daisy brought one out with a launching ramp built right in!"
+     ]
+    ]
+   }
+  ]
+ },
+ "sikeeper": {
+  "home": [
+   "worried",
+   "我把魚鉤都數過了，還差一枚。你先別光腳走。",
+   "One hook missing from my count. Keep your shoes on for now."
+  ],
+  "away": [
+   "shy",
+   "我其實很少釣到魚。喜歡的是等的那段時間。",
+   "I hardly catch a thing. I like the waiting."
+  ],
+  "work": [
+   "calm",
+   "我小時候常把渡輪的汽笛當作回家的鬧鐘。",
+   "The ferry horn used to call me home for dinner."
+  ],
+  "replyMood": "calm",
+  "arc": [
+   "空桶俱樂部",
+   "The Empty Bucket Club"
+  ],
+  "moments": [
+   {
+    "title": [
+     "釣具店的招牌",
+     "Proof of Catch"
+    ],
+    "lines": [
+     [
+      "shy",
+      "有客人想看我釣過最大的魚。我給他看了這張。",
+      "A customer wanted to see my biggest catch. I showed him this photo."
+     ],
+     [
+      "happy",
+      "放大一點。再放大……看見桶底那條小銀線了吧？",
+      "Zoom in. A little more… See that silver dash at the bottom of the bucket?"
+     ],
+     [
+      "worried",
+      "他說，連老闆都釣不到魚，這裡的釣竿能買嗎？",
+      "He asked why he'd buy a rod here if even the owner can't catch a fish."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "汽笛響以前",
+     "Before the Horn"
+    ],
+    "lines": [
+     [
+      "sad",
+      "昨天我一直盯著浮標。回過神來，夕陽都沒了。",
+      "I stared at my float all evening yesterday. Missed the whole sunset."
+     ],
+     [
+      "calm",
+      "平常我會帶兩個橘子，一瓣一瓣地吃，等汽笛叫我回家。",
+      "I usually pack two oranges. Eat them a slice at a time till the horn calls me home."
+     ],
+     [
+      "shy",
+      "今天你能來替我吃一個嗎？不用帶釣竿。",
+      "Could you come eat one of them for me today? Leave the rod at home."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "多帶一個",
+     "Pack an Extra"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "那位客人也來了。坐了半小時，才說他連魚餌都忘了帶。",
+      "That customer joined us. Half an hour in, he admitted he'd forgotten bait."
+     ],
+     [
+      "happy",
+      "他倒是帶了一袋橘子！我拿空桶裝果皮，剛剛好。",
+      "He brought a bag of oranges, though! Empty bucket's just right for peels."
+     ],
+     [
+      "calm",
+      "我在店門口貼了張照片。三張摺椅，背後是整片金色的海。",
+      "There's a new photo in the shop window. Three folding chairs and a sea of gold."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "老宅裡的潮水",
+     "Tides at home"
+    ],
+    "lines": [
+     [
+      "calm",
+      "雷伊半夜往冰箱走，地板從這頭響到那頭。我都聽得出走到哪兒了。",
+      "When Ray heads to the fridge at night the floor creaks from here to there. I can tell exactly how far along."
+     ],
+     [
+      "shy",
+      "我偶爾也會咳兩聲。意思是，回來幫我帶一份。",
+      "Sometimes I cough twice. Means bring me some on the way back."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "浮標的顏色",
+     "Picking a bobber"
+    ],
+    "lines": [
+     [
+      "worried",
+      "挑浮標得挑你看得清的顏色。紅的？夕陽一照，滿海都是紅的。",
+      "Pick a bobber you can see. Red? At sunset the whole harbor goes red."
+     ],
+     [
+      "surprised",
+      "你說挑粉紅？我居然沒試過。給我也留一顆。",
+      "Pink, you say? Never tried that one. Save one for me."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "瞭望台上的空位",
+     "An empty spot at the lookout"
+    ],
+    "lines": [
+     [
+      "sad",
+      "六點十分到瞭望台，有時我那個位子已經有人了。站別處，總差那麼一點。",
+      "When I get to the lookout at six ten, sometimes my spot's taken. Anywhere else feels a little off."
+     ],
+     [
+      "happy",
+      "不過你坐就沒關係。我們輪流靠欄杆，一人一艘船的時間。",
+      "You're welcome to it, though. We can trade turns at the rail. One boat apiece."
+     ]
+    ]
+   }
+  ]
+ },
+ "sichef": {
+  "home": [
+   "happy",
+   "這個家有條規矩，煮湯的人可以不用洗碗。",
+   "House rule. Whoever makes the soup doesn't wash up."
+  ],
+  "away": [
+   "sad",
+   "今天那條老狗沒來。我把牠的水碗留在門口了。",
+   "The old dog didn't come today. I left her water bowl outside."
+  ],
+  "work": [
+   "calm",
+   "開店那天只賣了兩碗。一碗給船匠，一碗給她那位牽狗來的朋友。",
+   "On opening day I sold two bowls. One to a shipwright and one to her friend."
+  ],
+  "replyMood": "happy",
+  "arc": [
+   "水碗旁的預約",
+   "A Table by the Water Bowl"
+  ],
+  "moments": [
+   {
+    "title": [
+     "門邊那個位子",
+     "By the door"
+    ],
+    "lines": [
+     [
+      "calm",
+      "我開店第一天只賣了兩碗湯。門邊這碗水倒添了四次。",
+      "Sold two bowls of soup on opening day. Refilled the water by the door four times."
+     ],
+     [
+      "happy",
+      "那條小狗喝完，就把空碗叼給下一桌。",
+      "That pup took the empty bowl right to the next table."
+     ],
+     [
+      "worried",
+      "牠老了，最近連門口這一階都爬不上來。",
+      "Getting on now. Can't even make it up the step."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "艾達的木板",
+     "Ada's plank"
+    ],
+    "lines": [
+     [
+      "sad",
+      "昨天牠在外頭等主人吃完。隔著玻璃一直看我。",
+      "Yesterday he waited outside through lunch, watching me through the glass."
+     ],
+     [
+      "surprised",
+      "你帶艾達來了？這塊木板原來是艘船的跳板？",
+      "You brought Ada? That plank used to be a gangway?"
+     ],
+     [
+      "calm",
+      "你扶這頭。我去找那塊不打滑的墊子。",
+      "Hold this end. I'll get the non-slip mat."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "先上水",
+     "Water first"
+    ],
+    "lines": [
+     [
+      "happy",
+      "牠自己走上來了！還照老規矩，把碗叼到你腳邊。",
+      "Walked right up! And there's the bowl at your feet, just like old times."
+     ],
+     [
+      "shy",
+      "我偷偷把你的位子也留了。總得有人幫我添水吧。",
+      "Saved you a seat too. Someone's got to help with refills."
+     ],
+     [
+      "calm",
+      "坐吧。今天第一桌，三碗湯，一碗水。",
+      "Sit down. First table today. Three soups and a water."
+     ]
+    ]
+   }
+  ],
+  "freeTopics": [
+   {
+    "title": [
+     "今天誰煮湯",
+     "Whose turn for soup?"
+    ],
+    "lines": [
+     [
+      "surprised",
+      "早上起來，爐上排了三鍋湯。連黛西都把陶罐拿出來了！",
+      "Woke up to three pots of soup on the stove. Even Daisy got her clay pot out!"
+     ],
+     [
+      "shy",
+      "唉，誰都不想洗碗。今晚我來吧，先從最小的那鍋開始。",
+      "Turns out none of us wanted dish duty. I'll take it tonight. Smallest pot first."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "趕船的碗",
+     "The ferry bowl"
+    ],
+    "lines": [
+     [
+      "worried",
+      "有人趕著搭船，一坐下就盯著鐘。湯還燙著呢，這麼喝哪行。",
+      "People rushing for the ferry sit down with their eyes on the clock. How can they gulp soup that hot?"
+     ],
+     [
+      "calm",
+      "我給他們換淺碗。你也一樣，吹兩下，喝一口。船還在，我替你看著呢。",
+      "I switch them to shallow bowls. Two puffs, one sip. Your boat's still there. I'll watch from the window."
+     ]
+    ]
+   },
+   {
+    "title": [
+     "遠遠就認得",
+     "A familiar sight"
+    ],
+    "lines": [
+     [
+      "sad",
+      "六點半上瞭望台，從這兒看過去，湯屋小得像一個人都坐不下。",
+      "From the lookout at six thirty the soup shop looks too small to seat a single soul."
+     ],
+     [
+      "happy",
+      "不過總有一小點白色在門口晃呀晃。老朋友的尾巴！隔著這麼遠，我一眼就認得。",
+      "There's that white speck wagging out front, though. My old friend's tail! I'd know it a mile away."
+     ]
+    ]
+   }
+  ]
+ }
+}

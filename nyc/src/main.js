@@ -1,9 +1,15 @@
+import {visitorArt} from './visitorArt.js'
 import {residents} from './neighborhoods.js'
+import {preparePortraits} from './sheets.js'
 import {renderTape} from './mixtape.js'
 import {art as oldArt} from './art.js'
 import {nyArt} from './nyArt.js'
 import {streetSound} from './streetAudio.js'
 import {makeTown} from './town.js'
+import {adoptResidents} from './lives.js'
+import {syncFarmDay} from './visits.js'
+import {storeKey,loadCity,writeCity} from './cityStorage.js'
+import {dayName,cityDay} from './letters.js'
 import {citySeason,ensureCity,labels,sounds,places,localNames} from './atlas.js'
 const art=id=>nyArt(id)||oldArt(id)
 import {RadioAudio} from './audio.js'
@@ -23,16 +29,15 @@ const icons={
  right:'<path d="M19 5v6h-6M19 10a8 8 0 1 0-1 7"/>',
  play:'<path d="m7 4 12 8-12 8z" fill="currentColor"/>'
 }
-const known=id=>(s.ny?.friends?.[id]||s.bonds[id]||0)>0
-const face=id=>'<img class="portrait" data-person="'+id+'" data-mood="'+(known(id)?'happy':'hello')+'" alt="" src="'+engine.portrait(id,known(id))+'">'
-const icon=id=>residents[id]||['mina','theo','jun'].includes(id)?face(id):icons[id]?'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">'+icons[id]+'</svg>':art(id)
+const guestArt=(id,mood='calm')=>id?.startsWith('guest-')&&visitorArt[id.slice(6)+(mood==='calm'?'':'_'+mood)]
+const face=(id,mood='calm',size=104)=>'<img class="portrait" data-person="'+id+'" data-mood="'+mood+'" alt="" src="'+(guestArt(id,mood)||engine.portrait(id,mood,size))+'">'
+const icon=id=>guestArt(id)||residents[id]||['mina','theo','jun'].includes(id)?face(id):icons[id]?'<svg aria-hidden="true" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">'+icons[id]+'</svg>':art(id)
 const button=(op,text,style='',disabled=false)=>'<button class="btn '+style+'" data-do="'+op+'" '+(disabled?'disabled':'')+'>'+text+'</button>'
 const row=(...items)=>'<div class="row">'+items.join('')+'</div>'
 const pad=n=>String(n).padStart(2,'0')
 const time=mins=>pad(Math.floor(mins/60))+':'+pad(mins%60)
 const tag=(op,what,label)=>'<button aria-label="'+label+'" title="'+label+'" class="round" data-do="'+op+'">'+icon(what)+'</button>'
 const waves='<span class="waves">'+[8,15,9,22,13,18,7].map((n,i)=>'<i style="--h:'+n+'px;--delay:-'+i*.23+'s"></i>').join('')+'</span>'
-const storeKey='concreteSeasons.rooftopRadio.v1'
 const prefsKey=storeKey+'.audio'
 const sound=new RadioAudio()
 let s=fresh(),quiet=false,storageError=false,recovered=false,wasInvalid=false
@@ -43,19 +48,16 @@ try{
  const pref=localStorage.getItem(prefsKey)
  quiet=pref===null?!!host?.quiet:pref==='off'
 }catch{}
-try{
- const copies=host?[host.data,host.backup]:[localStorage.getItem(storeKey),localStorage.getItem(storeKey+'.bak')]
- for(const [index,raw] of copies.entries()){
-  if(raw==null)continue
-  try{
-   const data=typeof raw==='string'?JSON.parse(raw):raw
-   if(valid(data)){s=data;recovered=index===1;break}
-  }catch{}
-  wasInvalid=true
- }
-}catch{storageError=true}
+({state:s,recovered,wasInvalid,storageError}=loadCity(host,()=>localStorage,valid,s))
 if(host&&wasInvalid&&!recovered)throw Error('invalid city save')
-ensureCity(s)
+function syncCalendar(){
+ const first=!s.ny
+ ensureCity(s)
+ s.ny.townSeed??=first?1+Math.floor(Math.random()*1000000):61
+ if(host?.linked)syncFarmDay(s.ny,host.farmDay)
+ adoptResidents(s.ny)
+}
+syncCalendar()
 if(host?.linked&&!host.data&&!recovered){
  s.ny.scenery=host.season??null
  if(host.harvest)s.bag.tomato=1
@@ -64,7 +66,7 @@ let tipToken,trackTimer,wakeTimer
 let photo=false,current='',seed=null,tool='hand',request=goal(s),playback=0,mix=[],choice=0,locked=false
 const tools=['hand','seeds','can','basket','radio'],toolNames=['互動','種子','澆水壺','收成籃','屋頂電台']
 const ep=()=>episodes[s.season]
-const date=()=>seasons[citySeason(s)]+'季　'+pad(s.day)+' 日'
+const date=()=>s.ny.here!=='roof'&&s.ny.cityDay?dayName(cityDay(s.ny)).split('　')[1]:seasons[citySeason(s)]+'季　'+pad(s.day)+' 日'
 const sfx=name=>sound.play(name)
 const busy=()=>!!current||locked
 const engine=walk($('world'),{
@@ -86,7 +88,7 @@ const engine=walk($('world'),{
   el.style.transform='translate('+Math.max(6,Math.min(innerWidth-el.offsetWidth-8,x+12))+'px,'+Math.max(6,y-49)+'px)'
  }
 })
-const town=makeTown({state:()=>s,engine,modal,sound,button,icon,close,refresh,toast,row,art,busy,lock:v=>locked=v,
+const town=makeTown({state:()=>s,engine,modal,sound,button,icon,face,close,refresh,toast,row,art,busy,lock:v=>locked=v,
  playSample:id=>{streetSound(sound,id);playMelody(sounds[id],null,citySeason(s))}})
 if(__QA__)window.Q={engine,state:()=>s,goal:()=>request,command,interact,sound,town,hud,refresh}
 function targetName(id){
@@ -144,17 +146,10 @@ function refresh(save=true){
 }
 let savedAt=s.time
 function saveCity(){
- try{
-  if(!valid(s))throw Error('Bad save')
+ if(writeCity(host,()=>localStorage,s,valid)){
   savedAt=s.time
-  if(host){
-   host.port.postMessage({type:'save',city:s})
-   return
-  }
-  const old=localStorage.getItem(storeKey)
-  if(old)try{if(valid(JSON.parse(old)))localStorage.setItem(storeKey+'.bak',old)}catch{}
-  localStorage.setItem(storeKey,JSON.stringify(s));storageError=false
- }catch{storageError=true;toast('無法存檔，請在選單匯出進度','book',5200)}
+  if(!host)storageError=false
+ }else{storageError=true;toast('無法存檔，請在選單匯出進度','book',5200)}
 }
 // Checkpoint elapsed street time before the browser suspends this tab.
 document.addEventListener('visibilitychange',()=>{
@@ -168,15 +163,18 @@ function close(){
  stopPlayback()
  current='';$('hud').inert=false;$('layer').hidden=true;$('card').replaceChildren()
 }
-function modal(id,title,caption,artwork,content,wide=false){
+function modal(id,title,caption,artwork,content,wide=false,mood){
  stopPlayback();engine.stop();$('hover').style.opacity=0
  current=id;$('hud').inert=true;$('layer').hidden=false
  const card=$('card');card.className=wide?'wide':''
- if(['talk','friend','neighbor','reply','plan'].includes(id)&&(people[artwork]||residents[artwork])){
-  card.classList.add('conversation')
-  card.dataset.tone=known(artwork)?'sun':'river'
- }else delete card.dataset.tone
- card.innerHTML='<button class="exit" data-do="close" aria-label="關閉">'+icon('close')+'</button><header>'+(artwork?icon(artwork):'')+'<div><div class="eyebrow">'+caption+'</div><h2 id="heading">'+title+'</h2></div></header>'+content
+ card.dataset.dialog=id
+ const character=artwork!=='cat'&&(people[artwork]||residents[artwork]||guestArt(artwork))
+ const speaking=character&&['friend','talk','neighbor','scene','reply','visitLine','phone','outCall','planMemory','lifeScene','townScene','festScene','festMemory','festInvite','festFinish','festRead','festAnswered'].includes(id)
+ $('layer').classList.toggle('listening',!!speaking)
+ if(speaking)card.classList.add('conversation','speech')
+ else if(id==='plan')card.classList.add('conversation')
+ const illustration=character?face(artwork,mood||(id==='reply'?'happy':'calm'),speaking||id==='plan'?320:144):artwork?icon(artwork):''
+ card.innerHTML='<button class="exit" data-do="close" aria-label="關閉">'+icon('close')+'</button><header>'+illustration+'<div><div class="eyebrow">'+caption+'</div><h2 id="heading">'+title+'</h2></div></header>'+content
  card.scrollTop=0
 }
 function need(){
@@ -463,7 +461,7 @@ function command(op){
   case 'reset':modal('check','重新開始？','紐約漫遊　/　存檔','book','<p>這會清除本機的街區探索、護照、屋頂、收成和錄音。要保留這一年的故事，可以先匯出進度。</p>'+button('export','匯出進度','full')+row(button('menu','取消'),button('erase','重新開始','red')));break
   case 'load':case 'erase':
    if(key==='load'&&!incoming)break
-   s=key==='load'?incoming:fresh();ensureCity(s);incoming=null;tool='hand';seed=null
+   s=key==='load'?incoming:fresh();syncCalendar();incoming=null;tool='hand';seed=null
    close();engine.reset();refresh();toast('歡迎來到'+places[s.ny.here][0],'radio');break
  }
 }
@@ -486,6 +484,9 @@ addEventListener('keydown',e=>{
   else menu()
   return
  }
+ if(current==='scene'&&(e.key==='Enter'||e.key===' ')&&!e.target.closest('button')){
+  e.preventDefault();$('card').querySelector('[data-do="ny:nextLine"],[data-do="ny:endScene"]')?.click();return
+ }
  if(busy()||photo)return
  if(e.key.toLowerCase()==='m')town.command('map')
  if(/^[1-5]$/.test(e.key))command(town.away()?'ny:'+['map','list','capture','passport','home'][+e.key-1]:'tool:'+tools[+e.key-1])
@@ -501,9 +502,11 @@ if(host){
    toast(m.conflict?'另一個分頁已更新存檔。請先匯出紐約進度。':'未能儲存，請先匯出紐約進度。','book',5100)
   }else if(m.type==='exit')command('exitCity')
  }
- host.port.postMessage({type:'ready',recovered})
 }
-refresh(!!host&&recovered)
-requestAnimationFrame(()=>$('load').hidden=true)
-if(recovered)toast('已從上一份備份恢復進度','book',4600)
-else if(wasInvalid||storageError)toast(wasInvalid?'找不到有效存檔，可在選單匯入進度':'本機存檔無法使用，請記得匯出進度','book',5200)
+preparePortraits().catch(error=>console.warn('Portrait unavailable',error)).then(()=>{
+ refresh(!!host&&recovered)
+ if(host)host.port.postMessage({type:'ready',recovered})
+ requestAnimationFrame(()=>$('load').hidden=true)
+ if(recovered)toast('已從上一份備份恢復進度','book',4600)
+ else if(wasInvalid||storageError)toast(wasInvalid?'找不到有效存檔，可在選單匯入進度':'本機存檔無法使用，請記得匯出進度','book',5200)
+})

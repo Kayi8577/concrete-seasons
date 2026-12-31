@@ -1,0 +1,7765 @@
+{
+ "island": {
+  "cast": [
+   "riseller",
+   "rivendor",
+   "theo",
+   "mina",
+   "ribaker",
+   "ricook",
+   "jun"
+  ],
+  "events": [
+   {
+    "key": "ab",
+    "kind": "friend",
+    "title": [
+     "車鏈換一條書脊",
+     "A Chain for a Spine"
+    ],
+    "day": 9,
+    "spread": 6,
+    "lines": [
+     [
+      "riseller",
+      "worried",
+      "我把修車手冊翻散了。還有救嗎？",
+      "My bike manual came apart. Can you save it?"
+     ],
+     [
+      "rivendor",
+      "happy",
+      "我會補書脊。你幫我把車鏈裝回去，我們就算朋友了。",
+      "I can mend a spine. Put my chain back on and you've got a friend."
+     ]
+    ],
+    "meet": "rigrill",
+    "request": [
+     "今晚我們在河灣小館試修車鏈和那本散掉的手冊。你能來幫我們聽聽最後怎麼解決嗎？",
+     "We are trying the chain and the loose manual at the river café tonight. Can you come hear how we solve it?"
+    ],
+    "favor": {
+     "mode": "search",
+     "prompt": [
+      "找回手冊散落的封面和書脊。",
+      "Find the loose cover and spine of the manual."
+     ],
+     "tiles": [
+      [
+       "車鈴",
+       "Bell"
+      ],
+      [
+       "收據",
+       "Receipt"
+      ],
+      [
+       "封面",
+       "Cover"
+      ],
+      [
+       "扳手",
+       "Wrench"
+      ],
+      [
+       "書脊",
+       "Spine"
+      ],
+      [
+       "船票",
+       "Ferry ticket"
+      ]
+     ],
+     "answer": [
+      2,
+      4
+     ]
+    }
+   },
+   {
+    "key": "ef",
+    "kind": "friend",
+    "title": [
+     "沉到碗底的麵包",
+     "The Sinking Toast"
+    ],
+    "day": 15,
+    "spread": 4,
+    "lines": [
+     [
+      "ribaker",
+      "worried",
+      "你端湯的時候，那片麵包已經沉到碗底了。",
+      "By the time you serve the soup, that bread's at the bottom of the bowl."
+     ],
+     [
+      "ricook",
+      "happy",
+      "艾薇，明晚來坐我旁邊。咱倆撈一塊嚐嚐。",
+      "Ivy, sit by me tomorrow night. Let's fish a piece out and try it."
+     ]
+    ]
+   },
+   {
+    "key": "cd",
+    "kind": "friend",
+    "title": [
+     "兩把叉子的夜車",
+     "The Two-Fork Express"
+    ],
+    "day": 19,
+    "spread": 5,
+    "lines": [
+     [
+      "mina",
+      "surprised",
+      "里奧，那個喀啦聲再來一次！電台缺一列夜車。",
+      "Theo, do that clatter again! The radio show needs a night train."
+     ],
+     [
+      "theo",
+      "happy",
+      "鐵軌我熟。兩把叉子，一條暖氣管。妳來開車。",
+      "I know my rails. Two forks and a radiator. You drive."
+     ]
+    ],
+    "meet": "rigrill"
+   },
+   {
+    "key": "ga",
+    "kind": "friend",
+    "title": [
+     "橘子皮領航員",
+     "Citrus Navigator"
+    ],
+    "day": 24,
+    "spread": 5,
+    "lines": [
+     [
+      "jun",
+      "surprised",
+      "我拿橘子皮排的路，你還真騎了一遍？",
+      "You actually rode the route I drew in orange peel?"
+     ],
+     [
+      "riseller",
+      "happy",
+      "從今以後妳負責領路。我帶打氣筒。",
+      "You're my navigator from now on. I'll bring the pump."
+     ]
+    ],
+    "meet": "ricafe"
+   },
+   {
+    "key": "dateAB",
+    "kind": "date",
+    "title": [
+     "留給妳的後座",
+     "The Tandem’s Back Seat"
+    ],
+    "day": 31,
+    "spread": 7,
+    "lines": [
+     [
+      "rivendor",
+      "shy",
+      "雙人車後座空著嗎？今天我想跟你約會。",
+      "Is the back seat of your tandem free? I'd like a date with you today."
+     ],
+     [
+      "riseller",
+      "surprised",
+      "空著！等等，我先把那一箱推理小說卸下來。",
+      "It is! Just let me get that crate of mysteries off it."
+     ]
+    ],
+    "meet": "rigrill"
+   },
+   {
+    "key": "promotion",
+    "kind": "memory",
+    "title": [
+     "星期三換爐子",
+     "Wednesday’s New Oven"
+    ],
+    "day": 39,
+    "spread": 6,
+    "lines": [
+     [
+      "ribaker",
+      "calm",
+      "我想換個爐子試試。海鮮屋缺人烤餐包嗎？",
+      "I want to try a different oven. Need anyone to bake rolls with the seafood?"
+     ],
+     [
+      "ricook",
+      "surprised",
+      "缺呀！那罐叫星期三的小傢伙也肯跟來？",
+      "Do I ever! Will that little fellow called Wednesday come along?"
+     ]
+    ]
+   },
+   {
+    "key": "dateCD",
+    "kind": "date",
+    "title": [
+     "訂下整間小館",
+     "Every Table but One"
+    ],
+    "day": 46,
+    "spread": 8,
+    "lines": [
+     [
+      "theo",
+      "shy",
+      "今晚想跟妳約會。店裡只有靠窗那桌沒訂出去。",
+      "I'd like to take you on a date tonight. Only the window table's left."
+     ],
+     [
+      "mina",
+      "happy",
+      "我訂的就是另外那幾桌。你偶爾也該坐下來吃。",
+      "I booked all the others. You deserve a sit-down dinner for once."
+     ]
+    ],
+    "meet": "rigrill"
+   },
+   {
+    "key": "career",
+    "kind": "career",
+    "title": [
+     "連碗也吃掉了",
+     "Someone Ate the Bowl"
+    ],
+    "day": 56,
+    "spread": 9,
+    "lines": [
+     [
+      "ribaker",
+      "happy",
+      "我在海鮮屋上工啦！第一批餐包，掰開才放蛤蜊湯。",
+      "First day baking here! Crack the rolls open, then ladle in the clam chowder."
+     ],
+     [
+      "ricook",
+      "happy",
+      "這下麻煩了。剛才有人連碗都吃了，要我怎麼收桌？",
+      "Now what? Somebody just ate the bowl. What am I meant to clear?"
+     ]
+    ],
+    "job": "rigrill",
+    "actor": "ribaker",
+    "role": [
+     "海鮮屋烘焙師",
+     "Seafood house baker"
+    ],
+    "greet": [
+     "別急著撕開餐包。把耳朵貼近一點，聽，外皮還在唱呢。",
+     "Hold off on tearing that roll open. Put your ear to it. The crust is still singing."
+    ]
+   },
+   {
+    "key": "waitAB",
+    "kind": "memory",
+    "title": [
+     "這一頁別摺角",
+     "Leave the Page Unmarked"
+    ],
+    "day": 68,
+    "spread": 7,
+    "lines": [
+     [
+      "rivendor",
+      "worried",
+      "我想多約會一陣子。婚期那一頁，先別摺角好嗎？",
+      "I want to date a while longer. Can we leave the wedding page unmarked?"
+     ],
+     [
+      "riseller",
+      "happy",
+      "好。下回騎慢點，讓我們多看幾頁。",
+      "Sure. I'll pedal a little slower so we can read a few more pages."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "split",
+    "kind": "split",
+    "title": [
+     "錄音燈還亮著",
+     "That Little Red Light"
+    ],
+    "day": 78,
+    "spread": 9,
+    "lines": [
+     [
+      "mina",
+      "sad",
+      "我把兩個人的晚飯剪成了節目。你連一句私房話都得重說。",
+      "I turned our dinners into shows. Even your sweet talk needed a second take."
+     ],
+     [
+      "theo",
+      "sad",
+      "我開始怕那盞紅燈了。米娜，我們分手吧。",
+      "I've started dreading that little red light. Mina, let's break up."
+     ]
+    ],
+    "path": 0,
+    "meet": "ricafe"
+   },
+   {
+    "key": "stayCD",
+    "kind": "memory",
+    "title": [
+     "請把插頭拔掉",
+     "Pull the Plug"
+    ],
+    "day": 78,
+    "spread": 9,
+    "lines": [
+     [
+      "theo",
+      "worried",
+      "再這樣錄下去，連我說想妳都得先試音了。",
+      "At this rate I'll need a sound check just to say I miss you."
+     ],
+     [
+      "mina",
+      "calm",
+      "那就關機。以後約會，紅燈亮了你可以直接拔插頭。",
+      "I'll switch it off. From now on, if that light comes on during a date, pull the plug."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "wedding0",
+    "kind": "marry",
+    "title": [
+     "滿街車鈴的婚禮",
+     "Bells Under the Tram"
+    ],
+    "day": 91,
+    "spread": 10,
+    "lines": [
+     [
+      "riseller",
+      "happy",
+      "我們結婚了！纜車底下整排單車都在按鈴。",
+      "We're married! Every bike under the tram is ringing its bell."
+     ],
+     [
+      "rivendor",
+      "shy",
+      "你聽，有一個人按了兩短一長。我知道是誰。",
+      "Listen. Two short rings and a long one. I know who that is."
+     ]
+    ],
+    "path": 0,
+    "meet": "ricafe"
+   },
+   {
+    "key": "move0",
+    "kind": "move",
+    "title": [
+     "一只空空的箱子",
+     "A Very Light Box"
+    ],
+    "day": 102,
+    "spread": 8,
+    "lines": [
+     [
+      "rivendor",
+      "surprised",
+      "阿杰，你搬來只帶一只箱子？這麼輕？",
+      "Jay, just one box for the move? It's so light!"
+     ],
+     [
+      "riseller",
+      "shy",
+      "其他的都在妳家了。從我頭一次借妳那把扳手開始。",
+      "Everything else is already here. Starting with the first wrench I lent you."
+     ]
+    ],
+    "actor": "riseller",
+    "home": "riflat",
+    "path": 0
+   },
+   {
+    "key": "winter",
+    "kind": "memory",
+    "title": [
+     "揮手的那扇窗",
+     "Waves at Every Window"
+    ],
+    "day": 112,
+    "spread": 8,
+    "lines": [
+     [
+      "jun",
+      "happy",
+      "今天替你慶祝。認得這條橘子皮嗎？",
+      "Today's your party. Recognize this orange peel?"
+     ],
+     [
+      "riseller",
+      "surprised",
+      "我上班那條路！咦，還繞去每一個跟我揮過手的窗口。",
+      "My ride to work! With a detour to every window that's ever waved at me."
+     ]
+    ]
+   },
+   {
+    "key": "wedding1",
+    "kind": "marry",
+    "title": [
+     "滿街車鈴的婚禮",
+     "Bells Under the Tram"
+    ],
+    "day": 130,
+    "spread": 13,
+    "lines": [
+     [
+      "riseller",
+      "happy",
+      "我們結婚了！纜車底下整排單車都在按鈴。",
+      "We're married! Every bike under the tram is ringing its bell."
+     ],
+     [
+      "rivendor",
+      "shy",
+      "你聽，有一個人按了兩短一長。我知道是誰。",
+      "Listen. Two short rings and a long one. I know who that is."
+     ]
+    ],
+    "path": 1,
+    "meet": "rigrill"
+   },
+   {
+    "key": "move1",
+    "kind": "move",
+    "title": [
+     "一只空空的箱子",
+     "A Very Light Box"
+    ],
+    "day": 145,
+    "spread": 7,
+    "lines": [
+     [
+      "rivendor",
+      "surprised",
+      "阿杰，你搬來只帶一只箱子？這麼輕？",
+      "Jay, just one box for the move? It's so light!"
+     ],
+     [
+      "riseller",
+      "shy",
+      "其他的都在妳家了。從我頭一次借妳那把扳手開始。",
+      "Everything else is already here. Starting with the first wrench I lent you."
+     ]
+    ],
+    "actor": "riseller",
+    "home": "riflat",
+    "path": 1
+   },
+   {
+    "key": "after",
+    "kind": "reconnect",
+    "title": [
+     "暖氣管的慢車",
+     "The Radiator Local"
+    ],
+    "day": 158,
+    "spread": 14,
+    "lines": [
+     [
+      "mina",
+      "calm",
+      "上回錄的帶子還你。我只留了那段火車。",
+      "Here's the tape. I kept just the train sound."
+     ],
+     [
+      "theo",
+      "happy",
+      "今晚缺不缺一班慢車？我帶了湯匙。",
+      "Need a local train tonight? I brought spoons."
+     ]
+    ],
+    "path": 0,
+    "meet": "rigrill"
+   },
+   {
+    "key": "futureCD",
+    "kind": "memory",
+    "title": [
+     "只說一次的話",
+     "For Your Ears Once"
+    ],
+    "day": 158,
+    "spread": 14,
+    "lines": [
+     [
+      "mina",
+      "happy",
+      "去年約會時拔的那個插頭，到現在還沒插回去。",
+      "That plug we pulled on our date last year is still out."
+     ],
+     [
+      "theo",
+      "shy",
+      "很好。靠近一點，我有句只說一次的話。",
+      "Good. Come closer. There's something I only want to say once."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "keepsake",
+    "kind": "memory",
+    "title": [
+     "抽一本書就響",
+     "A Bell on the Shelf"
+    ],
+    "day": 180,
+    "spread": 19,
+    "lines": [
+     [
+      "rivendor",
+      "happy",
+      "我們婚禮那顆車鈴，我裝在書擋上了。",
+      "I put the bike bell from our wedding on the bookend."
+     ],
+     [
+      "riseller",
+      "shy",
+      "難怪妳一抽走那本書，我就想過來親妳。",
+      "No wonder I want to kiss you every time you pull that book out."
+     ]
+    ],
+    "actor": "riseller",
+    "item": [
+     "鈴鐺書擋",
+     "Bookend with a bell"
+    ]
+   },
+   {
+    "key": "sick",
+    "kind": "sick",
+    "title": [
+     "喉糖與胡椒",
+     "Pepper drops"
+    ],
+    "day": 201,
+    "spread": 21,
+    "lines": [
+     [
+      "ribaker",
+      "worried",
+      "昨晚那鍋胡椒湯，把我的聲音整個偷走了。",
+      "Last night’s pepper soup stole my voice."
+     ],
+     [
+      "theo",
+      "calm",
+      "我帶了薄荷糖。別開口謝我，眨兩次眼就行。",
+      "I brought mints. Just blink twice for thanks."
+     ]
+    ],
+    "actor": "ribaker",
+    "off": true
+   },
+   {
+    "key": "cg",
+    "kind": "friend",
+    "title": [
+     "陪你再坐一趟",
+     "One more ride"
+    ],
+    "day": 231,
+    "spread": 35,
+    "lines": [
+     [
+      "theo",
+      "shy",
+      "多坐一趟纜車，就為了陪我聊舊橋？",
+      "You rode the tram twice to hear about my bridge?"
+     ],
+     [
+      "jun",
+      "happy",
+      "我也想找人聊那座拆掉的水果攤。",
+      "I wanted a friend to remember the old fruit stand with."
+     ]
+    ],
+    "meet": "rigrill"
+   },
+   {
+    "key": "da",
+    "kind": "friend",
+    "title": [
+     "試音時間",
+     "Sound check"
+    ],
+    "day": 277,
+    "spread": 42,
+    "lines": [
+     [
+      "mina",
+      "surprised",
+      "能把車鈴借我當報時聲嗎？我請你喝杯咖啡。",
+      "Can I use your bell for the time signal? Coffee’s on me."
+     ],
+     [
+      "riseller",
+      "shy",
+      "來修車吧，我教妳敲出四點一刻。",
+      "Come by the workshop. I’ll teach you to ring a quarter past four."
+     ]
+    ],
+    "meet": "ricafe"
+   },
+   {
+    "key": "open",
+    "kind": "open",
+    "title": [
+     "新招牌的第一筆",
+     "First letter on the sign"
+    ],
+    "day": 326,
+    "spread": 74,
+    "lines": [
+     [
+      "ribaker",
+      "happy",
+      "我租下麵包房的晚班，自己開一間貝果鋪。",
+      "I leased the bakery’s evening shift for my own bagel shop."
+     ],
+     [
+      "ricook",
+      "surprised",
+      "留一打給海鮮屋，帳算我的。",
+      "Put the seafood counter down for a dozen. My tab."
+     ]
+    ],
+    "actor": "ribaker",
+    "role": [
+     "貝果鋪老闆",
+     "Bagel shop owner"
+    ],
+    "job": "ricafe",
+    "greet": [
+     "那個有點歪的貝果？那是我留給自己夾煙燻鮭魚的。",
+     "The lopsided bagel? I saved that one for my own smoked salmon sandwich."
+    ]
+   },
+   {
+    "key": "anniversary",
+    "kind": "memory",
+    "title": [
+     "借書單背面的路線",
+     "Between the pages"
+    ],
+    "day": 411,
+    "spread": 94,
+    "lines": [
+     [
+      "rivendor",
+      "calm",
+      "這張舊借書單背面，怎麼有你畫的單車？",
+      "Did you sketch a bike on the back of this old loan slip?"
+     ],
+     [
+      "riseller",
+      "happy",
+      "畫的是求婚那天的路。每個紅燈我都記得。",
+      "It’s our route the day I proposed. I remember every red light."
+     ]
+    ]
+   },
+   {
+    "key": "leave",
+    "kind": "leave",
+    "title": [
+     "把車鈴留在家",
+     "No Bell Today"
+    ],
+    "day": 505,
+    "spread": 10,
+    "lines": [
+     [
+      "riseller",
+      "happy",
+      "我今天休假。頭一次在橋上坐這麼久，才知道橋會唱歌。",
+      "Day off. First time sitting so long on the bridge. I never knew it could sing."
+     ],
+     [
+      "rivendor",
+      "happy",
+      "再坐一會兒。我想把這首寫在我們那本書的空白頁上。",
+      "Stay a little longer. I want to write it down on a blank page in our book."
+     ]
+    ],
+    "actor": "riseller",
+    "off": true
+   },
+   {
+    "key": "years",
+    "kind": "visit",
+    "title": [
+     "電台的缺口",
+     "A gap on air"
+    ],
+    "day": 520,
+    "spread": 70,
+    "lines": [
+     [
+      "theo",
+      "shy",
+      "停播那晚，河對岸還是有人把窗打開。",
+      "The night we went off air, the windows opposite still opened."
+     ],
+     [
+      "mina",
+      "calm",
+      "我聽到了。他們在唱你的片尾曲，慢了兩拍。",
+      "I heard them sing your closing tune, two beats behind."
+     ]
+    ],
+    "meet": "rigrill",
+    "request": [
+     "我們停播過一晚，河對岸卻有人替我們把歌唱完。今晚米娜想和我回到那家小館聽聽。你能來嗎？",
+     "We went off air for a night, but someone across the river kept singing. Mina and I are going back to the diner tonight. Will you join us?"
+    ],
+    "favor": {
+     "mode": "order",
+     "prompt": [
+      "按順序接回今晚的電台訊號。",
+      "Restore tonight’s radio signal in the right order."
+     ],
+     "tiles": [
+      [
+       "調慢片尾節拍",
+       "Slow the closing beat"
+      ],
+      [
+       "打開對岸的窗",
+       "Open the riverside window"
+      ],
+      [
+       "檢查麥克風",
+       "Check the microphone"
+      ],
+      [
+       "收起船票",
+       "Put away the ferry ticket"
+      ]
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ]
+    }
+   },
+   {
+    "key": "newStart",
+    "kind": "date",
+    "title": [
+     "兩個人的試播",
+     "A Private Pilot"
+    ],
+    "day": 656,
+    "spread": 41,
+    "lines": [
+     [
+      "theo",
+      "shy",
+      "米娜，這些年我還在練那句話。妳願意跟我重新交往嗎？",
+      "Mina, I’ve practiced this for years. Will you go out with me again?"
+     ],
+     [
+      "mina",
+      "happy",
+      "願意。今晚的聽眾只有你，我可以把這句話說好多遍。",
+      "Yes. You’re my only listener tonight. I can say it as often as I like."
+     ]
+    ],
+    "path": 0,
+    "meet": "rigrill"
+   },
+   {
+    "key": "slow",
+    "kind": "visit",
+    "title": [
+     "第零集以後",
+     "After Episode Zero"
+    ],
+    "day": 656,
+    "spread": 41,
+    "lines": [
+     [
+      "theo",
+      "shy",
+      "交往這麼久，今晚的約會能帶上那盒空白帶嗎？",
+      "After all these dates, can we bring that blank tape tonight?"
+     ],
+     [
+      "mina",
+      "surprised",
+      "好。我們每年錄一小段，老了再一起聽。這一卷只留給我們。",
+      "Yes. Let’s record a little each year and listen when we’re old. This tape’s just ours."
+     ]
+    ],
+    "path": 1,
+    "meet": "ricafe"
+   },
+   {
+    "key": "feast8",
+    "kind": "visit",
+    "title": [
+     "纜車下的借書籃",
+     "Books Under the Tram"
+    ],
+    "day": 855,
+    "spread": 1,
+    "lines": [
+     [
+      "riseller",
+      "happy",
+      "春日街坊節，我把舊車籃掛在纜車站下。妳放了哪本書？",
+      "I hung a bike basket under the tram for the block party. Which book did you leave?"
+     ],
+     [
+      "rivendor",
+      "shy",
+      "你那本修車手冊。最後一頁夾了我寫的借書證。",
+      "Your bike manual. I tucked a library card I made into the last page."
+     ]
+    ],
+    "meet": "rigrill"
+   },
+   {
+    "key": "feast9",
+    "kind": "visit",
+    "title": [
+     "手冊回島了",
+     "The Manual Comes Home"
+    ],
+    "day": 975,
+    "spread": 1,
+    "lines": [
+     [
+      "riseller",
+      "surprised",
+      "去年借走的手冊回來了！上面怎麼一排油手印？",
+      "The manual from last spring came back! What’s with all the greasy fingerprints?"
+     ],
+     [
+      "rivendor",
+      "happy",
+      "每修好一輛車就按一次。簽名處還有個小小的輪胎印。",
+      "One for every bike they fixed. There’s even a tiny tire print on the signature line."
+     ]
+    ],
+    "meet": "ricafe",
+    "request": [
+     "借出去的修車手冊終於回島了。今晚我要和書店老闆一起翻它，幫我看看那些油手印的故事吧。",
+     "The bike manual finally came home. I’m opening it with the bookshop owner tonight. Come help us read the story behind those greasy fingerprints."
+    ],
+    "favor": {
+     "mode": "route",
+     "prompt": [
+      "替修車手冊畫一條回到島上書店的路。",
+      "Trace a route for the bike manual back to the island bookshop."
+     ],
+     "tiles": [
+      [
+       "渡口",
+       "Ferry"
+      ],
+      [
+       "河邊",
+       "Riverside"
+      ],
+      [
+       "纜車",
+       "Tram"
+      ],
+      [
+       "封路",
+       "Closed"
+      ],
+      [
+       "轉角",
+       "Corner"
+      ],
+      [
+       "橋頭",
+       "Bridge"
+      ],
+      [
+       "車道",
+       "Lane"
+      ],
+      [
+       "主街",
+       "Main Street"
+      ],
+      [
+       "書店",
+       "Bookshop"
+      ]
+     ],
+     "open": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "start": 0,
+     "goal": 8
+    }
+   },
+   {
+    "key": "feast10",
+    "kind": "visit",
+    "title": [
+     "會騎車的圖書館",
+     "Library on Wheels"
+    ],
+    "day": 1095,
+    "spread": 1,
+    "lines": [
+     [
+      "riseller",
+      "surprised",
+      "今天春遊，整排單車怎麼都載著書？我的籃子呢？",
+      "Every bike on the spring ride is carrying books. Where’s my basket?"
+     ],
+     [
+      "rivendor",
+      "calm",
+      "在紅巴士上。司機說島北那幾位讀者也該輪到了。",
+      "On the Red Bus. The driver says it’s time the north end got a turn."
+     ]
+    ],
+    "meet": "rigrill"
+   }
+  ]
+ },
+ "manhattan": {
+  "cast": [
+   "mhseller",
+   "mhkeeper",
+   "mhhost",
+   "mhchef",
+   "mhbaker",
+   "mhcook",
+   "mhvendor"
+  ],
+  "events": [
+   {
+    "key": "ab",
+    "kind": "friend",
+    "title": [
+     "趕上六號線的花",
+     "A Flower on the 6"
+    ],
+    "day": 9,
+    "spread": 6,
+    "lines": [
+     [
+      "mhkeeper",
+      "calm",
+      "這朵花叫「慢半拍趕上六號線」。你替我寫張牌子吧。",
+      "This one's called Just Barely Caught the 6. Will you letter the tag?"
+     ],
+     [
+      "mhseller",
+      "happy",
+      "我有活字。有空來書店，我們替整條線的花取名。",
+      "I've got printing type. Stop by the bookshop. We'll name flowers for every stop."
+     ]
+    ],
+    "meet": "mhcafe",
+    "request": [
+     "我替一朵花取了六號線的名字。今晚在咖啡室，要是你在場，幫我聽聽這名字有沒有說對。",
+     "I named a flower after the 6 train. Come by the café tonight and tell me if the name sounds right."
+    ],
+    "favor": {
+     "mode": "search",
+     "prompt": [
+      "替六號線花名牌找齊花籤和活字。",
+      "Find the flower tag and letterpress type for the 6 train bouquet."
+     ],
+     "tiles": [
+      [
+       "咖啡杯",
+       "Coffee cup"
+      ],
+      [
+       "花籤",
+       "Flower tag"
+      ],
+      [
+       "地鐵卡",
+       "MetroCard"
+      ],
+      [
+       "舊報紙",
+       "Newspaper"
+      ],
+      [
+       "活字",
+       "Letterpress type"
+      ],
+      [
+       "圍巾",
+       "Scarf"
+      ]
+     ],
+     "answer": [
+      1,
+      4
+     ]
+    }
+   },
+   {
+    "key": "ef",
+    "kind": "friend",
+    "title": [
+     "拿鐵的手勢",
+     "Sign for a Latte"
+    ],
+    "day": 15,
+    "spread": 4,
+    "lines": [
+     [
+      "mhcook",
+      "shy",
+      "我總把拿鐵念錯。以後進門比個手勢成不成？",
+      "I keep saying latte wrong. Could we come up with a hand signal?"
+     ],
+     [
+      "mhbaker",
+      "happy",
+      "成交。我來吃麵就拍兩下肚子，你可別裝不認識。",
+      "Deal. I'll pat my belly twice for noodles. Don't pretend you don't know me."
+     ]
+    ]
+   },
+   {
+    "key": "cd",
+    "kind": "friend",
+    "title": [
+     "把哈欠拍下來",
+     "A Yawn on Film"
+    ],
+    "day": 19,
+    "spread": 5,
+    "lines": [
+     [
+      "mhchef",
+      "shy",
+      "諾拉，妳拍的是我的餐車，還是那個打瞌睡的？",
+      "Nora, was that a picture of my diner or the sleepy fellow inside?"
+     ],
+     [
+      "mhhost",
+      "happy",
+      "都拍了。你請我吃早餐，我就把打哈欠那張送你。",
+      "Both. Buy me breakfast and you can have the yawn."
+     ]
+    ],
+    "meet": "mhcafe"
+   },
+   {
+    "key": "ga",
+    "kind": "friend",
+    "title": [
+     "書頁裡的試帽券",
+     "Three Hat Fittings"
+    ],
+    "day": 24,
+    "spread": 5,
+    "lines": [
+     [
+      "mhseller",
+      "surprised",
+      "我的書裡夾了三張試帽券。妳掉的？",
+      "Three hat fittings tucked in my book. Are these yours?"
+     ],
+     [
+      "mhvendor",
+      "happy",
+      "送你的。你陪我念完三本書，我也該陪你挑三回帽子。",
+      "For you. You read me three whole books. I owe you three tries at a hat."
+     ]
+    ],
+    "meet": "mhgrill"
+   },
+   {
+    "key": "dateAB",
+    "kind": "date",
+    "title": [
+     "一朵花的名字",
+     "A Name for a Flower"
+    ],
+    "day": 68,
+    "spread": 7,
+    "lines": [
+     [
+      "mhseller",
+      "shy",
+      "今晚有空嗎？我想寫一朵叫「跟艾莉的第一次約會」。",
+      "Free tonight? I have a name for a flower. First Date with Ellie."
+     ],
+     [
+      "mhkeeper",
+      "surprised",
+      "那得挑開很久的。我想一直看到第二次。",
+      "It'll have to last. I want it blooming till the second."
+     ]
+    ],
+    "meet": "mhcafe"
+   },
+   {
+    "key": "promotion",
+    "kind": "memory",
+    "title": [
+     "第一顆餛飩",
+     "The First Wonton"
+    ],
+    "day": 76,
+    "spread": 6,
+    "lines": [
+     [
+      "mhbaker",
+      "shy",
+      "我想學包餛飩。哪天我能自己開一張菜單？",
+      "I want to fold wontons. Do you think I could write a menu of my own someday?"
+     ],
+     [
+      "mhcook",
+      "calm",
+      "先來試一天班。餡料給妳挑，我負責吃。",
+      "Try a shift with me. Pick your filling. I'll do the eating."
+     ]
+    ]
+   },
+   {
+    "key": "dateCD",
+    "kind": "date",
+    "title": [
+     "天台約會三腳架",
+     "Three Legs on the Roof"
+    ],
+    "day": 83,
+    "spread": 8,
+    "lines": [
+     [
+      "mhhost",
+      "happy",
+      "今晚去頂樓約會。你帶兩杯咖啡，我帶腳架。",
+      "Rooftop date tonight. Bring two coffees. I'll bring my tripod."
+     ],
+     [
+      "mhchef",
+      "surprised",
+      "妳肯把相機擱下，跟我一起入鏡了？",
+      "You're really going to put the camera down and get in the frame with me?"
+     ]
+    ],
+    "meet": "mhcafe"
+   },
+   {
+    "key": "career",
+    "kind": "career",
+    "title": [
+     "蘿拉的那一碗",
+     "Laura’s Order"
+    ],
+    "day": 93,
+    "spread": 9,
+    "lines": [
+     [
+      "mhcook",
+      "happy",
+      "各位，麵屋新來的點心師，今天想吃什麼？",
+      "Everyone, let's ask our new dumpling cook. What would you like today?"
+     ],
+     [
+      "mhbaker",
+      "happy",
+      "我要一碗薑汁蝦餛飩，多蔥！這回不用想了。",
+      "Shrimp wontons with ginger, extra scallions! I knew that one."
+     ]
+    ],
+    "job": "mhgrill",
+    "actor": "mhbaker",
+    "role": [
+     "麵屋點心師",
+     "Dumpling cook"
+    ],
+    "greet": [
+     "你認得我捏的餛飩嗎？收口那兒有一對小耳朵。",
+     "Can you spot my wontons? Each has two little ears where I pinch it shut."
+    ]
+   },
+   {
+    "key": "waitAB",
+    "kind": "memory",
+    "title": [
+     "還有最後一站",
+     "One More Stop"
+    ],
+    "day": 105,
+    "spread": 7,
+    "lines": [
+     [
+      "mhseller",
+      "shy",
+      "弟弟又問我們婚期了。我想再過一陣子。",
+      "My brother asked for a wedding date again. I'd like to wait a bit."
+     ],
+     [
+      "mhkeeper",
+      "calm",
+      "好，我們慢慢來。明晚還有一站的花沒取名呢。",
+      "Let's take our time. We've still got one stop's worth of flowers to name tomorrow."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "split",
+    "kind": "split",
+    "title": [
+     "沒等到的日出",
+     "A Missed Sunrise"
+    ],
+    "day": 115,
+    "spread": 9,
+    "lines": [
+     [
+      "mhhost",
+      "worried",
+      "又錯過日出了。我下次把約會寫在你的排班表上？",
+      "We missed sunrise again. Do I have to pencil dates onto your shift sheet?"
+     ],
+     [
+      "mhchef",
+      "sad",
+      "我不想再讓妳等到咖啡涼了。就分手吧。",
+      "I can't keep you waiting over cold coffee. Let's end it here."
+     ]
+    ],
+    "path": 0,
+    "meet": "mhgrill"
+   },
+   {
+    "key": "stayCD",
+    "kind": "memory",
+    "title": [
+     "改約黃昏好嗎",
+     "How About Sunset?"
+    ],
+    "day": 115,
+    "spread": 9,
+    "lines": [
+     [
+      "mhchef",
+      "sad",
+      "我又錯過我們的日出了。還肯跟我約會嗎？",
+      "I slept through our sunrise again. Would you still go out with me?"
+     ],
+     [
+      "mhhost",
+      "shy",
+      "肯。下次挑日落吧。我也想試試那個光。",
+      "Yes. Let's try sunset next time. I've been wanting to try that light."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "wedding0",
+    "kind": "marry",
+    "title": [
+     "弟弟的四十頁",
+     "Forty Pages of Toasts"
+    ],
+    "day": 128,
+    "spread": 10,
+    "lines": [
+     [
+      "mhkeeper",
+      "shy",
+      "今天一結婚，你弟弟就把致詞稿遞給我了。",
+      "The minute we got married your brother handed me his speech."
+     ],
+     [
+      "mhseller",
+      "surprised",
+      "他寫了四十頁？艾莉，這班車得坐到布朗克斯了。",
+      "Forty pages? Ellie, we're riding this train all the way to the Bronx."
+     ]
+    ],
+    "path": 0,
+    "meet": "mhgrill"
+   },
+   {
+    "key": "move0",
+    "kind": "move",
+    "title": [
+     "箱子上的錯字",
+     "The Wrong Label"
+    ],
+    "day": 139,
+    "spread": 8,
+    "lines": [
+     [
+      "mhseller",
+      "calm",
+      "搬進來第一箱就寫錯字。「艾莉的舊書」。",
+      "First box of the move and the label's already wrong. Ellie's old books."
+     ],
+     [
+      "mhkeeper",
+      "happy",
+      "沒寫錯。我趁你打包，先把喜歡的買下來了。",
+      "That's right. I bought my favorites while you were packing."
+     ]
+    ],
+    "actor": "mhseller",
+    "home": "mhflat",
+    "path": 0
+   },
+   {
+    "key": "winter",
+    "kind": "memory",
+    "title": [
+     "寫滿字的帽沿",
+     "A Brim Full of Reviews"
+    ],
+    "day": 149,
+    "spread": 8,
+    "lines": [
+     [
+      "mhvendor",
+      "shy",
+      "今天舊書店的週年會，我做了一頂可以傳著戴的帽子。",
+      "I made a hat to pass around for the bookshop anniversary."
+     ],
+     [
+      "mhseller",
+      "surprised",
+      "每人縫了一行讀後感！我得戴著它倒立才能讀啊。",
+      "Everyone stitched in a review! I'll have to stand on my head to read them."
+     ]
+    ]
+   },
+   {
+    "key": "wedding1",
+    "kind": "marry",
+    "title": [
+     "弟弟的四十頁",
+     "Forty Pages of Toasts"
+    ],
+    "day": 167,
+    "spread": 13,
+    "lines": [
+     [
+      "mhkeeper",
+      "shy",
+      "今天一結婚，你弟弟就把致詞稿遞給我了。",
+      "The minute we got married your brother handed me his speech."
+     ],
+     [
+      "mhseller",
+      "surprised",
+      "他寫了四十頁？艾莉，這班車得坐到布朗克斯了。",
+      "Forty pages? Ellie, we're riding this train all the way to the Bronx."
+     ]
+    ],
+    "path": 1,
+    "meet": "mhcafe"
+   },
+   {
+    "key": "move1",
+    "kind": "move",
+    "title": [
+     "箱子上的錯字",
+     "The Wrong Label"
+    ],
+    "day": 182,
+    "spread": 7,
+    "lines": [
+     [
+      "mhseller",
+      "calm",
+      "搬進來第一箱就寫錯字。「艾莉的舊書」。",
+      "First box of the move and the label's already wrong. Ellie's old books."
+     ],
+     [
+      "mhkeeper",
+      "happy",
+      "沒寫錯。我趁你打包，先把喜歡的買下來了。",
+      "That's right. I bought my favorites while you were packing."
+     ]
+    ],
+    "actor": "mhseller",
+    "home": "mhflat",
+    "path": 1
+   },
+   {
+    "key": "after",
+    "kind": "reconnect",
+    "title": [
+     "相片裡兩個杯印",
+     "Two Rings of Coffee"
+    ],
+    "day": 195,
+    "spread": 14,
+    "lines": [
+     [
+      "mhchef",
+      "calm",
+      "展覽我去看了。天台那張，怎麼只剩兩個杯印？",
+      "I saw your show. Why just two coffee rings in the rooftop photo?"
+     ],
+     [
+      "mhhost",
+      "shy",
+      "那是我最喜歡的一張。朋友看得懂就夠了。",
+      "It's my favorite. I'm glad a friend knew what it was."
+     ]
+    ],
+    "path": 0,
+    "meet": "mhcafe"
+   },
+   {
+    "key": "futureCD",
+    "kind": "memory",
+    "title": [
+     "第五十三個日落",
+     "Fifty-Three Sunsets"
+    ],
+    "day": 195,
+    "spread": 14,
+    "lines": [
+     [
+      "mhchef",
+      "happy",
+      "這是我們去年到現在拍的第幾個日落？",
+      "How many sunsets have we photographed since last year?"
+     ],
+     [
+      "mhhost",
+      "happy",
+      "五十三個。有十張只拍到你的耳朵，我也算進去了。",
+      "Fifty-three. I'm counting the ten where I only got your ear."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "keepsake",
+    "kind": "memory",
+    "title": [
+     "辭典最後一頁",
+     "The Lexicon’s Last Page"
+    ],
+    "day": 217,
+    "spread": 19,
+    "lines": [
+     [
+      "mhseller",
+      "calm",
+      "床頭那本花名小辭典，我把妳的姓跟我的並排印了。",
+      "I printed both our last names together in that flower book by the bed."
+     ],
+     [
+      "mhkeeper",
+      "happy",
+      "翻到最後一頁。那兩朵已經長在一起了。",
+      "Turn to the last page. Those two are growing together now."
+     ]
+    ],
+    "actor": "mhseller",
+    "item": [
+     "花名小辭典",
+     "Pocket flower lexicon"
+    ]
+   },
+   {
+    "key": "sick",
+    "kind": "sick",
+    "title": [
+     "一整天的安靜",
+     "A quiet day"
+    ],
+    "day": 238,
+    "spread": 21,
+    "lines": [
+     [
+      "mhbaker",
+      "worried",
+      "發燒請假那天，我居然夢見奶泡在排隊。",
+      "I called in sick and dreamed of a line of milk foam."
+     ],
+     [
+      "mhhost",
+      "calm",
+      "我把咖啡換成溫水，先把夢裡的隊伍散了。",
+      "I brought warm water instead of coffee. Send the line home."
+     ]
+    ],
+    "actor": "mhbaker",
+    "off": true
+   },
+   {
+    "key": "cg",
+    "kind": "friend",
+    "title": [
+     "看得見的窗子",
+     "A window in sight"
+    ],
+    "day": 268,
+    "spread": 35,
+    "lines": [
+     [
+      "mhhost",
+      "shy",
+      "我在替不開燈的公寓畫窗。妳願意幫我嗎？",
+      "I’m sketching dark apartments. Want to help?"
+     ],
+     [
+      "mhvendor",
+      "happy",
+      "我坐過去縫帽子。以後星期四都來。",
+      "I’ll sit there sewing hats. See you every Thursday."
+     ]
+    ],
+    "meet": "mhcafe"
+   },
+   {
+    "key": "da",
+    "kind": "friend",
+    "title": [
+     "雨聲裡的致詞",
+     "Words in the rain"
+    ],
+    "day": 314,
+    "spread": 42,
+    "lines": [
+     [
+      "mhchef",
+      "surprised",
+      "你每次上台前，都把紙摺得這麼小？",
+      "Do you always fold your speech that small?"
+     ],
+     [
+      "mhseller",
+      "shy",
+      "今天我不用稿了。坐你旁邊，說給你聽。",
+      "I can do without it tonight. I’ll sit and tell you instead."
+     ]
+    ],
+    "meet": "mhgrill"
+   },
+   {
+    "key": "open",
+    "kind": "open",
+    "title": [
+     "小店的長椅",
+     "The long bench"
+    ],
+    "day": 363,
+    "spread": 74,
+    "lines": [
+     [
+      "mhbaker",
+      "happy",
+      "我盤下東城咖啡室的一角，賣剛烤好的千層。",
+      "I took a corner of the café to sell fresh pastries."
+     ],
+     [
+      "mhcook",
+      "surprised",
+      "我能不能第一個來排隊？這回我替妳端杯子。",
+      "May I be first in line? I’ll carry the cups for you."
+     ]
+    ],
+    "actor": "mhbaker",
+    "role": [
+     "千層酥店主",
+     "Pastry shop owner"
+    ],
+    "job": "mhcafe",
+    "path": 1,
+    "greet": [
+     "站近一點，我把千層酥切開給你聽。紙袋先放下，會吵。",
+     "Come closer. Listen as I slice the pastry. Put that paper bag down first. Too noisy."
+    ]
+   },
+   {
+    "key": "anniversary",
+    "kind": "memory",
+    "title": [
+     "給遲到的人",
+     "For late arrivals"
+    ],
+    "day": 448,
+    "spread": 94,
+    "lines": [
+     [
+      "mhkeeper",
+      "calm",
+      "這個空花盆，要留給哪一株？",
+      "Which plant gets the empty pot?"
+     ],
+     [
+      "mhseller",
+      "happy",
+      "留給每個忘了我們紀念日、臨時去買花的人。",
+      "For anyone who forgets our anniversary and runs out for flowers."
+     ]
+    ]
+   },
+   {
+    "key": "leave",
+    "kind": "leave",
+    "title": [
+     "不用趕那班車",
+     "Let the Train Go"
+    ],
+    "day": 542,
+    "spread": 10,
+    "lines": [
+     [
+      "mhseller",
+      "happy",
+      "我請了一天假。今天聽到六號線進站，腳還是自己跑了。",
+      "I took the day off. Heard the 6 coming and my legs broke into a run."
+     ],
+     [
+      "mhkeeper",
+      "happy",
+      "陪我坐回長椅吧。我還沒說完，那朵花為什麼叫凱文。",
+      "Sit back down with me. I haven’t finished telling you why I named that flower Kevin."
+     ]
+    ],
+    "actor": "mhseller",
+    "off": true
+   },
+   {
+    "key": "years",
+    "kind": "visit",
+    "title": [
+     "末班地鐵之後",
+     "After the last train"
+    ],
+    "day": 557,
+    "spread": 70,
+    "lines": [
+     [
+      "mhhost",
+      "shy",
+      "你還在收杯子？窗外已經有人在送報了。",
+      "Still collecting cups? The papers are here."
+     ],
+     [
+      "mhchef",
+      "calm",
+      "最後一杯留給送報的人。他說下個月要退休了。",
+      "The last one’s for the paper carrier. He retires next month."
+     ]
+    ],
+    "meet": "mhcafe",
+    "request": [
+     "送報的老先生快退休了，廚師說要替他留一杯咖啡。今晚來小館陪我們等他，好嗎？",
+     "Our newspaper carrier is retiring soon, and the chef saved him a cup of coffee. Come wait with us at the café tonight."
+    ],
+    "favor": {
+     "mode": "order",
+     "prompt": [
+      "替即將退休的送報員準備最後一杯。",
+      "Prepare the retiring carrier’s last cup."
+     ],
+     "tiles": [
+      [
+       "留一個窗邊座位",
+       "Save a window seat"
+      ],
+      [
+       "先收空杯",
+       "Clear the empty cups"
+      ],
+      [
+       "送上熱咖啡",
+       "Serve hot coffee"
+      ],
+      [
+       "關上店門",
+       "Close the café"
+      ]
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ]
+    }
+   },
+   {
+    "key": "newStart",
+    "kind": "visit",
+    "title": [
+     "送報人的清晨",
+     "The Paper Route"
+    ],
+    "day": 693,
+    "spread": 41,
+    "lines": [
+     [
+      "mhhost",
+      "shy",
+      "路易，咱們繼續當朋友吧。合拍一本夜班街坊的相簿，如何？",
+      "Lou, let’s stay friends. Want to make a photo book of the night shift together?"
+     ],
+     [
+      "mhchef",
+      "happy",
+      "好，我去問那位退休的送報人。第一張，拍他睡到自然醒。",
+      "I’m in. I’ll ask the retired paper carrier. First photo, a morning when he gets to sleep in."
+     ]
+    ],
+    "path": 0,
+    "meet": "mhcafe"
+   },
+   {
+    "key": "slow",
+    "kind": "marry",
+    "title": [
+     "相機對著我們",
+     "Turn the Camera Around"
+    ],
+    "day": 693,
+    "spread": 41,
+    "lines": [
+     [
+      "mhhost",
+      "shy",
+      "拍了五年的日落，我想拍張結婚照了。路易，你願意嗎？",
+      "Five years of sunsets. I’d like a wedding photo now. Lou, will you marry me?"
+     ],
+     [
+      "mhchef",
+      "surprised",
+      "我願意。快按倒數，我這回要把整張臉都擠進去。",
+      "I will. Start the timer. I want my whole face in this one."
+     ]
+    ],
+    "path": 1,
+    "meet": "mhgrill"
+   },
+   {
+    "key": "secondHome",
+    "kind": "move",
+    "title": [
+     "暗房的兩把椅子",
+     "A pair of stools"
+    ],
+    "day": 758,
+    "spread": 24,
+    "lines": [
+     [
+      "mhchef",
+      "happy",
+      "搬來妳家，才發現浴室的紅燈是用來洗照片的。",
+      "I moved in and learned why there’s a red lamp in your bathroom."
+     ],
+     [
+      "mhhost",
+      "shy",
+      "把椅子搬進來吧。我們的婚照剛洗好，一起等它乾。",
+      "Bring both stools in. Let’s watch our wedding prints dry."
+     ]
+    ],
+    "actor": "mhchef",
+    "path": 1,
+    "home": "mhhome",
+    "item": [
+     "兩張沖洗好的照片",
+     "Fresh prints"
+    ]
+   },
+   {
+    "key": "feast8",
+    "kind": "visit",
+    "title": [
+     "午夜開的花",
+     "Blooms at Midnight"
+    ],
+    "day": 885,
+    "spread": 1,
+    "lines": [
+     [
+      "mhseller",
+      "worried",
+      "夏夜市集都快收攤了。這疊空白花牌，我拿去墊桌腳？",
+      "The night market’s packing up. Can I use these blank flower tags to prop up the table?"
+     ],
+     [
+      "mhkeeper",
+      "calm",
+      "先等等，夜班護士剛下班。今天讓她們自己替花取名字。",
+      "Wait. The night nurses are just getting off work. Tonight they get to name the flowers."
+     ]
+    ],
+    "meet": "mhgrill"
+   },
+   {
+    "key": "feast9",
+    "kind": "visit",
+    "title": [
+     "一束睡到中午",
+     "Sleep Till Noon"
+    ],
+    "day": 1005,
+    "spread": 1,
+    "lines": [
+     [
+      "mhseller",
+      "happy",
+      "去年那位護士回來了，開口就要一大束「睡到中午」。",
+      "Last summer’s nurse came back asking for a big bunch of Sleep Till Noon."
+     ],
+     [
+      "mhkeeper",
+      "shy",
+      "我特地留了這把。包花紙輕一點，她室友還在睡。",
+      "I saved these for her. Go easy on the paper. Her roommate’s still asleep."
+     ]
+    ],
+    "meet": "mhcafe",
+    "request": [
+     "那位輪夜班的護士又來訂花了，這次她說想睡到中午。今晚幫我和店主挑一束最安靜的花吧。",
+     "The night-shift nurse ordered flowers again. This time she wants to sleep until noon. Help the shopkeeper and me choose a quiet bouquet tonight."
+    ],
+    "favor": {
+     "mode": "route",
+     "prompt": [
+      "替夜班護士找到安靜的送花路線。",
+      "Find a quiet delivery route for the night-shift nurse."
+     ],
+     "tiles": [
+      [
+       "花店",
+       "Florist"
+      ],
+      [
+       "六號線",
+       "6 train"
+      ],
+      [
+       "報攤",
+       "Newsstand"
+      ],
+      [
+       "施工",
+       "Closed"
+      ],
+      [
+       "小巷",
+       "Side street"
+      ],
+      [
+       "咖啡室",
+       "Café"
+      ],
+      [
+       "轉角",
+       "Corner"
+      ],
+      [
+       "住家",
+       "Homes"
+      ],
+      [
+       "護士家",
+       "Nurse’s home"
+      ]
+     ],
+     "open": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "start": 0,
+     "goal": 8
+    }
+   },
+   {
+    "key": "feast10",
+    "kind": "visit",
+    "title": [
+     "夜班交花簿",
+     "The Flower Handoff"
+    ],
+    "day": 1125,
+    "spread": 1,
+    "lines": [
+     [
+      "mhseller",
+      "surprised",
+      "今晚六號線出口排了兩隊人。我們的花名簿傳到哪裡去了？",
+      "Two lines at the exit from the 6 tonight. Where did our flower book end up?"
+     ],
+     [
+      "mhkeeper",
+      "happy",
+      "急診室。現在交班還要多問一句，明早想收哪一朵？",
+      "The ER. Now they ask one last question at handoff. Which bloom tomorrow morning?"
+     ]
+    ],
+    "meet": "mhgrill"
+   }
+  ]
+ },
+ "park": {
+  "cast": [
+   "cphost",
+   "cpseller",
+   "cpbaker",
+   "cpkeeper",
+   "cpcook",
+   "cpchef",
+   "cpvendor"
+  ],
+  "events": [
+   {
+    "key": "ab",
+    "kind": "friend",
+    "title": [
+     "風箏多了個伴",
+     "A Kite Finds Company"
+    ],
+    "day": 9,
+    "spread": 6,
+    "lines": [
+     [
+      "cphost",
+      "surprised",
+      "別收線！樹上那隻鷹還以為你的風箏是同伴。",
+      "Don't reel it in! That hawk in the tree thinks your kite is a friend."
+     ],
+     [
+      "cpseller",
+      "shy",
+      "那我陪牠飛一會兒。妳也留下來，教我認牠好嗎？",
+      "I'll fly with it a little longer. Stay and teach me how to tell it's a hawk?"
+     ]
+    ],
+    "meet": "cpgrill",
+    "request": [
+     "那隻鷹一直跟著風箏。今晚我們在公園茶屋聊這件事，你願意來聽嗎？",
+     "That hawk keeps following the kite. We are talking at the park café tonight. Will you join us?"
+    ],
+    "favor": {
+     "mode": "search",
+     "prompt": [
+      "找出讓風箏安全飛過樹梢的線軸和軟布。",
+      "Find the reel and soft cloth that let the kite pass the trees safely."
+     ],
+     "tiles": [
+      [
+       "石子",
+       "Pebble"
+      ],
+      [
+       "線軸",
+       "Reel"
+      ],
+      [
+       "麵包袋",
+       "Bread bag"
+      ],
+      [
+       "水壺",
+       "Bottle"
+      ],
+      [
+       "軟布",
+       "Soft cloth"
+      ],
+      [
+       "舊票根",
+       "Ticket stub"
+      ]
+     ],
+     "answer": [
+      1,
+      4
+     ]
+    }
+   },
+   {
+    "key": "ef",
+    "kind": "friend",
+    "title": [
+     "聞得到茶的地圖",
+     "A Map with Tea Notes"
+    ],
+    "day": 15,
+    "spread": 4,
+    "lines": [
+     [
+      "cpcook",
+      "calm",
+      "看這張地圖。這一片樹蔭，坐著能聞到妳的茶。",
+      "Here's the shade map. Under this tree you can smell your tea."
+     ],
+     [
+      "cpchef",
+      "happy",
+      "我把茶帶過去。你把畫地圖的人也帶來。",
+      "I'll bring the tea. You bring the mapmaker."
+     ]
+    ]
+   },
+   {
+    "key": "cd",
+    "kind": "friend",
+    "title": [
+     "黏住螺絲的麵糰",
+     "A Pinch of Dough"
+    ],
+    "day": 19,
+    "spread": 5,
+    "lines": [
+     [
+      "cpkeeper",
+      "shy",
+      "露比，妳車籃那顆螺絲，是拿麵糰黏的嗎？",
+      "Ruby, is that screw in your basket held on with dough?"
+     ],
+     [
+      "cpbaker",
+      "happy",
+      "嗯。你來修理，我來烤。以後禮拜天都這樣吧。",
+      "Yes. You fix, I bake. Let's make this a Sunday thing."
+     ]
+    ],
+    "meet": "cpgrill"
+   },
+   {
+    "key": "ga",
+    "kind": "friend",
+    "title": [
+     "陶鴨等著上釉",
+     "A Duck Awaits Its Glaze"
+    ],
+    "day": 24,
+    "spread": 5,
+    "lines": [
+     [
+      "cpvendor",
+      "shy",
+      "我捏了隻陶鳥，怎麼看都像隻鴨子。",
+      "I made a little clay bird. All I can see is a duck."
+     ],
+     [
+      "cphost",
+      "happy",
+      "是綠頭鴨，還是公的呢！下次上釉，叫我一聲。",
+      "A mallard. A drake, too! Let me know next time you glaze one."
+     ]
+    ],
+    "meet": "cpcafe"
+   },
+   {
+    "key": "dateAB",
+    "kind": "date",
+    "title": [
+     "放下望遠鏡那隻手",
+     "A Hand to Hold"
+    ],
+    "day": 43,
+    "spread": 7,
+    "lines": [
+     [
+      "cpseller",
+      "shy",
+      "我把風箏放穩了。菲比，我能牽妳沒拿望遠鏡那隻手嗎？",
+      "The kite's steady. Phoebe, can I hold the hand without binoculars?"
+     ],
+     [
+      "cphost",
+      "happy",
+      "可以。今天約會，我把兩隻手都空出來。",
+      "Yes. It's a date. I can spare both hands today."
+     ]
+    ],
+    "meet": "cpgrill"
+   },
+   {
+    "key": "promotion",
+    "kind": "memory",
+    "title": [
+     "野餐籃裡的茶壺",
+     "Picnic Basket Teapot"
+    ],
+    "day": 51,
+    "spread": 6,
+    "lines": [
+     [
+      "cpchef",
+      "worried",
+      "總有人在橋邊等茶，走到亭子來，船就開了。",
+      "People wait for tea by the bridge. If they walk to my pavilion, their boats leave."
+     ],
+     [
+      "cpcook",
+      "happy",
+      "把茶壺裝進我的野餐籃試試。我認得每條小路。",
+      "Let's try putting a pot in my picnic basket. I know every path."
+     ]
+    ]
+   },
+   {
+    "key": "dateCD",
+    "kind": "date",
+    "title": [
+     "公園鈴聲調好了",
+     "Tuning the Park Bells"
+    ],
+    "day": 58,
+    "spread": 8,
+    "lines": [
+     [
+      "cpbaker",
+      "shy",
+      "想約你去騎車。只繞一圈，不比快。",
+      "How about a bike date? Just one lap. No racing."
+     ],
+     [
+      "cpkeeper",
+      "surprised",
+      "一圈？我準備了一下午的時間，半個公園的鈴鐺都調好了！",
+      "One lap? I took all afternoon off and tuned half the bells in the park!"
+     ]
+    ],
+    "meet": "cpgrill"
+   },
+   {
+    "key": "career",
+    "kind": "career",
+    "title": [
+     "一滴也沒灑",
+     "Not a Drop Spilled"
+    ],
+    "day": 68,
+    "spread": 9,
+    "lines": [
+     [
+      "cpcook",
+      "calm",
+      "野餐屋的圍裙交回去了。今天我替茶亭跑第一趟。",
+      "I handed in my picnic apron. First delivery for the tea pavilion today."
+     ],
+     [
+      "cpchef",
+      "surprised",
+      "一滴都沒灑！你還知道船夫幾點靠岸？",
+      "Not a drop spilled! You even know when the rowers come ashore?"
+     ]
+    ],
+    "job": "cpfood",
+    "actor": "cpcook",
+    "role": [
+     "茶亭外送員",
+     "Tea pavilion courier"
+    ],
+    "greet": [
+     "船夫今天點了兩杯。你跟我一起送去，就知道另一杯是誰的了。",
+     "The boatman ordered two cups. Walk with me and you’ll see who gets the other one."
+    ]
+   },
+   {
+    "key": "waitAB",
+    "kind": "memory",
+    "title": [
+     "再叫幾次男朋友",
+     "Boyfriend for a While"
+    ],
+    "day": 80,
+    "spread": 7,
+    "lines": [
+     [
+      "cpseller",
+      "worried",
+      "婚禮等一等好嗎？我還不習慣妳介紹我時叫我先生。",
+      "Could the wedding wait? I'm still getting used to you calling me your husband."
+     ],
+     [
+      "cphost",
+      "shy",
+      "好，那我先叫你男朋友。這個我還想多叫幾次。",
+      "Of course. I'd like to call you my boyfriend a few more times anyway."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "split",
+    "kind": "split",
+    "title": [
+     "天亮前和天黑後",
+     "Dawn and Dusk"
+    ],
+    "day": 90,
+    "spread": 9,
+    "lines": [
+     [
+      "cpbaker",
+      "worried",
+      "我得趁天亮前進烤房。你想每個傍晚都騎到天黑。",
+      "I start baking before dawn. You want to ride till dark every evening."
+     ],
+     [
+      "cpkeeper",
+      "sad",
+      "我們都快睡著了才有空牽手。分手吧，露比。",
+      "We're half asleep when we finally get to hold hands. Let's break up, Ruby."
+     ]
+    ],
+    "path": 0,
+    "meet": "cpcafe"
+   },
+   {
+    "key": "stayCD",
+    "kind": "memory",
+    "title": [
+     "陪我騎去上班",
+     "Ride to Work with Me"
+    ],
+    "day": 90,
+    "spread": 9,
+    "lines": [
+     [
+      "cpkeeper",
+      "worried",
+      "我想跟妳一起騎，又不想害妳隔天在烤房打瞌睡。",
+      "I want to ride with you, but I hate seeing you nod off by the oven."
+     ],
+     [
+      "cpbaker",
+      "happy",
+      "那我們換個時間約會。明天陪我騎車去上班吧。",
+      "Let's change our date time. Ride to work with me tomorrow."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "wedding0",
+    "kind": "marry",
+    "title": [
+     "樹梢上的見證人",
+     "A Witness in the Trees"
+    ],
+    "day": 103,
+    "spread": 10,
+    "lines": [
+     [
+      "cphost",
+      "shy",
+      "剛才登記結婚，見證人那欄你差點填了紅尾鵟。",
+      "When we signed the marriage papers you nearly put a red-tail down as a witness."
+     ],
+     [
+      "cpseller",
+      "happy",
+      "牠從第一天就認識我們。我還給牠留了第一排。",
+      "It knew us from day one. I even saved it a seat up front."
+     ]
+    ],
+    "path": 0,
+    "meet": "cpcafe"
+   },
+   {
+    "key": "move0",
+    "kind": "move",
+    "title": [
+     "窗臺多了一道槽",
+     "A Notch in the Sill"
+    ],
+    "day": 114,
+    "spread": 8,
+    "lines": [
+     [
+      "cphost",
+      "calm",
+      "我搬進來，把窗臺加寬了一點。你量量。",
+      "I made the sill a little wider when I moved in. Measure it."
+     ],
+     [
+      "cpseller",
+      "surprised",
+      "兩個人坐得下！妳還給風箏線軸留了個凹槽。",
+      "We both fit! And you cut a little notch for the kite reel."
+     ]
+    ],
+    "actor": "cphost",
+    "home": "cploft",
+    "path": 0
+   },
+   {
+    "key": "winter",
+    "kind": "memory",
+    "title": [
+     "陶坊裡的生日鳥",
+     "Birthday Birds"
+    ],
+    "day": 124,
+    "spread": 8,
+    "lines": [
+     [
+      "cphost",
+      "happy",
+      "今天陶坊替妳慶生，這一桌鳥，全是妳的學生捏的。",
+      "For your birthday at the studio, your students made every bird on this table."
+     ],
+     [
+      "cpvendor",
+      "surprised",
+      "中間怎麼有隻長翅膀的茶壺？菲比，妳也報名了？",
+      "Why's there a teapot with wings? Phoebe, did you take my class too?"
+     ]
+    ]
+   },
+   {
+    "key": "wedding1",
+    "kind": "marry",
+    "title": [
+     "樹梢上的見證人",
+     "A Witness in the Trees"
+    ],
+    "day": 142,
+    "spread": 13,
+    "lines": [
+     [
+      "cphost",
+      "shy",
+      "剛才登記結婚，見證人那欄你差點填了紅尾鵟。",
+      "When we signed the marriage papers you nearly put a red-tail down as a witness."
+     ],
+     [
+      "cpseller",
+      "happy",
+      "牠從第一天就認識我們。我還給牠留了第一排。",
+      "It knew us from day one. I even saved it a seat up front."
+     ]
+    ],
+    "path": 1,
+    "meet": "cpgrill"
+   },
+   {
+    "key": "move1",
+    "kind": "move",
+    "title": [
+     "窗臺多了一道槽",
+     "A Notch in the Sill"
+    ],
+    "day": 157,
+    "spread": 7,
+    "lines": [
+     [
+      "cphost",
+      "calm",
+      "我搬進來，把窗臺加寬了一點。你量量。",
+      "I made the sill a little wider when I moved in. Measure it."
+     ],
+     [
+      "cpseller",
+      "surprised",
+      "兩個人坐得下！妳還給風箏線軸留了個凹槽。",
+      "We both fit! And you cut a little notch for the kite reel."
+     ]
+    ],
+    "actor": "cphost",
+    "home": "cploft",
+    "path": 1
+   },
+   {
+    "key": "after",
+    "kind": "reconnect",
+    "title": [
+     "早班的老規矩",
+     "The Early Shift Deal"
+    ],
+    "day": 170,
+    "spread": 14,
+    "lines": [
+     [
+      "cpkeeper",
+      "happy",
+      "早班修車的朋友託我來買早餐。老規矩？",
+      "The early mechanics sent me for breakfast. Same deal?"
+     ],
+     [
+      "cpbaker",
+      "happy",
+      "你修車籃，我烤餐包。當朋友的老規矩。",
+      "You mend the basket, I bake the rolls. The old friends' deal."
+     ]
+    ],
+    "path": 0,
+    "meet": "cpgrill"
+   },
+   {
+    "key": "futureCD",
+    "kind": "memory",
+    "title": [
+     "翻身就找鑰匙",
+     "Keys Before Daybreak"
+    ],
+    "day": 170,
+    "spread": 14,
+    "lines": [
+     [
+      "cpbaker",
+      "shy",
+      "去年要你陪我上早班，還以為你撐不過三天。",
+      "When I asked you to ride to work last year I gave you three days."
+     ],
+     [
+      "cpkeeper",
+      "happy",
+      "現在只要妳翻個身，我就開始找車鑰匙。",
+      "Now when you turn over in bed I start looking for my bike keys."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "keepsake",
+    "kind": "memory",
+    "title": [
+     "刻在窗下的鳥鳴",
+     "A Carving of Birdsong"
+    ],
+    "day": 192,
+    "spread": 19,
+    "lines": [
+     [
+      "cpseller",
+      "calm",
+      "兩人座窗臺下面，我刻了我們結婚那天的風向。",
+      "Under our window seat I carved the wind direction on our wedding day."
+     ],
+     [
+      "cphost",
+      "shy",
+      "旁邊那一行是我刻的。那天，我們聽見的第一聲鳥叫。",
+      "I carved the line beside it. The first birdsong we heard that day."
+     ]
+    ],
+    "actor": "cphost",
+    "item": [
+     "兩人座窗臺",
+     "Window seat for two"
+    ]
+   },
+   {
+    "key": "sick",
+    "kind": "sick",
+    "title": [
+     "風大的早上",
+     "A gusty morning"
+    ],
+    "day": 213,
+    "spread": 21,
+    "lines": [
+     [
+      "cpcook",
+      "worried",
+      "扭到腳了。今天外送單能不能先掛在門上？",
+      "I twisted my ankle. Could the delivery slips wait on the door?"
+     ],
+     [
+      "cpbaker",
+      "calm",
+      "我去送。你幫我挑一個最圓的橡果就好。",
+      "I’ll deliver. Find me the roundest acorn while you rest."
+     ]
+    ],
+    "actor": "cpcook",
+    "off": true
+   },
+   {
+    "key": "cg",
+    "kind": "friend",
+    "title": [
+     "借來的碗",
+     "A borrowed bowl"
+    ],
+    "day": 243,
+    "spread": 35,
+    "lines": [
+     [
+      "cpbaker",
+      "shy",
+      "一碗麵包屑，換妳一個燒歪的碗，可以嗎？",
+      "A bowl of crumbs for a wonky bowl?"
+     ],
+     [
+      "cpvendor",
+      "happy",
+      "可以。下週來，我們一起做第二個。",
+      "Deal. Come over next week and we’ll make another."
+     ]
+    ],
+    "meet": "cpgrill"
+   },
+   {
+    "key": "da",
+    "kind": "friend",
+    "title": [
+     "空白的路牌",
+     "Blank sign"
+    ],
+    "day": 289,
+    "spread": 42,
+    "lines": [
+     [
+      "cpkeeper",
+      "surprised",
+      "那排路牌全是妳寫的？我的車店也缺一塊。",
+      "You painted those signs? My bike shop needs one."
+     ],
+     [
+      "cphost",
+      "shy",
+      "你先教我騎車。我們挑一條沒人看的路。",
+      "Teach me to ride first. Pick a road with no spectators."
+     ]
+    ],
+    "meet": "cpcafe"
+   },
+   {
+    "key": "open",
+    "kind": "open",
+    "title": [
+     "外送員的小車",
+     "Lunch on wheels"
+    ],
+    "day": 338,
+    "spread": 74,
+    "lines": [
+     [
+      "cpcook",
+      "happy",
+      "我把送茶車買下來了。明天開始，自己做野餐盒。",
+      "I bought the tea cart. I’ll sell my own picnic lunches."
+     ],
+     [
+      "cpchef",
+      "surprised",
+      "茶杯給你留著。有人點熱的，我就隔著湖招手。",
+      "Keep the mugs. If they want hot tea I’ll wave across the lake."
+     ]
+    ],
+    "actor": "cpcook",
+    "role": [
+     "野餐車老闆",
+     "Picnic cart owner"
+    ],
+    "job": "cpgrill",
+    "greet": [
+     "今天野餐盒裡多了一張湖邊地圖。打星號的地方有樹蔭。",
+     "I tucked a lakeside map in the picnic box. The stars mark the shady spots."
+    ]
+   },
+   {
+    "key": "anniversary",
+    "kind": "memory",
+    "title": [
+     "被風吹過的字",
+     "Letters in the wind"
+    ],
+    "day": 423,
+    "spread": 94,
+    "lines": [
+     [
+      "cpseller",
+      "calm",
+      "風箏尾巴怎麼這麼長？",
+      "Why such a long tail on that kite?"
+     ],
+     [
+      "cphost",
+      "happy",
+      "咱們寫給彼此的小紙條，我一張都捨不得丟。",
+      "I couldn’t throw out a single note we wrote each other."
+     ]
+    ]
+   },
+   {
+    "key": "leave",
+    "kind": "leave",
+    "title": [
+     "今天不點名",
+     "No Roll Call Today"
+    ],
+    "day": 517,
+    "spread": 10,
+    "lines": [
+     [
+      "cphost",
+      "happy",
+      "今天觀鳥站有人替班。我把筆記簿鎖起來了。",
+      "Someone’s covering the bird station today. I locked away my notebook."
+     ],
+     [
+      "cpseller",
+      "happy",
+      "那就躺著看雲吧。就算飛來一隻罕見的，妳也只管看。",
+      "Let’s lie back and watch clouds. If something rare flies by, just enjoy the view."
+     ]
+    ],
+    "actor": "cphost",
+    "off": true
+   },
+   {
+    "key": "years",
+    "kind": "visit",
+    "title": [
+     "湖邊的第二圈",
+     "One more lap"
+    ],
+    "day": 532,
+    "spread": 70,
+    "lines": [
+     [
+      "cpbaker",
+      "shy",
+      "那個孩子終於把輔助輪卸下來了。",
+      "That kid finally took off the training wheels."
+     ],
+     [
+      "cpkeeper",
+      "calm",
+      "我知道。她經過麵包房兩次，第二次邊騎邊揮手。",
+      "She passed the bakery twice. The second time she waved."
+     ]
+    ],
+    "meet": "cpgrill",
+    "request": [
+     "那個孩子終於不用輔助輪了！我和公園管理員今晚會在湖邊小館等她再騎一圈，你也來看嗎？",
+     "The kid finally took off the training wheels. The park keeper and I will watch her ride one more lap from the lakeside café tonight. Join us?"
+    ],
+    "favor": {
+     "mode": "order",
+     "prompt": [
+      "陪孩子完成拆掉輔助輪後的第二圈。",
+      "Help the child complete a second lap without training wheels."
+     ],
+     "tiles": [
+      [
+       "扶穩車把",
+       "Steady the handlebar"
+      ],
+      [
+       "等她先踩出去",
+       "Let her pedal away"
+      ],
+      [
+       "在麵包房前揮手",
+       "Wave by the bakery"
+      ],
+      [
+       "推回輔助輪",
+       "Put the training wheels back"
+      ]
+     ],
+     "answer": [
+      0,
+      1,
+      2
+     ]
+    }
+   },
+   {
+    "key": "newStart",
+    "kind": "date",
+    "title": [
+     "早班的雙人車",
+     "A Tandem at Dawn"
+    ],
+    "day": 668,
+    "spread": 41,
+    "lines": [
+     [
+      "cpbaker",
+      "shy",
+      "卡洛斯，我把烤房早班分了一半出去。要不要重新約會？",
+      "Carlos, I found someone to share my early shifts. Shall we date again?"
+     ],
+     [
+      "cpkeeper",
+      "happy",
+      "好。這回我們輪流騎前座，累了就停下來吃早餐。",
+      "Yes. We’ll take turns up front on the tandem. If we get tired, we stop for breakfast."
+     ]
+    ],
+    "path": 0,
+    "meet": "cpgrill"
+   },
+   {
+    "key": "slow",
+    "kind": "visit",
+    "title": [
+     "第一堂雙人課",
+     "Our First Lesson"
+    ],
+    "day": 668,
+    "spread": 41,
+    "lines": [
+     [
+      "cpbaker",
+      "shy",
+      "五年了，星期天還跟我約會嗎？我想帶上幾個怕騎車的大人。",
+      "Five years in, still up for Sunday dates? I’d like to bring some nervous adult riders."
+     ],
+     [
+      "cpkeeper",
+      "surprised",
+      "好，咱倆一起開班。最後半圈只留給我們。",
+      "Yes. Let’s teach together. The last half lap is just for us."
+     ]
+    ],
+    "path": 1,
+    "meet": "cpcafe"
+   },
+   {
+    "key": "feast8",
+    "kind": "visit",
+    "title": [
+     "豐收節的失物",
+     "Harvest Lost and Found"
+    ],
+    "day": 915,
+    "spread": 1,
+    "lines": [
+     [
+      "cphost",
+      "calm",
+      "屋頂上少了七粒葵花籽。偷吃的那位，藍背，白肚。",
+      "Seven sunflower seeds missing from the fair up here. Blue back, white belly."
+     ],
+     [
+      "cpseller",
+      "happy",
+      "我用風箏紙摺個信封。妳畫嫌犯，我收好剩下的證物。",
+      "I’ll fold an envelope from kite paper. You sketch the suspect. I’ll save the evidence."
+     ]
+    ],
+    "meet": "cpgrill"
+   },
+   {
+    "key": "feast9",
+    "kind": "visit",
+    "title": [
+     "藍背又來了",
+     "The Blue Back Returns"
+    ],
+    "day": 1035,
+    "spread": 1,
+    "lines": [
+     [
+      "cphost",
+      "surprised",
+      "去年那只信封，怎麼插在這盆向日葵上？",
+      "Why is last year’s envelope stuck in this pot of sunflowers?"
+     ],
+     [
+      "cpseller",
+      "happy",
+      "有人把證物種了。妳看，嫌犯還知道回來驗收！",
+      "Somebody planted the evidence. Look who’s back to inspect the crop!"
+     ]
+    ],
+    "meet": "cpcafe",
+    "request": [
+     "去年的藍背信封又出現在向日葵上。我今晚要和花攤老闆查清楚是誰放的，你能來幫忙看嗎？",
+     "Last year’s blue-backed envelope turned up on a sunflower. The flower seller and I are checking who left it tonight. Will you take a look with us?"
+    ],
+    "favor": {
+     "mode": "route",
+     "prompt": [
+      "沿花圃找出藍背信封被帶來的路。",
+      "Trace how the blue-backed envelope reached the flower bed."
+     ],
+     "tiles": [
+      [
+       "花攤",
+       "Flower stall"
+      ],
+      [
+       "林道",
+       "Tree walk"
+      ],
+      [
+       "橋邊",
+       "Bridge"
+      ],
+      [
+       "圍欄",
+       "Fence"
+      ],
+      [
+       "湖畔",
+       "Lakeside"
+      ],
+      [
+       "草坪",
+       "Lawn"
+      ],
+      [
+       "小徑",
+       "Path"
+      ],
+      [
+       "葵花圃",
+       "Sunflowers"
+      ],
+      [
+       "信封",
+       "Envelope"
+      ]
+     ],
+     "open": [
+      0,
+      1,
+      4,
+      5,
+      7,
+      8
+     ],
+     "start": 0,
+     "goal": 8
+    }
+   },
+   {
+    "key": "feast10",
+    "kind": "visit",
+    "title": [
+     "葵花籽交換暗號",
+     "The Seed Swap Signal"
+    ],
+    "day": 1155,
+    "spread": 1,
+    "lines": [
+     [
+      "cphost",
+      "shy",
+      "從屋頂數過去，中央公園這一圈，有十二盆掛著我的鳥像。",
+      "From up here I count twelve pots around Central Park with my bird sketch on them."
+     ],
+     [
+      "cpseller",
+      "happy",
+      "街坊拿它當交換種子的暗號。明年妳能不能畫隻吃南瓜的？",
+      "It’s the neighborhood sign for a seed swap. Can you draw a pumpkin eater next year?"
+     ]
+    ],
+    "meet": "cpgrill"
+   }
+  ]
+ },
+ "times": {
+  "cast": [
+   "tsvendor",
+   "tschef",
+   "tsseller",
+   "tskeeper",
+   "tscook",
+   "tsbaker",
+   "tshost"
+  ],
+  "events": [
+   {
+    "key": "ab",
+    "kind": "friend",
+    "title": [
+     "為一首歌過街三回",
+     "Three Crossings"
+    ],
+    "day": 9,
+    "spread": 6,
+    "lines": [
+     [
+      "tschef",
+      "happy",
+      "你在門口放那首歌，害我過了三次馬路才聽完。",
+      "I crossed the street three times to hear that song you played outside."
+     ],
+     [
+      "tsvendor",
+      "calm",
+      "下次走進來。試聽椅還空一張。",
+      "Come inside next time. There's a spare chair by the turntable."
+     ]
+    ],
+    "meet": "tscafe",
+    "request": [
+     "我們為了一首歌過了三次馬路。今晚在咖啡室把它播完，你來幫我們聽最後一段吧。",
+     "We crossed the street three times for one song. Come hear the ending at the café tonight."
+    ],
+    "favor": {
+     "mode": "search",
+     "prompt": [
+      "找出能把那首歌聽完的唱片和試聽耳機。",
+      "Find the record and headphones needed to finish the song."
+     ],
+     "tiles": [
+      [
+       "票根",
+       "Ticket"
+      ],
+      [
+       "廣告單",
+       "Flyer"
+      ],
+      [
+       "唱片",
+       "Record"
+      ],
+      [
+       "燈泡",
+       "Bulb"
+      ],
+      [
+       "試聽耳機",
+       "Headphones"
+      ],
+      [
+       "鑰匙",
+       "Key"
+      ]
+     ],
+     "answer": [
+      2,
+      4
+     ]
+    }
+   },
+   {
+    "key": "ef",
+    "kind": "friend",
+    "title": [
+     "飢腸轆轆的臨演",
+     "The Hungry Extra"
+    ],
+    "day": 15,
+    "spread": 4,
+    "lines": [
+     [
+      "tsbaker",
+      "worried",
+      "幕間只有十五分鐘，我怎麼把六桌人都餵飽？",
+      "Fifteen minutes at intermission. How do I feed six tables?"
+     ],
+     [
+      "tscook",
+      "calm",
+      "我來陪練！杯子照常端，我演餓得要命的觀眾。",
+      "I'll rehearse with you. You carry cups. I'll play a starving fan."
+     ]
+    ],
+    "meet": "tsgrill"
+   },
+   {
+    "key": "cd",
+    "kind": "friend",
+    "title": [
+     "狐狸眨了一下眼",
+     "The Fox Winks"
+    ],
+    "day": 19,
+    "spread": 5,
+    "lines": [
+     [
+      "tskeeper",
+      "surprised",
+      "我變到一半，妳的狐狸面具眨了下眼睛！",
+      "Your fox mask winked halfway through my trick!"
+     ],
+     [
+      "tsseller",
+      "happy",
+      "你那隻鴿子也看見了。下場帶牠來，我教你們。",
+      "Your dove saw it too. Bring it backstage. I'll teach you both."
+     ]
+    ],
+    "meet": "tscafe"
+   },
+   {
+    "key": "ga",
+    "kind": "friend",
+    "title": [
+     "為舊戲服配樂",
+     "Music for Scraps"
+    ],
+    "day": 24,
+    "spread": 5,
+    "lines": [
+     [
+      "tshost",
+      "shy",
+      "這些戲服剪下來的布，夠你裁唱片套嗎？",
+      "Enough costume scraps here for your record sleeves?"
+     ],
+     [
+      "tsvendor",
+      "surprised",
+      "夠整架了！妳留一晚給我，我替每一件配首歌。",
+      "A whole shelf! Spend an evening here. I'll match each scrap to a song."
+     ]
+    ]
+   },
+   {
+    "key": "dateAB",
+    "kind": "date",
+    "title": [
+     "把你的名字唱進去",
+     "Your Name in the Tune"
+    ],
+    "day": 98,
+    "spread": 7,
+    "lines": [
+     [
+      "tsvendor",
+      "shy",
+      "約會要聽哪張？唱片行今晚只開給妳。",
+      "Pick a record for our date. The shop's all yours tonight."
+     ],
+     [
+      "tschef",
+      "happy",
+      "讓我唱吧。你聽聽這支新曲子裡有幾回你的名字。",
+      "Let me sing. Count how many times I put your name in the new tune."
+     ]
+    ],
+    "meet": "tscafe"
+   },
+   {
+    "key": "promotion",
+    "kind": "memory",
+    "title": [
+     "留一分鐘喘口氣",
+     "One Minute to Breathe"
+    ],
+    "day": 106,
+    "spread": 6,
+    "lines": [
+     [
+      "tscook",
+      "shy",
+      "漢堡店交班後，我來試做一批十五分鐘能吃完的餐點。",
+      "After my burger shift I'll try a menu people can finish in fifteen minutes."
+     ],
+     [
+      "tsbaker",
+      "calm",
+      "留三分鐘給他們找座位。還有一分鐘，讓我喘氣。",
+      "Save three to find their seats. And one so I can breathe."
+     ]
+    ]
+   },
+   {
+    "key": "dateCD",
+    "kind": "date",
+    "title": [
+     "只剩兩人的後排",
+     "The Vanishing Row"
+    ],
+    "day": 113,
+    "spread": 8,
+    "lines": [
+     [
+      "tsseller",
+      "shy",
+      "今晚約會，能不能讓我從觀眾席最暗的那排進場？",
+      "On our date tonight, can I slip in through the darkest row?"
+     ],
+     [
+      "tskeeper",
+      "happy",
+      "當然。我讓整排人都消失，就剩我們兩個。",
+      "Sure. I'll make the whole row vanish. Just us two."
+     ]
+    ],
+    "meet": "tscafe"
+   },
+   {
+    "key": "career",
+    "kind": "career",
+    "title": [
+     "洋蔥圈裡的撥片",
+     "The Onion Ring Pick"
+    ],
+    "day": 123,
+    "spread": 9,
+    "lines": [
+     [
+      "tsbaker",
+      "happy",
+      "歡迎班加入幕間咖啡！第一晚，沒有一個人遲到。",
+      "Welcome to Intermission, Ben! First night and nobody got back late."
+     ],
+     [
+      "tscook",
+      "surprised",
+      "連樂手都吃到了？我在洋蔥圈裡找到一枚撥片。",
+      "Even the band ate? I found a guitar pick in an onion ring."
+     ]
+    ],
+    "job": "tscafe",
+    "actor": "tscook",
+    "role": [
+     "幕間餐點師",
+     "Intermission cook"
+    ],
+    "meet": "tsgrill",
+    "greet": [
+     "離開幕還有七分鐘。慢慢吃，燈暗下來我會提醒你。",
+     "Seven minutes to curtain. Take your time. I’ll let you know when the lights dip."
+    ]
+   },
+   {
+    "key": "waitAB",
+    "kind": "memory",
+    "title": [
+     "八小節就夠了",
+     "Eight Bars Are Enough"
+    ],
+    "day": 135,
+    "spread": 7,
+    "lines": [
+     [
+      "tschef",
+      "calm",
+      "先別訂婚期。我想把我們第一次跳的那支曲子寫完。",
+      "Let's hold off on a wedding date. I want to finish our first dance tune."
+     ],
+     [
+      "tsvendor",
+      "happy",
+      "慢慢寫。我們今晚約會就先跳那八小節。",
+      "Take your time. On our date tonight we'll dance to those eight bars."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "split",
+    "kind": "split",
+    "title": [
+     "沒躲過的追光燈",
+     "Caught in the Spotlight"
+    ],
+    "day": 145,
+    "spread": 9,
+    "lines": [
+     [
+      "tsseller",
+      "worried",
+      "我說過不想上台。你還是把燈打在我臉上。",
+      "I asked you to keep me offstage. You put the spotlight on me anyway."
+     ],
+     [
+      "tskeeper",
+      "sad",
+      "對不起。我接受妳說的分手。以後那盞燈由妳管。",
+      "I'm sorry. I hear you about breaking up. That light's yours to control."
+     ]
+    ],
+    "path": 0,
+    "meet": "tsgrill"
+   },
+   {
+    "key": "stayCD",
+    "kind": "memory",
+    "title": [
+     "開關交到妳手上",
+     "Your Finger on the Switch"
+    ],
+    "day": 145,
+    "spread": 9,
+    "lines": [
+     [
+      "tsseller",
+      "sad",
+      "我真的怕那盞追光燈。連跟你約會都得躲嗎？",
+      "That spotlight scares me. Do I have to hide even when we're on a date?"
+     ],
+     [
+      "tskeeper",
+      "worried",
+      "怪我。往後我把開關給妳。還肯再給我們一次機會嗎？",
+      "My fault. You get the switch from now on. Can we give us another chance?"
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "wedding0",
+    "kind": "marry",
+    "title": [
+     "把婚期寫在唱片上",
+     "A Date on Vinyl"
+    ],
+    "day": 158,
+    "spread": 10,
+    "lines": [
+     [
+      "tschef",
+      "surprised",
+      "我們才剛結婚，你就在唱片上寫了紀念日？",
+      "We're barely married and you've marked the anniversary on a record?"
+     ],
+     [
+      "tsvendor",
+      "shy",
+      "這張我每天翻面。哪敢忘了跟妳跳舞的日子。",
+      "I flip it every day. I wouldn't dare forget our dance."
+     ]
+    ],
+    "path": 0,
+    "meet": "tsgrill"
+   },
+   {
+    "key": "move0",
+    "kind": "move",
+    "title": [
+     "隔壁要聽重低音",
+     "Bass Through the Wall"
+    ],
+    "day": 169,
+    "spread": 8,
+    "lines": [
+     [
+      "tsvendor",
+      "calm",
+      "今天搬進閣樓。我把唱機墊了四層軟木。",
+      "Moved into the loft today. Four layers of cork under the record player."
+     ],
+     [
+      "tschef",
+      "happy",
+      "白費了。隔壁說重低音一停，他就睡不著！",
+      "All for nothing. The neighbor says he can't sleep without the bass!"
+     ]
+    ],
+    "actor": "tsvendor",
+    "home": "tsloft",
+    "path": 0
+   },
+   {
+    "key": "winter",
+    "kind": "memory",
+    "title": [
+     "鈕扣排成生日歌",
+     "The Birthday Buttons"
+    ],
+    "day": 179,
+    "spread": 8,
+    "lines": [
+     [
+      "tshost",
+      "happy",
+      "朋友們給你的生日歌，我縫進這件外套了。",
+      "I stitched your friends' birthday song into this jacket."
+     ],
+     [
+      "tsvendor",
+      "surprised",
+      "一顆鈕扣一個音？怪不得奧茲剛才一直拉我袖子！",
+      "A note per button? No wonder Oz kept tugging on my sleeve!"
+     ]
+    ]
+   },
+   {
+    "key": "wedding1",
+    "kind": "marry",
+    "title": [
+     "把婚期寫在唱片上",
+     "A Date on Vinyl"
+    ],
+    "day": 197,
+    "spread": 13,
+    "lines": [
+     [
+      "tschef",
+      "surprised",
+      "我們才剛結婚，你就在唱片上寫了紀念日？",
+      "We're barely married and you've marked the anniversary on a record?"
+     ],
+     [
+      "tsvendor",
+      "shy",
+      "這張我每天翻面。哪敢忘了跟妳跳舞的日子。",
+      "I flip it every day. I wouldn't dare forget our dance."
+     ]
+    ],
+    "path": 1,
+    "meet": "tscafe"
+   },
+   {
+    "key": "move1",
+    "kind": "move",
+    "title": [
+     "隔壁要聽重低音",
+     "Bass Through the Wall"
+    ],
+    "day": 212,
+    "spread": 7,
+    "lines": [
+     [
+      "tsvendor",
+      "calm",
+      "今天搬進閣樓。我把唱機墊了四層軟木。",
+      "Moved into the loft today. Four layers of cork under the record player."
+     ],
+     [
+      "tschef",
+      "happy",
+      "白費了。隔壁說重低音一停，他就睡不著！",
+      "All for nothing. The neighbor says he can't sleep without the bass!"
+     ]
+    ],
+    "actor": "tsvendor",
+    "home": "tsloft",
+    "path": 1
+   },
+   {
+    "key": "after",
+    "kind": "reconnect",
+    "title": [
+     "狐狸也來鼓掌",
+     "Applause from a Fox"
+    ],
+    "day": 225,
+    "spread": 14,
+    "lines": [
+     [
+      "tskeeper",
+      "calm",
+      "給妳一張後排票。這次我連座位號碼都沒看。",
+      "A back-row ticket for you. I didn't even look at the seat number."
+     ],
+     [
+      "tsseller",
+      "shy",
+      "謝啦，奧茲。我會讓狐狸替我鼓掌。",
+      "Thanks, Oz. I'll have the fox applaud for me."
+     ]
+    ],
+    "path": 0,
+    "meet": "tscafe"
+   },
+   {
+    "key": "futureCD",
+    "kind": "memory",
+    "title": [
+     "自己開燈的晚上",
+     "She Turns on the Light"
+    ],
+    "day": 225,
+    "spread": 14,
+    "lines": [
+     [
+      "tsseller",
+      "happy",
+      "我們在一起又過了一年。今天我想自己開那盞燈。",
+      "Another year together. Today I'd like to turn that light on myself."
+     ],
+     [
+      "tskeeper",
+      "shy",
+      "妳挑哪一排，我就坐哪一排。手借我牽一下？",
+      "I'll sit wherever you choose. Can I hold your hand?"
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "keepsake",
+    "kind": "memory",
+    "title": [
+     "並排的銀線名字",
+     "Two Names in Silver"
+    ],
+    "day": 247,
+    "spread": 19,
+    "lines": [
+     [
+      "tschef",
+      "happy",
+      "銀線唱片套掛好了。從這裡看，像一張小小的戲院招牌。",
+      "I hung our silver record sleeve. It looks like a tiny theater marquee."
+     ],
+     [
+      "tsvendor",
+      "shy",
+      "底下兩個名字永遠並排。那是我跟妳結婚時唯一的要求。",
+      "Both names side by side forever. My one request on our wedding day."
+     ]
+    ],
+    "actor": "tsvendor",
+    "item": [
+     "銀線唱片套",
+     "Silver-stitched sleeve"
+    ]
+   },
+   {
+    "key": "sick",
+    "kind": "sick",
+    "title": [
+     "替班的洋蔥",
+     "Stand-in onions"
+    ],
+    "day": 268,
+    "spread": 21,
+    "lines": [
+     [
+      "tscook",
+      "worried",
+      "切洋蔥都聞不出味道。我今天得在家休息。",
+      "I can’t smell onions. I need a day in bed."
+     ],
+     [
+      "tsseller",
+      "calm",
+      "我下戲帶湯回來。別再偷偷改菜單了。",
+      "I’ll bring soup after the show. Stop editing the menu."
+     ]
+    ],
+    "actor": "tscook",
+    "off": true
+   },
+   {
+    "key": "cg",
+    "kind": "friend",
+    "title": [
+     "幕布背後",
+     "Behind the curtain"
+    ],
+    "day": 298,
+    "spread": 35,
+    "lines": [
+     [
+      "tsseller",
+      "shy",
+      "妳縫的那顆星星掉了，我可以留著嗎？",
+      "Can I keep the star that fell off your costume?"
+     ],
+     [
+      "tshost",
+      "happy",
+      "好啊。下次一起看戲，咱們坐在最後一排。",
+      "Of course. Let’s take the back row together next time."
+     ]
+    ]
+   },
+   {
+    "key": "da",
+    "kind": "friend",
+    "title": [
+     "沒有掌聲的魔術",
+     "A private trick"
+    ],
+    "day": 344,
+    "spread": 42,
+    "lines": [
+     [
+      "tskeeper",
+      "surprised",
+      "你這張唱片怎麼有兩面一模一樣？",
+      "Why does this record have two identical sides?"
+     ],
+     [
+      "tsvendor",
+      "shy",
+      "我也想問你。是誰把硬幣變進封套裡的？",
+      "I was going to ask you. Who made that coin appear in the sleeve?"
+     ]
+    ],
+    "meet": "tsgrill"
+   },
+   {
+    "key": "open",
+    "kind": "open",
+    "title": [
+     "散場以後開張",
+     "Open after curtain call"
+    ],
+    "day": 393,
+    "spread": 74,
+    "lines": [
+     [
+      "tscook",
+      "happy",
+      "散場漢堡的夜班我包下了。新店叫『再來一幕』。",
+      "I leased the night shift at the grill. I’m calling it Encore."
+     ],
+     [
+      "tsbaker",
+      "surprised",
+      "好，我的最後一壺咖啡，今晚送到你的店裡。",
+      "My last pot of coffee is coming to your place tonight."
+     ]
+    ],
+    "actor": "tscook",
+    "role": [
+     "夜班餐廳店主",
+     "Night café owner"
+    ],
+    "job": "tsgrill",
+    "meet": "tscafe",
+    "path": 1,
+    "greet": [
+     "歡迎來到「再來一幕」。甜點要等你喊安可才上喔。",
+     "Welcome to One More Act. Dessert only comes out if you call for an encore."
+    ]
+   },
+   {
+    "key": "anniversary",
+    "kind": "memory",
+    "title": [
+     "走廊的小燈",
+     "The hallway lamp"
+    ],
+    "day": 478,
+    "spread": 94,
+    "lines": [
+     [
+      "tschef",
+      "calm",
+      "你每次回家都把燈開了又關，關了又開。",
+      "You flick the hall light twice every night."
+     ],
+     [
+      "tsvendor",
+      "happy",
+      "妳說過，開演前的兩次閃燈是最好聽的情歌。",
+      "You told me the two flashes before a show were your favorite love song."
+     ]
+    ]
+   },
+   {
+    "key": "leave",
+    "kind": "leave",
+    "title": [
+     "唱針休息一天",
+     "Give the Needle a Rest"
+    ],
+    "day": 572,
+    "spread": 10,
+    "lines": [
+     [
+      "tsvendor",
+      "happy",
+      "今天我休假，沒帶一張唱片。街上原來有這麼多種鼓聲。",
+      "Day off. Not a record on me. Listen to all the drums on this street."
+     ],
+     [
+      "tschef",
+      "happy",
+      "左邊是送貨的，右邊是修路的。中間那個，是你在打拍子。",
+      "Deliveries on the left, roadwork on the right. That beat in the middle is you."
+     ]
+    ],
+    "actor": "tsvendor",
+    "off": true
+   },
+   {
+    "key": "years",
+    "kind": "visit",
+    "title": [
+     "星期三的空位",
+     "An empty seat"
+    ],
+    "day": 587,
+    "spread": 70,
+    "lines": [
+     [
+      "tsseller",
+      "shy",
+      "今天空了一個位子，魔術師沒有來。",
+      "There’s one empty seat. The magician didn’t come."
+     ],
+     [
+      "tskeeper",
+      "calm",
+      "我在台下幫孩子把兔子找回來。下半場趕上了。",
+      "I was helping a kid find his rabbit. Made it for act two."
+     ]
+    ],
+    "meet": "tscafe",
+    "request": [
+     "魔術師今天沒來，我替他留了一個位子。今晚陪我去問問劇場管理員發生了什麼吧。",
+     "The magician missed his show, and I kept his seat open. Come ask the theater keeper what happened with me tonight."
+    ],
+    "favor": {
+     "mode": "order",
+     "prompt": [
+      "幫劇場找回下半場的魔術師。",
+      "Help the theater bring the magician back for the second half."
+     ],
+     "tiles": [
+      [
+       "找回孩子的兔子",
+       "Find the child’s rabbit"
+      ],
+      [
+       "保留舞台座位",
+       "Keep the stage seat"
+      ],
+      [
+       "通知後台",
+       "Tell backstage"
+      ],
+      [
+       "收掉道具箱",
+       "Pack the prop box"
+      ]
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ]
+    }
+   },
+   {
+    "key": "newStart",
+    "kind": "visit",
+    "title": [
+     "只演給一雙眼睛",
+     "An Audience of One"
+    ],
+    "day": 723,
+    "spread": 41,
+    "lines": [
+     [
+      "tsseller",
+      "shy",
+      "奧茲，咱們就當朋友吧。我想跟你做一齣不用燈的掌上戲。",
+      "Oz, let’s stay friends. Help me put on a little hand puppet show without lights?"
+     ],
+     [
+      "tskeeper",
+      "happy",
+      "好。第一排只夠坐一個孩子。每個孩子都能挑一次結局。",
+      "Yes. Just one child in the front row. Each gets to pick an ending."
+     ]
+    ],
+    "path": 0,
+    "meet": "tscafe"
+   },
+   {
+    "key": "slow",
+    "kind": "marry",
+    "title": [
+     "狐狸交出戒指",
+     "The Fox and the Ring"
+    ],
+    "day": 723,
+    "spread": 41,
+    "lines": [
+     [
+      "tsseller",
+      "shy",
+      "五年前躲在後排的那個人，今天想站在你旁邊。結婚好嗎？",
+      "Five years ago I hid in the back row. Today I want to stand beside you. Marry me?"
+     ],
+     [
+      "tskeeper",
+      "surprised",
+      "我願意。狐狸，戒指交出來。這回不用變了。",
+      "I will. Fox, hand over the ring. No tricks this time."
+     ]
+    ],
+    "path": 1,
+    "meet": "tsgrill"
+   },
+   {
+    "key": "secondHome",
+    "kind": "move",
+    "title": [
+     "換屋的戲法",
+     "A moving trick"
+    ],
+    "day": 788,
+    "spread": 24,
+    "lines": [
+     [
+      "tskeeper",
+      "happy",
+      "我搬來只帶了一個箱子。妳猜裡面有幾隻兔子？",
+      "I moved in with one trunk. Guess how many rabbits are inside."
+     ],
+     [
+      "tsseller",
+      "shy",
+      "一隻都沒有。全在窗邊等你，跟我一樣。",
+      "None. They’re all by the window waiting for you, just like me."
+     ]
+    ],
+    "actor": "tskeeper",
+    "path": 1,
+    "home": "tsloft",
+    "item": [
+     "窗邊的魔術箱",
+     "A magician’s trunk"
+    ]
+   },
+   {
+    "key": "feast8",
+    "kind": "visit",
+    "title": [
+     "港燈節的空白面",
+     "The Silent Side"
+    ],
+    "day": 945,
+    "spread": 1,
+    "lines": [
+     [
+      "tsvendor",
+      "calm",
+      "今晚港燈節，劇場門口這盞燈每亮一下，我就把唱針抬起來。",
+      "For Harbor Winter Lights I’ll lift the needle each time the stage door lamp glows."
+     ],
+     [
+      "tschef",
+      "shy",
+      "那幾秒留給我。我想聽聽百老匯在空拍裡唱什麼。",
+      "Leave me those few seconds. I want to hear what Broadway sings between beats."
+     ]
+    ],
+    "meet": "tsgrill"
+   },
+   {
+    "key": "feast9",
+    "kind": "visit",
+    "title": [
+     "空拍裡的口哨",
+     "A Whistle in the Rest"
+    ],
+    "day": 1065,
+    "spread": 1,
+    "lines": [
+     [
+      "tsvendor",
+      "worried",
+      "去年燈一亮，就有人吹口哨。我翻遍唱片都沒找到那支曲子。",
+      "Someone whistled when the lamp lit last winter. I’ve searched every record for it."
+     ],
+     [
+      "tschef",
+      "happy",
+      "去問搬景的師傅吧。他剛剛經過，吹了下半段。",
+      "Ask the stagehand. He just walked by whistling the second half."
+     ]
+    ],
+    "meet": "tscafe",
+    "request": [
+     "去年開燈那聲口哨我找了一整年。今晚廚師說可能認得那首曲子，來幫我們把下半段聽完吧。",
+     "I’ve looked for the tune someone whistled at last year’s lighting all year. The chef may know it. Come help us hear the rest tonight."
+    ],
+    "favor": {
+     "mode": "route",
+     "prompt": [
+      "從搬景後台追上口哨的下半段。",
+      "Follow the rest of the whistle tune through backstage."
+     ],
+     "tiles": [
+      [
+       "唱片行",
+       "Record shop"
+      ],
+      [
+       "路口",
+       "Crosswalk"
+      ],
+      [
+       "劇院",
+       "Theater"
+      ],
+      [
+       "封街",
+       "Closed"
+      ],
+      [
+       "轉角",
+       "Corner"
+      ],
+      [
+       "側門",
+       "Side door"
+      ],
+      [
+       "後台",
+       "Backstage"
+      ],
+      [
+       "布景間",
+       "Set room"
+      ],
+      [
+       "師傅",
+       "Stagehand"
+      ]
+     ],
+     "open": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "start": 0,
+     "goal": 8
+    }
+   },
+   {
+    "key": "feast10",
+    "kind": "visit",
+    "title": [
+     "安可留給後台",
+     "Encore for the Crew"
+    ],
+    "day": 1185,
+    "spread": 1,
+    "lines": [
+     [
+      "tsvendor",
+      "calm",
+      "這回我連唱片都沒帶。港燈一亮，整條街都在等他。",
+      "I left the records home. The harbor lights are on and the whole street’s waiting for him."
+     ],
+     [
+      "tschef",
+      "happy",
+      "噓，他把口哨分給了六個劇院。聽，下一句從對街傳過來了。",
+      "Shh. He split the tune among six theaters. Hear the next line from across the street?"
+     ]
+    ],
+    "meet": "tsgrill"
+   }
+  ]
+ },
+ "brooklyn": {
+  "cast": [
+   "bkseller",
+   "bkbaker",
+   "bkvendor",
+   "bkhost",
+   "bkcook",
+   "bkchef",
+   "bkkeeper"
+  ],
+  "events": [
+   {
+    "key": "ab",
+    "kind": "friend",
+    "title": [
+     "過橋換手捧花",
+     "Trading Places"
+    ],
+    "day": 9,
+    "spread": 6,
+    "lines": [
+     [
+      "bkbaker",
+      "calm",
+      "我去拿花，正好也要過橋。今天一起走？",
+      "I'm crossing the bridge for flowers. Walk with me?"
+     ],
+     [
+      "bkseller",
+      "shy",
+      "好。你推車，我捧花。下次換過來。",
+      "Sure. You push the bike, I'll carry the flowers. Next time we switch."
+     ]
+    ],
+    "meet": "bkgrill",
+    "request": [
+     "花和推車要一起過橋，兩個人都不肯空手。今晚在餐館，我想請你聽聽我們的辦法。",
+     "The flowers and cart need to cross together. Come hear our plan at the diner tonight."
+    ],
+    "favor": {
+     "mode": "search",
+     "prompt": [
+      "過橋前找出花束與手推車。",
+      "Find the bouquet and pushcart before crossing the bridge."
+     ],
+     "tiles": [
+      [
+       "唱片",
+       "Record"
+      ],
+      [
+       "花束",
+       "Bouquet"
+      ],
+      [
+       "陶杯",
+       "Clay cup"
+      ],
+      [
+       "圍裙",
+       "Apron"
+      ],
+      [
+       "手推車",
+       "Pushcart"
+      ],
+      [
+       "雨衣",
+       "Raincoat"
+      ]
+     ],
+     "answer": [
+      1,
+      4
+     ]
+    }
+   },
+   {
+    "key": "ef",
+    "kind": "friend",
+    "title": [
+     "軌道下半張披薩",
+     "Half a Pizza"
+    ],
+    "day": 15,
+    "spread": 4,
+    "lines": [
+     [
+      "bkcook",
+      "worried",
+      "我在高架橋底下撿到半個披薩。妳家的？",
+      "I found half a pizza under the tracks. Yours?"
+     ],
+     [
+      "bkchef",
+      "shy",
+      "嗯。明天陪我練拋餅好嗎？帶頂帽子。",
+      "Yes. Help me practice tossing dough tomorrow? Wear a hat."
+     ]
+    ]
+   },
+   {
+    "key": "cd",
+    "kind": "friend",
+    "title": [
+     "裂痕裡的高音",
+     "A Bright Note in a Crack"
+    ],
+    "day": 19,
+    "spread": 5,
+    "lines": [
+     [
+      "bkhost",
+      "happy",
+      "錄音少一聲清脆的。你這排杯子能借我敲敲嗎？",
+      "My song needs a bright note. Can I tap these cups?"
+     ],
+     [
+      "bkvendor",
+      "surprised",
+      "這排都是裂的！妳喜歡？那我把整箱帶來。",
+      "Those are the cracked ones! You like them? I'll bring the box."
+     ]
+    ],
+    "meet": "bkgrill"
+   },
+   {
+    "key": "ga",
+    "kind": "friend",
+    "title": [
+     "一段一段印的橋",
+     "A Bridge in Stages"
+    ],
+    "day": 24,
+    "spread": 5,
+    "lines": [
+     [
+      "bkkeeper",
+      "calm",
+      "我印了一張過橋地圖。幫我試騎一段？",
+      "I printed a bridge map. Ride a stretch to test it?"
+     ],
+     [
+      "bkseller",
+      "happy",
+      "我敢騎到哪裡就畫到哪裡。以後咱們每週補一段。",
+      "Draw as far as I can ride. We'll add a stretch each week."
+     ]
+    ],
+    "meet": "bkcafe"
+   },
+   {
+    "key": "dateAB",
+    "kind": "date",
+    "title": [
+     "幸好今天買了花",
+     "Flowers for Once"
+    ],
+    "day": 55,
+    "spread": 7,
+    "lines": [
+     [
+      "bkseller",
+      "shy",
+      "今天走到這兒就好。剩下的時間，想跟你約會。",
+      "That's far enough today. I'd like to spend the rest on a date with you."
+     ],
+     [
+      "bkbaker",
+      "surprised",
+      "那我手裡這束……好險今天買的是花！",
+      "Then this bouquet… Thank goodness I skipped the garlic today!"
+     ]
+    ],
+    "meet": "bkgrill"
+   },
+   {
+    "key": "promotion",
+    "kind": "memory",
+    "title": [
+     "等磚頭變白",
+     "When the Brick Goes White"
+    ],
+    "day": 63,
+    "spread": 6,
+    "lines": [
+     [
+      "bkcook",
+      "calm",
+      "想試著顧磚窯。烤漢堡練的眼力，能派上用場嗎？",
+      "Could I try tending the brick oven? I've got an eye for heat from the grill."
+     ],
+     [
+      "bkchef",
+      "happy",
+      "來。這塊磚頭變白，就輪到妳出手了。",
+      "Come on over. When this brick turns white, you're up."
+     ]
+    ]
+   },
+   {
+    "key": "dateCD",
+    "kind": "date",
+    "title": [
+     "兩個把手的約會",
+     "One Mug, Two Handles"
+    ],
+    "day": 70,
+    "spread": 8,
+    "lines": [
+     [
+      "bkvendor",
+      "shy",
+      "我捏了一只有兩個把手的杯子。想約妳試喝。",
+      "I made a mug with two handles. Can I take you out to try it?"
+     ],
+     [
+      "bkhost",
+      "happy",
+      "我們第一次約會就要靠這麼近啊？",
+      "That close on our first date?"
+     ]
+    ],
+    "meet": "bkgrill"
+   },
+   {
+    "key": "career",
+    "kind": "career",
+    "title": [
+     "第一爐的老朋友",
+     "First Batch, Old Friends"
+    ],
+    "day": 80,
+    "spread": 9,
+    "lines": [
+     [
+      "bkchef",
+      "surprised",
+      "琪拉改行顧爐了。第一爐就把整條街的狗都引來啦！",
+      "Kira's our new oven tender. Every dog on the block came for her first batch!"
+     ],
+     [
+      "bkcook",
+      "happy",
+      "那我得去門外擺碗水。老朋友都到齊了。",
+      "I'd better put out water. All my old friends are here."
+     ]
+    ],
+    "job": "bkfood",
+    "actor": "bkcook",
+    "role": [
+     "磚窯烤爐師",
+     "Brick oven tender"
+    ],
+    "greet": [
+     "爐火剛好，門口那幾隻狗都坐好了。牠們比我還準。",
+     "The oven’s just right. Even the dogs are sitting by the door. Better timers than me."
+    ]
+   },
+   {
+    "key": "waitAB",
+    "kind": "memory",
+    "title": [
+     "求婚慢慢走",
+     "No Hurry on the Bridge"
+    ],
+    "day": 92,
+    "spread": 7,
+    "lines": [
+     [
+      "bkseller",
+      "worried",
+      "求婚的事，容我慢一點走好嗎？",
+      "About that proposal… can I take this stretch slowly?"
+     ],
+     [
+      "bkbaker",
+      "calm",
+      "好。橋上妳愛停在哪兒，我就在哪兒陪妳。",
+      "Yes. Wherever you stop on that bridge, I'll stop with you."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "split",
+    "kind": "split",
+    "title": [
+     "沒拆封的心事",
+     "Still in Its Sleeve"
+    ],
+    "day": 102,
+    "spread": 9,
+    "lines": [
+     [
+      "bkhost",
+      "sad",
+      "你把我的唱片留在櫥窗裡，可是你從來沒拆開過。",
+      "You keep my record in your window. You've never once opened it."
+     ],
+     [
+      "bkvendor",
+      "sad",
+      "我太怕弄壞妳珍惜的東西。連分手都要妳先開口。",
+      "I was afraid to spoil anything you loved. Even now you had to say goodbye first."
+     ]
+    ],
+    "path": 0,
+    "meet": "bkcafe"
+   },
+   {
+    "key": "stayCD",
+    "kind": "memory",
+    "title": [
+     "一起拆封的晚上",
+     "Breaking the Seal"
+    ],
+    "day": 102,
+    "spread": 9,
+    "lines": [
+     [
+      "bkhost",
+      "worried",
+      "你到底喜不喜歡我的歌？那張唱片還封著呢。",
+      "Do you even like my songs? That record's still sealed."
+     ],
+     [
+      "bkvendor",
+      "shy",
+      "怕磨花了。今晚約會，妳陪我拆好不好？",
+      "I was scared of scratching it. Open it with me on our date tonight?"
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "wedding0",
+    "kind": "marry",
+    "title": [
+     "橋頂那一聲老公",
+     "Husband at the Summit"
+    ],
+    "day": 115,
+    "spread": 10,
+    "lines": [
+     [
+      "bkbaker",
+      "happy",
+      "結婚證書在妳的車籃裡。回去要走哪條路？",
+      "Our marriage certificate's in your basket. Which way home?"
+     ],
+     [
+      "bkseller",
+      "shy",
+      "過橋吧。今天我想在最高的地方喊一聲老公。",
+      "Over the bridge. I want to call you my husband at the very top."
+     ]
+    ],
+    "path": 0,
+    "meet": "bkcafe"
+   },
+   {
+    "key": "move0",
+    "kind": "move",
+    "title": [
+     "一輪子的鑰匙",
+     "A Wheel of Keys"
+    ],
+    "day": 126,
+    "spread": 8,
+    "lines": [
+     [
+      "bkseller",
+      "surprised",
+      "我剛把單車搬進來，輪子怎麼一轉就響？",
+      "I just moved my bike in. Why does it chime when I turn the wheel?"
+     ],
+     [
+      "bkbaker",
+      "happy",
+      "每根輻條綁了一把鑰匙。請找出咱家的。",
+      "A key on every spoke. Find the one to our place."
+     ]
+    ],
+    "actor": "bkseller",
+    "home": "bkhome",
+    "path": 0
+   },
+   {
+    "key": "winter",
+    "kind": "memory",
+    "title": [
+     "只印兩張的地圖",
+     "An Edition of Two"
+    ],
+    "day": 136,
+    "spread": 8,
+    "lines": [
+     [
+      "bkkeeper",
+      "happy",
+      "慶祝妳過橋全程騎完！這版地圖只印兩張。",
+      "You rode the whole bridge! Just two copies of this map to celebrate."
+     ],
+     [
+      "bkseller",
+      "shy",
+      "你留一張。我要把另一張墊在車籃裡，天天帶著。",
+      "Keep one. I'll line my basket with the other and take it everywhere."
+     ]
+    ]
+   },
+   {
+    "key": "wedding1",
+    "kind": "marry",
+    "title": [
+     "橋頂那一聲老公",
+     "Husband at the Summit"
+    ],
+    "day": 154,
+    "spread": 13,
+    "lines": [
+     [
+      "bkbaker",
+      "happy",
+      "結婚證書在妳的車籃裡。回去要走哪條路？",
+      "Our marriage certificate's in your basket. Which way home?"
+     ],
+     [
+      "bkseller",
+      "shy",
+      "過橋吧。今天我想在最高的地方喊一聲老公。",
+      "Over the bridge. I want to call you my husband at the very top."
+     ]
+    ],
+    "path": 1,
+    "meet": "bkgrill"
+   },
+   {
+    "key": "move1",
+    "kind": "move",
+    "title": [
+     "一輪子的鑰匙",
+     "A Wheel of Keys"
+    ],
+    "day": 169,
+    "spread": 7,
+    "lines": [
+     [
+      "bkseller",
+      "surprised",
+      "我剛把單車搬進來，輪子怎麼一轉就響？",
+      "I just moved my bike in. Why does it chime when I turn the wheel?"
+     ],
+     [
+      "bkbaker",
+      "happy",
+      "每根輻條綁了一把鑰匙。請找出咱家的。",
+      "A key on every spoke. Find the one to our place."
+     ]
+    ],
+    "actor": "bkseller",
+    "home": "bkhome",
+    "path": 1
+   },
+   {
+    "key": "after",
+    "kind": "reconnect",
+    "title": [
+     "片尾的噴嚏聲",
+     "A Sneeze in the Credits"
+    ],
+    "day": 182,
+    "spread": 14,
+    "lines": [
+     [
+      "bkvendor",
+      "shy",
+      "那張唱片我聽了。第三首，中間是我的杯子嗎？",
+      "I played the record. Is that my cup halfway through track three?"
+     ],
+     [
+      "bkhost",
+      "happy",
+      "嗯。老朋友，片尾還有你打噴嚏的聲音。",
+      "Yes. Your sneeze made the credits too, old friend."
+     ]
+    ],
+    "path": 0,
+    "meet": "bkgrill"
+   },
+   {
+    "key": "futureCD",
+    "kind": "memory",
+    "title": [
+     "剛好跳錯的那一步",
+     "Where the Needle Skips"
+    ],
+    "day": 182,
+    "spread": 14,
+    "lines": [
+     [
+      "bkvendor",
+      "happy",
+      "妳聽，去年拆的那張，現在唱到這裡會跳針。",
+      "Hear that skip? It's the record we opened last year."
+     ],
+     [
+      "bkhost",
+      "shy",
+      "我們跳舞剛好都在這裡踩錯腳。留著吧。",
+      "That's where we both miss a step when we dance. Let's keep it."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "keepsake",
+    "kind": "memory",
+    "title": [
+     "最高處那片麵包",
+     "A Slice from the Top"
+    ],
+    "day": 204,
+    "spread": 19,
+    "lines": [
+     [
+      "bkbaker",
+      "happy",
+      "這座小橋是婚禮的蛋糕架，現在拿來放麵包。",
+      "This little bridge held our wedding cake. Now it holds bread."
+     ],
+     [
+      "bkseller",
+      "happy",
+      "給我留一片最上面的。每天都能再騎到頂一次。",
+      "Save me a slice from the top. I get to ride up there every morning."
+     ]
+    ],
+    "actor": "bkseller",
+    "item": [
+     "橋形麵包架",
+     "Bridge-shaped bread rack"
+    ]
+   },
+   {
+    "key": "sick",
+    "kind": "sick",
+    "title": [
+     "不插電的早晨",
+     "Unplugged morning"
+    ],
+    "day": 225,
+    "spread": 21,
+    "lines": [
+     [
+      "bkcook",
+      "worried",
+      "我的耳朵嗡嗡響，醫生叫我避開烤爐的轟鳴。",
+      "My ears ring. I’ve been told to stay away from the roar of the oven."
+     ],
+     [
+      "bkvendor",
+      "calm",
+      "我替妳看火。麵團醒了我就敲敲窗。",
+      "I’ll watch the heat. When the dough wakes I’ll tap your window."
+     ]
+    ],
+    "actor": "bkcook",
+    "off": true
+   },
+   {
+    "key": "cg",
+    "kind": "friend",
+    "title": [
+     "陶土上的橋影",
+     "The bridge in clay"
+    ],
+    "day": 255,
+    "spread": 35,
+    "lines": [
+     [
+      "bkvendor",
+      "shy",
+      "把你描的影子借我，想在陶杯上留一座橋。",
+      "May I borrow your sketch of a shadow for a cup?"
+     ],
+     [
+      "bkkeeper",
+      "happy",
+      "杯子給我留一個。我們以後一起去橋下畫。",
+      "Save one for me. Let’s sketch under the bridge together."
+     ]
+    ],
+    "meet": "bkgrill"
+   },
+   {
+    "key": "da",
+    "kind": "friend",
+    "title": [
+     "一張不用錢的票",
+     "Free admission"
+    ],
+    "day": 301,
+    "spread": 42,
+    "lines": [
+     [
+      "bkhost",
+      "surprised",
+      "妳把我的唱片綁在單車上，敢騎過橋嗎？",
+      "Would you ride over the bridge with my record on your bike?"
+     ],
+     [
+      "bkseller",
+      "shy",
+      "我還帶了妳的海報。演出前一站一站貼過去。",
+      "And your poster. I’ll put them up stop by stop before your show."
+     ]
+    ],
+    "meet": "bkcafe"
+   },
+   {
+    "key": "open",
+    "kind": "open",
+    "title": [
+     "零點的烤箱",
+     "Midnight oven"
+    ],
+    "day": 350,
+    "spread": 74,
+    "lines": [
+     [
+      "bkcook",
+      "happy",
+      "我在高架橋下開了夜間廚房，凌晨照樣有熱飯。",
+      "My night kitchen under the tracks is open. Hot meals even at midnight."
+     ],
+     [
+      "bkchef",
+      "surprised",
+      "我來訂第一桌，給收工的樂手留個位置。",
+      "I’ll book the first table for the band after their set."
+     ]
+    ],
+    "actor": "bkcook",
+    "role": [
+     "夜間廚房店主",
+     "Night kitchen owner"
+    ],
+    "job": "bkgrill",
+    "path": 0,
+    "greet": [
+     "等下一班車經過，桌上的湯匙就會打拍子。要不要坐窗邊？",
+     "The next train will set the spoons tapping. Want a seat by the window?"
+    ]
+   },
+   {
+    "key": "anniversary",
+    "kind": "memory",
+    "title": [
+     "一公里的麵包",
+     "A mile of bread"
+    ],
+    "day": 435,
+    "spread": 94,
+    "lines": [
+     [
+      "bkbaker",
+      "calm",
+      "妳偷偷藏在車籃的花，全都壓在我的食譜裡了。",
+      "I pressed every flower you hid in my basket into my cookbook."
+     ],
+     [
+      "bkseller",
+      "happy",
+      "翻到求婚那一頁了嗎？那天我騎錯三條街。",
+      "Found the proposal page? I got lost three times that day."
+     ]
+    ]
+   },
+   {
+    "key": "leave",
+    "kind": "leave",
+    "title": [
+     "今天過橋用走的",
+     "Across on Foot"
+    ],
+    "day": 529,
+    "spread": 10,
+    "lines": [
+     [
+      "bkseller",
+      "happy",
+      "今天單車房排我休假。我想空著雙手走一趟橋。",
+      "I’m off at the bike shop today. I want to cross the bridge empty-handed."
+     ],
+     [
+      "bkbaker",
+      "happy",
+      "花我放進背包了。妳要是想牽手，我剛好也空著。",
+      "I put the flowers in my backpack. My hands are free too, if you want one."
+     ]
+    ],
+    "actor": "bkseller",
+    "off": true
+   },
+   {
+    "key": "years",
+    "kind": "visit",
+    "title": [
+     "唱片裡的陶杯",
+     "A cup on vinyl"
+    ],
+    "day": 544,
+    "spread": 70,
+    "lines": [
+     [
+      "bkvendor",
+      "shy",
+      "我在妳的新歌裡聽見了，湯匙敲杯子的聲音。",
+      "I heard it in your new song. A spoon tapping a cup."
+     ],
+     [
+      "bkhost",
+      "calm",
+      "那是你拉坯時哼的節拍。我一直記得。",
+      "It’s the rhythm you used to hum at the wheel. I remembered."
+     ]
+    ],
+    "meet": "bkgrill",
+    "request": [
+     "我在新唱片裡聽見陶杯的聲音，歌手卻說那是我的節拍。今晚陪我去問她怎麼錄進去的。",
+     "I heard my clay cup on the new record, but the singer says it’s my rhythm. Come ask her how she recorded it with me tonight."
+    ],
+    "favor": {
+     "mode": "order",
+     "prompt": [
+      "把陶杯的節拍帶進錄音裡。",
+      "Bring the clay cup’s beat into the recording."
+     ],
+     "tiles": [
+      [
+       "敲一下陶杯",
+       "Tap the clay cup"
+      ],
+      [
+       "先記下拉坯節拍",
+       "Write down the pottery beat"
+      ],
+      [
+       "錄下歌手的回聲",
+       "Record the singer’s echo"
+      ],
+      [
+       "關掉唱機",
+       "Switch off the player"
+      ]
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ]
+    }
+   },
+   {
+    "key": "newStart",
+    "kind": "visit",
+    "title": [
+     "摸得到的唱片",
+     "A Record You Can Touch"
+    ],
+    "day": 680,
+    "spread": 41,
+    "lines": [
+     [
+      "bkvendor",
+      "shy",
+      "露比，還是當朋友最自在。一起替聽不見的孩子做張唱片吧。",
+      "Ruby, I like us best as friends. Let’s make a record for deaf kids together."
+     ],
+     [
+      "bkhost",
+      "happy",
+      "好，節拍交給我。你把高低音捏在陶板上，讓手指也能跟著唱。",
+      "Yes. I’ll lay down the beat. Shape the notes in clay so fingers can sing along."
+     ]
+    ],
+    "path": 0,
+    "meet": "bkgrill"
+   },
+   {
+    "key": "slow",
+    "kind": "marry",
+    "title": [
+     "跳針那一拍",
+     "A Step at the Skip"
+    ],
+    "day": 680,
+    "spread": 41,
+    "lines": [
+     [
+      "bkvendor",
+      "shy",
+      "每次跳針妳都踩到我。我想一輩子都這樣。妳肯嫁給我嗎？",
+      "You step on my foot at every skip. I want a lifetime of that. Will you marry me?"
+     ],
+     [
+      "bkhost",
+      "surprised",
+      "我願意。婚禮第一支舞就放這張，誰都不許修。",
+      "I will. This record’s our first dance. Nobody gets to fix it."
+     ]
+    ],
+    "path": 1,
+    "meet": "bkcafe"
+   },
+   {
+    "key": "secondHome",
+    "kind": "move",
+    "title": [
+     "唱片旁的陶輪",
+     "The wheel next to the records"
+    ],
+    "day": 745,
+    "spread": 24,
+    "lines": [
+     [
+      "bkvendor",
+      "happy",
+      "搬來這裡以後，陶輪跟唱盤每天都一起轉。",
+      "Since I moved in, my wheel and your turntable start together."
+     ],
+     [
+      "bkhost",
+      "shy",
+      "小聲點。我正在錄我們第一次用這對杯子喝茶的聲音。",
+      "Shh. I’m recording the first time we sip tea from these cups."
+     ]
+    ],
+    "actor": "bkvendor",
+    "path": 1,
+    "home": "bkhome",
+    "item": [
+     "一對陶杯",
+     "Two clay mugs"
+    ]
+   },
+   {
+    "key": "feast8",
+    "kind": "visit",
+    "title": [
+     "跟著單車量桌巾",
+     "A Tablecloth on Tour"
+    ],
+    "day": 855,
+    "spread": 1,
+    "lines": [
+     [
+      "bkseller",
+      "happy",
+      "街坊節的長桌拐了兩個彎。我騎一圈，幫你量桌巾要多長。",
+      "The block party table turns two corners. I’ll bike around to measure the cloth."
+     ],
+     [
+      "bkbaker",
+      "calm",
+      "用這袋麵粉畫記號。回來時，我就知道麵包要烤到哪一家。",
+      "Mark it with this flour. Then I’ll know how far down the block the bread has to go."
+     ]
+    ],
+    "meet": "bkcafe"
+   },
+   {
+    "key": "feast9",
+    "kind": "visit",
+    "title": [
+     "白線多拐一個彎",
+     "An Extra Turn"
+    ],
+    "day": 975,
+    "spread": 1,
+    "lines": [
+     [
+      "bkseller",
+      "surprised",
+      "誰把去年那條麵粉線描成了白漆？還多畫了一個彎！",
+      "Who traced last spring’s flour line in white paint? They added a turn!"
+     ],
+     [
+      "bkbaker",
+      "happy",
+      "橋下修車的師傅。上次麵包送到他隔壁就沒了。",
+      "The mechanic under the bridge. Last time the bread ran out one door short of his."
+     ]
+    ],
+    "meet": "bkgrill",
+    "request": [
+     "送麵包那條白線被畫成了永久的，還多了一個彎。今晚陪我和麵包師去看看它通向哪裡。",
+     "Someone painted our flour delivery line permanently, with an extra turn. Come see where it leads with the baker and me tonight."
+    ],
+    "favor": {
+     "mode": "route",
+     "prompt": [
+      "沿麵粉白線找回多畫的那個彎。",
+      "Follow the painted flour line to its extra turn."
+     ],
+     "tiles": [
+      [
+       "麵包房",
+       "Bakery"
+      ],
+      [
+       "橋下",
+       "Under bridge"
+      ],
+      [
+       "修車攤",
+       "Bike repair"
+      ],
+      [
+       "封路",
+       "Closed"
+      ],
+      [
+       "白線",
+       "White line"
+      ],
+      [
+       "街角",
+       "Corner"
+      ],
+      [
+       "單車道",
+       "Bike lane"
+      ],
+      [
+       "河邊",
+       "Riverside"
+      ],
+      [
+       "新地址",
+       "New address"
+      ]
+     ],
+     "open": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "start": 0,
+     "goal": 8
+    }
+   },
+   {
+    "key": "feast10",
+    "kind": "visit",
+    "title": [
+     "送到河邊的果醬",
+     "Jam by the River"
+    ],
+    "day": 1095,
+    "spread": 1,
+    "lines": [
+     [
+      "bkseller",
+      "worried",
+      "沿著白線送到河邊，我的車籃怎麼比出發時還重？",
+      "I followed the line to the river. Why is my basket heavier than when I left?"
+     ],
+     [
+      "bkbaker",
+      "happy",
+      "每戶切一片，回送一罐果醬。下次得借台貨車過春日街坊節。",
+      "A slice for each house, a jar of jam in return. We’ll need a truck next spring."
+     ]
+    ],
+    "meet": "bkcafe"
+   }
+  ]
+ },
+ "queens": {
+  "cast": [
+   "qnseller",
+   "qnhost",
+   "qncook",
+   "qnvendor",
+   "qnbaker",
+   "qnchef",
+   "qnkeeper"
+  ],
+  "events": [
+   {
+    "key": "ab",
+    "kind": "friend",
+    "title": [
+     "補一個毛筆結局",
+     "An Ending in Ink"
+    ],
+    "day": 9,
+    "spread": 6,
+    "lines": [
+     [
+      "qnseller",
+      "surprised",
+      "這本童書最後一頁被撕了。有人拿毛筆補了結局。",
+      "The last page is gone. Someone brushed in a new ending."
+     ],
+     [
+      "qnhost",
+      "shy",
+      "我寫的。你願意念給我聽嗎？我想知道哪裡該換氣。",
+      "That was me. Read it to me? I want to hear where you take a breath."
+     ]
+    ],
+    "meet": "qncafe",
+    "request": [
+     "童書少了一頁，新的結局是用毛筆寫的。今晚在茶屋，能請你來聽我們念一遍嗎？",
+     "A children’s book lost its last page. We wrote another in ink. Come hear us read it tonight."
+    ],
+    "favor": {
+     "mode": "search",
+     "prompt": [
+      "找出童書被補上的一頁與毛筆。",
+      "Find the repaired storybook page and the brush."
+     ],
+     "tiles": [
+      [
+       "地鐵圖",
+       "Subway map"
+      ],
+      [
+       "茶杯",
+       "Teacup"
+      ],
+      [
+       "補頁",
+       "Repaired page"
+      ],
+      [
+       "菜單",
+       "Menu"
+      ],
+      [
+       "毛筆",
+       "Brush"
+      ],
+      [
+       "唱片",
+       "Record"
+      ]
+     ],
+     "answer": [
+      2,
+      4
+     ]
+    }
+   },
+   {
+    "key": "ef",
+    "kind": "friend",
+    "title": [
+     "蝦餃要幾分糖",
+     "How Sweet for Shrimp?"
+    ],
+    "day": 15,
+    "spread": 4,
+    "lines": [
+     [
+      "qnchef",
+      "worried",
+      "茶樓有人問，蝦餃要配幾分糖的茶？",
+      "Somebody asked how sweet the tea with shrimp dumplings should be."
+     ],
+     [
+      "qnbaker",
+      "happy",
+      "妳帶一籠過來。我們從無糖試起。",
+      "Bring a basket over. We'll start at zero sugar."
+     ]
+    ],
+    "meet": "qngrill"
+   },
+   {
+    "key": "cd",
+    "kind": "friend",
+    "title": [
+     "借麵館說一壺茶",
+     "Tea at the Noodle Shop"
+    ],
+    "day": 19,
+    "spread": 5,
+    "lines": [
+     [
+      "qnvendor",
+      "shy",
+      "陳師傅，我想借你的麵館，練習在人前講茶。",
+      "Chef Chen, could I practice talking about tea in your noodle shop?"
+     ],
+     [
+      "qncook",
+      "happy",
+      "先講給我聽。我這鍋水剛好還沒開。",
+      "Start with me. My pot's a long way from boiling."
+     ]
+    ],
+    "meet": "qncafe"
+   },
+   {
+    "key": "ga",
+    "kind": "friend",
+    "title": [
+     "燈籠裡的下一頁",
+     "The Lantern’s Next Page"
+    ],
+    "day": 24,
+    "spread": 5,
+    "lines": [
+     [
+      "qnkeeper",
+      "calm",
+      "燈籠糊到一半，發現裡頭的故事還沒讀完。",
+      "I was halfway through pasting this lantern. I haven't finished the story inside!"
+     ],
+     [
+      "qnseller",
+      "happy",
+      "明叔，我拿另一本來。你糊一頁，我念一頁。",
+      "I'll bring a second copy, Ming. You paste a page, I'll read one."
+     ]
+    ]
+   },
+   {
+    "key": "dateAB",
+    "kind": "date",
+    "title": [
+     "兩個字的約定",
+     "Two Characters"
+    ],
+    "day": 84,
+    "spread": 7,
+    "lines": [
+     [
+      "qnhost",
+      "shy",
+      "我替你留了兩個字。左邊是「約」，右邊是……",
+      "I saved you two characters. First comes the one for a promise, then…"
+     ],
+     [
+      "qnseller",
+      "surprised",
+      "「會」！今天就去約會吧。拜託別再考我了。",
+      "A meeting! A date! Let's go today. No more quizzes, please."
+     ]
+    ],
+    "meet": "qncafe"
+   },
+   {
+    "key": "promotion",
+    "kind": "memory",
+    "title": [
+     "閉眼聞三籠",
+     "Three Baskets, Eyes Shut"
+    ],
+    "day": 92,
+    "spread": 6,
+    "lines": [
+     [
+      "qnbaker",
+      "shy",
+      "我想從調珍奶改行做配茶師。茶樓肯讓我試嗎？",
+      "I'd like to pair tea with food after all these years making boba. Can I try?"
+     ],
+     [
+      "qnchef",
+      "calm",
+      "給妳三只蒸籠。先蒙上眼睛，聞聞哪一籠最甜。",
+      "Here are three baskets. Close your eyes. Which one smells sweetest?"
+     ]
+    ]
+   },
+   {
+    "key": "dateCD",
+    "kind": "date",
+    "title": [
+     "一碗只有一根麵",
+     "One Long Noodle"
+    ],
+    "day": 99,
+    "spread": 8,
+    "lines": [
+     [
+      "qncook",
+      "shy",
+      "秀蓮，今天給妳的麵，只有一根。我拉了很久。",
+      "Xiulian, your bowl has one noodle today. I pulled it for ages."
+     ],
+     [
+      "qnvendor",
+      "happy",
+      "頭回約會就吃這麼長一根麵，茶可得多泡幾壺。",
+      "A noodle that long on our first date? I'll brew several pots."
+     ]
+    ],
+    "meet": "qncafe"
+   },
+   {
+    "key": "career",
+    "kind": "career",
+    "title": [
+     "留給小葵的第六壺",
+     "The Sixth Pot for Kui"
+    ],
+    "day": 109,
+    "spread": 9,
+    "lines": [
+     [
+      "qnbaker",
+      "happy",
+      "金禾茶樓新任配茶師，給這一桌配了六壺！",
+      "First day pairing tea here and I chose six pots for one table!"
+     ],
+     [
+      "qnchef",
+      "shy",
+      "小葵，有一壺是妳的。我記得妳喜歡的甜度。",
+      "Kui, one's for you. I remembered how sweet you like it."
+     ]
+    ],
+    "job": "qnfood",
+    "actor": "qnbaker",
+    "role": [
+     "茶樓配茶師",
+     "Dim sum tea specialist"
+    ],
+    "meet": "qngrill",
+    "greet": [
+     "上一籠配茉莉，這籠試試普洱？先聞一下，再決定。",
+     "Jasmine went with the last basket. How about pu’er for this one? Smell it first."
+    ]
+   },
+   {
+    "key": "waitAB",
+    "kind": "memory",
+    "title": [
+     "喜帖之前的書籤",
+     "A Bookmark Comes First"
+    ],
+    "day": 121,
+    "spread": 7,
+    "lines": [
+     [
+      "qnhost",
+      "worried",
+      "大家都等我寫喜帖。我想等我們兩個都準備好。",
+      "Everyone's waiting for invitations. I want to wait till we're both ready."
+     ],
+     [
+      "qnseller",
+      "calm",
+      "好。今晚先寫張書籤，約好下次見面的日子。",
+      "Sure. Let's write our next date on a bookmark tonight."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "split",
+    "kind": "split",
+    "title": [
+     "等不到的店休日",
+     "No Days Off"
+    ],
+    "day": 131,
+    "spread": 9,
+    "lines": [
+     [
+      "qnvendor",
+      "worried",
+      "我想把茶莊交給徒弟。你連休息一天都捨不得。",
+      "I'm ready to hand my shop to my apprentice. You can't spare a day off."
+     ],
+     [
+      "qncook",
+      "sad",
+      "讓妳等我退休，太自私了。秀蓮，咱們分手吧。",
+      "It's selfish to ask you to wait till I retire. Let's part here, Xiulian."
+     ]
+    ],
+    "path": 0,
+    "meet": "qngrill"
+   },
+   {
+    "key": "stayCD",
+    "kind": "memory",
+    "title": [
+     "每週留半天",
+     "Half a Day Each Week"
+    ],
+    "day": 131,
+    "spread": 9,
+    "lines": [
+     [
+      "qnvendor",
+      "shy",
+      "我想把茶莊交給徒弟。你肯每週留一天陪我嗎？",
+      "I want my apprentice to take the shop. Could you save a day a week for me?"
+     ],
+     [
+      "qncook",
+      "calm",
+      "先從每週半天開始。咱們的約會，我寫進店休日曆。",
+      "Let's start with half a day a week. I'll mark our dates on the shop calendar."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "wedding0",
+    "kind": "marry",
+    "title": [
+     "七號線上的喜字",
+     "A Wedding on the 7"
+    ],
+    "day": 144,
+    "spread": 10,
+    "lines": [
+     [
+      "qnseller",
+      "happy",
+      "我們結婚那天，七號線上整車的人都替妳拿著喜字。",
+      "On our wedding day a whole car on the 7 held up your paper cutouts."
+     ],
+     [
+      "qnhost",
+      "shy",
+      "有個小孩拿反了。好在喜字顛倒過來也笑得出來。",
+      "One kid had his upside down. It still looked happy."
+     ]
+    ],
+    "path": 0,
+    "meet": "qngrill"
+   },
+   {
+    "key": "move0",
+    "kind": "move",
+    "title": [
+     "牆上還缺你的名字",
+     "Room for One More Name"
+    ],
+    "day": 155,
+    "spread": 8,
+    "lines": [
+     [
+      "qnseller",
+      "surprised",
+      "我把書搬進來了。牆上那一排字，是大家的名字？",
+      "The books are in. Are those all our names on the wall?"
+     ],
+     [
+      "qnhost",
+      "happy",
+      "還缺你的。這支筆我媽磨好了墨，等你半天啦。",
+      "Yours is missing. Mom ground the ink ages ago. Here's the brush."
+     ]
+    ],
+    "actor": "qnseller",
+    "home": "qnhome",
+    "path": 0
+   },
+   {
+    "key": "winter",
+    "kind": "memory",
+    "title": [
+     "一張椅子一盞燈",
+     "A Light at Every Seat"
+    ],
+    "day": 165,
+    "spread": 8,
+    "lines": [
+     [
+      "qnkeeper",
+      "happy",
+      "書屋第一次辦夜讀，我把每張椅子都點了盞小燈。",
+      "For your first reading night I lit a little lantern at every chair."
+     ],
+     [
+      "qnseller",
+      "shy",
+      "明叔，你那盞靠我近一點。翻頁的時候我想看你點頭。",
+      "Bring yours closer, Ming. I like seeing you nod when I turn the page."
+     ]
+    ]
+   },
+   {
+    "key": "wedding1",
+    "kind": "marry",
+    "title": [
+     "七號線上的喜字",
+     "A Wedding on the 7"
+    ],
+    "day": 183,
+    "spread": 13,
+    "lines": [
+     [
+      "qnseller",
+      "happy",
+      "我們結婚那天，七號線上整車的人都替妳拿著喜字。",
+      "On our wedding day a whole car on the 7 held up your paper cutouts."
+     ],
+     [
+      "qnhost",
+      "shy",
+      "有個小孩拿反了。好在喜字顛倒過來也笑得出來。",
+      "One kid had his upside down. It still looked happy."
+     ]
+    ],
+    "path": 1,
+    "meet": "qncafe"
+   },
+   {
+    "key": "move1",
+    "kind": "move",
+    "title": [
+     "牆上還缺你的名字",
+     "Room for One More Name"
+    ],
+    "day": 198,
+    "spread": 7,
+    "lines": [
+     [
+      "qnseller",
+      "surprised",
+      "我把書搬進來了。牆上那一排字，是大家的名字？",
+      "The books are in. Are those all our names on the wall?"
+     ],
+     [
+      "qnhost",
+      "happy",
+      "還缺你的。這支筆我媽磨好了墨，等你半天啦。",
+      "Yours is missing. Mom ground the ink ages ago. Here's the brush."
+     ]
+    ],
+    "actor": "qnseller",
+    "home": "qnhome",
+    "path": 1
+   },
+   {
+    "key": "after",
+    "kind": "reconnect",
+    "title": [
+     "冷泡茶的回禮",
+     "A Packet for a Bowl"
+    ],
+    "day": 211,
+    "spread": 14,
+    "lines": [
+     [
+      "qncook",
+      "shy",
+      "妳上次教的冷泡茶，客人很喜歡。今天這碗我請。",
+      "They love your cold brew at the shop. This bowl's on me."
+     ],
+     [
+      "qnvendor",
+      "happy",
+      "朋友不能白吃。我給你留了一包新茶。",
+      "Friends pay their way. I saved you a packet of the new tea."
+     ]
+    ],
+    "path": 0,
+    "meet": "qncafe"
+   },
+   {
+    "key": "futureCD",
+    "kind": "memory",
+    "title": [
+     "比招牌更大的約會",
+     "Bigger Than the Sign"
+    ],
+    "day": 211,
+    "spread": 14,
+    "lines": [
+     [
+      "qncook",
+      "surprised",
+      "去年答應妳半天，現在整條街都知道哪天別來吃麵。",
+      "I promised half a day last year. Now the whole block knows when we're closed."
+     ],
+     [
+      "qnvendor",
+      "happy",
+      "誰叫你把「陪秀蓮約會」幾個字寫得比招牌大。",
+      "You wrote “Out with Xiulian” bigger than the name of the shop!"
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "keepsake",
+    "kind": "memory",
+    "title": [
+     "兩行名字一方印",
+     "Two Rows, One Stamp"
+    ],
+    "day": 233,
+    "spread": 19,
+    "lines": [
+     [
+      "qnhost",
+      "calm",
+      "結婚那方藏書印，我刻了兩行。你的名字高一點。",
+      "I cut our wedding book stamp in two rows. Your name's higher."
+     ],
+     [
+      "qnseller",
+      "happy",
+      "因為我的書都堆到房頂了？來，第一本妳蓋。",
+      "Because my books reach the ceiling? Go on, you stamp the first one."
+     ]
+    ],
+    "actor": "qnseller",
+    "item": [
+     "雙人藏書印",
+     "Shared book stamp"
+    ]
+   },
+   {
+    "key": "sick",
+    "kind": "sick",
+    "title": [
+     "休一天的茶單",
+     "A day without tea"
+    ],
+    "day": 254,
+    "spread": 21,
+    "lines": [
+     [
+      "qnbaker",
+      "worried",
+      "感冒了，聞不到桂花。今天的茶單就拜託您了。",
+      "I can’t smell the osmanthus with this cold. Could you handle tea today?"
+     ],
+     [
+      "qncook",
+      "calm",
+      "我只寫了一行，回去睡覺。",
+      "I wrote one line. Go back to bed."
+     ]
+    ],
+    "actor": "qnbaker",
+    "off": true
+   },
+   {
+    "key": "cg",
+    "kind": "friend",
+    "title": [
+     "一本家常菜",
+     "A family cookbook"
+    ],
+    "day": 284,
+    "spread": 35,
+    "lines": [
+     [
+      "qncook",
+      "shy",
+      "老明，你教我把菜名寫好。我替你留碗麵。",
+      "Ming, teach me to write these dishes down and I’ll save you some noodles."
+     ],
+     [
+      "qnkeeper",
+      "happy",
+      "成交。明天見，老朋友。",
+      "Deal. See you tomorrow, my friend."
+     ]
+    ]
+   },
+   {
+    "key": "da",
+    "kind": "friend",
+    "title": [
+     "一本會香的書",
+     "A fragrant book"
+    ],
+    "day": 330,
+    "spread": 42,
+    "lines": [
+     [
+      "qnvendor",
+      "surprised",
+      "那盒茶是借你的。怎麼還我一本詩？",
+      "I lent you tea. Why did I get a book of poems back?"
+     ],
+     [
+      "qnseller",
+      "shy",
+      "翻開看看。哪一頁最香，我們就從那兒讀起。",
+      "Open it. We’ll start with the page that smells best."
+     ]
+    ],
+    "meet": "qngrill"
+   },
+   {
+    "key": "open",
+    "kind": "open",
+    "title": [
+     "自己的茶櫃",
+     "My own tea counter"
+    ],
+    "day": 379,
+    "spread": 74,
+    "lines": [
+     [
+      "qnbaker",
+      "happy",
+      "我把巷口的茶櫃租下來了，每天只賣三種茶。",
+      "I rented my own counter down the alley. Three teas a day."
+     ],
+     [
+      "qnchef",
+      "surprised",
+      "再加一壺免費的。留給背書包的孩子。",
+      "And one free pot. Leave it for the kids with schoolbags."
+     ]
+    ],
+    "actor": "qnbaker",
+    "role": [
+     "茶櫃老闆",
+     "Tea counter owner"
+    ],
+    "job": "qncafe",
+    "meet": "qncafe",
+    "greet": [
+     "茶櫃今天還是三罐。猜猜看，哪罐藏了桂花？",
+     "Three tea tins today, as usual. Guess which one has osmanthus in it."
+    ]
+   },
+   {
+    "key": "anniversary",
+    "kind": "memory",
+    "title": [
+     "合照之外",
+     "Outside the frame"
+    ],
+    "day": 464,
+    "spread": 94,
+    "lines": [
+     [
+      "qnhost",
+      "calm",
+      "你看，拍照那天的底片還有最後一格。",
+      "There’s one frame left on the roll from our wedding."
+     ],
+     [
+      "qnseller",
+      "happy",
+      "就拍現在吧。把晾在窗邊的襪子也拍進去。",
+      "Take it now. Get the socks drying by the window too."
+     ]
+    ]
+   },
+   {
+    "key": "leave",
+    "kind": "leave",
+    "title": [
+     "留白的一天",
+     "A Blank Day"
+    ],
+    "day": 558,
+    "spread": 10,
+    "lines": [
+     [
+      "qnseller",
+      "happy",
+      "今天書屋輪到我休假。日曆上這一格，妳怎麼一筆也沒寫？",
+      "It’s my day off at the bookshop. Why did you leave this square on the calendar blank?"
+     ],
+     [
+      "qnhost",
+      "happy",
+      "我留給你睡到自然醒。醒了想去哪兒，我再補上。",
+      "So you could sleep in. Tell me where you feel like going and I’ll fill it in."
+     ]
+    ],
+    "actor": "qnseller",
+    "off": true
+   },
+   {
+    "key": "years",
+    "kind": "retire",
+    "title": [
+     "收起最後一把勺",
+     "The last ladle"
+    ],
+    "day": 573,
+    "spread": 70,
+    "lines": [
+     [
+      "qncook",
+      "shy",
+      "今天正式退休。以後我只在茶莊教人認香料。",
+      "I retired today. I’ll only teach about spices at the tea shop now."
+     ],
+     [
+      "qnvendor",
+      "calm",
+      "我替你排好第一課了，學生是我。",
+      "I booked your first lesson. I’m the student."
+     ]
+    ],
+    "actor": "qncook",
+    "role": [
+     "退休香料講師",
+     "Retired chef and spice tutor"
+    ],
+    "job": "qnstore",
+    "meet": "qncafe",
+    "request": [
+     "我今天收起最後一把勺，明天就退休了。今晚和茶莊老闆來喝第一堂香料課的茶，好嗎？",
+     "I’m putting away my last spoon before retirement. Come have tea with the tea seller and me at the first spice lesson tonight."
+    ],
+    "favor": {
+     "mode": "order",
+     "prompt": [
+      "替退休後的第一堂香料課排好步驟。",
+      "Set up the first spice lesson after retirement."
+     ],
+     "tiles": [
+      [
+       "先聞八角",
+       "Smell the star anise"
+      ],
+      [
+       "收好最後一把勺",
+       "Put away the last spoon"
+      ],
+      [
+       "泡一壺茶",
+       "Brew a pot of tea"
+      ],
+      [
+       "繼續上班",
+       "Keep working"
+      ]
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ]
+    },
+    "greet": [
+     "退休真好，總算能花一個下午，慢慢教你聞八角。",
+     "I love retirement. Now I can spend all afternoon teaching you to smell star anise."
+    ]
+   },
+   {
+    "key": "newStart",
+    "kind": "date",
+    "title": [
+     "店休日以後",
+     "After Closing Days"
+    ],
+    "day": 709,
+    "spread": 41,
+    "lines": [
+     [
+      "qncook",
+      "shy",
+      "秀蓮，我終於退休了。妳肯再跟我約會嗎？這回日子妳挑。",
+      "Xiulian, I finally retired. Would you date me again? Pick any day you like."
+     ],
+     [
+      "qnvendor",
+      "happy",
+      "那就從今天開始。慢慢喝，我還有五年的話要跟你說。",
+      "Let’s start today. Sip slowly. I’ve got five years of things to tell you."
+     ]
+    ],
+    "path": 0,
+    "meet": "qncafe"
+   },
+   {
+    "key": "slow",
+    "kind": "visit",
+    "title": [
+     "兩人的第一本書",
+     "Our First Book"
+    ],
+    "day": 709,
+    "spread": 41,
+    "lines": [
+     [
+      "qncook",
+      "shy",
+      "約會簿寫滿五本了。下一本，咱倆把茶和麵的配方寫在一起吧？",
+      "Five date books full. Shall we put our tea and noodle recipes together in the next one?"
+     ],
+     [
+      "qnvendor",
+      "surprised",
+      "好。每次約會試一道，第一本印給我們當年那桌常客。",
+      "Yes. One recipe per date. The first copy goes to our old regulars."
+     ]
+    ],
+    "path": 1,
+    "meet": "qngrill"
+   },
+   {
+    "key": "feast8",
+    "kind": "visit",
+    "title": [
+     "七號線的扇子",
+     "Fans for the 7"
+    ],
+    "day": 885,
+    "spread": 1,
+    "lines": [
+     [
+      "qnseller",
+      "worried",
+      "夜市好熱，這疊印反的書目，能不能送給等七號線的人搧風？",
+      "Hot night at the market. Can we give these misprinted book lists to the line for the 7?"
+     ],
+     [
+      "qnhost",
+      "shy",
+      "等一下。空白那面，我替每個人寫一個想念的地名。",
+      "Wait. On the blank side I’ll write the name of a place each person misses."
+     ]
+    ],
+    "meet": "qncafe"
+   },
+   {
+    "key": "feast9",
+    "kind": "visit",
+    "title": [
+     "帶路的那一面",
+     "A Map on the Back"
+    ],
+    "day": 1005,
+    "spread": 1,
+    "lines": [
+     [
+      "qnseller",
+      "calm",
+      "去年拿扇子的阿姨回來了。她把那個地名圈起來，畫了條路。",
+      "The lady with last summer’s fan came back. She circled the name and drew a route."
+     ],
+     [
+      "qnhost",
+      "happy",
+      "這條路我會走！從法拉盛圖書館，到她說最像家鄉的麵攤。",
+      "I know this walk! Flushing Library to the noodle stand that tastes like home to her."
+     ]
+    ],
+    "meet": "qngrill",
+    "request": [
+     "去年那把扇子回來了，主人在上面圈出一條去麵攤的路。今晚陪我和書店老闆研究怎麼走吧。",
+     "Last year’s fan came back with a route to a noodle stall marked on it. Come work out the way with the bookshop owner and me tonight."
+    ],
+    "favor": {
+     "mode": "route",
+     "prompt": [
+      "跟著扇子上的圈記找那間麵攤。",
+      "Follow the marks on the fan to the noodle stall."
+     ],
+     "tiles": [
+      [
+       "圖書館",
+       "Library"
+      ],
+      [
+       "七號線",
+       "7 train"
+      ],
+      [
+       "街市",
+       "Market"
+      ],
+      [
+       "封路",
+       "Closed"
+      ],
+      [
+       "茶莊",
+       "Tea shop"
+      ],
+      [
+       "轉角",
+       "Corner"
+      ],
+      [
+       "路牌",
+       "Sign"
+      ],
+      [
+       "小巷",
+       "Lane"
+      ],
+      [
+       "麵攤",
+       "Noodle stall"
+      ]
+     ],
+     "open": [
+      0,
+      1,
+      4,
+      5,
+      7,
+      8
+     ],
+     "start": 0,
+     "goal": 8
+    }
+   },
+   {
+    "key": "feast10",
+    "kind": "visit",
+    "title": [
+     "夜市翻到第幾頁",
+     "A Page of Night Markets"
+    ],
+    "day": 1125,
+    "spread": 1,
+    "lines": [
+     [
+      "qnseller",
+      "surprised",
+      "今晚攤販都不問幾號桌了，改問客人手上拿的是第幾頁。",
+      "Tonight the vendors ask for page numbers instead of table numbers."
+     ],
+     [
+      "qnhost",
+      "happy",
+      "大家把扇子合訂成一本夜市地圖啦。先翻第七頁，晚餐在那裡。",
+      "They bound the fans into a market atlas. Turn to page seven. That’s dinner."
+     ]
+    ],
+    "meet": "qncafe"
+   }
+  ]
+ },
+ "bronx": {
+  "cast": [
+   "bxhost",
+   "bxkeeper",
+   "bxbaker",
+   "bxseller",
+   "bxchef",
+   "bxcook",
+   "bxvendor"
+  ],
+  "events": [
+   {
+    "key": "ab",
+    "kind": "friend",
+    "title": [
+     "球棒也會彎膝蓋",
+     "Even Bats Can Bend"
+    ],
+    "day": 9,
+    "spread": 6,
+    "lines": [
+     [
+      "bxkeeper",
+      "worried",
+      "小球員上場前僵得像根球棒。妳教他們動一動吧？",
+      "My little sluggers freeze up before a game. Could you get them moving?"
+     ],
+     [
+      "bxhost",
+      "happy",
+      "先教你。雙腳打開，一、二。很好，你還有膝蓋！",
+      "You first. Feet apart, one, two. Good, you do have knees!"
+     ]
+    ],
+    "meet": "bxgrill",
+    "request": [
+     "孩子們上場前太緊張。今晚在餐館，我們要試一套熱身動作，來幫我們看看。",
+     "The kids are nervous before the game. We are trying a warm-up at the diner tonight. Come see how it goes."
+    ],
+    "favor": {
+     "mode": "search",
+     "prompt": [
+      "替緊張的小球員找到球鞋和水壺。",
+      "Find cleats and water for the nervous young player."
+     ],
+     "tiles": [
+      [
+       "球票",
+       "Ticket"
+      ],
+      [
+       "水壺",
+       "Water bottle"
+      ],
+      [
+       "舊帽",
+       "Old cap"
+      ],
+      [
+       "收據",
+       "Receipt"
+      ],
+      [
+       "球鞋",
+       "Cleats"
+      ],
+      [
+       "汽笛",
+       "Whistle"
+      ]
+     ],
+     "answer": [
+      1,
+      4
+     ]
+    }
+   },
+   {
+    "key": "ef",
+    "kind": "friend",
+    "title": [
+     "兩隊人的飯量",
+     "Rice for Two Teams"
+    ],
+    "day": 15,
+    "spread": 4,
+    "lines": [
+     [
+      "bxchef",
+      "happy",
+      "瑪雅，我煮的飯多得能餵兩隊人。妳還有餅嗎？",
+      "Maya, I made enough rice for two teams. Any tortillas left?"
+     ],
+     [
+      "bxcook",
+      "happy",
+      "還有兩雙手。妳來拍餅，我們一隊！",
+      "Two pairs of hands left. Come press tortillas. We're a team!"
+     ]
+    ]
+   },
+   {
+    "key": "cd",
+    "kind": "friend",
+    "title": [
+     "帽子反戴是冰的",
+     "Backwards Cap, Iced"
+    ],
+    "day": 19,
+    "spread": 5,
+    "lines": [
+     [
+      "bxseller",
+      "surprised",
+      "你怎麼知道我想喝冰的？我明明把比分遮住了。",
+      "How did you know I wanted iced coffee? I hid the score."
+     ],
+     [
+      "bxbaker",
+      "happy",
+      "妳把帽子反過來戴，就是贏了。明天一起看球？",
+      "Backwards cap means a win. Watch the game with me tomorrow?"
+     ]
+    ],
+    "meet": "bxgrill"
+   },
+   {
+    "key": "ga",
+    "kind": "friend",
+    "title": [
+     "鬆木板打的那一拍",
+     "One Loose Board"
+    ],
+    "day": 24,
+    "spread": 5,
+    "lines": [
+     [
+      "bxvendor",
+      "calm",
+      "街舞地板有塊翹起來的木板，妳聽它響。",
+      "One board on the dance floor is coming loose. Hear it?"
+     ],
+     [
+      "bxhost",
+      "surprised",
+      "那一下我一直以為是你的鼓！明天來錄一段吧。",
+      "I thought that was your drum! Come record it tomorrow."
+     ]
+    ],
+    "meet": "bxcafe"
+   },
+   {
+    "key": "dateAB",
+    "kind": "date",
+    "title": [
+     "釘鞋留在家裡",
+     "Leave the Cleats Behind"
+    ],
+    "day": 37,
+    "spread": 7,
+    "lines": [
+     [
+      "bxhost",
+      "shy",
+      "我教你雙人舞。這堂課，算不算我們第一次約會？",
+      "I'll teach you a duet. Can we call this lesson our first date?"
+     ],
+     [
+      "bxkeeper",
+      "happy",
+      "算。那我不穿釘鞋了，怕妳以後都不約我。",
+      "Yes. I'll leave the cleats at home. I'd like a second date."
+     ]
+    ],
+    "meet": "bxgrill"
+   },
+   {
+    "key": "promotion",
+    "kind": "memory",
+    "title": [
+     "客隊也要排隊",
+     "A Line of Away Fans"
+    ],
+    "day": 45,
+    "spread": 6,
+    "lines": [
+     [
+      "bxcook",
+      "worried",
+      "伊芙，店裡要請個專做醬的人。妳怕不怕辣？",
+      "Eve, we're hiring someone just for salsa. How's your heat tolerance?"
+     ],
+     [
+      "bxchef",
+      "happy",
+      "給我三天試手。我要做一款讓客隊也肯排隊的醬。",
+      "Give me three days. I'll make a salsa that gets the away fans in line."
+     ]
+    ]
+   },
+   {
+    "key": "dateCD",
+    "kind": "date",
+    "title": [
+     "兩隊共用的杯套",
+     "Both Teams on One Sleeve"
+    ],
+    "day": 52,
+    "spread": 8,
+    "lines": [
+     [
+      "bxbaker",
+      "shy",
+      "今天約會，咖啡我來請。妳支持哪隊，我先不問。",
+      "Coffee's on me for our date. I won't ask which team you're backing."
+     ],
+     [
+      "bxseller",
+      "happy",
+      "你先看看杯套。我把兩隊的隊徽都繡上去了。",
+      "Check the sleeve first. I stitched both teams' logos on it."
+     ]
+    ],
+    "meet": "bxgrill"
+   },
+   {
+    "key": "career",
+    "kind": "career",
+    "title": [
+     "洗乾淨的辣醬瓶",
+     "Empty Salsa Jars"
+    ],
+    "day": 62,
+    "spread": 9,
+    "lines": [
+     [
+      "bxchef",
+      "surprised",
+      "改行做醬的第一天，大家怎麼全在找水？",
+      "First day making salsa. Why is everyone looking for water?"
+     ],
+     [
+      "bxcook",
+      "happy",
+      "要把瓶子洗乾淨帶回家。妳看，連標籤都舔了。",
+      "They're rinsing the jars to take home. Look, they even licked the labels!"
+     ]
+    ],
+    "job": "bxgrill",
+    "actor": "bxchef",
+    "role": [
+     "玉米餅店醬料師",
+     "Salsa maker"
+    ],
+    "greet": [
+     "試這一匙。辣得跳腳的那瓶，我已經挪到最高那層了。",
+     "Try a spoonful. I put the one that makes you dance way up on the top shelf."
+    ]
+   },
+   {
+    "key": "waitAB",
+    "kind": "memory",
+    "title": [
+     "慢舞的第一拍",
+     "A Slow Dance Begins"
+    ],
+    "day": 74,
+    "spread": 7,
+    "lines": [
+     [
+      "bxhost",
+      "worried",
+      "大家催我們結婚，我連慢舞都還沒教會你。",
+      "Everyone's asking when we'll marry. I haven't even taught you to slow dance."
+     ],
+     [
+      "bxkeeper",
+      "happy",
+      "讓他們再等等。今晚從第一拍開始。",
+      "They can wait. Let's start at beat one tonight."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "split",
+    "kind": "split",
+    "title": [
+     "自己點一杯咖啡",
+     "My Own Coffee Order"
+    ],
+    "day": 84,
+    "spread": 9,
+    "lines": [
+     [
+      "bxseller",
+      "shy",
+      "你每次都替我點好咖啡。我想自己選，連週末去哪也是。",
+      "You always order my coffee. I'd like to choose. Our weekends, too."
+     ],
+     [
+      "bxbaker",
+      "sad",
+      "我聽懂了。分手以後，我會記得先問妳。",
+      "I hear you. Even after we break up I'll remember to ask first."
+     ]
+    ],
+    "path": 0,
+    "meet": "bxcafe"
+   },
+   {
+    "key": "stayCD",
+    "kind": "memory",
+    "title": [
+     "先收起那兩張票",
+     "Put the Tickets Away"
+    ],
+    "day": 84,
+    "spread": 9,
+    "lines": [
+     [
+      "bxseller",
+      "worried",
+      "胡安，我不想每次約會都讓你替我決定去哪裡。",
+      "Juan, I don't want you picking the place for every date."
+     ],
+     [
+      "bxbaker",
+      "shy",
+      "嗯。我收起那兩張票。下個週末，妳想去哪裡？",
+      "Okay. I'll put those tickets away. Where would you like to go next weekend?"
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "wedding0",
+    "kind": "marry",
+    "title": [
+     "整棟樓喊安可",
+     "Encore Across the Street"
+    ],
+    "day": 97,
+    "spread": 10,
+    "lines": [
+     [
+      "bxkeeper",
+      "surprised",
+      "剛說完「我願意」，對面整棟樓都在閃燈！",
+      "The second we said “I do,” every window across the street started flashing!"
+     ],
+     [
+      "bxhost",
+      "happy",
+      "他們要安可。安德烈，你再親我一次。",
+      "They want an encore. Andre, kiss me again."
+     ]
+    ],
+    "path": 0,
+    "meet": "bxcafe"
+   },
+   {
+    "key": "move0",
+    "kind": "move",
+    "title": [
+     "鞋櫃最下面一層",
+     "The Lowest Shelf"
+    ],
+    "day": 108,
+    "spread": 8,
+    "lines": [
+     [
+      "bxhost",
+      "calm",
+      "我把舞鞋搬過來，居然多了一個鞋櫃。",
+      "I brought my dance shoes over and a whole new shoe rack appeared."
+     ],
+     [
+      "bxkeeper",
+      "shy",
+      "我量了六次。最下面一層，留給妳練完踢進去。",
+      "I measured six times. Kick them straight into the bottom shelf after practice."
+     ]
+    ],
+    "actor": "bxhost",
+    "home": "bxflat",
+    "path": 0
+   },
+   {
+    "key": "winter",
+    "kind": "memory",
+    "title": [
+     "木板的第一首獨奏",
+     "A Solo for a Floorboard"
+    ],
+    "day": 118,
+    "spread": 8,
+    "lines": [
+     [
+      "bxhost",
+      "happy",
+      "多米，今天唱片行辦街坊舞會。我把那塊木板也帶來了。",
+      "Domi, it's the record shop block party. I brought that loose board."
+     ],
+     [
+      "bxvendor",
+      "surprised",
+      "還簽滿了大家的名字！這下我得替它錄一張獨奏。",
+      "Everybody signed it! Now I'll have to cut a solo record for it."
+     ]
+    ]
+   },
+   {
+    "key": "wedding1",
+    "kind": "marry",
+    "title": [
+     "整棟樓喊安可",
+     "Encore Across the Street"
+    ],
+    "day": 136,
+    "spread": 13,
+    "lines": [
+     [
+      "bxkeeper",
+      "surprised",
+      "剛說完「我願意」，對面整棟樓都在閃燈！",
+      "The second we said “I do,” every window across the street started flashing!"
+     ],
+     [
+      "bxhost",
+      "happy",
+      "他們要安可。安德烈，你再親我一次。",
+      "They want an encore. Andre, kiss me again."
+     ]
+    ],
+    "path": 1,
+    "meet": "bxgrill"
+   },
+   {
+    "key": "move1",
+    "kind": "move",
+    "title": [
+     "鞋櫃最下面一層",
+     "The Lowest Shelf"
+    ],
+    "day": 151,
+    "spread": 7,
+    "lines": [
+     [
+      "bxhost",
+      "calm",
+      "我把舞鞋搬過來，居然多了一個鞋櫃。",
+      "I brought my dance shoes over and a whole new shoe rack appeared."
+     ],
+     [
+      "bxkeeper",
+      "shy",
+      "我量了六次。最下面一層，留給妳練完踢進去。",
+      "I measured six times. Kick them straight into the bottom shelf after practice."
+     ]
+    ],
+    "actor": "bxhost",
+    "home": "bxflat",
+    "path": 1
+   },
+   {
+    "key": "after",
+    "kind": "reconnect",
+    "title": [
+     "這次我挑座位",
+     "My Pick of Seats"
+    ],
+    "day": 164,
+    "spread": 14,
+    "lines": [
+     [
+      "bxbaker",
+      "calm",
+      "今天想喝什麼？妳慢慢挑，我等。",
+      "What would you like? Take your time. I'll wait."
+     ],
+     [
+      "bxseller",
+      "happy",
+      "給老朋友一杯熱的。還有，下禮拜去看球我挑位子。",
+      "A hot one for an old friend. And I'm picking our seats at next week's game."
+     ]
+    ],
+    "path": 0,
+    "meet": "bxgrill"
+   },
+   {
+    "key": "futureCD",
+    "kind": "memory",
+    "title": [
+     "球場頂排的窗景",
+     "The View from the Top Row"
+    ],
+    "day": 164,
+    "spread": 14,
+    "lines": [
+     [
+      "bxbaker",
+      "surprised",
+      "我們輪流安排約會一整年，妳還有這招？",
+      "A whole year of taking turns on dates and you still had this up your sleeve?"
+     ],
+     [
+      "bxseller",
+      "happy",
+      "球場最頂排，正好看得見我們第一次牽手的那扇窗。",
+      "From the highest row you can see the window where we first held hands."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "keepsake",
+    "kind": "memory",
+    "title": [
+     "鞋櫃少了一個圈",
+     "A Turn Missing in Chalk"
+    ],
+    "day": 186,
+    "spread": 19,
+    "lines": [
+     [
+      "bxkeeper",
+      "calm",
+      "粉筆鞋櫃上面，我畫好咱們婚禮那支舞的腳印了。",
+      "I drew the steps to our wedding dance on the chalkboard shoe rack."
+     ],
+     [
+      "bxhost",
+      "happy",
+      "這裡少一個圈。來，我轉給你看。",
+      "There's a turn missing. Here, let me show you."
+     ]
+    ],
+    "actor": "bxhost",
+    "item": [
+     "粉筆鞋櫃",
+     "Chalkboard shoe rack"
+    ]
+   },
+   {
+    "key": "sick",
+    "kind": "sick",
+    "title": [
+     "請假的紅辣椒",
+     "A sick day"
+    ],
+    "day": 207,
+    "spread": 21,
+    "lines": [
+     [
+      "bxchef",
+      "worried",
+      "喉嚨痛得喝不下湯，這罐辣醬只能留給明天了。",
+      "My throat hurts too much for soup. The hot sauce can wait."
+     ],
+     [
+      "bxbaker",
+      "calm",
+      "我送來的麵包沒有烤脆，妳泡軟再吃。",
+      "I left the bread soft. Soak it before you eat."
+     ]
+    ],
+    "actor": "bxchef",
+    "off": true
+   },
+   {
+    "key": "cg",
+    "kind": "friend",
+    "title": [
+     "紅燈的長度",
+     "At the red light"
+    ],
+    "day": 237,
+    "spread": 35,
+    "lines": [
+     [
+      "bxbaker",
+      "shy",
+      "每次等這個紅燈，我都聽得完你放的整首歌。",
+      "I hear a whole song of yours at this red light."
+     ],
+     [
+      "bxvendor",
+      "happy",
+      "明天帶麵包來。咱們在門口把第二面也聽完。",
+      "Bring bread tomorrow. We’ll sit outside and play side two."
+     ]
+    ],
+    "meet": "bxgrill"
+   },
+   {
+    "key": "da",
+    "kind": "friend",
+    "title": [
+     "一頂太大的帽子",
+     "One size too big"
+    ],
+    "day": 283,
+    "spread": 42,
+    "lines": [
+     [
+      "bxseller",
+      "surprised",
+      "妳送來的帽子太大了，想換一頂嗎？",
+      "That cap was too big. Want to exchange it?"
+     ],
+     [
+      "bxhost",
+      "shy",
+      "別換。幫我繡個名字，我想送給樓上的小球迷。",
+      "Leave it. Stitch on a name for the little fan upstairs."
+     ]
+    ],
+    "meet": "bxcafe"
+   },
+   {
+    "key": "open",
+    "kind": "open",
+    "title": [
+     "客隊也來了",
+     "Visiting colors"
+    ],
+    "day": 332,
+    "spread": 74,
+    "lines": [
+     [
+      "bxchef",
+      "happy",
+      "球場邊我自己的小攤今天開張，兩邊的球迷都來了。",
+      "My stall by the ballpark opened today. Both teams lined up."
+     ],
+     [
+      "bxcook",
+      "surprised",
+      "讓他們各選一種辣醬，看看誰先開口要牛奶。",
+      "Let them choose their sauces. See who asks for milk first."
+     ]
+    ],
+    "actor": "bxchef",
+    "role": [
+     "球場攤主",
+     "Ballpark vendor"
+    ],
+    "job": "bxfood",
+    "greet": [
+     "今天兩邊的球迷都排這一隊。猜對比分，讓你替新醬取名！",
+     "Both teams’ fans line up here. Guess the final score and you can name my new salsa!"
+    ]
+   },
+   {
+    "key": "anniversary",
+    "kind": "memory",
+    "title": [
+     "樓梯口的記號",
+     "Chalk on the stairs"
+    ],
+    "day": 417,
+    "spread": 94,
+    "lines": [
+     [
+      "bxkeeper",
+      "calm",
+      "婚禮那天的粉筆線居然還在。",
+      "The chalk line from our wedding is still here."
+     ],
+     [
+      "bxhost",
+      "happy",
+      "我每次刷樓梯都繞著它走。你還沒發現？",
+      "I clean around it every time I scrub the stairs. Never noticed?"
+     ]
+    ]
+   },
+   {
+    "key": "leave",
+    "kind": "leave",
+    "title": [
+     "沒數拍子的早晨",
+     "A Morning off the Beat"
+    ],
+    "day": 511,
+    "spread": 10,
+    "lines": [
+     [
+      "bxhost",
+      "happy",
+      "今天我請了假。走到樓下才發現，居然沒數樓梯有幾拍。",
+      "I took today off. Got downstairs and realized I hadn’t counted a single beat."
+     ],
+     [
+      "bxkeeper",
+      "happy",
+      "那今天歸妳帶路。我把計分板也收起來了。",
+      "Lead the way. I put the scoreboard away too."
+     ]
+    ],
+    "actor": "bxhost",
+    "off": true
+   },
+   {
+    "key": "years",
+    "kind": "visit",
+    "title": [
+     "球賽散場",
+     "Final inning"
+    ],
+    "day": 526,
+    "spread": 70,
+    "lines": [
+     [
+      "bxbaker",
+      "shy",
+      "妳留在櫃檯的那頂舊帽子，有人想出三十塊。",
+      "Someone offered thirty bucks for the old cap on the counter."
+     ],
+     [
+      "bxseller",
+      "calm",
+      "不賣。帽簷底下有你寫的第一張配方。",
+      "It’s not for sale. Your first recipe is under the brim."
+     ]
+    ],
+    "meet": "bxgrill",
+    "request": [
+     "有人出價買那頂舊球帽，帽子主人卻不肯賣。今晚陪我問問她藏在帽簷下的是什麼。",
+     "Someone offered money for the old ball cap, but its owner won’t sell. Come ask her what’s under the brim with me tonight."
+    ],
+    "favor": {
+     "mode": "order",
+     "prompt": [
+      "查清舊球帽為什麼不能賣。",
+      "Find out why the old ball cap cannot be sold."
+     ],
+     "tiles": [
+      [
+       "翻開帽簷",
+       "Lift the brim"
+      ],
+      [
+       "先問帽子主人",
+       "Ask the owner"
+      ],
+      [
+       "讀第一張配方",
+       "Read the first recipe"
+      ],
+      [
+       "貼上售價",
+       "Put up a price tag"
+      ]
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ]
+    }
+   },
+   {
+    "key": "newStart",
+    "kind": "visit",
+    "title": [
+     "帽簷下的食譜",
+     "Under the Brim"
+    ],
+    "day": 662,
+    "spread": 41,
+    "lines": [
+     [
+      "bxbaker",
+      "shy",
+      "妮娜，做朋友這幾年最開心。一起辦個球迷早餐會吧？",
+      "Nina, I’ve loved these years as friends. Shall we start a fan breakfast club?"
+     ],
+     [
+      "bxseller",
+      "happy",
+      "好，就當一輩子的朋友。菜單我繡，第一道用你那張老配方。",
+      "Friends for life. I’ll stitch the menu. Your old recipe goes first."
+     ]
+    ],
+    "path": 0,
+    "meet": "bxgrill"
+   },
+   {
+    "key": "slow",
+    "kind": "marry",
+    "title": [
+     "輪到妳選日子",
+     "Your Turn to Pick"
+    ],
+    "day": 662,
+    "spread": 41,
+    "lines": [
+     [
+      "bxbaker",
+      "shy",
+      "五年來我們輪流安排約會。今天輪到我，妮娜，跟我結婚好嗎？",
+      "Five years taking turns planning dates. My turn today. Nina, will you marry me?"
+     ],
+     [
+      "bxseller",
+      "surprised",
+      "我願意！明天輪我挑日子，喜帖先繡在你那頂帽子上。",
+      "Yes! Tomorrow I pick the day. I’ll stitch the first invitation on your cap."
+     ]
+    ],
+    "path": 1,
+    "meet": "bxcafe"
+   },
+   {
+    "key": "secondHome",
+    "kind": "move",
+    "title": [
+     "球帽的另一半",
+     "Half the hat rack"
+    ],
+    "day": 727,
+    "spread": 24,
+    "lines": [
+     [
+      "bxbaker",
+      "happy",
+      "我的行李搬來了。這一整排帽子，哪裡掛圍裙？",
+      "My boxes are here. Where does an apron go among all those caps?"
+     ],
+     [
+      "bxseller",
+      "shy",
+      "我挪了一半給你。正中間那兩頂，婚禮當天戴過的，別動。",
+      "Half is yours. Leave the two wedding caps in the middle."
+     ]
+    ],
+    "actor": "bxbaker",
+    "path": 1,
+    "home": "bxloft",
+    "item": [
+     "婚禮棒球帽",
+     "Wedding caps"
+    ]
+   },
+   {
+    "key": "feast8",
+    "kind": "visit",
+    "title": [
+     "南瓜上場前",
+     "Pumpkin on Deck"
+    ],
+    "day": 915,
+    "spread": 1,
+    "lines": [
+     [
+      "bxhost",
+      "worried",
+      "屋頂豐收節，這顆南瓜重得我只能挪三小步。",
+      "This pumpkin for the rooftop fair is so heavy I can only shuffle three steps."
+     ],
+     [
+      "bxkeeper",
+      "happy",
+      "等等，妳剛好踩到三個壘包。給我一支粉筆，我把本壘補上。",
+      "You just hit three bases! Hand me the chalk. I’ll draw in home plate."
+     ]
+    ],
+    "meet": "bxcafe"
+   },
+   {
+    "key": "feast9",
+    "kind": "visit",
+    "title": [
+     "空手也能跑壘",
+     "A Run Without a Pumpkin"
+    ],
+    "day": 1035,
+    "spread": 1,
+    "lines": [
+     [
+      "bxhost",
+      "surprised",
+      "去年抱南瓜的三小步，球場散場時怎麼人人都會跳？",
+      "How does everyone leaving the ballpark know last fall’s pumpkin shuffle?"
+     ],
+     [
+      "bxkeeper",
+      "calm",
+      "我拿給球隊當暖身操。教練說妳最後那個轉身得慢一點。",
+      "I taught it to the team as a warmup. Coach says slow down that last spin."
+     ]
+    ],
+    "meet": "bxgrill",
+    "request": [
+     "球隊把去年的南瓜步伐變成暖身操了。今晚陪我和球場管理員試一遍，看最後的轉身怎麼改。",
+     "The team turned last year’s pumpkin steps into a warm-up. Come try it with the ballpark keeper and me tonight, especially the last turn."
+    ],
+    "favor": {
+     "mode": "route",
+     "prompt": [
+      "替球隊畫出南瓜暖身操的最後一步。",
+      "Map the final step of the team’s pumpkin warm-up."
+     ],
+     "tiles": [
+      [
+       "休息區",
+       "Dugout"
+      ],
+      [
+       "一壘",
+       "First"
+      ],
+      [
+       "外野",
+       "Outfield"
+      ],
+      [
+       "圍欄",
+       "Fence"
+      ],
+      [
+       "二壘",
+       "Second"
+      ],
+      [
+       "轉身",
+       "Turn"
+      ],
+      [
+       "球道",
+       "Lane"
+      ],
+      [
+       "三壘",
+       "Third"
+      ],
+      [
+       "本壘",
+       "Home plate"
+      ]
+     ],
+     "open": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "start": 0,
+     "goal": 8
+    }
+   },
+   {
+    "key": "feast10",
+    "kind": "visit",
+    "title": [
+     "回到本壘那一鍋",
+     "Home Plate Special"
+    ],
+    "day": 1155,
+    "spread": 1,
+    "lines": [
+     [
+      "bxhost",
+      "happy",
+      "這次豐收節，把屋頂的本壘畫大一點。隔壁樓也要來跳。",
+      "Make home plate bigger for this year’s fair. The next building wants to dance too."
+     ],
+     [
+      "bxkeeper",
+      "happy",
+      "那我把鍋子挪開。去年有三個人滑壘，直接滑到南瓜湯前面。",
+      "I’ll move the pot. Last year three people slid home right up to the pumpkin soup."
+     ]
+    ],
+    "meet": "bxcafe"
+   }
+  ]
+ },
+ "staten": {
+  "cast": [
+   "sivendor",
+   "sihost",
+   "sibaker",
+   "sichef",
+   "sicook",
+   "sikeeper",
+   "siseller"
+  ],
+  "events": [
+   {
+    "key": "ab",
+    "kind": "friend",
+    "title": [
+     "乘客全往左邊看",
+     "All Eyes to Port"
+    ],
+    "day": 9,
+    "spread": 6,
+    "lines": [
+     [
+      "sivendor",
+      "calm",
+      "艾達，我做的船每次下水都往左歪。",
+      "Ada, every boat I build lists to port."
+     ],
+     [
+      "sihost",
+      "happy",
+      "你把全船乘客都黏在看自由女神那邊了！來，我幫你分。",
+      "You glued everyone to the Statue of Liberty side! Here, I'll move a few."
+     ]
+    ],
+    "meet": "sicafe",
+    "request": [
+     "模型船老往左傾。今晚在碼頭茶屋，我們要重新分配乘客，你來看它能不能站穩。",
+     "My model boat lists to port. We will move the passengers at the café tonight. Come see if it balances."
+    ],
+    "favor": {
+     "mode": "search",
+     "prompt": [
+      "找出讓模型船保持平衡的乘客小偶和配重。",
+      "Find the passenger figures and ballast to balance the model ferry."
+     ],
+     "tiles": [
+      [
+       "船票",
+       "Ticket"
+      ],
+      [
+       "貝殼",
+       "Shell"
+      ],
+      [
+       "乘客小偶",
+       "Passenger figures"
+      ],
+      [
+       "槳",
+       "Oar"
+      ],
+      [
+       "配重木塊",
+       "Ballast"
+      ],
+      [
+       "糖紙",
+       "Wrapper"
+      ]
+     ],
+     "answer": [
+      2,
+      4
+     ]
+    }
+   },
+   {
+    "key": "ef",
+    "kind": "friend",
+    "title": [
+     "空桶帶回的日落",
+     "An Empty Pail at Sunset"
+    ],
+    "day": 15,
+    "spread": 4,
+    "lines": [
+     [
+      "sicook",
+      "surprised",
+      "芬恩，你帶空桶回來，怎麼還笑得這麼開心？",
+      "Finn, how can you look so pleased with an empty bucket?"
+     ],
+     [
+      "sikeeper",
+      "happy",
+      "我找到看日落的好地方了。明晚妳帶張椅子來。",
+      "Found the best spot for sunset. Bring a chair tomorrow."
+     ]
+    ],
+    "meet": "sigrill"
+   },
+   {
+    "key": "cd",
+    "kind": "friend",
+    "title": [
+     "門外的老食客",
+     "The Regular Outside"
+    ],
+    "day": 19,
+    "spread": 5,
+    "lines": [
+     [
+      "sichef",
+      "worried",
+      "老狗又在烘焙屋門口坐著。牠在等什麼呀？",
+      "That old dog's outside the bakery again. What's it waiting for?"
+     ],
+     [
+      "sibaker",
+      "happy",
+      "等第二盤。來，妳也坐。還有三分鐘出爐。",
+      "The second batch. Sit with us. Three minutes to go."
+     ]
+    ],
+    "meet": "sicafe"
+   },
+   {
+    "key": "ga",
+    "kind": "friend",
+    "title": [
+     "留給陶貓的座位",
+     "Reserved for a Clay Cat"
+    ],
+    "day": 24,
+    "spread": 5,
+    "lines": [
+     [
+      "siseller",
+      "shy",
+      "你那艘模型船空著一個位子，我捏了隻陶貓。",
+      "Your model boat had a seat free. I made a clay cat."
+     ],
+     [
+      "sivendor",
+      "happy",
+      "黛西，以後每艘新船我都替妳留一個位子。",
+      "Daisy, I'll save you a seat on every new boat from now on."
+     ]
+    ]
+   },
+   {
+    "key": "dateAB",
+    "kind": "date",
+    "title": [
+     "來回的船票我請",
+     "The Ferry’s on Me"
+    ],
+    "day": 75,
+    "spread": 7,
+    "lines": [
+     [
+      "sihost",
+      "calm",
+      "今天約會，我請你坐渡輪。來回都我請。",
+      "For our date I'll pay for the ferry. Both ways."
+     ],
+     [
+      "sivendor",
+      "surprised",
+      "這班免費！好吧，那牽手的時候，回程換我請。",
+      "That one's free! All right. Holding hands on the way back is on me."
+     ]
+    ],
+    "meet": "sicafe"
+   },
+   {
+    "key": "promotion",
+    "kind": "memory",
+    "title": [
+     "退潮時的試班",
+     "Trial Run at Low Tide"
+    ],
+    "day": 83,
+    "spread": 6,
+    "lines": [
+     [
+      "sicook",
+      "shy",
+      "我在餐館看潮水看了這麼久。想帶人去看真的。",
+      "Years of watching tides from the restaurant. I'd like to take people out there."
+     ],
+     [
+      "sikeeper",
+      "surprised",
+      "來釣具店試帶一隊？有三個人專挑退潮來問路。",
+      "Lead a group from the tackle shop? Three people always ask at low tide."
+     ]
+    ]
+   },
+   {
+    "key": "dateCD",
+    "kind": "date",
+    "title": [
+     "約會多帶一只碗",
+     "A Bowl for Our Date"
+    ],
+    "day": 90,
+    "spread": 8,
+    "lines": [
+     [
+      "sichef",
+      "shy",
+      "我們第一次約會，可以多帶一個嗎？",
+      "Could I bring somebody along on our first date?"
+     ],
+     [
+      "sibaker",
+      "happy",
+      "當然。我連水碗都裝進野餐籃了。",
+      "Of course. I packed a water bowl in the picnic basket."
+     ]
+    ],
+    "meet": "sicafe"
+   },
+   {
+    "key": "career",
+    "kind": "career",
+    "title": [
+     "石頭下的六隻蟹",
+     "Six Crabs Under a Rock"
+    ],
+    "day": 100,
+    "spread": 9,
+    "lines": [
+     [
+      "sicook",
+      "happy",
+      "釣具店新嚮導頭一趟，找到了六隻躲在石頭下的蟹。",
+      "First outing as the shop's tide guide. Six crabs hiding under a rock!"
+     ],
+     [
+      "sikeeper",
+      "calm",
+      "只要妳記得把石頭放回去，下回牠們還認得妳。",
+      "Put the rock back gently. They'll remember you next time."
+     ]
+    ],
+    "job": "sishop",
+    "actor": "sicook",
+    "role": [
+     "潮汐釣魚嚮導",
+     "Tide guide"
+    ],
+    "meet": "sigrill",
+    "greet": [
+     "退潮了。跟著我的腳印走，別踩到小蟹的家。",
+     "The tide’s out. Follow my footprints so we don’t tread on the little crabs’ homes."
+    ]
+   },
+   {
+    "key": "waitAB",
+    "kind": "memory",
+    "title": [
+     "工具箱再往左推",
+     "Slide the Toolbox Left"
+    ],
+    "day": 112,
+    "spread": 7,
+    "lines": [
+     [
+      "sivendor",
+      "worried",
+      "婚期能不能再等等？我想先學會怎麼當妳的好搭檔。",
+      "Can we wait on the wedding? I want to learn to be a good partner first."
+     ],
+     [
+      "sihost",
+      "calm",
+      "嗯。今天先學著把工具箱往左推，讓我也坐下來。",
+      "Sure. Start by sliding that toolbox left so I can sit beside you."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "split",
+    "kind": "split",
+    "title": [
+     "望著門口的晚餐",
+     "Eyes on the Door"
+    ],
+    "day": 122,
+    "spread": 9,
+    "lines": [
+     [
+      "sibaker",
+      "worried",
+      "我想去別處學做麵包。每次提起，妳都在看門口。",
+      "I want to study baking away from here. Every time I say it you look at the door."
+     ],
+     [
+      "sichef",
+      "sad",
+      "我捨不得這家湯屋，也不想耽誤你。咱們分手吧。",
+      "I can't leave this soup shop. I can't hold you back either. Let's break up."
+     ]
+    ],
+    "path": 0,
+    "meet": "sigrill"
+   },
+   {
+    "key": "stayCD",
+    "kind": "memory",
+    "title": [
+     "碼頭見，記得帶湯",
+     "Soup at the Dock"
+    ],
+    "day": 122,
+    "spread": 9,
+    "lines": [
+     [
+      "sibaker",
+      "worried",
+      "我想出去學做麵包，又捨不得少了我們的約會。",
+      "I'd like to go study baking. I'd miss our dates."
+     ],
+     [
+      "sichef",
+      "calm",
+      "先去上一期。下課那天，我帶湯去碼頭接你。",
+      "Try one course. I'll bring soup to meet you at the dock after class."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "wedding0",
+    "kind": "marry",
+    "title": [
+     "第二次才是木屑",
+     "Sawdust the Second Time"
+    ],
+    "day": 135,
+    "spread": 10,
+    "lines": [
+     [
+      "sihost",
+      "shy",
+      "結婚誓詞忘了半段。我只記得你一直在擦眼睛。",
+      "I forgot half my vows. I just remember you wiping your eyes."
+     ],
+     [
+      "sivendor",
+      "happy",
+      "船廠的木屑。好吧，第二次才是木屑。",
+      "Sawdust from the yard. All right, the second time was sawdust."
+     ]
+    ],
+    "path": 0,
+    "meet": "sigrill"
+   },
+   {
+    "key": "move0",
+    "kind": "move",
+    "title": [
+     "海圖朝著冰箱",
+     "North by the Fridge"
+    ],
+    "day": 146,
+    "spread": 8,
+    "lines": [
+     [
+      "sivendor",
+      "calm",
+      "我搬進船匠小屋了。床邊那張海圖，北方該朝哪裡？",
+      "I've moved into the boatbuilder's place. Where should north point on my chart?"
+     ],
+     [
+      "sihost",
+      "happy",
+      "照舊，朝冰箱。我半夜也會餓。",
+      "Same as ever. Toward the fridge. I get hungry at midnight too."
+     ]
+    ],
+    "actor": "sivendor",
+    "home": "sihome",
+    "path": 0
+   },
+   {
+    "key": "winter",
+    "kind": "memory",
+    "title": [
+     "一百隻陶貓下水",
+     "A Hundred Cats Afloat"
+    ],
+    "day": 156,
+    "spread": 8,
+    "lines": [
+     [
+      "siseller",
+      "happy",
+      "我們替你第一百艘小船辦了下水禮。",
+      "We held a launch party for your hundredth little ship."
+     ],
+     [
+      "sivendor",
+      "surprised",
+      "這一百隻陶貓，原來妳一隻都沒忘！",
+      "A hundred clay cats! You remembered every last one!"
+     ]
+    ]
+   },
+   {
+    "key": "wedding1",
+    "kind": "marry",
+    "title": [
+     "第二次才是木屑",
+     "Sawdust the Second Time"
+    ],
+    "day": 174,
+    "spread": 13,
+    "lines": [
+     [
+      "sihost",
+      "shy",
+      "結婚誓詞忘了半段。我只記得你一直在擦眼睛。",
+      "I forgot half my vows. I just remember you wiping your eyes."
+     ],
+     [
+      "sivendor",
+      "happy",
+      "船廠的木屑。好吧，第二次才是木屑。",
+      "Sawdust from the yard. All right, the second time was sawdust."
+     ]
+    ],
+    "path": 1,
+    "meet": "sicafe"
+   },
+   {
+    "key": "move1",
+    "kind": "move",
+    "title": [
+     "海圖朝著冰箱",
+     "North by the Fridge"
+    ],
+    "day": 189,
+    "spread": 7,
+    "lines": [
+     [
+      "sivendor",
+      "calm",
+      "我搬進船匠小屋了。床邊那張海圖，北方該朝哪裡？",
+      "I've moved into the boatbuilder's place. Where should north point on my chart?"
+     ],
+     [
+      "sihost",
+      "happy",
+      "照舊，朝冰箱。我半夜也會餓。",
+      "Same as ever. Toward the fridge. I get hungry at midnight too."
+     ]
+    ],
+    "actor": "sivendor",
+    "home": "sihome",
+    "path": 1
+   },
+   {
+    "key": "after",
+    "kind": "reconnect",
+    "title": [
+     "那條尾巴還記得",
+     "A Tail Remembers"
+    ],
+    "day": 202,
+    "spread": 14,
+    "lines": [
+     [
+      "sichef",
+      "shy",
+      "奧利，這一盤還是像以前一樣烤得深一點？",
+      "Ollie, did you bake this batch a little darker like you used to?"
+     ],
+     [
+      "sibaker",
+      "happy",
+      "嗯。妳看，連門外那條尾巴都認得。",
+      "Yes. Look, even that tail outside remembers."
+     ]
+    ],
+    "path": 0,
+    "meet": "sicafe"
+   },
+   {
+    "key": "futureCD",
+    "kind": "memory",
+    "title": [
+     "第一個下船的人",
+     "First off the Boat"
+    ],
+    "day": 202,
+    "spread": 14,
+    "lines": [
+     [
+      "sichef",
+      "happy",
+      "又過了一年。每次去接你，手上的湯還是燙的。",
+      "Another year together. The soup's still hot every time I meet your boat."
+     ],
+     [
+      "sibaker",
+      "shy",
+      "我都挑第一個下船。想早點看見妳。",
+      "I'm always the first one off. I want to see you sooner."
+     ]
+    ],
+    "path": 1
+   },
+   {
+    "key": "keepsake",
+    "kind": "memory",
+    "title": [
+     "船長坐我旁邊",
+     "A Seat by the Captain"
+    ],
+    "day": 224,
+    "spread": 19,
+    "lines": [
+     [
+      "sihost",
+      "shy",
+      "床頭這艘小渡輪只有兩個座位。你忘了留船長的。",
+      "Our bedside ferry has two seats. You forgot the captain's."
+     ],
+     [
+      "sivendor",
+      "happy",
+      "船長跟我結婚了。今晚我們並排坐。",
+      "I married the captain. Tonight we sit side by side."
+     ]
+    ],
+    "actor": "sivendor",
+    "item": [
+     "雙人小渡輪",
+     "Two-seat ferry"
+    ]
+   },
+   {
+    "key": "sick",
+    "kind": "sick",
+    "title": [
+     "海霧裡的假條",
+     "Fogbound"
+    ],
+    "day": 245,
+    "spread": 21,
+    "lines": [
+     [
+      "sicook",
+      "worried",
+      "暈船那麼多年，頭一回站在家裡還覺得晃。",
+      "First time in years the floor’s still rocking here at home."
+     ],
+     [
+      "sibaker",
+      "calm",
+      "我帶來了薑餅。放心，沒有做成船的形狀。",
+      "I brought gingerbread. Don’t worry, it isn’t boat-shaped."
+     ]
+    ],
+    "actor": "sicook",
+    "off": true
+   },
+   {
+    "key": "cg",
+    "kind": "friend",
+    "title": [
+     "等船的長椅",
+     "A bench at the ferry"
+    ],
+    "day": 275,
+    "spread": 35,
+    "lines": [
+     [
+      "sibaker",
+      "shy",
+      "妳也在等那班開得最慢的船？",
+      "You’re waiting for the slowest boat too?"
+     ],
+     [
+      "siseller",
+      "happy",
+      "對呀，我們可以多聊十分鐘。明天同一班？",
+      "Ten more minutes to chat. Same boat tomorrow?"
+     ]
+    ]
+   },
+   {
+    "key": "da",
+    "kind": "friend",
+    "title": [
+     "有人預約了一扇窗",
+     "A window reservation"
+    ],
+    "day": 321,
+    "spread": 42,
+    "lines": [
+     [
+      "sichef",
+      "surprised",
+      "有人說你做的小船，能在湯碗裡打轉。",
+      "I heard your model boats can turn in a soup bowl."
+     ],
+     [
+      "sivendor",
+      "shy",
+      "給妳一艘。能換窗邊那張桌子嗎？",
+      "Keep one. Save me a table by the window?"
+     ]
+    ],
+    "meet": "sigrill"
+   },
+   {
+    "key": "open",
+    "kind": "open",
+    "title": [
+     "潮水選的店址",
+     "A shop by the tide"
+    ],
+    "day": 370,
+    "spread": 74,
+    "lines": [
+     [
+      "sicook",
+      "happy",
+      "我把海鮮館後面那張長桌租下來，自己開潮汐工坊。",
+      "I rented the long table behind the seafood place for my own tide workshop."
+     ],
+     [
+      "sikeeper",
+      "surprised",
+      "那張桌子夠長。第一個學生替妳找好了，就是我。",
+      "Plenty of room. I’ve got you a first student. Me."
+     ]
+    ],
+    "actor": "sicook",
+    "role": [
+     "潮汐工坊主人",
+     "Tide workshop owner"
+    ],
+    "job": "sigrill",
+    "meet": "sicafe",
+    "path": 1,
+    "greet": [
+     "工坊的鐘走得不準。看窗外，海水退到第三根樁就上課。",
+     "The workshop clock runs slow. Class starts when the tide reaches that third post."
+    ]
+   },
+   {
+    "key": "anniversary",
+    "kind": "memory",
+    "title": [
+     "我們的海圖",
+     "A chart of our own"
+    ],
+    "day": 455,
+    "spread": 94,
+    "lines": [
+     [
+      "sihost",
+      "calm",
+      "這些紅點是什麼？海圖上沒這麼多島。",
+      "What are the red dots? There aren’t that many islands."
+     ],
+     [
+      "sivendor",
+      "happy",
+      "我們一起等過船的地方。結婚後又多了好幾個。",
+      "Places we’ve waited for boats together. We’ve added a few since the wedding."
+     ]
+    ]
+   },
+   {
+    "key": "leave",
+    "kind": "leave",
+    "title": [
+     "船長今天當乘客",
+     "Captain Rides Along"
+    ],
+    "day": 549,
+    "spread": 10,
+    "lines": [
+     [
+      "sivendor",
+      "happy",
+      "今天模型店准我休假。艾達，帶我去搭一班真船吧。",
+      "I have the day off from the model shop. Ada, take me on a real boat."
+     ],
+     [
+      "sihost",
+      "happy",
+      "好。今天你當乘客，航線我選。工具箱也留在家。",
+      "Yes. You’re a passenger today. I’ll pick the route. The toolbox stays home."
+     ]
+    ],
+    "actor": "sivendor",
+    "off": true
+   },
+   {
+    "key": "years",
+    "kind": "visit",
+    "title": [
+     "沒有客人的桌子",
+     "Reserved for the sea"
+    ],
+    "day": 564,
+    "spread": 70,
+    "lines": [
+     [
+      "sibaker",
+      "shy",
+      "最後一桌空著，還在等誰？",
+      "The last table is empty. Who are you waiting for?"
+     ],
+     [
+      "sichef",
+      "calm",
+      "那裡能聽見兩邊的船笛。我想把它留給今天沒搭上船的人。",
+      "You hear both horns there. I save it for anyone who missed the boat."
+     ]
+    ],
+    "meet": "sicafe",
+    "request": [
+     "廚師留了一張桌子給沒搭上船的人。今晚我想替那桌烤一份點心，你能來幫我們看看誰會到嗎？",
+     "The chef saved a table for someone who missed the ferry. I’m baking for it tonight. Come see who arrives with us."
+    ],
+    "favor": {
+     "mode": "order",
+     "prompt": [
+      "替錯過渡輪的人留下一張暖和的桌子。",
+      "Prepare a warm table for someone who missed the ferry."
+     ],
+     "tiles": [
+      [
+       "烤好點心",
+       "Bake a pastry"
+      ],
+      [
+       "先留靠窗桌",
+       "Save the window table"
+      ],
+      [
+       "等兩邊船笛",
+       "Listen for both ferry horns"
+      ],
+      [
+       "收起桌子",
+       "Clear the table"
+      ]
+     ],
+     "answer": [
+      1,
+      0,
+      2
+     ]
+    }
+   },
+   {
+    "key": "newStart",
+    "kind": "date",
+    "title": [
+     "等你下船那一桌",
+     "A Table by the Ferry"
+    ],
+    "day": 700,
+    "spread": 41,
+    "lines": [
+     [
+      "sibaker",
+      "shy",
+      "瑪戈，今天換我留位子。那張聽得到船笛的桌子，能約妳重新開始嗎？",
+      "Margo, may I reserve our table by the ferry horns for a date? I’d like to start again."
+     ],
+     [
+      "sichef",
+      "happy",
+      "好，咱們再交往一次。你把椅子挪過來，我想坐你旁邊。",
+      "Yes. Let’s date again. Pull your chair up close. I want to sit next to you."
+     ]
+    ],
+    "path": 0,
+    "meet": "sicafe"
+   },
+   {
+    "key": "slow",
+    "kind": "visit",
+    "title": [
+     "兩個人的長桌",
+     "A Table We Share"
+    ],
+    "day": 700,
+    "spread": 41,
+    "lines": [
+     [
+      "sibaker",
+      "shy",
+      "我們約會五年，總是妳帶湯我帶麵包。一起辦個碼頭晚餐吧？",
+      "Five years of dates with your soup and my bread. Shall we host a supper on the pier?"
+     ],
+     [
+      "sichef",
+      "surprised",
+      "好，讓沒趕上船的街坊都來。收完桌，最後一碗咱倆分。",
+      "Yes. Invite everyone who missed their boat. When we clear up, the last bowl’s ours."
+     ]
+    ],
+    "path": 1,
+    "meet": "sigrill"
+   },
+   {
+    "key": "feast8",
+    "kind": "visit",
+    "title": [
+     "窗裡的一座燈塔",
+     "Beacon in the Window"
+    ],
+    "day": 945,
+    "spread": 1,
+    "lines": [
+     [
+      "sivendor",
+      "calm",
+      "冬日港燈節，我想用模型船上那顆小燈泡，替夜航船送行。",
+      "For Harbor Winter Lights I’ll use my model’s tiny bulb to see the late ferry off."
+     ],
+     [
+      "sihost",
+      "shy",
+      "用我爸留下的舷窗框吧。站遠一點看，就像岸上也有艘船。",
+      "Use Dad’s old porthole frame. From a distance it’ll look like there’s a boat on shore."
+     ]
+    ],
+    "meet": "sicafe"
+   },
+   {
+    "key": "feast9",
+    "kind": "visit",
+    "title": [
+     "認錯的靠岸燈",
+     "The Wrong Dock"
+    ],
+    "day": 1065,
+    "spread": 1,
+    "lines": [
+     [
+      "sivendor",
+      "happy",
+      "去年那盞舷窗燈，讓芬恩以為我把整艘船搬上樓了。",
+      "Last winter’s porthole made Finn think I’d hauled a whole boat upstairs."
+     ],
+     [
+      "sihost",
+      "surprised",
+      "難怪他一直問我樓梯有多寬。今年讓他來裝第二扇。",
+      "That explains all his questions about the stairs. Let’s have him fit a second one."
+     ]
+    ],
+    "meet": "sigrill",
+    "request": [
+     "去年的舷窗燈讓人以為整艘船搬上樓了。今年我想再裝一扇，今晚陪我和港口店主看看放哪裡。",
+     "Last year’s porthole lamp made someone think we moved the whole boat upstairs. I want to add another. Come choose a spot with the harbor host and me tonight."
+    ],
+    "favor": {
+     "mode": "route",
+     "prompt": [
+      "替第二扇舷窗燈找到安全的位置。",
+      "Find a safe place for the second porthole lamp."
+     ],
+     "tiles": [
+      [
+       "港口店",
+       "Harbor shop"
+      ],
+      [
+       "樓梯",
+       "Stairs"
+      ],
+      [
+       "舊燈",
+       "Old lamp"
+      ],
+      [
+       "封道",
+       "Closed"
+      ],
+      [
+       "轉角",
+       "Corner"
+      ],
+      [
+       "窗邊",
+       "Window"
+      ],
+      [
+       "工坊",
+       "Workshop"
+      ],
+      [
+       "桌邊",
+       "Table"
+      ],
+      [
+       "新燈",
+       "New lamp"
+      ]
+     ],
+     "open": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "start": 0,
+     "goal": 8
+    }
+   },
+   {
+    "key": "feast10",
+    "kind": "visit",
+    "title": [
+     "不出港的那艘船",
+     "The Ferry That Stays"
+    ],
+    "day": 1185,
+    "spread": 1,
+    "lines": [
+     [
+      "sivendor",
+      "surprised",
+      "從白廳街坐回來，沿岸每一戶都亮了圓窗。妳數過幾扇嗎？",
+      "On the way back from Whitehall every house had a round light. Did you count them?"
+     ],
+     [
+      "sihost",
+      "happy",
+      "三十七扇。船長說，史泰登島今晚看起來正要開往曼哈頓。",
+      "Thirty-seven. The captain says Staten Island looks ready to sail for Manhattan tonight."
+     ]
+    ],
+    "meet": "sicafe"
+   }
+  ]
+ }
+}

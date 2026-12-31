@@ -1,4 +1,5 @@
 import {modelIds} from './neighborhoods.js'
+import {visitorModels,visitorHead,visitorOutfit} from './visitorModels.js'
 // Each moving joint carries one baked mesh. All coordinates are in metres, facing +Z.
 import * as T from 'three'
 
@@ -109,6 +110,7 @@ function flower(b,x,y,z,r,petal,seed,ax=0,ay=0) {
 }
 
 const palette = {
+  ...visitorModels,
   player: {skin:0xffbc88, blush:0xfa7660, hair:0x753121, streak:0xa84a24,
     coat:0xffb828, trim:0xffdf72, bib:0x167276, trousers:0x19596a, shoes:0x84412a},
   mina: {skin:0xf5a26c, blush:0xf36057, hair:0x231e3b, streak:0x3f385f,
@@ -269,7 +271,8 @@ function headwear(b,c){
  }
 }
 
-function buildHead(head,kind,happy,portrait) {
+function buildHead(head,kind,mood,portrait) {
+  const happy=mood==='happy', sad=mood==='sad', shy=mood==='shy', uneasy=mood==='worried', surprised=mood==='surprised'
   const c=palette[kind], player=kind==='player', mina=kind==='mina', jun=kind==='jun', theo=kind==='theo'
   const b=assembly(head)
   const eyeNode=joint(head,0,-.006,.002), eyes=assembly(eyeNode)
@@ -277,21 +280,26 @@ function buildHead(head,kind,happy,portrait) {
   b.form(c.skin,[[-.381,0,0,0,.026],[-.368,.153,.145,0,.035],[-.317,.277,.257,0,.045],
     [-.242,.367,.349,0,.038],[-.128,.429,.404,0,.022],[.004,.444,.422],
     [.182,.419,.39],[.319,.32,.307],[.401,.128,.156],[.416,0]],28)
-  b.dot(c.hair,0,.091,-.103,theo ? .464 :.485,theo ? .378 :.416,theo ? .392 :.431,0,0,0,24)
-  b.dot(c.hair,0,.26,-.006,theo ? .38 :.445,.214,.382,0,0,0,20)
+  if(!c.person){
+    b.dot(c.hair,0,.091,-.103,theo ? .464 :.485,theo ? .378 :.416,theo ? .392 :.431,0,0,0,24)
+    b.dot(c.hair,0,.26,-.006,theo ? .38 :.445,.214,.382,0,0,0,20)
+  }
   for(const s of SIDES) {
     b.dot(c.skin,.423*s,-.075,.016,.094,.111,.089)
     b.dot(c.blush,.462*s,-.075,.067,.04,.055,.036)
-    b.dot(c.blush,.279*s,-.112,.329,.071,.036,.016,.015,0,.68*s)
+    b.dot(c.blush,.279*s,-.112,.329,shy?.098:.071,shy?.056:.036,.016,.015,0,.68*s)
     if(happy){
       eyes.thread(ink,.016,[[.105*s,-.012,.419],[.14*s,.019,.415],[.169*s,.026,.411],[.2*s,.018,.401],[.23*s,-.007,.383]])
+    }else if(sad){
+      eyes.thread(ink,.015,[[.111*s,.002,.418],[.165*s,-.025,.408],[.225*s,-.007,.386]])
     }else{
-      eyes.dot(ink,.168*s,0,.389,.045,.068,.03,0,-.04,.399*s,14)
+      eyes.dot(ink,.168*s,0,.389,surprised?.057:.045,surprised?.081:.068,.03,0,-.04,.399*s,14)
       eyes.dot(glint,.168*s-.007,.023,.413,.015)
     }
-    b.thread(c.hair,.014,[[.115*s,.102,.389],[.173*s,.116,.364],[.228*s,.093,.342]])
-    if(!theo) b.dot(c.hair,.396*s,.113,.146,.079,.207,.122,-s*.13,-.13,0,14)
-    if (!theo) {
+    const lift=surprised?.026:uneasy||sad?.017:0
+    b.thread(c.hair,.014,[[.115*s,.102+lift,.389],[.173*s,.116+lift*.5,.364],[.228*s,uneasy||sad?.053:.093,.342]])
+    if(!theo&&!c.person){
+      b.dot(c.hair,.396*s,.113,.146,.079,.207,.122,-s*.13,-.13,0,14)
       b.dot(c.hair,.368*s,.138,.213,.084,.183,.101,s*.14,-.19,-s*.15,14)
       b.dot(c.streak,.39*s,.185,.274,.019,.087,.029,s*.21,.16,s*.51)
     }
@@ -315,8 +323,13 @@ function buildHead(head,kind,happy,portrait) {
   if(happy){
     b.dot(0x722936,0,-.177,.404,.084,.058,.023,-.3,0,0,18)
     b.dot(0xfe8881,0,-.202,.419,.055,.022,.012,-.3,0,0,16)
+  }else if(uneasy||sad){
+    b.thread(0x712d2a,.013,[[-.064,-.194,.398],[-.02,-.169,.412],[.02,-.169,.412],[.064,-.194,.398]])
+  }else if(surprised){
+    b.dot(0x722936,0,-.178,.402,.042,.048,.024,-.3,0,0,16)
   }else b.thread(0x712d2a,.013,[[-.063,-.162,.41],[-.022,-.184,.411],[.024,-.183,.411],[.066,-.157,.41]])
-  if(theo) {
+  if(c.person)visitorHead(b,c)
+  else if(theo) {
     for(const s of SIDES) {
       b.dot(c.hair,.396*s,-.004,.15,.058,.167,.068)
       b.thread(c.hair,.012,[[.083*s,-.254,.359],[.105*s,-.236,.367]])
@@ -360,11 +373,12 @@ function buildHead(head,kind,happy,portrait) {
 
 function body(torso,kind) {
   const c=palette[kind], p=kind==='player', jun=kind==='jun', theo=kind==='theo'
-  const b=assembly(torso), width=theo?1.1:1
+  const b=assembly(torso), width=theo?1.1:c.width||1
   b.form(c.coat,[[-.033,.15,.132],[.012,.26*width,.204],[.114,.273*width,.225],
     [.313,.246*width,.197],[.438,.25*width,.165],[.485,.174,.139],[.512,.11,.092]],20)
   b.dot(c.skin,0,.514,0,.136,.124,.139)
-  if (p) {
+  if(c.person)visitorOutfit(b,c)
+  else if (p) {
     b.form(c.bib,[[-.082,0],[-.056,.225,.187],[.057,.282,.237],[.143,.282,.232],[.18,.262,.221]],20)
     b.dot(c.bib,0,.21,.167,.2,.15,.061)
     b.dot(c.trousers,0,.172,.227,.1,.065,.015)
@@ -422,11 +436,11 @@ function body(torso,kind) {
 
 function limb(parent,kind,s,arm) {
   const c=palette[kind],theo=kind==='theo', p=kind==='player'
-  const node=arm?joint(parent,(theo ? .293 :.264)*s,.384,0):joint(parent,.132*s,0,0)
+  const node=arm?joint(parent,(theo ? .293 :.264*(c.width||1))*s,.384,0):joint(parent,.132*s,0,0)
   const b=assembly(node)
   if (arm) {
     const len=p||theo ? .215 :.306
-    b.dot(c.coat,0,-len*.345,0,.112,len*.78,.116)
+    b.dot(c.sleeve??c.coat,0,-len*.345,0,.112,len*.78,.116)
     b.dot(c.trim,0,-len*.79,0,.115,.063,.116)
     b.dot(c.skin,0,-.26,.014,.088,.136,.085,-.02,.1)
     b.dot(c.skin,0,-.365,.037,.098,.115,.094,0,.1)
@@ -508,15 +522,17 @@ function blink(t) {
   return .086+.914*ease(distance*9)
 }
 
-function resident(kind,happy=false,portrait=false) {
+function resident(kind,mood,portrait) {
   const root=new T.Group(), hip=joint(root,0,.5), torso=joint(hip)
   const head=joint(torso,0,.845,.018)
   body(torso,kind)
-  const eyes=buildHead(head,kind,happy,portrait)
+  const eyes=buildHead(head,kind,mood,portrait)
   const legs=SIDES.map(s=>limb(hip,kind,s,false))
   const arms=SIDES.map(s=>limb(torso,kind,s,true))
   const animateTool=kind==='player'?tools(arms[1],root):null
-  const phase={player:0,mina:.8,theo:1.73,jun:3.1}[kind]??palette[kind].i*.47
+  const guest=visitorModels[kind]
+  const phase=guest?.phase??{player:0,mina:.8,theo:1.73,jun:3.1}[kind]??palette[kind].i*.47
+  if(guest)root.scale.setScalar(guest.height)
   if(palette[kind].style)root.scale.setScalar(.93+.033*(palette[kind].i%5))
   if(kind==='jun') hip.scale.setScalar(.94)
   if(kind==='theo') hip.scale.setScalar(1.05)
@@ -532,9 +548,12 @@ function resident(kind,happy=false,portrait=false) {
     const pet=action==='pet'?reach:0
     const pick=action==='pick'?reach:0
     const lean=dig+pet+pick, beat=sin(TAU*p*2), sway=sin(TAU*p)
-    const t=time+phase, idle=sin(2.36*t)
-    stride+=dt*(7+8.6*walk)
-    const step=walk*sin(stride)
+    // Native clips sample one complete walk, including the closing pose.
+    // The same cadence drives live stride and counter-swing in the browser.
+    const t=time+phase, idle=guest?sin(TAU*t/3):sin(2.36*t)
+    if(guest)stride=action==='walk'?TAU*p:stride+dt*walk*TAU/.704
+    else stride+=dt*(7+8.6*walk)
+    const step=walk*sin(stride)*(guest?.gait??1)
     hip.position.y=hip.scale.y*(.5+Math.abs(step)*.058-lean*.112+(1-cos(p*TAU*3))*.05*play)
     torso.position.y=idle*.008
     torso.rotation.set(.11*walk+.63*lean+.086*water+.09*beat*dig,
@@ -544,6 +563,15 @@ function resident(kind,happy=false,portrait=false) {
       .139*sin(1.62*t)*cos(.9*t)*(1-walk)+.16*step+.09*wave,
       .041*sin(1.76*t)-.055*step+.099*wave+.123*beat*play)
     eyes.scale.y=blink(t)
+    if(guest){
+      const breathe=sin(TAU*t/3),tilt=cos(TAU*t/3)
+      torso.position.y=.008*breathe*(1-walk)
+      head.rotation.y=.134*breathe*(1-walk)+.16*step+.09*wave
+      head.rotation.z=.041*tilt*(1-walk)-.055*step+.099*wave+.123*beat*play
+      head.rotation.x-=.026*breathe*walk
+      eyes.scale.y=blink((t%3)*4.43/3)*(1-walk)+walk
+      hip.position.y-=.058*Math.abs(step)
+    }
     if(action==='row'){
       hip.position.y=.30
       torso.rotation.x=.09+.15*sin(time*4.7)
@@ -555,6 +583,16 @@ function resident(kind,happy=false,portrait=false) {
       leg.rotation.set(-.645*forward-.13*lean+.19*beat*s*play,.075*s,.035*s)
       leg.position.y=.046*Math.max(0,-s*cos(stride))*walk+.119*lean+.026*Math.abs(beat)*play
       arm.rotation.set(.56*forward-.096-.033*idle,s*.065,s*(.177+.028*idle+.07*walk))
+      if(guest){
+        // The support foot rolls from heel to toe. Only the advancing
+        // foot lifts, including the shorter steps of older visitors.
+        const angle=-.58*forward, swing=sin(angle)
+        const sole=.496*cos(angle)+.053*swing+.17*Math.abs(swing)
+        leg.rotation.x+=.065*forward
+        leg.position.y=(sole-.496)*walk+(guest.lift??.082)*Math.max(0,s*cos(stride))*walk+.119*lean+.026*Math.abs(beat)*play
+        arm.rotation.x+=.033*idle*walk
+        arm.rotation.z-=s*.028*idle*walk
+      }
       if(s===1) {
         arm.rotation.x-=1.3*water+1.06*lean+.36*dig*beat+.16*pet*sin(p*TAU*3)+.56*wave
         arm.rotation.z+=wave*(1.72+.369*sin(6*PI*p))-.16*water-.21*lean
@@ -572,12 +610,17 @@ function resident(kind,happy=false,portrait=false) {
   }
   update()
   function poseForPortrait(){
+    const happy=mood==='happy'
     update(.22,0,happy?'wave':null,.5)
     root.scale.setScalar(1)
     hip.scale.setScalar(1);hip.position.y=.5
     eyes.scale.y=1
     torso.rotation.set(0,.08,0)
     head.rotation.set(-.075,.09,happy?-.107:.027)
+    if(mood==='shy')head.rotation.set(.035,-.28,.13)
+    if(mood==='sad')head.rotation.set(.09,.06,.045)
+    if(mood==='worried')head.rotation.z=-.12
+    if(mood==='surprised')head.rotation.x=-.15
   }
   return {root,update,poseForPortrait}
 }
@@ -665,8 +708,8 @@ function tabby() {
   return {root,update}
 }
 
-export function makeActor(kind='player',{happy=false,portrait=false}={}) {
-  const actor=kind==='cat'?tabby():resident(kind,happy,portrait)
+export function makeActor(kind='player',{mood='calm',portrait=false}={}) {
+  const actor=kind==='cat'?tabby():resident(kind,mood,portrait)
   actor.root.name=kind
   return actor
 }

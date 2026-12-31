@@ -1,0 +1,2066 @@
+{
+ "festivals": [
+  {
+   "day": 15,
+   "name": [
+    "春日街坊節",
+    "Spring Block Party"
+   ]
+  },
+  {
+   "day": 45,
+   "name": [
+    "夏夜市集",
+    "Summer Night Market"
+   ]
+  },
+  {
+   "day": 75,
+   "name": [
+    "屋頂豐收節",
+    "Rooftop Harvest Fair"
+   ]
+  },
+  {
+   "day": 105,
+   "name": [
+    "冬日港燈節",
+    "Harbor Winter Lights"
+   ]
+  }
+ ],
+ "families": {
+  "ricook": {
+   "birthdayDay": 7,
+   "festivalDays": [
+    15,
+    45,
+    105
+   ],
+   "letters": [
+    {
+     "title": [
+      "一朵花的租金",
+      "Rent for a Flower"
+     ],
+     "lines": [
+      [
+       "guest",
+       "happy",
+       "賣花的奶奶跟我租了一小塊攤位。多大呢？就跟這張郵票一樣！",
+       "The flower lady rented a piece of my stall. How big? About the size of this stamp!"
+      ],
+      [
+       "guest",
+       "shy",
+       "就插一朵小雛菊。她給了我一碗爸的湯當租金。",
+       "Just room for one daisy. She paid the rent with a bowl of Dad’s soup."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "歪掉的東河",
+      "A Crooked East River"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "我拿銀線彎了一段東河。誰戴上，島就貼著誰的臉頰。",
+       "I bent the East River out of silver wire. The island rests against your cheek."
+      ],
+      [
+       "guest",
+       "happy",
+       "一個小女孩指著我耳朵說，妳家有沒有這麼小？",
+       "A girl pointed at my ear and asked, “Is your house that tiny too?”"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "收攤以後的照片",
+      "After I Pack Up"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "照片背面寫了我的攤號。正面嘛，曼哈頓這頭的纜車站。",
+       "My stall number’s on the back of the photo. That’s the Manhattan tram stop."
+      ],
+      [
+       "guest",
+       "shy",
+       "右下角模模糊糊的，是我朝車廂揮手的影子。爸看得見嗎？",
+       "That blur at the bottom is my shadow waving at the tram. Can Dad see it?"
+      ]
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "保溫壺在響",
+      "The Rattle"
+     ],
+     "lines": [
+      [
+       "guest",
+       "happy",
+       "喂？爸的保溫壺過河了！只剩最後一口湯。你聽，喀啦喀啦。",
+       "Dad’s thermos made it across! One sip left. Hear that rattle?"
+      ],
+      [
+       "guest",
+       "calm",
+       "我賭一副耳環，裡頭藏了東西。你猜是什麼？",
+       "I bet you a pair of earrings he hid something in there. Any guesses?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "八成是蛤蜊殼。",
+        "A clam shell, surely."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "中了！小得跟指甲一樣。你喜歡銀鉤還是金鉤？",
+         "Bingo! Tiny as my fingernail. Silver hooks or gold for yours?"
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "打開看看壺蓋。",
+        "Check under the lid."
+       ],
+       "response": [
+        [
+         "guest",
+         "shy",
+         "咦，紙條。「吃慢點。」這三個字，隔條河也躲不掉。",
+         "A note! “Eat slowly.” A whole river away and he still tells me that."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "試戴的客人",
+      "My Latest Model"
+     ],
+     "lines": [
+      [
+       "guest",
+       "shy",
+       "有個客人挑了半天，忽然問我，妳想不想把攤子搬回島上？",
+       "A customer tried on half my stock. Then she asked if I’d move back to the island."
+      ],
+      [
+       "guest",
+       "calm",
+       "我正在替她扣耳環，手就停住了。該怎麼回答？",
+       "I froze with the clasp in my hand. What do I say?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "問她會不會過河來。",
+        "Would she cross the river?"
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "她說她就住主街！天哪，我們繞了好大一圈才認識。",
+         "She lives on Main Street! We came all this way to meet a neighbor."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "說妳還在想。",
+        "Tell her you’re thinking."
+       ],
+       "response": [
+        [
+         "guest",
+         "shy",
+         "嗯。我想得可認真了。連窗臺要擺幾盆花都想好了。",
+         "I am. Right down to how many flowerpots I’d put on the sill."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "birthday": [
+    [
+     "guest",
+     "happy",
+     "爸，生日快樂！把耳朵湊過來。對，有耳洞那邊。",
+     "Happy birthday, Dad! Lend me your ear. Yes, the pierced one."
+    ],
+    [
+     "host",
+     "surprised",
+     "這只小銀碗……裡頭還有一把小湯匙！",
+     "A little silver bowl… There’s even a spoon in it!"
+    ],
+    [
+     "guest",
+     "shy",
+     "湯匙會響。下回聽見那聲音，我想離你近一點。",
+     "The spoon jingles. Next time it does, I’d like to be close enough to hear it."
+    ]
+   ],
+   "festival": [
+    [
+     "host",
+     "happy",
+     "今天過節，纜車擠得滿滿的。我一眼就認出妳了。",
+     "A whole tram packed with people for the festival, and I spotted you right away."
+    ],
+    [
+     "guest",
+     "happy",
+     "就憑這對耳環？爸，你眼睛什麼時候這麼好了？",
+     "By the earrings? Since when was your eyesight that good, Dad?"
+    ],
+    [
+     "host",
+     "shy",
+     "妳老愛踮著腳往家裡看。下回要不要換我踮腳找妳的攤子？",
+     "You always stand on tiptoe to see home. Could I look out for your stall here?"
+    ]
+   ],
+   "stay": [
+    [
+     "guest",
+     "calm",
+     "我去問問那半間工作室還在不在。攤子嘛，週末照樣過河去擺。",
+     "I’ll ask about that half studio. I can still take the tram to market on weekends."
+    ],
+    [
+     "host",
+     "happy",
+     "好，搬回來！妳的花盆我來抱。大的那個給我。",
+     "Come on home! I’ll carry your flowerpots. Give me the big one."
+    ]
+   ],
+   "away": [
+    [
+     "guest",
+     "shy",
+     "我還想在原來的攤子多做一陣子。爸，下回來接我收攤吧。",
+     "I want a bit more time at my stall. Dad, come help me pack up next time?"
+    ],
+    [
+     "host",
+     "happy",
+     "那當然。兩個人抬花盆，回島上就快了。",
+     "Of course. Two of us carrying the pots, we’ll be back here in no time."
+    ]
+   ],
+   "settled": [
+    [
+     "host",
+     "happy",
+     "妮可搬回島上以後，花店那位奶奶也成了我家的常客。",
+     "Ever since Nico moved back, that flower lady’s been a regular here too."
+    ],
+    [
+     "guest",
+     "happy",
+     "她拿雛菊付湯錢。你看，爸的窗臺都快開成花店了！",
+     "She pays for soup in daisies. Dad’s windowsill could open a flower shop!"
+    ]
+   ]
+  },
+  "mhcook": {
+   "birthdayDay": 23,
+   "festivalDays": [
+    15,
+    75,
+    105
+   ],
+   "letters": [
+    {
+     "title": [
+      "六個人，七副筷子",
+      "Six Men, Seven Pairs"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "老夥計們輪流擺桌，誰擺都多一副筷子。",
+       "We take turns setting the table. Every single one of us puts out an extra pair."
+      ],
+      [
+       "guest",
+       "happy",
+       "他們說阿健隔著螢幕也是同學。下次可得準時點名。",
+       "Ken’s a classmate even on a screen, they say. He’d better be on time for roll call."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "寄給第二大道的考卷",
+      "A Test for Second Avenue"
+     ],
+     "lines": [
+      [
+       "guest",
+       "happy",
+       "信裡這張紙，照虛線摺，能摺出一顆元寶餛飩。",
+       "Fold the sheet along the dotted lines. You’ll get a little paper wonton."
+      ],
+      [
+       "guest",
+       "surprised",
+       "糟了，背面寫了答案。你先把那面朝下，別讓阿健偷看。",
+       "Oh! I wrote the answers on the back. Keep that side down. Ken peeks."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "兩滴醬油",
+      "Two Drops of Soy"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "阿健小時候畫的紐約，我找著了。滿紙都是一樣高的樓。",
+       "Found the New York Ken drew as a boy. Every building exactly the same height."
+      ],
+      [
+       "guest",
+       "happy",
+       "最上頭那兩滴醬油，是他踩著椅子，硬要添上去的飛機。",
+       "Those two drops of soy at the top? Planes. He stood on a chair to add them."
+      ]
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "看得到我的手嗎",
+      "Can You See My Hands?"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "我把手機架在米缸上了。今天教你們收餛飩口。看得清楚嗎？",
+       "Phone’s on the rice bin. Today we seal the wontons. Got a clear view?"
+      ],
+      [
+       "guest",
+       "surprised",
+       "怎麼阿健一直在笑？你替我瞧瞧，鏡頭對著哪兒？",
+       "Why’s Ken laughing? Tell me, where’s the camera pointing?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "天花板，還有一隻蛾。",
+        "Ceiling. And a moth."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "那位旁聽三堂課了，怕是比你還會包。",
+         "That one’s sat in on three lessons. I bet it folds better than you."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "您的眉毛。",
+        "Your eyebrows."
+       ],
+       "response": [
+        [
+         "guest",
+         "surprised",
+         "哎喲！我還以為螢幕裂了兩條縫！",
+         "Good grief! I thought I had two cracks in the screen!"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "換個人掌勺",
+      "Someone Else’s Turn"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "今天我遲到了。進門大家都在吃，還替我盛好一碗。",
+       "I was late today. They’d all started eating. My bowl was waiting for me."
+      ],
+      [
+       "guest",
+       "calm",
+       "你說，這些老頭子還用得著我嗎？",
+       "What do you think? Do those old fogies still need me?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "吃得出誰煮的嗎？",
+        "Whose cooking was it?"
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "鹽放兩遍，忘了放蔥。是老吳。下堂課輪他教。",
+         "Twice the salt and no scallions. Wu. He’s teaching the next class."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "那一碗是給誰的？",
+        "Who was that bowl for?"
+       ],
+       "response": [
+        [
+         "guest",
+         "surprised",
+         "……給我的。嘿，我光顧著挑毛病，差點沒吃出來。",
+         "…Me. Huh. I was so busy finding fault I nearly missed that."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "birthday": [
+    [
+     "host",
+     "surprised",
+     "爸，這碗生日麵怎麼有兩雙筷子？",
+     "Dad, why are there two pairs of chopsticks in my birthday noodles?"
+    ],
+    [
+     "guest",
+     "happy",
+     "你三歲那年，抓著我的筷子不放。從那天起就得備兩雙。",
+     "At three you wouldn’t let go of mine. I’ve brought two pairs ever since."
+    ],
+    [
+     "host",
+     "shy",
+     "我都忘了。爸，往後能常坐在我旁邊吃嗎？",
+     "I’d forgotten. Dad, could you sit next to me for more of these meals?"
+    ]
+   ],
+   "festival": [
+    [
+     "guest",
+     "surprised",
+     "今天街上這麼熱鬧，怎麼你一個人在這兒擀皮？",
+     "The whole street’s out celebrating. Why are you in here rolling wrappers alone?"
+    ],
+    [
+     "host",
+     "shy",
+     "想讓你過個節，坐下來就有得吃。",
+     "For once I wanted you to sit down to a holiday meal somebody else made."
+    ],
+    [
+     "guest",
+     "calm",
+     "那我坐這兒。這張椅子，平常有人坐嗎？",
+     "Then I’ll sit right here. Does anybody usually take this chair?"
+    ]
+   ],
+   "stay": [
+    [
+     "guest",
+     "calm",
+     "我把課交給老夥計，來紐約跟阿健學一手。",
+     "I’ll hand the class over to the boys. My turn to learn from Ken in New York."
+    ],
+    [
+     "host",
+     "happy",
+     "第一課，睡晚一點。鑰匙給你，我去開店。",
+     "Lesson one, sleep in. Here’s your key. I’ll open the shop."
+    ]
+   ],
+   "away": [
+    [
+     "guest",
+     "calm",
+     "班上還有個人，怕燙，連鍋蓋都不敢揭。我得再陪他練練。",
+     "One fellow’s still scared to lift a hot lid. I’ll go back and practice with him."
+    ],
+    [
+     "host",
+     "happy",
+     "那你下回來，我們一起替他挑副隔熱手套。",
+     "Next time you visit, let’s pick out a pair of oven mitts for him."
+    ]
+   ],
+   "settled": [
+    [
+     "guest",
+     "happy",
+     "搬來以後頭一回上課，老夥計們把螢幕轉向餐桌。",
+     "First video class since I moved here, the boys turned the camera to the table."
+    ],
+    [
+     "host",
+     "shy",
+     "那頭多擺了兩副筷子。爸，你看，這副短的還是我的。",
+     "Two extra pairs of chopsticks over there. Look, Dad. The short ones are still mine."
+    ]
+   ]
+  },
+  "cpchef": {
+   "birthdayDay": 36,
+   "festivalDays": [
+    15,
+    45,
+    75
+   ],
+   "letters": [
+    {
+     "title": [
+      "十七度，信紙有鹽",
+      "Seventeen Degrees, Salt on Paper"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "十七度。霧裡，一隻鷸和我並肩站在海邊的舊棧橋上。",
+       "Seventeen degrees. A sandpiper and I stood side by side in fog on the old pier."
+      ],
+      [
+       "guest",
+       "shy",
+       "霧散以後才發現，牠一直在啄我畫給悠的芝麻飯糰。",
+       "When the fog lifted I saw it pecking at a sesame rice ball I’d drawn for Yu."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "把信對著光",
+      "Hold This Up to the Light"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "我畫了兩次日出。紙的正面是海，背面是記憶裡的湖。",
+       "Two sunrises. The sea on the front, the lake as I remember it on the back."
+      ],
+      [
+       "guest",
+       "happy",
+       "舉高一點。兩個太陽疊起來，剛好是悠泡的茶的顏色。",
+       "Hold it higher. Where the suns overlap, it’s the exact color of Yu’s tea."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "旅館的便箋",
+      "Hotel Stationery"
+     ],
+     "lines": [
+      [
+       "guest",
+       "shy",
+       "這封信缺了一角。悠的小茶壺在桌上晃，我撕了點紙墊著。",
+       "Sorry about the missing corner. I slipped it under Yu’s wobbly little teapot."
+      ],
+      [
+       "guest",
+       "happy",
+       "剛才服務生送來五張新便箋。原來整間房的家具都會晃。",
+       "A waiter just brought five more sheets. Every piece of furniture here wobbles."
+      ]
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "海邊的點名",
+      "Roll Call by the Sea"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "潮水剛退。我想把岸上的聲音留給悠。你幫我聽聽。",
+       "Tide’s out. I’d like to save the sound of the shore for Yu. Listen with me?"
+      ],
+      [
+       "guest",
+       "shy",
+       "右邊是浪，左邊是燕鷗。中間那個聲音……很明顯嗎？",
+       "Waves on the right, terns on the left. Is that sound in the middle very obvious?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "你在哼歌呀。",
+        "You’re humming."
+       ],
+       "response": [
+        [
+         "guest",
+         "shy",
+         "她泡茶也會哼這一段。啊，我把最後兩個音哼反了。",
+         "She hums that bit when she makes tea. Oh, I got the last two notes backwards."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "再靠近一點。",
+        "A little closer."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "聽到了嗎？我衣袋裡有兩顆貝殼，一走路就合唱。",
+         "Hear it now? Two shells in my pocket. They sing together when I walk."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "借一雙眼睛",
+      "Lend Me Your Eyes"
+     ],
+     "lines": [
+      [
+       "guest",
+       "shy",
+       "船快開了，我還在畫中央公園的長椅。有件事忽然記不清了。",
+       "My boat’s leaving and I’m still drawing our bench in Central Park. One detail’s gone."
+      ],
+      [
+       "guest",
+       "calm",
+       "悠坐在那裡時，手通常放在哪裡？",
+       "Where does Yu usually rest her hand when she sits there?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "擱在畫本底下。",
+        "Under your sketchbook."
+       ],
+       "response": [
+        [
+         "guest",
+         "shy",
+         "對。我的畫本總往下滑，她怕我弄丟了那支短鉛筆。",
+         "Right. My sketchbook slips. She’s always looking out for my little pencil."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "你親自來看看吧。",
+        "Come see for yourself."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "好。這一頁先留著，我連她手上的影子一起畫。",
+         "I will. I’ll save the page and draw the shadows on her hand too."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "birthday": [
+    [
+     "guest",
+     "shy",
+     "悠，生日快樂。這本畫冊要從最後一頁往前翻。",
+     "Happy birthday, Yu. Start at the back of this sketchbook."
+    ],
+    [
+     "host",
+     "happy",
+     "一隻鳥，飛過海，穿過霧……最後停在我的茶杯上。",
+     "A bird crossing the sea, through the fog… It lands right on my teacup."
+    ],
+    [
+     "guest",
+     "calm",
+     "妳看，牠把翅膀收起來了。我也想試試看。",
+     "Look how it folds its wings. I think I’d like to try that too."
+    ]
+   ],
+   "festival": [
+    [
+     "host",
+     "surprised",
+     "過節的人群走上石拱橋時，我聽見有人學夜鷺叫。",
+     "Among the holiday crowd on the stone bridge, somebody did a heron call."
+    ],
+    [
+     "guest",
+     "happy",
+     "我叫了三次，妳才回頭。前兩次是一隻真的夜鷺回頭。",
+     "Took three tries to make you turn. The first two got me a real heron."
+    ],
+    [
+     "host",
+     "shy",
+     "牠在湖邊築巢了。你接下來打算在哪裡畫畫呢？",
+     "It’s nesting by the lake now. Where are you going to paint next?"
+    ]
+   ],
+   "stay": [
+    [
+     "guest",
+     "calm",
+     "這趟就住下來吧。從湖邊看，候鳥也會一隻隻飛到我眼前。",
+     "I’ll settle here. From the lake I can watch the birds come to me, one by one."
+    ],
+    [
+     "host",
+     "happy",
+     "那我們明早去觀鳥站。幫我留半張長椅。",
+     "The bird station tomorrow morning, then. Save me half a bench."
+    ]
+   ],
+   "away": [
+    [
+     "guest",
+     "calm",
+     "海邊還有幾隻雛鳥沒長齊羽毛。我想回去畫牠們第一次飛。",
+     "A few chicks on the coast have yet to fledge. I want to draw that first flight."
+    ],
+    [
+     "host",
+     "shy",
+     "去吧。等你回來，我想聽聽你學牠們叫。",
+     "Go on. When you visit again, I want to hear your impression of them."
+    ]
+   ],
+   "settled": [
+    [
+     "host",
+     "happy",
+     "晴人搬回來了。今天信箱裡竟然還有一張他的明信片。",
+     "Haru’s moved back, and I still found a postcard from him in the mailbox today."
+    ],
+    [
+     "guest",
+     "shy",
+     "從廚房寄的。二十一度，茶剛好，請到窗邊來。",
+     "Sent from the kitchen. Twenty-one degrees. Tea’s perfect. Join me by the window?"
+    ]
+   ]
+  },
+  "tshost": {
+   "birthdayDay": 54,
+   "festivalDays": [
+    45,
+    75,
+    105
+   ],
+   "letters": [
+    {
+     "title": [
+      "第零排的座位",
+      "Row Zero"
+     ],
+     "lines": [
+      [
+       "guest",
+       "happy",
+       "巡演車最後一排靠窗的位置，我用膠帶貼了兩個名字。",
+       "I taped two names above the back window seat on the tour bus."
+      ],
+      [
+       "guest",
+       "shy",
+       "薇拉，還有瑪蒂。瑪蒂是她借我的外套。對，她替外套取了名字。",
+       "Vera and Mattie. Mattie’s the coat she lent me. Yes, she named the coat."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "掌聲的長度",
+      "How Long Is an Ovation?"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "昨晚謝幕，掌聲整整四分半。我習慣拿碼錶量。",
+       "Four and a half minutes of applause at curtain call last night. I time it."
+      ],
+      [
+       "guest",
+       "shy",
+       "剛好夠我把薇拉寄來的那句「好好吃飯」聽了二十七遍。",
+       "Just long enough to play Vera’s “Don’t skip dinner” twenty-seven times."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "請沿虛線撕開",
+      "Tear Along the Dotted Line"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "寄你一截沒用完的票卷。在空白那格寫下你最想聽的聲音。",
+       "Here’s the end of a ticket roll. Write your favorite sound in the blank space."
+      ],
+      [
+       "guest",
+       "happy",
+       "我先寫了。薇拉剪布，咔嚓咔嚓，剪到一半跑去喝咖啡。",
+       "I went first. Vera cutting cloth. Snip, snip, pause for coffee, snip."
+      ]
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "一個人的安可",
+      "Encore for One"
+     ],
+     "lines": [
+      [
+       "guest",
+       "happy",
+       "全團都上車了，剩我在最後一排試音。你想聽哪一段？",
+       "Everyone’s on the bus. I’m testing sound from the back row. Pick a cue!"
+      ],
+      [
+       "guest",
+       "calm",
+       "一號鍵是大海。二號鍵寫著「別按」。",
+       "Button one is the ocean. Button two says “Don’t touch.”"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "讓我聽海。",
+        "Let’s hear the ocean."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "沙啦……薇拉的珠繡裙。她穿著走了兩趟，整片海就有了。",
+         "Swish… Vera’s beaded skirt. Two trips across the stage made a whole ocean."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "二號鍵。拜託。",
+        "Button two. Please."
+       ],
+       "response": [
+        [
+         "guest",
+         "shy",
+         "……「碧雅，該下班啦。」我怕聽太多次，把她的聲音聽舊了。",
+         "…“Bea, time to go home.” I’m scared I’ll wear her voice out if I play it too often."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "空著的那一拍",
+      "A Beat of Silence"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "我想給薇拉留一段語音。開頭練了十遍，後面老是空一拍。",
+       "I’m leaving Vera a voice note. Ten takes and there’s always a pause at the start."
+      ],
+      [
+       "guest",
+       "shy",
+       "「妳睡了嗎？」……這裡。你說剪掉好不好？",
+       "“Are you asleep?” …Right there. Should I cut it?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "留著，等她回答。",
+        "Leave room for an answer."
+       ],
+       "response": [
+        [
+         "guest",
+         "shy",
+         "妳睡了嗎？……嘿，好像真的聽見她翻身了。",
+         "Are you asleep? …Hey. I could almost hear her roll over."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "補一句真心話。",
+        "Say what’s on your mind."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "「我想回家吃妳烤焦的吐司。」對，就這一版。",
+         "“I want to come home to your burnt toast.” Yep. That’s the take."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "birthday": [
+    [
+     "host",
+     "surprised",
+     "誰把我的剪刀、頂針和縫紉機都搬上桌了？",
+     "Who put my scissors, thimble and sewing machine on the table?"
+    ],
+    [
+     "guest",
+     "happy",
+     "薇拉，生日快樂。請坐，妳的工具要合奏一首生日歌。",
+     "Happy birthday, Vera. Take a seat. Your tools have a song for you."
+    ],
+    [
+     "host",
+     "shy",
+     "唱到明年好不好？我還沒聽夠妳的聲音。",
+     "Could you sing till next year? I haven’t heard nearly enough of your voice."
+    ]
+   ],
+   "festival": [
+    [
+     "guest",
+     "calm",
+     "過節這麼吵，我還是聽見側門傳來妳的腳步聲。",
+     "Even over the festival crowd, I heard your footsteps at the stage door."
+    ],
+    [
+     "host",
+     "happy",
+     "妳聽錯了。我今天穿了軟底鞋，從正門進來的。",
+     "Wrong! Soft soles today. I came in through the front."
+    ],
+    [
+     "guest",
+     "shy",
+     "是我的回音啊。走了那麼多城市，還是往妳等我的地方走。",
+     "My own echo. All those cities and my feet still take me straight to where you wait."
+    ]
+   ],
+   "stay": [
+    [
+     "guest",
+     "calm",
+     "巡演下一站，我帶的徒弟接手。這次想在紐約把行李拆完。",
+     "My apprentice takes over at the next stop. This time I’ll unpack in New York."
+    ],
+    [
+     "host",
+     "shy",
+     "那我可以把妳箱子裡那件睡衣，掛回我那件旁邊了。",
+     "Then I can hang your pajamas next to mine again."
+    ]
+   ],
+   "away": [
+    [
+     "guest",
+     "calm",
+     "下個劇場有個孩子，等我教她用混音台。這趟我得跟車走。",
+     "A kid at the next theater is waiting for a mixing lesson. I’ll take the bus."
+    ],
+    [
+     "host",
+     "happy",
+     "下次回來記得告訴我，她把音量推多高。有妳當年那麼狠嗎？",
+     "Next visit, tell me how high she set the volume. As loud as you used to?"
+    ]
+   ],
+   "settled": [
+    [
+     "guest",
+     "happy",
+     "我留下以後，巡演車第一次經過這條街。大家都趴在窗上跟我揮手。",
+     "First time the tour bus passed our block since I moved in. Everyone waved!"
+    ],
+    [
+     "host",
+     "happy",
+     "碧雅拿我的布尺當彩帶，揮出去又縮回來，司機笑到按喇叭！",
+     "Bea waved my tape measure. It snapped back. The driver honked for more!"
+    ]
+   ]
+  },
+  "bkchef": {
+   "birthdayDay": 66,
+   "festivalDays": [
+    15,
+    75,
+    105
+   ],
+   "letters": [
+    {
+     "title": [
+      "第十一張椅子",
+      "The eleventh chair"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "佛州這邊，吃餅的老夥計有十個。昨天有人多搬了一張椅子來。",
+       "Ten of us meet for pizza in Florida. Yesterday somebody brought an extra chair."
+      ],
+      [
+       "guest",
+       "happy",
+       "你猜給誰坐？我哥那張照片。相框上還給他繫了餐巾。",
+       "Guess who got it. My brother’s photo. They even tucked a napkin under the frame."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "信封裡的鬍子",
+      "A mustache in the mail"
+     ],
+     "lines": [
+      [
+       "guest",
+       "surprised",
+       "打開小心點！這裡頭有兩撇鬍子，我剪了一下午。",
+       "Open carefully! It took all afternoon to cut out both halves of that mustache."
+      ],
+      [
+       "guest",
+       "happy",
+       "貼在露西亞的菜單上，番茄就長得跟我一模一樣啦。",
+       "Stick them on the tomato on Lucia’s menu. Spitting image of me."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "不賣的那一罐",
+      "The tin I couldn’t sell"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "鄰里義賣，我把那只舊番茄罐標了一塊錢。",
+       "I put a dollar sticker on an old tomato tin at a charity sale."
+      ],
+      [
+       "guest",
+       "calm",
+       "罐底有個小鞋印。露西亞站過的。找了人家三條街才買回來。",
+       "Lucia’s shoe print was underneath. I chased the buyer three blocks to buy it back."
+      ]
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "聽聽這個底",
+      "How’s that crust?"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "手機擱在烤盤邊上了。我掰一小塊，你聽一聽。",
+       "Phone’s on the edge of the pan. I’ll break off a piece. Listen close."
+      ],
+      [
+       "guest",
+       "surprised",
+       "喂？怎麼沒聲音？",
+       "Hello? Did the sound cut out?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "喀嚓一聲，好脆！",
+        "I heard a good crunch!"
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "那是我的膝蓋！好，這回真掰了。",
+         "That was my knee! Here goes the crust."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "我只聽到有人嚼東西。",
+        "All I hear is chewing."
+       ],
+       "response": [
+        [
+         "guest",
+         "surprised",
+         "誰呀？……喂，你們倒是給評審留一塊啊！",
+         "Who’s chewing? Hey! Save a slice for the judge!"
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "點歌要用叉子",
+      "Requests by fork"
+     ],
+     "lines": [
+      [
+       "guest",
+       "happy",
+       "今晚輪我敲叉子伴奏。露西亞說，點歌的事歸你管。",
+       "I’m on forks tonight. Lucia says you’re taking requests."
+      ],
+      [
+       "guest",
+       "calm",
+       "咱們頭一首，敲快的還是慢的？",
+       "What’ll it be for our first number? Fast or slow?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "快的，讓大家跳舞。",
+        "Fast. Get them dancing."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "行！聽見了吧，連樓上的狗都踩著拍子下樓了！",
+         "Hear that? Even the dog upstairs is coming down in time!"
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "慢的，陪我吃完晚飯。",
+        "Slow. Keep me company over dinner."
+       ],
+       "response": [
+        [
+         "guest",
+         "calm",
+         "好。你放下叉子，我才放下我的。",
+         "All right. I’ll put my forks down when you put yours down."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "birthday": [
+    [
+     "host",
+     "happy",
+     "叔公，生日蛋糕還沒切，你怎麼先把椅子搬到燈底下了？",
+     "Uncle Gino, why move a chair under the lamp before we cut my birthday cake?"
+    ],
+    [
+     "guest",
+     "happy",
+     "七歲那年，妳的餅飛到這兒。今天我得站高點，好接住妳的願望。",
+     "Your dough flew up here when you were seven. I’m getting up high to catch your wish."
+    ],
+    [
+     "host",
+     "shy",
+     "那你可得接穩了。我想許個得花一整年才辦得成的。",
+     "Steady hands, then. This one’s going to take a whole year."
+    ]
+   ],
+   "festival": [
+    [
+     "guest",
+     "surprised",
+     "露西亞！遊行隊伍都走過去了，妳怎麼還在門口？",
+     "Lucia! The parade’s gone by. Why are you still at the door?"
+    ],
+    [
+     "host",
+     "calm",
+     "以前你跟爺爺一左一右站在這裡，猜哪個鼓手會先跑進來買餅。",
+     "You and Grandpa used to stand here betting which drummer would come in for pizza first."
+    ],
+    [
+     "guest",
+     "calm",
+     "左邊這塊地磚還是鬆的。妳替我留著這個位子啦？",
+     "That loose tile on the left. You’ve been saving my spot?"
+    ]
+   ],
+   "stay": [
+    [
+     "guest",
+     "calm",
+     "佛州那幫人已經學會揉麵了。我倒想回布魯克林，學學妳怎麼開店。",
+     "The Florida gang can knead dough now. I’ll move back and learn how you run this place."
+    ],
+    [
+     "host",
+     "happy",
+     "明早六點。圍裙我留了最大那件。",
+     "Six tomorrow morning. I saved you the biggest apron."
+    ]
+   ],
+   "away": [
+    [
+     "guest",
+     "happy",
+     "回佛州我就辦場比賽。冠軍能跟我來布魯克林學做餅。",
+     "I’ll run a contest back in Florida. Winner comes to Brooklyn with me for a lesson."
+    ],
+    [
+     "host",
+     "happy",
+     "不准又是你自己拿冠軍喔！",
+     "You can’t pick yourself again!"
+    ]
+   ],
+   "settled": [
+    [
+     "host",
+     "happy",
+     "叔公搬回來以後，打烊要多花十分鐘。",
+     "Closing takes ten minutes longer since Uncle Gino moved back."
+    ],
+    [
+     "guest",
+     "happy",
+     "我們得各吃一片對方烤的。這叫交班。",
+     "We each have to try a slice of the other’s pie. It’s the shift change."
+    ]
+   ]
+  },
+  "qnkeeper": {
+   "birthdayDay": 82,
+   "festivalDays": [
+    45,
+    75,
+    105
+   ],
+   "letters": [
+    {
+     "title": [
+      "星星值夜班",
+      "The star on night duty"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "多倫多的夜裡，兔子燈一關，外孫就伸手去摸那顆星。",
+       "Here in Toronto, the minute the rabbit lamp goes out, my grandson feels for the star."
+      ],
+      [
+       "guest",
+       "happy",
+       "他說外公還在裡頭上班，得等他下班。",
+       "He says Grandpa’s still at work in there. We have to wait till he clocks out."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "窗花的另一面",
+      "The other side of the window"
+     ],
+     "lines": [
+      [
+       "guest",
+       "worried",
+       "窗上貼了個「早」字。女兒天天趕著出門上班，哪有空看？",
+       "I cut “good” out of paper for my girl’s window. Does she see it as she rushes to work?"
+      ],
+      [
+       "guest",
+       "calm",
+       "今早玻璃起霧，外頭有個倒著寫的「安」。原來她每天都回我。",
+       "In today’s mist I saw “morning” traced on the outside. She’s been answering me all along."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "欠你一張合照",
+      "The family portrait"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "隨信夾了三個紙人，拉開手就是我、女兒和小傢伙。",
+       "Spread the arms of these paper dolls and you’ll see me, my girl and her little boy."
+      ],
+      [
+       "guest",
+       "happy",
+       "紙邊多留了一截。你跟老明把手按上去，我再照著剪。",
+       "I left a strip at the end. Trace your hands and Ming’s there. I’ll cut you both in."
+      ]
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "剪刀排排站",
+      "A row of scissors"
+     ],
+     "lines": [
+      [
+       "guest",
+       "worried",
+       "老明說十七把剪刀裡有一把生鏽了。問他哪把，倒不吭聲了。",
+       "Ming says one of my seventeen pairs of scissors has rusted. He won’t tell me which."
+      ],
+      [
+       "guest",
+       "calm",
+       "你去瞧一眼，他把哪把藏在袖子裡？",
+       "Take a peek. Which pair is he hiding up his sleeve?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "柄上纏紅線的。",
+        "The one wound with red thread."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "那是他自己的！替我跟他說，這次我可不幫他磨。",
+         "That’s his! Tell him he’s doing his own sharpening this time."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "最小的那把。",
+        "The tiniest pair."
+       ],
+       "response": [
+        [
+         "guest",
+         "calm",
+         "難怪最近信裡沒夾小星星。替我把它收好，下回我來磨。",
+         "So that’s why his letters have no stars lately. Save it for me. I’ll sharpen it next visit."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "誰在那頭笑",
+      "Who’s laughing over there?"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "讓我聽一下店裡的聲音。嗯，竹篾在響，七號線過去了。",
+       "Let me hear the shop for a minute. Bamboo strips crackling. There goes the 7 train."
+      ],
+      [
+       "guest",
+       "happy",
+       "等等，剛才誰笑得茶都噴出來了？",
+       "Wait, who just laughed so hard they sprayed their tea?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "明叔講笑話，把自己逗樂了。",
+        "Ming cracked himself up."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "我就知道！他笑完才能把最後一句講清楚。",
+         "I knew it! He has to finish laughing before he can get to the punch line."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "是我。你們那盞龍燈在眨眼。",
+        "Me. Your dragon lamp winked."
+       ],
+       "response": [
+        [
+         "guest",
+         "worried",
+         "哎呀，老明又拿我的髮夾去做機關了吧？",
+         "Oh dear. Has Ming been using my hairpins for hinges again?"
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "birthday": [
+    [
+     "guest",
+     "calm",
+     "老明，坐好。今天你過生日，我替你剪個側影。",
+     "Sit still, Ming. It’s your birthday. Let me cut your silhouette."
+    ],
+    [
+     "host",
+     "surprised",
+     "這下巴有兩層啊？上次妳剪的，才一層。",
+     "Two chins? I only had one the last time you did this."
+    ],
+    [
+     "guest",
+     "happy",
+     "那我得常坐你旁邊看著，免得下次多出第三層。",
+     "I’d better spend more time beside you, then. Keep an eye out for a third."
+    ]
+   ],
+   "festival": [
+    [
+     "host",
+     "shy",
+     "過節的燈都交貨了。剩一盞，沒人來拿。",
+     "All the festival lanterns went out. Just one left. Nobody’s claimed it."
+    ],
+    [
+     "guest",
+     "calm",
+     "老明，訂單上這個「蘭」字，還是我自己寫的呢。",
+     "Ming, that’s my name on the order. I wrote it there myself."
+    ],
+    [
+     "host",
+     "worried",
+     "我曉得。我拿不定主意，該裝箱，還是掛到咱們窗前。",
+     "I know. I couldn’t decide whether to pack it up or hang it in our window."
+    ]
+   ],
+   "stay": [
+    [
+     "guest",
+     "calm",
+     "女兒已經找好托兒所。我也想好了，搬回法拉盛，教一班剪紙。",
+     "My girl found a nursery. I’ve decided to move back to Flushing and teach paper cutting."
+    ],
+    [
+     "host",
+     "shy",
+     "頭一個學生，能不能算我？",
+     "Could I be your first student?"
+    ]
+   ],
+   "away": [
+    [
+     "guest",
+     "worried",
+     "我想陪外孫多走幾趟，等他認得去托兒所的路，我再回來。",
+     "A few more walks to nursery with our grandson. Once he knows the way, I’ll be back."
+    ],
+    [
+     "host",
+     "calm",
+     "認路我在行。我畫張圖，教他怎麼走到外公家。",
+     "I’m good with directions. I’ll draw him a map to Grandpa’s house."
+    ]
+   ],
+   "settled": [
+    [
+     "host",
+     "happy",
+     "秀蘭搬回來了！她每堂課都給我留第一排的位子。",
+     "Lan’s home! She saves me a front seat in every class."
+    ],
+    [
+     "guest",
+     "happy",
+     "他一坐到後頭，就偷偷替別人剪。",
+     "Put him in the back and he does everybody else’s cutting."
+    ]
+   ]
+  },
+  "bxcook": {
+   "birthdayDay": 96,
+   "festivalDays": [
+    15,
+    45,
+    75
+   ],
+   "letters": [
+    {
+     "title": [
+      "這次真紅了",
+      "Red for real"
+     ],
+     "lines": [
+      [
+       "guest",
+       "happy",
+       "寄你一張波多黎各的辣椒照。這次我把指甲油都洗掉了！",
+       "A pepper photo from Puerto Rico. This time I took off all my nail polish!"
+      ],
+      [
+       "guest",
+       "surprised",
+       "哎呀，瑪雅回信說，露茲女士，那顆是番茄。",
+       "Oh! Maya wrote back. “Mrs. Luz, that’s a tomato.”"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "陽台有多大",
+      "How big is a balcony?"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "今天拿兩條曬衣繩，在院子裡圈出布朗克斯那個陽台。",
+       "I laid two clotheslines out in the yard today to mark off our old Bronx balcony."
+      ],
+      [
+       "guest",
+       "calm",
+       "兩個人站進去，得有一個人側著身子。難怪那孩子總挽著我。",
+       "To fit two of us, one had to stand sideways. No wonder that girl always took my arm."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "那一頁沾了油",
+      "A grease stain on the page"
+     ],
+     "lines": [
+      [
+       "guest",
+       "surprised",
+       "瑪雅的辣醬食譜，怎麼寫著「外婆，這時候要坐下來」？",
+       "Why does Maya’s hot sauce recipe say “Grandma, sit down now”?"
+      ],
+      [
+       "guest",
+       "happy",
+       "翻到背面才看見，醬得熬半小時。她畫了一副牌，叫我先發。",
+       "On the back it says to simmer for half an hour. She drew a deck of cards. My deal."
+      ]
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "樹蛙的晚班",
+      "Night shift for the coquí"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "把音量開大一點。我把電話伸到窗外，聽見兩個音了嗎？",
+       "Turn it up a little. I’m holding the phone out the window. Hear those two notes?"
+      ],
+      [
+       "guest",
+       "happy",
+       "這是我家的樹蛙。你們布朗克斯那邊，今晚誰接唱？",
+       "That’s my coquí. Who’s singing back from the Bronx tonight?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "樓下那輛冰淇淋車。",
+        "The ice cream truck downstairs."
+       ],
+       "response": [
+        [
+         "guest",
+         "surprised",
+         "牠停了！這小子，連牠也想來一支？",
+         "He stopped! Does the little rascal want a cone too?"
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "我來吹口哨。",
+        "I’ll whistle back."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "再來一遍！牠跳到電話旁邊來了。",
+         "Do it again! He hopped right up to the phone."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "三下敲門聲",
+      "Three taps"
+     ],
+     "lines": [
+      [
+       "guest",
+       "surprised",
+       "奇怪，我一拍餅，就聽見有人敲門。出去看又沒人。",
+       "Every time I pat out a tortilla, somebody knocks. I go to the door. Nobody there."
+      ],
+      [
+       "guest",
+       "calm",
+       "我把手停下來了。你聽，叩、叩、叩。哪裡來的？",
+       "My hands are still now. Hear it? Tap, tap, tap. Where’s that coming from?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "鍋蓋在跳。",
+        "The pot lid’s dancing."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "啊，豆子熟了！你才來過幾次，倒比我熟這間廚房。",
+         "Ah, the beans are done! You know your way around my kitchen better than I do."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "窗邊那根樹枝？",
+        "A branch by the window?"
+       ],
+       "response": [
+        [
+         "guest",
+         "surprised",
+         "樹枝上還坐著一隻啄木鳥！等著，我拍快一點試試。",
+         "With a woodpecker on it! Hold on. Let’s see if he can keep up."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "birthday": [
+    [
+     "guest",
+     "happy",
+     "瑪雅，生日快樂。來，芭樂醬夾餅，跟妳五歲那年一樣。",
+     "Happy birthday, Maya. Guava jam between two tortillas, just like when you turned five."
+    ],
+    [
+     "host",
+     "shy",
+     "那年我許願，想長到跟外婆一樣高。今天我得低頭才能親到妳了。",
+     "That year I wished I could be as tall as you. Now I have to bend down to kiss you."
+    ],
+    [
+     "guest",
+     "calm",
+     "那就多親幾次呀。這回咱們能一起過幾個生日？",
+     "Then bend down a little more often. How many birthdays shall we spend together this time?"
+    ]
+   ],
+   "festival": [
+    [
+     "host",
+     "surprised",
+     "外婆，街上那麼多人，妳怎麼一眼就找到我？",
+     "Grandma, how did you spot me in that whole crowd?"
+    ],
+    [
+     "guest",
+     "happy",
+     "那群跳舞的，只有妳一邊轉圈，一邊用手護著口袋。",
+     "Of all those dancers, you were the only one doing turns with a hand over your pocket."
+    ],
+    [
+     "host",
+     "shy",
+     "裡頭是妳愛種的豆子。妳說，明天要不要一起下種？",
+     "I’ve got your favorite beans in there. Shall we plant them together tomorrow?"
+    ]
+   ],
+   "stay": [
+    [
+     "guest",
+     "calm",
+     "波多黎各的院子交給隔壁兩姊妹了。我想搬回來，把這小陽台種滿。",
+     "The sisters next door can tend my garden back home. I’ll move here and fill that balcony."
+    ],
+    [
+     "host",
+     "happy",
+     "那得留一條縫，讓我能挽著妳。",
+     "Leave just enough space for me to take your arm."
+    ]
+   ],
+   "away": [
+    [
+     "guest",
+     "happy",
+     "這趟我還要回去收芭樂。下回來，我帶兩罐醬。",
+     "I’m heading back for the guava harvest. Next time I’ll bring two jars of jam."
+    ],
+    [
+     "host",
+     "happy",
+     "這回罐子上要寫名字喔！上次兩罐都讓妳自己吃了。",
+     "Put names on them! Last time you ate both jars yourself."
+    ]
+   ],
+   "settled": [
+    [
+     "host",
+     "surprised",
+     "外婆住回來以後，陽台上連晾衣服的位置都沒了。",
+     "Since Grandma moved back, there’s nowhere left to hang laundry on the balcony."
+    ],
+    [
+     "guest",
+     "happy",
+     "妳再看看。那排花襪子底下，我擺了一排花盆，正好接水。",
+     "Look again. See those colorful socks? A pot under every one to catch the drips!"
+    ]
+   ]
+  },
+  "siseller": {
+   "birthdayDay": 114,
+   "festivalDays": [
+    15,
+    45,
+    105
+   ],
+   "letters": [
+    {
+     "title": [
+      "寄去一點霧",
+      "A little fog for you"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "波士頓今天起霧。剛在窗上畫了幾筆，線就開始往下淌。",
+       "Fog in Boston today. I can draw on the window for a moment before the lines run."
+      ],
+      [
+       "guest",
+       "happy",
+       "趁它還沒化，照著描了一艘橘色渡輪給你。船尾那一點，是黛西。",
+       "I traced an orange ferry for you before it melted. That dot at the stern is Daisy."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "左手邊的空位",
+      "An empty place on the left"
+     ],
+     "lines": [
+      [
+       "guest",
+       "sad",
+       "我去上陶藝課，挑了最邊邊的位子，怕左手碰到人。",
+       "I took the end seat in pottery class so my left elbow wouldn’t bump anybody."
+      ],
+      [
+       "guest",
+       "calm",
+       "捏到一半才想起來，妹妹總坐我左邊。她說碰一下，才知道我還在。",
+       "Then I remembered Daisy always sat on my left. A nudge meant I was still there."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "請替我收好",
+      "Keep this for me"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "信封裡那張紙是我描下來的杯口。我的那一半。",
+       "I traced the rim of my half of the cup on the paper in here."
+      ],
+      [
+       "guest",
+       "happy",
+       "請黛西補完另一半。你拿去墊茶杯，每天就能請我們碰一次杯。",
+       "Ask Daisy to finish the circle. Use it as a coaster and we can all clink cups every day."
+      ]
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "潮水的鬧鐘",
+      "A tidal alarm"
+     ],
+     "lines": [
+      [
+       "guest",
+       "sad",
+       "抱歉，我又算錯時間了。剛剛是不是把你吵醒了？",
+       "Sorry, I got the time wrong again. Did I wake you?"
+      ],
+      [
+       "guest",
+       "calm",
+       "我把半只杯子貼在聽筒上。你聽見什麼？",
+       "I’m holding my half of the cup to the phone. What can you hear?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "好像有人在哼歌。",
+        "Somebody humming, I think."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "是我。這首歌只記得一半，妹妹會接下去。",
+         "That’s me. I only know half the tune. My sister knows the rest."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "海水一下一下拍著岸。",
+        "Waves breaking on the shore."
+       ],
+       "response": [
+        [
+         "guest",
+         "calm",
+         "我也聽見了。兩個人聽同一片海，還真有點捨不得掛。",
+         "I hear it too. It’s hard to hang up when we’re listening to the same sea."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "一張沒寫完的卡片",
+      "An unfinished card"
+     ],
+     "lines": [
+      [
+       "guest",
+       "calm",
+       "剛寫下「親愛的妹妹」，念著念著，自己都覺得生疏。",
+       "I started a card with “Dear little sister.” It makes us sound like strangers."
+      ],
+      [
+       "guest",
+       "sad",
+       "拿筆的手都僵了。你說，從哪裡寫起好？",
+       "My hand’s gone stiff around the pen. Where should I start?"
+      ]
+     ],
+     "choices": [
+      {
+       "answer": [
+        "用妳小時候叫她的名字。",
+        "Try her childhood nickname."
+       ],
+       "response": [
+        [
+         "guest",
+         "happy",
+         "小螃蟹。糟了，我笑得把墨水都滴到紙上了。",
+         "Little Crab. Oh, I laughed so hard I dripped ink on the paper."
+        ]
+       ]
+      },
+      {
+       "answer": [
+        "畫妳現在看見的東西。",
+        "Draw what’s in front of you."
+       ],
+       "response": [
+        [
+         "guest",
+         "calm",
+         "對面碼頭有個人揮手。好，就從那隻手開始。",
+         "Someone’s waving on the pier across from me. I’ll start with that hand."
+        ]
+       ]
+      }
+     ]
+    }
+   ],
+   "birthday": [
+    [
+     "guest",
+     "calm",
+     "黛西，閉上眼睛。生日禮物在妳左手邊。",
+     "Daisy, close your eyes. Your birthday present’s on your left."
+    ],
+    [
+     "host",
+     "surprised",
+     "姊，妳拿手肘碰我！……咦，妳幫我們報了陶藝課？還坐隔壁？",
+     "You nudged me! Wait, you signed us up for pottery class? Seats next to each other?"
+    ],
+    [
+     "guest",
+     "happy",
+     "只報了一堂。後面那一整欄，我想跟妳商量。",
+     "I only signed us up for one class. I wanted to talk to you about the rest."
+    ]
+   ],
+   "festival": [
+    [
+     "guest",
+     "sad",
+     "碼頭那麼多人揮手，我差點以為來不及跟妳說再見。",
+     "So many people waving at the ferry. I thought I’d missed my chance to say goodbye."
+    ],
+    [
+     "host",
+     "happy",
+     "姊，大家在跟船上的樂隊打招呼啦。妳的船還沒來呢。",
+     "They’re waving to the band on board! Your boat isn’t even here yet."
+    ],
+    [
+     "guest",
+     "calm",
+     "那我還有時間問妳一件事。陶舍那張長桌，兩個人坐得下嗎？",
+     "Then there’s time for a question. Is there room for two at that long table in the studio?"
+    ]
+   ],
+   "stay": [
+    [
+     "guest",
+     "calm",
+     "我想搬回島上。明天先打電話，請波士頓的朋友把我的工具寄來。",
+     "I want to move back to the island. Tomorrow I’ll ask my friends in Boston to send my tools."
+    ],
+    [
+     "host",
+     "happy",
+     "把地址寫清楚喔。收件人，左邊那個姊姊。",
+     "Be sure to address it properly. “To the big sister on the left.”"
+    ]
+   ],
+   "away": [
+    [
+     "guest",
+     "sad",
+     "我先回波士頓。這次說再見，讓我慢慢說完，好嗎？",
+     "I’m going back to Boston. Will you let me take my time saying goodbye this time?"
+    ],
+    [
+     "host",
+     "calm",
+     "好，姊。我陪妳等下一班。再下一班也行。",
+     "Of course. I’ll wait with you for the next boat. Or the one after that."
+    ]
+   ],
+   "settled": [
+    [
+     "host",
+     "shy",
+     "自從姊搬回來，我常忘了把杯子拿到耳邊。",
+     "Since my sister moved back, I often forget to hold the cup to my ear."
+    ],
+    [
+     "guest",
+     "happy",
+     "桌子底下碰一碰她的鞋，她就知道我在聽了。",
+     "One tap on her shoe under the table and she knows I’m listening."
+    ]
+   ]
+  }
+ }
+}

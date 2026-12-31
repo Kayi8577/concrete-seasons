@@ -1,3 +1,4 @@
+import {voices} from '../src/chapters.js'
 // Run from nyc after node build.mjs --dev. Only the temporary Chromium
 // context's storage is touched. No screenshots or generated files required.
 import assert from 'node:assert/strict'
@@ -148,16 +149,16 @@ async function findVendor(district,{code,people:locals}){
  await modal()
  await inRoom(person.job)
  assert.equal(await title(),person.name[0])
- assert((await card()).includes(person.talk[0]))
+ assert((await card()).includes(voices[id].work[1]))
  const portrait=page.locator('#card.conversation header .portrait')
  assert.equal(await portrait.getAttribute('data-person'),id)
- assert.equal(await portrait.getAttribute('data-mood'),'hello')
+ assert.equal(await portrait.getAttribute('data-mood'),voices[id].work[0])
  const hello=await portrait.getAttribute('src')
  await tap('befriend:'+id)
  assert.equal((await state()).ny.friends[id],1)
  await command('ny:profile:'+id)
- assert.equal(await portrait.getAttribute('data-mood'),'happy')
- assert.notEqual(await portrait.getAttribute('src'),hello)
+ assert.equal(await portrait.getAttribute('data-mood'),voices[id].replyMood)
+ if(voices[id].replyMood!==voices[id].work[0])assert.notEqual(await portrait.getAttribute('src'),hello)
  await command('close')
  // Finding a commuter from indoors must also put the player outside.
  const walk=person.route.find(a=>a.activity==='walk')
@@ -168,7 +169,7 @@ async function findVendor(district,{code,people:locals}){
  await modal()
  await inRoom('')
  assert.equal(await title(),person.name[0])
- assert((await card()).includes(person.reply[0]),district+' repeat dialogue')
+ assert((await card()).includes(voices[id].away[1]),district+' commute dialogue')
  await command('close')
 }
 

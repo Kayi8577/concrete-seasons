@@ -322,6 +322,7 @@ export class RadioAudio {
     const arp = (notes,gap,vol,len,voice='glass') => notes.forEach((n,i) =>
       pluck(n,i*gap,vol*(1-i*.07),len,voice,i*.08-.12))
     switch (key) {
+      case 'ring': arp([76,81,76,81],.115,.069,.33); break
       case 'tap': pluck(72,0,.064,.13); break
       case 'open': arp([60,67],.061,.083,.4,'felt'); break
       case 'close': arp([67,60],.053,.066,.33,'felt'); break

@@ -1,10 +1,11 @@
+import {cityNight} from './visits.js'
 import {checkCity} from './atlas.js'
 export const seasons=['春','夏','秋','冬']
 export const crops={tomato:'番茄',mint:'薄荷',sunflower:'向日葵',berry:'草莓'}
 export const people={
  mina:{name:'米娜',role:'深夜節目主持人',favorite:'berry',lines:['以前我很怕直播時的空白。後來有個聽眾寫信說，最喜歡我停下來喝水的那幾秒。','把耳機戴反，列車就往老家的方向開了。你也試試？','我把你澆水的聲音收進片頭了。從今天起，每次開播都像剛下過雨。','樓下洗衣店的阿姨說，她的收音機只有一個頻道。其實是她把旋鈕黏住了。']},
- theo:{name:'里奧',role:'高架鐵路維修員',favorite:'mint',lines:['過橋前那聲「喀噠」，是我換的伸縮縫。一百多噸的車，居然能發出這麼小的聲音。','末班車有個乘客老是坐過站。前天才知道，他只是想多看一次河。','我小時候拿兩個紙杯和一條棉線做電話。那條線，剛好從我家拉到這裡。','聽，下一班快來了。你聽得到嗎？鐵軌總是比車先唱歌。']},
- jun:{name:'阿珍',role:'街角花店的老闆娘',favorite:'sunflower',lines:['別急著剪掉開過的花。留幾朵給麻雀，牠們會幫我們把春天帶去別人家。','這棟樓以前沒有電梯，我們把土一袋一袋扛上來。歇一層，認識一戶人家。','每次想起一個搬走的人，我就在紙袋裡多放一粒種子。下回見到，總有東西送。','我把花店的鑰匙也配給你了。想躲雨就進來，熱茶在櫃檯後面。']},
+ theo:{name:'里奧',role:'渡口小館的前鐵路技師',favorite:'mint',lines:['過橋前那聲「喀噠」，是我換的伸縮縫。一百多噸的車，居然能發出這麼小的聲音。','末班車有個乘客老是坐過站。前天才知道，他只是想多看一次河。','我小時候拿兩個紙杯和一條棉線做電話。那條線，剛好從我家拉到這裡。','聽，下一班快來了。你聽得到嗎？鐵軌總是比車先唱歌。']},
+ jun:{name:'阿珍',role:'島上鮮果店的阿珍',favorite:'sunflower',lines:['別急著剪掉開過的花。留幾朵給麻雀，牠們會幫我們把春天帶去別人家。','這棟樓以前沒有電梯，我們把土一袋一袋扛上來。歇一層，認識一戶人家。','每次想起一個搬走的人，我就在紙袋裡多放一粒種子。下回見到，總有東西送。','我把店裡的鑰匙也配給你了。想躲雨就進來，熱茶在櫃檯後面。']},
  cat:{name:'橘子',role:'屋頂巡查員'}
 }
 export const episodes=[
@@ -53,6 +54,7 @@ export function tick(s,minutes){
  }
 }
 export function rest(s,next=false){
+ cityNight(s.ny)
  const advance=next&&complete(s)
  if(advance){
   if(s.season===3){s.year++;s.season=0}

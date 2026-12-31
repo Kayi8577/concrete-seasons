@@ -1,3 +1,5 @@
+import {guests,resident} from './routines.js'
+import {validChapters} from './chapters.js'
 import {blockNames,districtLabels,validLife} from './neighborhoods.js'
 import {tokens,validReceipts} from './errands.js'
 // These are condensed playable districts, not timetable or routing data.
@@ -35,22 +37,38 @@ export const role=n=>n>=8?'紐約特派員':n>=5?'專欄作家':n>=2?'街區記�
 const entries=Object.keys(labels)
 const goods=['deli','bagel','halal','xmas','pretzel','theater','cafe','pizza','flea','market','dumplings','arepa','noodles']
 const known=[...tokens,...entries,...districtIds,...Object.keys(localNames),'tramRide','ferryRide','orangeRide','sevenRide','metroRide']
+import {album,eventOn} from './festivals.js'
+import {validPlay} from './festivalSocial.js'
+import {validTown} from './townlife.js'
 export function newCity(here='island'){
  return {here,visited:[here],done:[],records:[],filed:[],goods:[],cash:36,scenery:null,mural:0,high:0,fish:0}
 }
 export function checkCity(c){
  const list=(a,allowed)=>Array.isArray(a)&&new Set(a).size===a.length&&[...a].every(i=>allowed.includes(i))
  const n=i=>Number.isSafeInteger(i)&&i>=0
- return !!c&&districtIds.includes(c.here)&&list(c.visited,districtIds)&&c.visited.includes(c.here)&&
-  list(c.done,known)&&validReceipts(c)&&validLife(c)&&list(c.records,Object.keys(sounds))&&c.records.every(id=>c.visited.includes(id))&&list(c.filed,c.records)&&list(c.goods,goods)&&
+ return !!c&&validTown(c)&&districtIds.includes(c.here)&&list(c.visited,districtIds)&&c.visited.includes(c.here)&&album(c)!==null&&validPlay(c)&&
+  list(c.done,known)&&validReceipts(c)&&validLife(c)&&validChapters(c)&&list(c.records,Object.keys(sounds))&&c.records.every(id=>c.visited.includes(id))&&list(c.filed,c.records)&&list(c.goods,goods)&&
   n(c.cash)&&n(c.high)&&n(c.fish)&&[null,0,1,2,3].includes(c.scenery)&&[0,1,2,3].includes(c.mural)
 }
 export function ensureCity(s){
  if(!s.ny)s.ny=newCity()
+ // Older rooftops had a seasonal date but no separate city calendar.
+ const day=(s.year-1)*120+s.season*30+s.day
+ if(s.ny.cityDay===undefined&&Number.isSafeInteger(day)&&day>1&&day<=2147483647)s.ny.cityDay=day
  return s.ny
 }
-export function citySeason(s){return s.ny&&s.ny.here!=='roof'?s.ny.scenery??s.season:s.season}
-export function stamp(c,id){if(known.includes(id)&&!c.done.includes(id)){c.done.push(id);c.cash+=3;return true}return false}
+export function citySeason(s){
+ const ny=s.ny
+ if(!ny||ny.here==='roof')return s.season
+ if(ny.scenery!=null)return ny.scenery
+ const event=eventOn(ny.cityDay??1)
+ return event?.district===ny.here?Math.floor((event.day-1)/30):s.season
+}
+export function stamp(c,id){
+ if(guests[id]&&(!resident(c,id)||!c.visited.includes(guests[id].district)))return false
+ if(!known.includes(id)||c.done.includes(id))return false
+ c.done.push(id);c.cash+=3;return true
+}
 export function arrive(c,to,mode){
  if(!districtIds.includes(to))return
  if(!c.visited.includes(to))c.visited.push(to)

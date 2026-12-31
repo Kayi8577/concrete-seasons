@@ -1,9 +1,20 @@
+import {makeFestivalMenu,festLink} from './festivalMenu.js'
+import {incoming,invitationMood} from './invitations.js'
+import {eventOn} from './festivals.js'
+import {activeDelay,incident,preview} from './commute.js'
+import {serviceLink,serviceNote,openBoard} from './trafficBoard.js'
+import {visits} from './visits.js'
+import {dialogue} from './dialogue.js'
+import {makeNews} from './cityNews.js'
+import {neighborhood} from './townlife.js'
+import {mailSummary} from './mailbox.js'
+import {dayName,cityDay} from './letters.js'
+import {cast as people,timeLabel} from './routines.js'
 import {timeOptions} from './households.js'
-import {timeLabel} from './routines.js'
 import {localLife,streetIcon} from './localLife.js'
 import {blocks,venues,streetStops,collections,purchases} from './neighborhoods.js'
 import {neighbors} from './neighbors.js'
-import {roomNames} from './rooms.js'
+import {doors,roomNames} from './rooms.js'
 import {makeMarkers} from './markers.js'
 import {streetSound} from './streetAudio.js'
 import {citySeason,places,labels,localNames,districtIds,transitIds,modes,trip,arrive,stamp,buy,sounds,role,collect,fileStory} from './atlas.js'
@@ -50,11 +61,24 @@ export function makeTown(api){
  const count=()=>activities().filter(a=>c().done.includes(a.id)).length+' / '+activities().length
  const btn=(action,text,style='',disabled=false)=>button('ny:'+action,text,style,disabled)
  const full=(action,text,style='main')=>btn(action,text,'full '+style)
+ const festivals=makeFestivalMenu(api,full,btn)
+ const news=makeNews(api,full,btn)
  const life=localLife(api,btn,full)
+ const scenes=dialogue(api,life.neighbors,btn,full)
  const local=neighbors(api,btn,full,visit,map,life.neighbors)
- let remainder=0,minute=-1
+ let remainder=0,minute=-1,lastRing=0,lastInvite=0,lastEncounter=''
  let selected='',journey=null,festival=null,markers=null
  const cTime=()=>state().time
+ function showGuest(){
+  const id=away()&&engine.room&&life.neighbors.guest()
+  const chip=$('guestHere')
+  chip.hidden=!id
+  $('neighbors').classList.toggle('hasVisitor',!!id)
+  if(id){
+   chip.dataset.do='ny:visitOpen:'+id
+   chip.innerHTML=icon('guest-'+id)+'<span>'+visits[id].name[0]+'</span>'+icon('next')
+  }
+ }
  function renderHUD(){
   const id=here(),room=engine.room
   $('world').setAttribute('aria-label',place()[0]+'　'+place()[1])
@@ -65,8 +89,39 @@ export function makeTown(api){
   markers=null
   $('neighbors').hidden=$('people').hidden=!away()
   if(minute!==cTime()){minute=cTime();remainder=0}
-  $('people').innerHTML=icon('book')+'街坊作息'+icon('next')
+  showGuest()
+  const meeting=room&&neighborhood(c(),id)?.meeting
+  if(meeting?.event&&cTime()>=1090&&cTime()<1120&&room===(doors[meeting.place]||meeting.place)&&
+   meeting.pair.every(person=>engine.targets.some(target=>target.activity&&target.id===person))){
+   const key=cityDay(c())+'/'+meeting.event.token
+   if(lastEncounter!==key){
+    lastEncounter=key
+    toast('你撞見'+meeting.pair.map(person=>localNames[person]).join('和')+'正在聊今天的事。','mail',3600)
+   }
+  }
+  const fest=eventOn(cityDay(c())),banner=$('festBanner')
+  banner.hidden=!away()||!fest
+  if(!banner.hidden)banner.innerHTML=icon('sunflower')+(fest.district===id?'今天在這裡':'今日活動')+icon('next')
+  const offer=away()&&incoming(state()),ping=$('datePing')
+  ping.hidden=!offer
+  if(offer){
+   const {who,romantic,day,status}=offer
+   ping.dataset.do='ny:festRead:'+who
+   ping.classList.toggle('privateDate',romantic)
+   ping.classList.toggle('opened',status==='later')
+   ping.innerHTML=api.face(who,invitationMood(offer))+'<span><small>手機訊息 · </small>'+localNames[who]+(status==='later'?'的邀請':romantic?'想約你':'邀你同行')+'</span>'+icon('next')
+   ping.title=dayName(day)+'　·　'+offer.event.title[0]
+   if(status==='new'&&lastInvite!==day){lastInvite=day;sound.play('pick')}
+  }
   if(!away())return
+  const {total,ringing,returning,news}=mailSummary(c())
+  if(ringing&&lastRing!==cityDay(c())){
+   lastRing=cityDay(c())
+   sound.play('ring')
+  }
+  const disruption=incident(c())
+  const notice=ringing?'來電':returning.length?'探親':news?.badge||total||(activeDelay(disruption,cTime())?'延誤':'')||(neighborhood(c(),id)?.date?'新事':'')
+  $('people').innerHTML=icon('book')+'街坊作息'+(notice?'<b class="postBadge">'+notice+'</b>':'')+icon('next')
   $('goal').innerHTML=icon('compass')+(blocks[id]?'住家・商店・餐廳<span class="visitCount">'+count()+'</span>':'探索街區 '+count())+icon('next')
   $('pin').hidden=true
   $('neighbors').dataset.do=room?'ny:leave':'ny:journal'
@@ -116,7 +171,7 @@ export function makeTown(api){
     $('clock').querySelector('strong').textContent=timeLabel(minute)
     if(minute%5===0)refresh()
    }
-   if(engine.reschedule(Math.min(1260,cTime()+remainder)))markers=makeMarkers($('notes'),engine,icon,emblem,here)
+   if(engine.reschedule(Math.min(1260,cTime()+remainder))){showGuest();markers=makeMarkers($('notes'),engine,icon,emblem,here)}
   }
   markers?.(api.busy()||engine.moving||engine.locked)
  }
@@ -128,17 +183,30 @@ export function makeTown(api){
   const mapArt=routeMap(here(),selected,ny.visited)
   const details='<div class="mapPlace"><b>'+place[0]+'</b>　'+place[1]+'<small>'+place[2]+'</small></div>'
   modal('map','紐約地圖','NYC　/　已到訪 '+ny.visited.length+' 個地點','map',
-   '<div id="citymap">'+mapArt+'</div>'+details+routes+
-   '<details id="allstops"><summary>全部地點與交通</summary><div class="grid">'+districtIds.map(id=>btn('select:'+id,places[id][0],id===selected?'chosen':'')).join('')+'</div></details>',true)
+   '<div id="citymap">'+mapArt+'</div>'+details+routes+(routes.includes('ny:commute')?'':serviceLink(state(),btn,icon))+
+   festLink(ny,full,icon)+'<details id="allstops"><summary>全部地點與交通</summary><div class="grid">'+districtIds.map(id=>btn('select:'+id,places[id][0],id===selected?'chosen':'')).join('')+'</div></details>',true)
   $('card').classList.add('mapPanel')
  }
  function routeButtons(dest,chosen){
-  const plan=trip(here(),dest,chosen)
+  const plan=preview(trip(here(),dest,chosen),c(),cTime())
   if(!plan)return ''
   const style=m=>m==='subway'?'metro':m==='walk'?'compass':m==='home'?'radio':m
-  const go=m=>btn('depart:'+dest+':'+m,icon(style(m))+(m==='home'?'返回屋頂':'搭'+(m==='ferry'?' ':'')+modes[m]).replace('搭步行','步行前往'),'main')
   const twin=['manhattan','island'].includes(here())&&['manhattan','island'].includes(dest)&&!chosen
-  return '<div class="routeNote">'+(twin?'纜車往返東 60 街，渡輪往返東 34 街碼頭，途中停靠長島市。':plan.note)+'</div>'+row(go(plan.mode),twin?go('ferry'):'')
+  const other=twin?preview(trip(here(),dest,'ferry'),c(),cTime()):null
+  const affected=plan.alert?plan:other?.alert?other:null
+  const eta=p=>p.minutes+' 分　·　'+timeLabel(Math.min(1260,cTime()+p.minutes))+' 到'
+  const go=p=>btn('depart:'+dest+':'+p.mode,icon(style(p.mode))+'<span>'+
+   (p.mode==='home'?'返回屋頂':'搭'+(p.mode==='ferry'?' ':'')+modes[p.mode]).replace('搭步行','步行前往')+
+   '<small>'+eta(p)+'</small></span>','main journeyBtn')
+  let options=row(go(plan),other?go(other):'')
+  if(affected){
+   options=serviceNote(affected,btn,icon)+options
+   if(affected.alternative){
+    const alt=preview(trip(here(),dest,affected.mode),c(),cTime(),true)
+    options+=full('detour:'+dest+':'+affected.mode,'<span>'+affected.alert.alt[0]+'<small>'+eta(alt)+'　·　快 '+(affected.delay-alt.delay)+' 分鐘</small></span>','gold journeyBtn')
+   }
+  }
+  return '<div class="routeNote">'+(twin?'纜車往返東 60 街，渡輪往返東 34 街碼頭，途中停靠長島市。':plan.note)+'</div>'+options
  }
  function stations(id){
   const tram=id==='tram'||id==='tramEast',boat=id==='ferry'
@@ -146,7 +214,7 @@ export function makeTown(api){
   const to=tram?[here()==='island'?'manhattan':'island']:boat?['queens','manhattan','brooklyn']:id==='orangeBoat'?['manhattan']:id==='seven'?['times']:['queens']
   const line=tram?'ROOSEVELT ISLAND TRAM':boat?'NYC FERRY　/　ASTORIA':id==='orangeBoat'?'ST. GEORGE → WHITEHALL':'7　/　FLUSHING LOCAL'
   const action=to.map(dest=>'<h3>'+places[dest][0]+'　'+places[dest][1]+'</h3>'+routeButtons(dest,tram?'tram':boat?'ferry':null)).join('')
-  modal('station',labels[id],line,emblem(id),action+full('map','其他目的地',''))
+  modal('station',labels[id],line,emblem(id),action+(action.includes('ny:commute')?'':serviceLink(state(),btn,icon))+full('map','其他目的地',''))
  }
  function tour(id){
   if(here()==='island')return local.guide()
@@ -157,25 +225,26 @@ export function makeTown(api){
    row(btn('capture',icon('mic')+(ny.records.includes(here())?'重聽':'採集聲音'),'main'),btn('map',icon('map')+'地圖'))+
    (here()==='manhattan'?full('select:staten','到白廳碼頭搭橘色渡輪','gold')+full('select:island','往羅斯福島 · 纜車或渡輪',''):here()==='brooklyn'||here()==='queens'?full('select:island','到碼頭搭 NYC Ferry','gold'):''))
  }
- function depart(dest,chosen){
-  const plan=trip(here(),dest,chosen)
+ function depart(dest,chosen,detour=false){
+  const plan=preview(trip(here(),dest,chosen),c(),cTime(),detour)
+  if(detour&&(!plan||plan.mode!==chosen))return
   if(!plan||journey)return
   close();engine.stop();$('hud').hidden=true;api.lock(true)
-  const animated=!['walk','home'].includes(plan.mode)
-  journey={...plan,age:0,progress:0,duration:animated?6:.76}
+  const animated=!plan.detour&&!['walk','home'].includes(plan.mode)
+  journey={...plan,age:0,progress:0,duration:animated?6:plan.detour?1.9:.76}
   $('trip').className=animated?'':'brief'
   $('trip').hidden=false
-  $('ticket').innerHTML=icon(plan.mode==='subway'?'metro':animated?plan.mode:'map')+'<span><b>'+modes[plan.mode]+'</b>'+places[here()][0]+'　→　'+places[dest][0]+'</span>'
+  $('ticket').innerHTML=icon(plan.detour?'map':plan.mode==='subway'?'metro':animated?plan.mode:'map')+'<span><b>'+(plan.detour?plan.alert.alt[0]:modes[plan.mode])+'　·　'+plan.minutes+' 分鐘</b>'+places[here()][0]+'　→　'+places[dest][0]+'</span>'
   $('routeFill').style.width='0%'
   if(animated){engine.travel(journey);streetSound(sound,plan.mode)}else sound.play('tap')
  }
  function land(){
   if(!journey)return
-  const {to,minutes,mode,from}=journey
+  const {to,minutes,mode,from,detour}=journey
   journey=null;engine.travel(null)
   const use={tram:from==='island'?'tram':'tramEast',ferry:'ferry',orange:'orangeBoat',subway:from==='queens'?'seven':'metroTS',metro:{manhattan:'metroMH',bronx:'metroBX',brooklyn:'metroBK',queens:'seven',times:'metroTS'}[from]}[mode]
-  if(use&&engine.targets.some(a=>a.id===use))stamp(c(),use)
-  arrive(c(),to,mode);tick(state(),minutes)
+  if(!detour&&use&&engine.targets.some(a=>a.id===use))stamp(c(),use)
+  arrive(c(),to,detour?'transfer':mode);tick(state(),minutes)
   api.lock(false);$('trip').hidden=true;$('hud').hidden=false
   refresh();engine.reset();sound.play('open')
   toast(places[to][0]+'　·　'+places[to][1],to==='roof'?'radio':'',2300)
@@ -199,7 +268,7 @@ export function makeTown(api){
   engine.resetCam();festival=null;api.lock(false);$('hud').hidden=false;$('event').hidden=true
  }
  function localTime(){
-  modal('time','街頭時光','CITY CALENDAR　/　'+place()[0],'sun','<p class="sub">街坊會照時間出門、工作和回家。散步時每兩秒過一分鐘，打開選單時暫停。切換時段不會更改日期。</p>'+
+  modal('time','街頭時光','街區日曆　·　'+dayName(cityDay(c())),'sun','<p class="sub">街坊會照時間出門、工作和回家。散步時每兩秒過一分鐘，打開選單時暫停。切換時段不會更改日期。</p>'+
    '<div class="row">'+seasons.map((n,i)=>btn('season:'+i,n+'天',i===citySeason(state())?'chosen':'')).join('')+'</div>'+
    '<div class="grid">'+timeOptions.map(([t,n])=>btn('time:'+t,timeLabel(t)+' '+n,t===cTime()?'chosen':'')).join('')+'</div>'+
    row(btn('time:510','早晨'),btn('time:1035','夕陽'),btn('time:1180','夜景'))+full('season:auto','跟隨屋頂的季節')+button('tomorrow','睡到明天早上','full'))
@@ -212,7 +281,7 @@ export function makeTown(api){
    '<div class="passportGrid">'+Object.keys(sounds).map(id=>btn('select:'+id,'<b>'+places[id][0]+'</b><small>'+(done.includes(id)?'已採音':ny.visited.includes(id)?'已到訪':'尚未到訪')+'</small>',done.includes(id)?'earned':'')).join('')+'</div>'+
    '<h3>交通紀念章</h3><div class="need">'+trans.map(([id,n])=>'<span class="'+(ny.done.includes(id)?'ok':'')+'">'+(ny.done.includes(id)?'✓ ':'')+n+'</span>').join('')+'</div>'+
    '<p class="sub">棒球最佳成績 '+ny.high+' 分　·　釣起 '+ny.fish+' 尾魚<br>城市收藏　'+(ny.goods.map(id=>shops[id]?.[0]).filter(Boolean).join('、')||'等你去發掘')+'</p>'+
-   full('keepsakes','街區收藏　·　'+collections(ny).length+' / 14')+full('purchases','購物手帳　·　'+purchases(ny).length+' / 16')+full('allStories','街坊任務　·　十篇城市故事','gold')+row(btn('album','聲音 '+done.length+'/8','main'),btn('press','報社 '+ny.filed.length+'/8','gold'))+button('journal','屋頂四季手帳','full'))
+   full('shelf','街坊的故事　·　八次相遇')+full('keepsakes','街區收藏　·　'+collections(ny).length+' / 14')+full('purchases','購物手帳　·　'+purchases(ny).length+' / 16')+full('allStories','街坊任務　·　十篇城市故事','gold')+row(btn('album','聲音 '+done.length+'/8','main'),btn('press','報社 '+ny.filed.length+'/8','gold'))+button('journal','屋頂四季手帳','full'))
  }
  function album(){
   const list=c().records
@@ -242,6 +311,7 @@ export function makeTown(api){
   modal('task',labels[id],place()[1].toUpperCase()+'　/　$'+c().cash,artwork,'<p>'+text+'</p>'+full(op,action))
  }
  function visit(id,meta={}){
+  if(people[id])return scenes.talk(id)
   if(life.visit(id)||here()==='island'&&local.visit(id,meta))return
   const ny=c(),s=state()
   if(transitIds.includes(id))return stations(id)
@@ -249,7 +319,7 @@ export function makeTown(api){
    if(id==='cat'){
     engine.animate('pet',()=>{s.pet++;stamp(ny,id);sound.play('cat');refresh();toast(here()==='manhattan'?'店貓在貝果箱旁伸了個懶腰。':'橘子用尾巴勾住你。','cat')},id);return
    }
-   return modal('talk',localNames[id],place()[0]+'　/　♥ '+s.bonds[id],id,'<p>'+chats[here()]+'</p>'+full('talk:'+id,'一起散步　♥ +1'))
+   return modal('talk',localNames[id],place()[0]+'　/　♥ '+s.bonds[id],id,'<p>'+chats[here()]+'</p>'+full('talk:'+id,'一起散步'))
   }
   if(shops[id]){
    const [name,price,line]=shops[id],got=ny.goods.includes(id)
@@ -306,13 +376,15 @@ export function makeTown(api){
   toast(message+(newMark?'　＋$3':''),emblem(id))
  }
  function command(op,a,b){
-  if(life.command(op,a,b)||local.command(op,a,b))return
+  if(festivals(op,a)||news(op,a)||scenes.command(op,a)||life.command(op,a,b)||local.command(op,a,b))return
   const ny=c(),s=state()
   switch(op){
    case 'hours':localTime();break
    case 'map':map();break
    case 'select':map(a);break
    case 'closeMap':close();break
+   case 'commute':openBoard(api,btn,full,a);break
+   case 'detour':depart(a,b,true);break
    case 'depart':depart(a,b);break
    case 'home':depart('roof');break
    case 'skip':if(journey)land();else stopEvent();break

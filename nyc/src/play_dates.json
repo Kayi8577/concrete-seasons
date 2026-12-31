@@ -1,0 +1,1030 @@
+{
+ "games": {
+  "opener": {
+   "title": [
+    "開幕戰・揮棒上場",
+    "Opening Day · Batting practice"
+   ],
+   "after": [
+    "那球飛出去的時候，我跟整排的人都站起來了！",
+    "That swing got the whole row on its feet!"
+   ],
+   "meet": [
+    [
+     "%s說接到界外球就送我。你看，我連手套都帶來了。",
+     "%s promised me the first foul ball. Look, I even brought a glove."
+    ],
+    [
+     "我跟%s說好，今天誰先喊啞，誰請對方吃熱狗。",
+     "%s and I have a bet. First one to lose their voice buys the hot dogs."
+    ]
+   ]
+  },
+  "bikes": {
+   "title": [
+    "騎完五區單車巡遊",
+    "Ride the Five Boro Tour"
+   ],
+   "after": [
+    "下橋時我一直在笑。下回換我在前面替你擋風。",
+    "I grinned the whole way down the bridge. I’ll take the headwind next time."
+   ],
+   "meet": [
+    [
+     "剛才上橋我差點下車牽。回頭一看，%s還在後面等我。",
+     "I nearly walked my bike up that bridge. Then I looked back and saw %s waiting for me."
+    ],
+    [
+     "%s替我看著車。我去買兩支冰棒，你要哪種口味？",
+     "%s is watching our bikes. I’m getting ice pops. Which flavor do you like?"
+    ]
+   ]
+  },
+  "pride": {
+   "title": [
+    "跟彩虹隊伍打節拍",
+    "March to the beat"
+   ],
+   "after": [
+    "我在隊伍那頭都聽得到你。手拍紅了，還想再走一條街。",
+    "I heard you from across the march. My palms are red and I still want one more block."
+   ],
+   "meet": [
+    [
+     "我踮著腳也看不見鼓隊，還好%s認得那首歌。",
+     "Even on tiptoe I couldn’t see the drummers. Good thing %s knew the song."
+    ],
+    [
+     "%s縫的彩旗有一角歪了。我說這樣在人群裡一眼就認得。",
+     "One corner of the flag %s made is crooked. I can pick it out in any crowd."
+    ]
+   ]
+  },
+  "fourth": {
+   "title": [
+    "去東河邊放煙火",
+    "Light up the East River"
+   ],
+   "after": [
+    "這一朵的倒影比天上那朵還大！",
+    "That one looked twice as big on the water!"
+   ],
+   "meet": [
+    [
+     "%s先來佔了靠欄杆的位置。這兒還能擠一個人，來吧。",
+     "%s saved us a spot by the rail. We can squeeze one more in. Come on."
+    ],
+    [
+     "%s說能從玻璃窗看見兩場煙火。你轉身看看，還真是。",
+     "%s said the windows give us a second show. Turn around. It’s true!"
+    ]
+   ]
+  },
+  "streets": {
+   "title": [
+    "穿越無車街道",
+    "Find a car-free route"
+   ],
+   "after": [
+    "原來從這裡到公園這麼近。下回我們還走這條路。",
+    "Who knew the park was this close? Let’s take your route again."
+   ],
+   "meet": [
+    [
+     "%s帶我走了平常不敢騎的那一段。今天路中間全是學車的小朋友。",
+     "%s showed me the stretch I’m usually scared to ride. Kids are learning to pedal right in the middle of it."
+    ],
+    [
+     "我和%s沿著粉筆箭頭走，結果走進一場跳繩比賽。",
+     "%s and I followed the chalk arrows straight into a double Dutch contest."
+    ]
+   ]
+  },
+  "art": {
+   "title": [
+    "一起畫島上壁畫",
+    "Paint a mural"
+   ],
+   "after": [
+    "我往後退了三步才看清楚。這就是我們眼裡的島。",
+    "Three steps back and I could see it. That’s our island."
+   ],
+   "meet": [
+    [
+     "我畫車廂，%s畫纜線。兩邊對不上，只好加了一隻很大的海鷗。",
+     "I painted the tram and %s painted the cables. We covered the gap with one enormous gull."
+    ],
+    [
+     "%s把我們倆的手印都留在畫裡了。猜猜哪個是我的？",
+     "%s put both our handprints in the mural. Guess which one’s mine?"
+    ]
+   ]
+  },
+  "pumpkins": {
+   "title": [
+    "掌舵南瓜船",
+    "Steer the pumpkin flotilla"
+   ],
+   "after": [
+    "風一吹，它就打轉了。還好你把它帶回來。",
+    "One gust and it spun right around. Glad you brought it home."
+   ],
+   "meet": [
+    [
+     "%s那艘南瓜船一直打轉，燭光一圈一圈照在水上。",
+     "The pumpkin %s carved keeps spinning, drawing circles of candlelight on the water."
+    ],
+    [
+     "我和%s各刻了一顆南瓜。漂出去才發現，兩張臉剛好能湊成一個笑。",
+     "%s and I carved one each. Out on the water the two faces make one big smile."
+    ]
+   ]
+  },
+  "run": {
+   "title": [
+    "起跑・紐約馬拉松",
+    "Run the NYC Marathon"
+   ],
+   "after": [
+    "終點前那幾步我都替你記住了。來，把保暖毯披上。",
+    "I’ll remember your last few steps. Here, put this blanket around you."
+   ],
+   "meet": [
+    [
+     "%s帶了一支筆，看到跑者衣服上的名字就寫在紙板上。剛才有人看見，笑了。",
+     "%s keeps copying names off runners’ shirts onto our sign. Someone just saw theirs and smiled."
+    ],
+    [
+     "我跟%s輪流搖鈴。手都麻了，還是想讓最後那個人聽見。",
+     "%s and I take turns with the cowbell. My fingers are numb, but I want the last runner to hear it."
+    ]
+   ]
+  },
+  "parade": {
+   "title": [
+    "牽住遊行大氣球",
+    "Guide the parade balloon"
+   ],
+   "after": [
+    "每次氣球一低頭，前排的小孩就跟著鞠躬。",
+    "Every time the balloon dipped, the kids in front bowed back."
+   ],
+   "meet": [
+    [
+     "我和%s一人拉著一邊，風一吹，兩個人都往前跑了三步。",
+     "%s and I each took a rope. One gust and we both ran three steps forward."
+    ],
+    [
+     "%s說看影子就知道下一個氣球是誰。我猜錯三次了。",
+     "%s can tell which balloon is next from its shadow. I’ve been wrong three times."
+    ]
+   ]
+  },
+  "tree": {
+   "title": [
+    "點亮聖誕樹",
+    "Light the holiday tree"
+   ],
+   "after": [
+    "最後一串燈亮起來時，整個溜冰場都在發光。",
+    "That last string of lights lit up the whole rink."
+   ],
+   "meet": [
+    [
+     "我跟%s說好，燈亮的第一秒先別拍照。結果我們都忘了把手機拿出來。",
+     "%s and I agreed to skip photos for the first second. We never took our phones out at all."
+    ],
+    [
+     "%s看樹，我看冰面。燈一亮，溜冰的人腳底下全是星星。",
+     "%s watched the tree. I watched the ice. When the lights came on, everyone skated over stars."
+    ]
+   ]
+  },
+  "drop": {
+   "title": [
+    "一起跨年倒數",
+    "Count down to midnight"
+   ],
+   "after": [
+    "新年快樂！還好最後幾秒我們沒有走散。",
+    "Happy New Year! I’m glad we found each other in the crowd."
+   ],
+   "meet": [
+    [
+     "我和%s約在最大那塊螢幕下面。你看這裡，哪一塊才算最大？",
+     "%s and I agreed to meet under the biggest screen. Which one do you suppose that is?"
+    ],
+    [
+     "%s帶了兩個暖暖包。左手給我，右手留著，剛好能一起揮手。",
+     "%s brought two hand warmers. One each, so we can still wave at midnight."
+    ]
+   ]
+  },
+  "lunar": {
+   "title": [
+    "跟著鼓聲舞獅",
+    "Dance with the lion"
+   ],
+   "after": [
+    "獅子一抬頭，整條緬街的手機都舉起來了。",
+    "Every phone on Main Street went up when the lion raised its head."
+   ],
+   "meet": [
+    [
+     "我和%s剛才站在鼓邊，連外套拉鍊都在跟著震。",
+     "%s and I stood by the drum. Even the zipper on my coat was rattling."
+    ],
+    [
+     "%s把掉在帽子裡的金紙屑撿了出來，說要夾進今年的第一本書。",
+     "%s saved a fleck of gold confetti from my hat for the first book of the new year."
+    ]
+   ]
+  }
+ },
+ "people": {
+  "rivendor": {
+   "yes": [
+    "我正好讀到換章的地方。好啊，跟你去。",
+    "I'm between chapters. I'd love to come."
+   ],
+   "fourth": [
+    "那朵白的散開時，你也跟著輕輕嘆了口氣。",
+    "I heard you sigh when that white one opened up."
+   ],
+   "drop": [
+    "這張紙花借我當書籤吧。我要在背面寫上今天。",
+    "Can I keep this confetti for a bookmark? I'll put the date on the back."
+   ]
+  },
+  "riseller": {
+   "yes": [
+    "行啊！聽見兩聲車鈴，就是我到了。",
+    "Sure! Two dings on the bike bell means I'm here."
+   ],
+   "fourth": [
+    "煙火一停，河上的船就接著鳴笛。這才叫安可！",
+    "The fireworks stopped and the boats took over. Now that's an encore!"
+   ],
+   "drop": [
+    "數到三你就先揮手了，害我也提早一年跟你拜年！",
+    "You waved at three! I wished you a happy new year a whole year early."
+   ]
+  },
+  "ribaker": {
+   "yes": [
+    "好，你可得提醒我把圍裙解下來。",
+    "Yes! Remind me to take my apron off."
+   ],
+   "fourth": [
+    "那一片金黃慢慢鼓起來，真像我最得意的那爐麵包。",
+    "That golden glow rose just like my best batch of bread."
+   ],
+   "drop": [
+    "我居然醒著跨年了。下一爐就烤你喜歡的吧。",
+    "I actually stayed up till midnight. Your favorite's going in the oven first."
+   ]
+  },
+  "ricook": {
+   "yes": [
+    "去啊。等我把手上的魚腥味洗掉。",
+    "I'm in. Just let me scrub the fish off my hands."
+   ],
+   "fourth": [
+    "我一直在看東河裡那一半，像一大群銀魚翻身。",
+    "I kept watching the East River. A whole school of silver fish turning over."
+   ],
+   "drop": [
+    "第一個願望？少加點班，多跟你這樣出來走走。",
+    "First wish? Less overtime, more outings like this with you."
+   ]
+  },
+  "mina": {
+   "yes": [
+    "嗯，我想去。這回錄音機就留在家裡。",
+    "Yes, I'd like that. The recorder can stay home this time."
+   ],
+   "fourth": [
+    "兩聲巨響中間，有個小孩偷偷問，星星會不會燙。",
+    "Between those two booms a kid whispered, “Do the stars get hot?”"
+   ],
+   "drop": [
+    "那麼多人一起喊，我還是聽得出你的聲音。",
+    "All those voices counting down, and I could still pick yours out."
+   ]
+  },
+  "jun": {
+   "yes": [
+    "好呀，口袋還裝得下兩顆橘子，帶著路上吃。",
+    "Sure! I've got room for two tangerines for the walk."
+   ],
+   "fourth": [
+    "你說像蒲公英，我怎麼看都像剝開的柚子！",
+    "You saw a dandelion. All I could see was a peeled pomelo!"
+   ],
+   "drop": [
+    "零點一到就有人分糖，來，你挑一顆甜的開年。",
+    "Someone passed out candy at midnight. Pick one for a sweet start."
+   ]
+  },
+  "theo": {
+   "yes": [
+    "算我一份。散場後陪我繞點遠路好嗎？",
+    "Count me in. Take the long way home with me after?"
+   ],
+   "fourth": [
+    "河邊一下子安靜下來，我還想陪你站一會兒。",
+    "It got so quiet by the river. I'd like to stay here with you a bit."
+   ],
+   "drop": [
+    "剛剛那聲歡呼，渡口值夜班的人大概也聽得到吧。",
+    "I bet even the night crew at the ferry landing heard that cheer."
+   ]
+  },
+  "mhvendor": {
+   "yes": [
+    "好呀，我有頂帽子一直在等個亮相的機會。",
+    "Yes! I've got a hat that's been waiting for its debut."
+   ],
+   "fourth": [
+    "幸好把帽簷翻起來了，最高那朵真漂亮。",
+    "Good thing I turned up my brim. That highest burst was gorgeous."
+   ],
+   "drop": [
+    "我帽子裡全是紙花！先別拍掉，這配色我喜歡。",
+    "My hat's full of confetti! Leave it there. I like those colors together."
+   ]
+  },
+  "mhseller": {
+   "yes": [
+    "好，答應得夠快吧？我練過了。",
+    "Yes. Quick answer, right? I practiced."
+   ],
+   "fourth": [
+    "我想了半天形容詞，結果就跟著你喊了聲哇。",
+    "I went looking for just the right adjective and ended up saying “wow” with you."
+   ],
+   "drop": [
+    "今年第一場致詞很短。謝謝你約我來。",
+    "My first speech of the year is short. Thanks for inviting me."
+   ]
+  },
+  "mhbaker": {
+   "yes": [
+    "我選好了，跟你去。咖啡我也要一杯。",
+    "I've made up my mind. I'm coming, and I'd like a coffee too."
+   ],
+   "fourth": [
+    "最後那串劈啪聲，跟烘豆時一模一樣，放大一百倍。",
+    "That last crackle sounded like roasting beans, a hundred times louder."
+   ],
+   "drop": [
+    "剛才輪到我許願，竟然一下就知道自己要什麼了。",
+    "When it was my turn to make a wish, I knew exactly what I wanted."
+   ]
+  },
+  "mhcook": {
+   "yes": [
+    "好，我搭慢車過去。先幫我占個位子。",
+    "Sure, I'll take the local. Save me a spot."
+   ],
+   "fourth": [
+    "那股煙飄過來，我差點回頭去關火。別笑啦。",
+    "When the smoke drifted over I nearly went to turn off the stove. Quit laughing!"
+   ],
+   "drop": [
+    "球一落下來我就餓了。新年第一碗麵，分你一半？",
+    "That ball dropped and now I'm hungry. Split the first bowl of the year?"
+   ]
+  },
+  "mhhost": {
+   "yes": [
+    "當然去。這次合照要把我們兩個都拍進去。",
+    "Of course. Let's get both of us in the picture this time."
+   ],
+   "fourth": [
+    "快門按晚了，倒是拍到你抬頭笑的樣子。這張好。",
+    "I was late on the shutter and caught you smiling up at the sky. A keeper."
+   ],
+   "drop": [
+    "十二點整那張糊了。仔細看，每個人都在跳。",
+    "The midnight shot's blurry. Look closely. Everyone's jumping."
+   ]
+  },
+  "mhkeeper": {
+   "yes": [
+    "嗯，給我一點時間，挑朵花別在領口。",
+    "Yes. Give me a minute to choose a flower for my collar."
+   ],
+   "fourth": [
+    "平常我能等一整天。這些花開一秒就謝，真捨不得。",
+    "I can wait all day for a bloom. These last a second, and I hate to see them go."
+   ],
+   "drop": [
+    "剛剛那場紙花雨，我想叫它「一月第一場春天」。",
+    "I'd name that shower of confetti “January's First Spring.”"
+   ]
+  },
+  "mhchef": {
+   "yes": [
+    "太好了，終於輪到我坐在客人那一邊了。",
+    "Great! I finally get to be on the guest side of the counter."
+   ],
+   "fourth": [
+    "有個司機特地停下來看完。這幾分鐘大家都下班了。",
+    "A driver pulled over to watch the whole show. For a few minutes we were all off duty."
+   ],
+   "drop": [
+    "平常這時我正忙著倒咖啡。原來外頭這麼熱鬧！",
+    "I'm usually pouring coffee at this hour. So this is what it's like out here!"
+   ]
+  },
+  "cpvendor": {
+   "yes": [
+    "我去。手上還有點陶土，你別介意喔。",
+    "I'll be there. Hope you don't mind a little clay on my hands."
+   ],
+   "fourth": [
+    "煙火熄掉前那一點青，我燒了好多年都沒燒出來。",
+    "That turquoise just before the sparks went out? I've spent years trying to fire it into a glaze."
+   ],
+   "drop": [
+    "你身後整排窗戶都映著那顆球，整條街都亮了。",
+    "That ball lit up the whole street in the windows behind you."
+   ]
+  },
+  "cpseller": {
+   "yes": [
+    "走啊！這回我保證不會一路追著風跑。",
+    "Let's go! I promise I won't spend the whole time chasing the wind."
+   ],
+   "fourth": [
+    "我還伸手比了一下。我的風箏好像真飛不到那麼高。",
+    "I held up my hand to check. I don't think my kites can get that high."
+   ],
+   "drop": [
+    "你看到沒？有一片紙花沿著百老匯往上飛耶！",
+    "Did you see that? One scrap of confetti went sailing right up Broadway!"
+   ]
+  },
+  "cpbaker": {
+   "yes": [
+    "好哇！那包橡果餅乾正愁沒人跟我分。",
+    "Oh, yes! I was hoping for someone to share my acorn cookies with."
+   ],
+   "fourth": [
+    "第一聲嚇得我縮了一下。謝謝你沒說破。",
+    "I jumped at the first boom. Thanks for letting me get away with it."
+   ],
+   "drop": [
+    "我跟旁邊的陌生人說了新年快樂。是我先開口的喔。",
+    "I wished the stranger beside us a happy new year. I said it first!"
+   ]
+  },
+  "cpcook": {
+   "yes": [
+    "沒問題。這次我只帶一張大毯子就夠了。",
+    "Absolutely. One big blanket should do us this time."
+   ],
+   "fourth": [
+    "難得出門不用找樹蔭。這一大片天空都留給我們了。",
+    "For once I didn't have to find a shady spot. We had that whole sky to ourselves."
+   ],
+   "drop": [
+    "那麼擠，你還是替我留了一小塊地方。真有你的。",
+    "In that crush you still managed to save me a little space. How'd you do it?"
+   ]
+  },
+  "cphost": {
+   "yes": [
+    "可以呀。要是我突然安靜下來，跟著我看。",
+    "I'd love to. If I go quiet, follow my gaze."
+   ],
+   "fourth": [
+    "你聽，煙火過後第一個開口的，是隻夜鷺。",
+    "Listen. The first voice after the fireworks was a night heron."
+   ],
+   "drop": [
+    "新年第一筆觀察記錄，兩個人仰著頭，笑得好傻。",
+    "First sighting of the year. Two people looking up with the silliest grins."
+   ]
+  },
+  "cpkeeper": {
+   "yes": [
+    "車鎖好了。走吧，今天你來帶路。",
+    "Bike's locked up. Let's go. You lead today."
+   ],
+   "fourth": [
+    "總說要騎到河邊看一次，多虧你，總算成行了。",
+    "I kept saying I'd ride down to see them. Thanks for getting me here."
+   ],
+   "drop": [
+    "數到零那一刻，我才發現肩膀放鬆了。好久沒這樣。",
+    "When we hit zero I felt my shoulders relax. It's been a while."
+   ]
+  },
+  "cpchef": {
+   "yes": [
+    "好，我帶壺茶。路上渴了就跟我說。",
+    "Yes, I'll bring tea. Tell me when you get thirsty."
+   ],
+   "fourth": [
+    "水面上那朵金色的，倒比天上的多留了一會兒。",
+    "That gold bloom on the water lingered a little longer than the one in the sky."
+   ],
+   "drop": [
+    "大家都在倒數，我在想，還好茶還是熱的。來。",
+    "Everyone was counting down. I was just glad the tea was still hot. Here."
+   ]
+  },
+  "tsvendor": {
+   "yes": [
+    "我去。路上聽什麼歌，這回交給你選。",
+    "I'm in. You pick the music for the trip this time."
+   ],
+   "fourth": [
+    "最後那幾聲低音，連我胸口都在震。現場果然有差。",
+    "I felt those last bass notes in my chest. You have to hear it live."
+   ],
+   "drop": [
+    "新年第一首歌，幾萬個人跑調也能唱得這麼好聽。",
+    "First song of the year, thousands off-key, and somehow it sounded perfect."
+   ]
+  },
+  "tsseller": {
+   "yes": [
+    "嗯，我想去。這次你一眼就會認出我。",
+    "Yes, I'd like to come. You'll recognize me right away this time."
+   ],
+   "fourth": [
+    "每亮一次，身邊就多看清一張臉。你笑得最開心。",
+    "Each flash lit up a different face. Yours had the biggest smile."
+   ],
+   "drop": [
+    "剛才只顧著看大家的表情，球落到底我才發現。",
+    "I was so busy studying faces I missed the whole drop."
+   ]
+  },
+  "tsbaker": {
+   "yes": [
+    "有我的份？好啊，這回換你替我點喝的。",
+    "An invitation for me? Yes! This time you can order my drink."
+   ],
+   "fourth": [
+    "剛才一暗下來，我差點喊出「中場休息十五分鐘」。",
+    "When it went dark I almost called out “Fifteen-minute intermission!”"
+   ],
+   "drop": [
+    "數到五我就忘詞了。好險你就在旁邊提詞。",
+    "I forgot my lines at five. Lucky I had you right there to prompt me."
+   ]
+  },
+  "tscook": {
+   "yes": [
+    "一定去。讓我先包兩個漢堡，免得你餓。",
+    "You bet. Let me wrap up a couple of burgers in case you get hungry."
+   ],
+   "fourth": [
+    "欸，我手裡的漢堡都涼了。剛剛真的看呆了。",
+    "Hey, my burger went cold in my hand. I couldn't look away."
+   ],
+   "drop": [
+    "剛才大家抱成一團，我還聞到隔壁那位點了雙份洋蔥。",
+    "In that big midnight hug I could smell the double onions on the guy next door."
+   ]
+  },
+  "tshost": {
+   "yes": [
+    "好，我把這天記在首演旁邊，一樣重要。",
+    "Yes. It's going in my book beside opening night. Just as important."
+   ],
+   "fourth": [
+    "整片夜空都繡滿了星星。那顆歪的我特別喜歡。",
+    "Stars stitched across the whole sky. I especially liked the crooked one."
+   ],
+   "drop": [
+    "劇院門口每年都聽得見倒數。站在裡面喊，真過癮。",
+    "I hear the countdown from the stage door every year. What a thrill to be in the crowd!"
+   ]
+  },
+  "tskeeper": {
+   "yes": [
+    "成交。放心，這回我絕對不會半路消失。",
+    "Deal. I promise I won't vanish halfway through."
+   ],
+   "fourth": [
+    "我知道你在等我拆穿手法。這次讓我也信一回吧。",
+    "I know you're waiting for me to explain the trick. Let me believe it this once."
+   ],
+   "drop": [
+    "球落下來的時候我許了個願。你猜？猜中也不說。",
+    "I made a wish as the ball dropped. Guess. I won't tell you even if you're right."
+   ]
+  },
+  "tschef": {
+   "yes": [
+    "算我一個，我想聽聽舞台外面的聲音。",
+    "Count me in. I'd like to hear what the world sounds like offstage."
+   ],
+   "fourth": [
+    "那一小段安靜，剛好夠我們一起吸一口氣。",
+    "That little rest gave us just enough time to breathe in together."
+   ],
+   "drop": [
+    "你快半拍，我慢半拍，最後一句倒是唱得剛剛好。",
+    "You were half a beat early, I was half a beat late, and we nailed that last line."
+   ]
+  },
+  "bkvendor": {
+   "yes": [
+    "約好了。我會把窯邊那張行事曆圈起來。",
+    "It's a date for the calendar by my kiln. I'll circle it."
+   ],
+   "fourth": [
+    "那幾秒，對岸的玻璃大樓也變成紅磚色了。",
+    "For a few seconds even the glass towers across the river turned brick red."
+   ],
+   "drop": [
+    "我想把那顆球刻在今年第一塊磚上，旁邊留給你簽名。",
+    "I'll carve that ball into my first brick of the year and leave room for your name."
+   ]
+  },
+  "bkseller": {
+   "yes": [
+    "我想去。要是人多，咱們慢慢走就好。",
+    "I'd like that. If it's crowded we can take it slow."
+   ],
+   "fourth": [
+    "那聲好大，我本來想躲。你在旁邊，我就多看了一朵。",
+    "That bang made me want to hide. With you there I stayed for one more."
+   ],
+   "drop": [
+    "倒數的時候竟然沒想著怎麼擠出去。我玩得好開心。",
+    "I made it through the countdown without planning my escape. I had such fun."
+   ]
+  },
+  "bkbaker": {
+   "yes": [
+    "好呀，老麵餵飽了，正好輪到我出去玩。",
+    "Yes! My starter's been fed. My turn to go have some fun."
+   ],
+   "fourth": [
+    "煙火在窗上一閃一閃，我還以為整條街都有人送花。",
+    "With fireworks in every window it looked like the whole block had gotten flowers."
+   ],
+   "drop": [
+    "新年第一件事，我要把你頭上那片紙花拿下來。",
+    "First order of the year, getting that confetti out of your hair."
+   ]
+  },
+  "bkcook": {
+   "yes": [
+    "當然去。你人到就好，吃的我來想辦法。",
+    "Of course. Just show up. I'll take care of the food."
+   ],
+   "fourth": [
+    "你看，曼哈頓橋上那班車，整排乘客都貼著窗看煙火！",
+    "Look at that train on the Manhattan Bridge! A whole row of faces pressed up to the windows."
+   ],
+   "drop": [
+    "我以為會很想念店裡那桌老客人，結果笑到忘了。",
+    "I thought I'd miss my regulars. Then I got too busy laughing."
+   ]
+  },
+  "bkhost": {
+   "yes": [
+    "要去！這回換我擠到第一排當觀眾。",
+    "Absolutely! This time I get to squeeze into the front row as a fan."
+   ],
+   "fourth": [
+    "那陣轟隆聲好熟，像以前樓下機器跟著我們排練。",
+    "That rumble took me back to the machines downstairs playing along with our rehearsals."
+   ],
+   "drop": [
+    "要是今晚能壓成唱片，我想把你那聲笑放在第一軌。",
+    "If tonight were a record, I'd open side A with that laugh of yours."
+   ]
+  },
+  "bkkeeper": {
+   "yes": [
+    "好，等我擦掉指頭上的油墨，至少擦掉一半。",
+    "Sure. Let me get the ink off my fingers. Half of it, anyway."
+   ],
+   "fourth": [
+    "天空一張，河面一張，下面那張印歪了。我選下面。",
+    "One print in the sky, one on the river. The river one's off-center. I'll take it."
+   ],
+   "drop": [
+    "紙花黏在袖子上了。你看，像不像我們自己印的票？",
+    "Confetti stuck to my sleeve. Looks like we printed our own tickets, doesn't it?"
+   ]
+  },
+  "bkchef": {
+   "yes": [
+    "說定了，我把這個約會記在披薩鏟上。",
+    "It's a plan. This one's going on the pizza peel."
+   ],
+   "fourth": [
+    "剛才那個大圓，連爺爺都沒辦法把餅皮拋那麼高。",
+    "That big circle up there! Even Grandpa couldn't toss a pizza that high."
+   ],
+   "drop": [
+    "球落下來那一刻，我只想趕快打給爺爺報喜。",
+    "When the ball dropped, all I wanted was to call Grandpa and wish him a happy new year."
+   ]
+  },
+  "qnvendor": {
+   "yes": [
+    "好呀，我這口袋剛好放得下兩只小茶杯。",
+    "I'd love to. This pocket's just big enough for two little teacups."
+   ],
+   "fourth": [
+    "等煙散了，才聞到手上的茶香。你也聞聞。",
+    "Once the smoke cleared I could smell the tea on my hands again. Here, smell."
+   ],
+   "drop": [
+    "新年第一口茶，站在這麼冷的街上喝，格外回甘。",
+    "That first sip of tea on a cold street tastes especially sweet this year."
+   ]
+  },
+  "qnseller": {
+   "yes": [
+    "走吧，搭七號線時我念一段好笑的給你聽。",
+    "Let's go. I've got a funny passage to read you on the 7."
+   ],
+   "fourth": [
+    "你說那朵像個問號。還真是，下面多一個小亮點。",
+    "You called it a question mark. It even had that little bright dot underneath."
+   ],
+   "drop": [
+    "今年第一頁，我只想寫「有人陪我等到十二點」。",
+    "On page one this year I'll write, “Someone waited up with me till midnight.”"
+   ]
+  },
+  "qnbaker": {
+   "yes": [
+    "我去我去！路上想喝幾分糖，先告訴我。",
+    "Me, me! Just tell me how sweet you want your drink for the road."
+   ],
+   "fourth": [
+    "最後一串像整杯珍珠灑上天。幸好不用我撿！",
+    "That finale looked like a cup of boba flying everywhere. Glad I don't have to pick it up!"
+   ],
+   "drop": [
+    "時報廣場那顆珍珠也太大了吧！這要用多粗的吸管啊？",
+    "That boba pearl in Times Square is huge! Where would you even find a straw?"
+   ]
+  },
+  "qncook": {
+   "yes": [
+    "好，圍裙一掛就去。別空著肚子出門啊。",
+    "All right. I'll hang up my apron and come along. Eat something before you head out."
+   ],
+   "fourth": [
+    "以前只在廚房聽見砰砰響。原來長這個樣子啊。",
+    "All I ever got was the banging from the kitchen. So that's what they look like."
+   ],
+   "drop": [
+    "這句新年快樂，我跟著你說了兩遍，第二遍就順了。",
+    "I tried saying “Happy New Year” along with you twice. Easy the second time."
+   ]
+  },
+  "qnhost": {
+   "yes": [
+    "好！合照記得站我旁邊，別又跑去幫人家拍。",
+    "Yes! Stand beside me for the photo. Don't get stuck taking it again."
+   ],
+   "fourth": [
+    "那幾筆金色的收尾好漂亮，我回家要拿毛筆試試。",
+    "Those final strokes of gold! I'm trying them with my brush when I get home."
+   ],
+   "drop": [
+    "喊完新年快樂，我最想寫的字竟然是「聚」。",
+    "After all those New Year's cheers, the word I want to write is “together.”"
+   ]
+  },
+  "qnkeeper": {
+   "yes": [
+    "當然好，跟你去熱鬧熱鬧，我也年輕幾歲。",
+    "Gladly! A little fun with you will take years off me."
+   ],
+   "fourth": [
+    "那兩條金穗子垂得真長。這次我可沒吹牛，你也看見了。",
+    "Those gold tassels went on forever. No tall tale this time. You saw them too."
+   ],
+   "drop": [
+    "這麼大一盞會動的燈籠，明年我也做個小的給你。",
+    "What a beauty of a moving lantern. I'll make you a little one next year."
+   ]
+  },
+  "qnchef": {
+   "yes": [
+    "去呀。我都幫別人留位子，難得有人幫我留。",
+    "I'd love to. I'm usually the one saving seats for everyone else."
+   ],
+   "fourth": [
+    "你看煙火時我在看旁邊那家人，三代人都張著嘴呢。",
+    "While you watched the fireworks I watched that family beside us. Three generations, mouths wide open."
+   ],
+   "drop": [
+    "倒數一完就想起家裡那群人。走，跟我一起打電話。",
+    "As soon as we hit zero I thought of the gang back home. Come get on the phone with me."
+   ]
+  },
+  "bxvendor": {
+   "yes": [
+    "好啊！來猜猜看，路上會聽見幾首老歌？",
+    "I'm in! How many oldies do you think we'll hear on the way?"
+   ],
+   "fourth": [
+    "前面那台車把音量轉到最大，還真跟煙火對上拍了。",
+    "That car up front cranked the music and it landed right on the beat of the fireworks."
+   ],
+   "drop": [
+    "數到一的時候全城一起停了一拍。我超愛那一拍。",
+    "At one the whole city held a beat. I live for that beat."
+   ]
+  },
+  "bxseller": {
+   "yes": [
+    "答應了。你的邀約當然排在先發名單上。",
+    "Yes! An invite from you always makes my starting lineup."
+   ],
+   "fourth": [
+    "每閃一下就看見一排帽簷往上抬，好像球賽的波浪舞！",
+    "Every flash sent another row of cap brims up. Like the wave at a ball game!"
+   ],
+   "drop": [
+    "我的帽子飛出去兩排，居然又一路傳回來了！",
+    "My cap flew two rows away and people passed it all the way back!"
+   ]
+  },
+  "bxbaker": {
+   "yes": [
+    "我也正想問你。這句我從磨豆子就開始練了。",
+    "I was going to ask you too. I've been practicing since I ground the beans."
+   ],
+   "fourth": [
+    "旁邊那位是我的熟客耶。第一次看他捨不得走。",
+    "That guy next to us is a regular. First time I've seen him reluctant to leave."
+   ],
+   "drop": [
+    "拜年總算不用隔著櫃檯了。新年快樂，再說一次。",
+    "No counter between us for once. Happy New Year. There, I said it twice."
+   ]
+  },
+  "bxcook": {
+   "yes": [
+    "當然要！你能吃多辣，路上再慢慢交代。",
+    "Of course! We'll talk about how much heat you can handle on the way."
+   ],
+   "fourth": [
+    "那抹辣椒紅一冒出來，你就轉頭看我。我有看到喔。",
+    "The second that chili red flared up you looked right at me. I caught you."
+   ],
+   "drop": [
+    "倒數喊得手心都拍紅了，明天拍餅可有得痛了！",
+    "I clapped my palms red through the countdown. Making tortillas tomorrow's gonna hurt!"
+   ]
+  },
+  "bxhost": {
+   "yes": [
+    "約好了！我保證只教你一個舞步，就一個。",
+    "Deal! I'll teach you one move. Just one, I promise."
+   ],
+   "fourth": [
+    "煙火一亮，對面樓也跟著閃燈。整條街都在回應耶！",
+    "The fireworks went up, the windows across the street flashed back. The whole block joined in!"
+   ],
+   "drop": [
+    "你剛剛那兩步我學會了，這就是今年第一支舞。",
+    "I picked up those two steps of yours. There's our first dance of the year."
+   ]
+  },
+  "bxkeeper": {
+   "yes": [
+    "這回我也能上場啦？好，替我留個背號。",
+    "I get to play too? All right, save me a jersey number."
+   ],
+   "fourth": [
+    "最後那球飛得好遠，坐在外野最後一排都接不到。",
+    "That last one would've cleared the back row of the bleachers."
+   ],
+   "drop": [
+    "球降到底我才發現，我一直伸著手等著接呢。",
+    "Only when the ball came down did I notice I'd had my hands out to catch it."
+   ]
+  },
+  "bxchef": {
+   "yes": [
+    "好，我先把飯留給他們，今天我也想去玩。",
+    "Yes. I'll leave them some rice. I want in on the fun today."
+   ],
+   "fourth": [
+    "兩隊球迷剛剛一起為那朵煙火拍手，早該約他們來了。",
+    "Fans from both teams just cheered for the same firework. I should've brought them here ages ago."
+   ],
+   "drop": [
+    "剛才跟一群陌生人拜年，現在想請他們全來吃飯。",
+    "I wished a crowd of strangers a happy new year. Now I want them all over for dinner."
+   ]
+  },
+  "sivendor": {
+   "yes": [
+    "去啊！我帶速寫本，你來挑哪一幕值得畫。",
+    "Yes! I'll bring my sketchbook. You pick the scene worth drawing."
+   ],
+   "fourth": [
+    "我畫了河上那幾艘小船。每艘船頭都頂著一顆星。",
+    "I sketched the little boats on the river. Each had a star balanced on its bow."
+   ],
+   "drop": [
+    "剛剛畫球畫得太專心，忘了把去年改成今年。",
+    "I got so caught up sketching the ball I put last year's date on it."
+   ]
+  },
+  "siseller": {
+   "yes": [
+    "我樂意呀。耳環戴哪一對，你來幫我挑。",
+    "I'd love to. Help me pick a pair of earrings."
+   ],
+   "fourth": [
+    "散開那一圈像貝殼內側的光，轉個頭就變色了。",
+    "That ring of light looked like the inside of a shell. One turn and the color changed."
+   ],
+   "drop": [
+    "那顆球要是裝兩隻小耳朵……好啦，我又在想陶罐了。",
+    "Put two little handles on that ball and… okay, I'm thinking about pots again."
+   ]
+  },
+  "sibaker": {
+   "yes": [
+    "好耶，這回終於有理由把鬧鐘往後調了。",
+    "Yes! Finally an excuse to set the alarm a little later."
+   ],
+   "fourth": [
+    "我想把這片金色烤進明天的酥皮裡。你來嚐第一個。",
+    "I want that gold on tomorrow's pastries. You get the first taste."
+   ],
+   "drop": [
+    "以前這時間我都睡翻了。還好你沒讓我錯過這一刻。",
+    "I'm usually out cold by now. I'm so glad you made sure I didn't miss this."
+   ]
+  },
+  "sicook": {
+   "yes": [
+    "去，當然去！口袋裡那局貝殼棋也該分出勝負了。",
+    "Of course! It's time we settled that game of shells in my pocket."
+   ],
+   "fourth": [
+    "滿天的光一落下來，我才看見潮水已經漲這麼高了。",
+    "It took a sky full of falling light to show me how high the tide had come."
+   ],
+   "drop": [
+    "新年第一局你先走。剛才倒數你比我快了一點點。",
+    "You go first in our first game of the year. You beat me to zero by a hair."
+   ]
+  },
+  "sihost": {
+   "yes": [
+    "好，我去把工具收一收。扳手今天放假。",
+    "Yes. Let me put my tools away. The wrench gets a day off."
+   ],
+   "fourth": [
+    "第一聲我還在找哪裡撞了船。第二聲就跟你一起笑了。",
+    "At the first boom I looked for a boat collision. By the second I was laughing with you."
+   ],
+   "drop": [
+    "那顆球降得真穩。誰保養的鋼索？我想跟他握個手。",
+    "What a smooth drop. Whoever looks after that cable deserves a handshake."
+   ]
+  },
+  "sikeeper": {
+   "yes": [
+    "算我一個。要不要多帶把摺椅給你？",
+    "Count me in. Want me to bring an extra folding chair for you?"
+   ],
+   "fourth": [
+    "那條金線落進水裡，我差點就伸手去收線了。",
+    "That gold streak hit the water and I nearly reached over to reel it in."
+   ],
+   "drop": [
+    "我居然等到半夜也沒惦記末班船。跟你出門真好。",
+    "Midnight already and I haven't thought about the last ferry once. I like going places with you."
+   ]
+  },
+  "sichef": {
+   "yes": [
+    "好呀，等我把門口那碗水添滿就跟你去。",
+    "Yes, I'll come along as soon as I top up the water bowl outside."
+   ],
+   "fourth": [
+    "散場還有人蹲下來替小狗摀耳朵。這幕我會記很久。",
+    "Even at the end someone was crouched down covering a pup's ears. That'll stay with me."
+   ],
+   "drop": [
+    "你鼻尖都凍紅了。新年第一碗熱湯我請，走吧。",
+    "Your nose is red from the cold. First bowl of soup this year is on me. Come on."
+   ]
+  }
+ }
+}

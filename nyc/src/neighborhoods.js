@@ -1,4 +1,5 @@
-import {people,extraDoors,newCast} from './routines.js'
+import {hasHome,noteTies} from './lives.js'
+import {people,extraDoors,newCast,guests,resident} from './routines.js'
 import blocks from './blocks.json' with {type:'json'}
 export {blocks}
 // All names and IDs are shared with the native build. Room IDs match their door.
@@ -33,6 +34,7 @@ for(const id of newCast){
  residents[id]=venues[people[id].job]
  blockNames[id]=people[id].name[0]
 }
+for(const p of Object.values(guests))blockNames[p.id]=p.name[0]
 export const modelIds=Object.keys(residents)
 export const doorIds=Object.keys(venues)
 
@@ -41,10 +43,11 @@ export function validLife(ny){
  if(ny.friends!==undefined){
   if(!ny.friends||typeof ny.friends!=='object'||Array.isArray(ny.friends))return false
   for(const [id,n] of Object.entries(ny.friends)){
-   if(!modelIds.includes(id)||!ny.done.includes(id)||!Number.isSafeInteger(n)||n<1)return false
+   if(!(modelIds.includes(id)||guests[id]&&hasHome(ny,guests[id].host))||!ny.done.includes(id)||!Number.isSafeInteger(n)||n<1)return false
   }
  }
  return ny.done.every(id=>{
+  if(guests[id])return hasHome(ny,guests[id].host)&&ny.visited.includes(guests[id].district)
   const prop=businesses[id],place=prop||streetStops[id]||residents[id]
   return !place||ny.visited.includes(place.district)&&(!prop||ny.done.includes(prop.id))
  })
@@ -61,10 +64,11 @@ export function mark(ny,id){
  return true
 }
 export function befriend(ny,id){
- if(residents[id]?.district!==ny.here)return false
+ if((residents[id]||guests[id])?.district!==ny.here||!resident(ny,id))return false
  ny.friends??={}
  mark(ny,id)
  ny.friends[id]=(ny.friends[id]||0)+1
+ noteTies(ny,id)
  return true
 }
 export const ingredients={island:'berry',manhattan:'berry',park:'mint',times:'mint',brooklyn:'tomato',queens:'berry',bronx:'tomato',staten:'mint'}

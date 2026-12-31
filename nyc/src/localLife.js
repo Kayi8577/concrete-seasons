@@ -1,5 +1,5 @@
 import {households} from './households.js'
-import {people,statusAt,avenues} from './routines.js'
+import {cast as people,statusAt,avenues,guests,resident} from './routines.js'
 import {keepsake} from './keepsakes.js'
 import {catalog,purchases,blocks,streetStops,venues,businesses,residents,ingredients,order,mark,befriend,completeWork} from './neighborhoods.js'
 import {stamp,places} from './atlas.js'
@@ -69,12 +69,6 @@ export function localLife(api,btn,full){
     if(stamp(ny,id))tick(state(),15)
     refresh();sound.play('open')
    }
-  }else if(resident?.district===ny.here){
-   const who=people[id]
-   if(!engine.targets.some(t=>t.id===id)){neighbors.profile(id);return true}
-   modal('neighbor',who.name[0],neighbors.describe(statusAt(id,state().time))+'　/　♥ '+bond(id),id,
-    '<p>「'+(bond(id)?who.reply:who.talk)[0]+'」</p>'+full('befriend:'+id,'聊一會兒　♥ +1')+
-    full('profile:'+id,'查看今天的作息',''))
   }else if(prop&&engine.room===prop.id){
    const {info,type,id:door,key,person}=prop
    if(key==='a'||type==='home'){
@@ -117,6 +111,7 @@ export function localLife(api,btn,full){
   if(op==='purchases'){shopJournal();return true}
   if(!b&&!venues[engine.room]&&!venues[a]&&!people[a]&&op!=='people')return false
   if(op==='people')neighbors.list()
+  else if(op==='outing')neighbors.outing(a,k)
   else if(op==='profile'&&people[a]?.district===ny.here)neighbors.profile(a)
   else if(op==='find'&&people[a])neighbors.find(a)
   else if(op==='list'&&venues[engine.room])directory()
@@ -127,7 +122,7 @@ export function localLife(api,btn,full){
   }else if(op==='direct'&&venues[a]?.district===ny.here){
    if(engine.room)leave()
    if(engine.jump(a))visit(a)
-  }else if(op==='befriend'&&residents[a]?.district===ny.here&&engine.targets.some(t=>t.id===a)){
+  }else if(op==='befriend'&&(residents[a]||guests[a])?.district===ny.here&&resident(ny,a)&&engine.targets.some(t=>t.id===a)){
    const first=stamp(ny,a)
    befriend(ny,a)
    tick(s,15);close();refresh();sound.play('heart')

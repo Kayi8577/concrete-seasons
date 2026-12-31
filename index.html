@@ -8,7 +8,7 @@
 <title>Concrete Seasons</title>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="css/style.css?v=44">
+<link rel="stylesheet" href="css/style.css?v=62">
 </head>
 <body>
 
@@ -35,6 +35,8 @@
       </svg>
       <h1>Concrete <span>Seasons</span></h1>
       <p class="subtitle">a Harbor Point life · fully offline</p>
+      <p id="offline-status" class="offline-status" role="status" aria-live="polite">正在下載完整遊戲；請保持網路，等到顯示可離線。</p>
+      <div class="offline-care"><button id="offline-keep" type="button" hidden>保護本機存檔</button><span id="offline-storage">存檔只在這台裝置；記得定期匯出備份。</span></div>
     </div>
     <section class="city-ticket" aria-label="New York Radio">
       <button type="button" id="city-start" class="city-launch">
@@ -303,22 +305,23 @@
     <button class="btn" id="city-back">Go back</button>
   </div>
 </dialog>
-<script src="js/data/core.js?v=44"></script>
-<script src="js/data/world.js?v=44"></script>
-<script src="js/data/economy.js?v=44"></script>
-<script src="js/data/npcs.js?v=44"></script>
-<script src="js/data/schedules.js?v=44"></script>
-<script src="js/data/dialogue.js?v=44"></script>
-<script src="js/data/festivals.js?v=44"></script>
-<script src="js/data/arcs.js?v=44"></script>
-<script src="js/data/events.js?v=44"></script>
+<script src="js/data/core.js?v=62"></script>
+<script src="js/data/world.js?v=62"></script>
+<script src="js/data/economy.js?v=62"></script>
+<script src="js/data/npcs.js?v=62"></script>
+<script src="js/data/schedules.js?v=62"></script>
+<script src="js/data/dialogue.js?v=62"></script>
+<script src="js/data/festivals.js?v=62"></script>
+<script src="js/data/arcs.js?v=62"></script>
+<script src="js/data/events.js?v=62"></script>
 <!-- systems -->
-<script src="js/audio.js?v=44"></script>
-<script src="js/art.js?v=44"></script>
-<script src="js/engine.js?v=44"></script>
-<script src="js/game.js?v=44"></script>
-<script src="js/ui.js?v=44"></script>
-<script src="js/radio.js?v=44"></script>
-<script src="js/main.js?v=44"></script>
+<script src="js/audio.js?v=62"></script>
+<script src="js/art.js?v=62"></script>
+<script src="js/engine.js?v=62"></script>
+<script src="js/game.js?v=62"></script>
+<script src="js/ui.js?v=62"></script>
+<script src="js/radio.js?v=62"></script>
+<script src="js/main.js?v=62"></script>
+<script src="js/offline.js?v=62"></script>
 </body>
 </html>

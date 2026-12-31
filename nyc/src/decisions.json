@@ -1,0 +1,911 @@
+{
+ "ricook": {
+  "title": [
+   "找得到我的那一面",
+   "Where to Find Me"
+  ],
+  "min": 3,
+  "intro": [
+   [
+    "guest",
+    "shy",
+    "爸，這盒耳環每隻都只有一個。客人哪天找到另一個，會來找我。",
+    "Dad, every earring in this box is a single. Find its mate and you come looking for me."
+   ],
+   [
+    "host",
+    "calm",
+    "平日妳在島上做活，人家卻跑到曼哈頓，撲個空？",
+    "What if they go to Manhattan on a day you’re working here on the island?"
+   ],
+   [
+    "guest",
+    "calm",
+    "嗯。上回那位太太，把整條街的傘都掀起來看了一遍。",
+    "Exactly. One lady peeked under every single awning on the block."
+   ]
+  ],
+  "trust": [
+   "guest",
+   "shy",
+   "盒蓋上這些名字，我想慢慢唸給你聽。今天先唸兩個？",
+   "I’d like you to know the names on this lid. Could we start with just two?"
+  ],
+  "routes": [
+   {
+    "need": "letter",
+    "later": false,
+    "seasons": [],
+    "answer": [
+     "寄張小卡，兩面各畫一個地址。",
+     "Mail a card with an address on each side."
+    ],
+    "reply": [
+     [
+      "guest",
+      "happy",
+      "一面畫週末那把紅傘，一面畫島上的窗。拿封信給我比個大小！",
+      "A red awning for weekends, an island window for weekdays. Got a letter I can size it to?"
+     ],
+     [
+      "host",
+      "happy",
+      "窗戶記得畫大點，讓我也露個臉。",
+      "Make it a big window. I’d like to get my face in there."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "照你信封的尺寸，剛好能把爸探出來的大頭畫進去！",
+     "Your envelope’s just big enough for Dad’s enormous head peeking out!"
+    ],
+    "reason": [
+     "guest",
+     "shy",
+     "等有封你的信，我想試試看，這張卡能不能平平整整地寄到。",
+     "I could use a letter from you to test the fit. I want my cards to arrive flat."
+    ],
+    "hint": [
+     "寄一封信給妮可。寄過就能拿舊信試尺寸。",
+     "Send Nico a letter. If you’ve sent one before, she can use it to size the card."
+    ]
+   },
+   {
+    "need": "chat",
+    "later": false,
+    "seasons": [],
+    "answer": [
+     "把領件的暗號藏在一對耳環裡。",
+     "Make a pair of earrings into secret claim tickets."
+    ],
+    "reply": [
+     [
+      "host",
+      "shy",
+      "要我也戴一隻？上回光是照鏡子就花了半小時。",
+      "Do I have to wear one? I spent half an hour at the mirror last time."
+     ],
+     [
+      "guest",
+      "happy",
+      "爸，你戴著收件。我想找人陪我聊聊，挑個你戴得住的款式。",
+      "Dad, you’ll take drop-offs! I could use a chat to pick a style you’ll keep on."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "聊著聊著我就想到了。爸戴小湯鍋，攤上掛鍋蓋。誰都認得！",
+     "Our chat gave me an idea. Dad gets the soup pot, the stall gets its lid. Unmistakable!"
+    ],
+    "reason": [
+     "guest",
+     "shy",
+     "爸說他什麼都敢戴。你陪我聊聊，我們猜猜他幾分真心？",
+     "Dad says he’d wear anything. Let’s have a chat and see if we believe him."
+    ],
+    "hint": [
+     "和妮可聊完一個近況話題或一家人聊聊，聊過也算。",
+     "Finish a catch-up or family chat with Nico. Past chats count."
+    ]
+   }
+  ]
+ },
+ "mhcook": {
+  "title": [
+   "誰來揭鍋蓋",
+   "Who Lifts the Lid?"
+  ],
+  "min": 0,
+  "intro": [
+   [
+    "guest",
+    "calm",
+    "我去買了瓶醋，回來一看，六個老頭圍著一口鍋。",
+    "I stepped out to buy vinegar. Came back to find six old men around one pot."
+   ],
+   [
+    "host",
+    "surprised",
+    "餛飩全吃光啦？",
+    "They ate all the wontons?"
+   ],
+   [
+    "guest",
+    "surprised",
+    "全煮糊啦！沒一個敢揭蓋。你說，我這個教包餛飩的能退休嗎？",
+    "They boiled them to mush! Nobody dared lift the lid. How’s a teacher to retire?"
+   ]
+  ],
+  "trust": [
+   "guest",
+   "calm",
+   "我教人包餛飩容易。換我坐下來讓人盛一碗，還得跟你學學。",
+   "I can teach folks to fold wontons. Maybe you can teach me to sit and be served."
+  ],
+  "routes": [
+   {
+    "need": "call",
+    "later": true,
+    "seasons": [],
+    "answer": [
+     "隔著電話，讓學生報火候。",
+     "Have a student call out the heat over the phone."
+    ],
+    "reply": [
+     [
+      "host",
+      "happy",
+      "爸，電話擺遠點。上回你一伸手，我只看見一片白。",
+      "Dad, keep the phone back. Last time you reached over, all I saw was steam."
+     ],
+     [
+      "guest",
+      "calm",
+      "我得回去帶他們試一鍋。你打來時，我只准自己動嘴。",
+      "I’ll go back for a practice batch. When you call, I’ll keep my hands to myself."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "你那通電話一來，我兩手忙著捧手機。那鍋竟然一顆都沒破！",
+     "You called, both my hands were busy with the phone, and not one wonton split!"
+    ],
+    "reason": [
+     "guest",
+     "calm",
+     "還欠他們一堂課。等我回去，打通電話來聽誰先喊關火。",
+     "I owe them a lesson. Call me when I’m back. Listen for who says “heat off” first."
+    ],
+    "hint": [
+     "等健伯離開後主動打給他，下次探親再談。",
+     "Once Jian leaves, call him. Talk it over on a later visit."
+    ]
+   },
+   {
+    "need": "invite",
+    "later": true,
+    "seasons": [],
+    "answer": [
+     "過節那桌，讓學生當家。",
+     "Let the class run the holiday dinner."
+    ],
+    "reply": [
+     [
+      "guest",
+      "happy",
+      "好！我先回去教他們怎麼輪班。過節你可得記著請我來。",
+      "Good! I’ll go back and teach them to take shifts. Invite me over for a holiday."
+     ],
+     [
+      "host",
+      "shy",
+      "我多擺副碗筷。爸，客人坐這一頭，離灶最遠那頭。",
+      "I’ll set another place. Guests sit at this end, Dad. Far away from the stove."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "他們把值日表傳來了。我的名字底下就一個字，「吃」！",
+     "They sent me the duty roster. One word under my name. “Eat.”"
+    ],
+    "reason": [
+     "guest",
+     "calm",
+     "我得先把這班人帶出來。哪天有人請我過節，才好試試他們。",
+     "I need to train them first. A holiday invitation would give them a real test."
+    ],
+    "hint": [
+     "等健伯下次應邀回來過節再談。已約好的也算。",
+     "Ask at Jian’s next invited festival. An invitation already sent counts."
+    ]
+   }
+  ]
+ },
+ "cpchef": {
+  "title": [
+   "離地一指",
+   "A Finger Above the Sand"
+  ],
+  "min": 4,
+  "intro": [
+   [
+    "guest",
+    "calm",
+    "悠，這隻雛鳥的腳和沙灘中間，還差這麼一點空白。",
+    "Yu, there’s a sliver of white missing between this chick’s feet and the sand."
+   ],
+   [
+    "host",
+    "calm",
+    "你的圖鑑裡，每一張都畫到牠起飛前一秒。",
+    "Every sketch in your field guide stops one second before takeoff."
+   ],
+   [
+    "guest",
+    "shy",
+    "我答應海邊的孩子，最後一頁要讓他們看見牠飛。",
+    "I promised the kids on the coast they’d see it fly on the last page."
+   ]
+  ],
+  "trust": [
+   "guest",
+   "shy",
+   "我老把話縮成一行，像寫明信片。你願意多聽幾行嗎？",
+   "I keep cutting my words down to a postcard line. Could you stay for a few more?"
+  ],
+  "routes": [
+   {
+    "need": "letter",
+    "later": false,
+    "seasons": [
+     2,
+     3
+    ],
+    "answer": [
+     "讓湖邊的信，陪你等到離巢季。",
+     "Keep a letter from the lake until the young take wing."
+    ],
+    "reply": [
+     [
+      "guest",
+      "calm",
+      "春夏得守在海邊。等入秋，我想把湖邊寄來的信放在末頁旁邊。",
+      "I’m on the coast through summer. Come fall, I’d like a letter beside that last page."
+     ],
+     [
+      "host",
+      "happy",
+      "一邊是牠從哪兒飛走，一邊是牠能落腳的湖。",
+      "On one side, the beach it left. On the other, a lake it could land on."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "我把你的信一攤開，畫裡那雙腳就懸在湖上方了。",
+     "I spread out your letter. Now those tiny feet are suspended over the lake."
+    ],
+    "reason": [
+     "guest",
+     "calm",
+     "得有那封信，還得等到秋冬，這兩頁才能攤在一起。",
+     "I need that letter and a fall or winter visit to put the pages side by side."
+    ],
+    "hint": [
+     "寫信給晴人，秋冬探親時再談。先前寄的也算。",
+     "Send Haru a letter and ask in fall or winter. An earlier letter counts."
+    ]
+   },
+   {
+    "need": "call",
+    "later": true,
+    "seasons": [],
+    "answer": [
+     "請海邊的觀鳥員接著畫。",
+     "Ask a coastal bird watcher to take the next shift."
+    ],
+    "reply": [
+     [
+      "host",
+      "calm",
+      "上次那個拿鉛筆當髮簪的女孩，還在觀鳥站嗎？",
+      "Is the girl who pins her hair up with a pencil still at the field station?"
+     ],
+     [
+      "guest",
+      "happy",
+      "在。我回去跟她輪班。你打來的時候，聽聽她怎麼報鳥名。",
+      "She is. I’ll go back and share shifts. Call and listen to how she names each bird."
+     ]
+    ],
+    "result": [
+     "guest",
+     "calm",
+     "那通電話後，她寄來一張速寫。沙上只剩兩個小凹洞。",
+     "After your call, she sent a sketch. Just two little dents left in the sand."
+    ],
+    "reason": [
+     "guest",
+     "calm",
+     "我得先陪她守幾次潮。等我回海邊，再撥電話來吧。",
+     "We need to watch a few tides together. Call me when I’m back on the coast."
+    ],
+    "hint": [
+     "晴人回海邊後打給他，下次探親再談。",
+     "Call Haru after he leaves for the coast. Ask on a later visit, any season."
+    ]
+   }
+  ]
+ },
+ "tshost": {
+  "title": [
+   "耳機裡的空拍",
+   "A Beat of Silence"
+  ],
+  "min": 6,
+  "intro": [
+   [
+    "host",
+    "shy",
+    "妳的耳機怎麼纏著我的紅線？這一頭還打了三個結。",
+    "Is that my red thread on your headset? There are three knots at the end."
+   ],
+   [
+    "guest",
+    "calm",
+    "徒弟摸到第三個結，就該放散場的音樂。她每回都先回頭看我。",
+    "My apprentice hits the third knot and cues the exit music. She still looks back at me."
+   ],
+   [
+    "guest",
+    "shy",
+    "我很想留。可巡演車一開，我得陪她把這一場走完。",
+    "I want to stay. When that tour bus rolls, though, I owe her one more show."
+   ]
+  ],
+  "trust": [
+   "guest",
+   "shy",
+   "散場後我總說「收工」。有時候，我其實是想有人再跟我說句話。",
+   "I always say “That’s a wrap.” Some nights I wish someone would keep talking."
+  ],
+  "routes": [
+   {
+    "need": "call",
+    "later": true,
+    "seasons": [],
+    "answer": [
+     "讓她試音，妳去最後一排聽。",
+     "Let her run sound check. Listen from the back row."
+    ],
+    "reply": [
+     [
+      "guest",
+      "happy",
+      "成交！我跟車去下一站。試音時你打來，我讓你也坐後排。",
+      "Deal! I’ll ride to the next stop. Call during sound check and you get a back seat too."
+     ],
+     [
+      "host",
+      "happy",
+      "口袋裡多了一顆薄荷糖。等得心癢的時候，含著，別插嘴。",
+      "I slipped a mint in your pocket. If you feel the urge to butt in, suck on it."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "你打來那晚，坐在最後一排，連裙襬擦過地板的聲音都聽得見。",
+     "The night you called, I heard a skirt brush the floor all the way from the back row."
+    ],
+    "reason": [
+     "guest",
+     "calm",
+     "下一站的試音還欠她一次。等車開走，再打給我吧。",
+     "I owe her a solo sound check at the next stop. Call after the bus pulls out."
+    ],
+    "hint": [
+     "碧雅隨團離開後打給她，下次探親再談交班。",
+     "Call Bea after the tour takes her away. Ask about the handoff on a later visit."
+    ]
+   },
+   {
+    "need": "letter",
+    "later": true,
+    "seasons": [],
+    "answer": [
+     "把提示寫給她，最後一行留白。",
+     "Write out her cues. Leave the last line blank."
+    ],
+    "reply": [
+     [
+      "guest",
+      "calm",
+      "我帶去下一站。你寄封信來好嗎？我想讓她知道觀眾記住了什麼。",
+      "I’ll take it to our next stop. Write to me. I want her to know what people remember."
+     ],
+     [
+      "host",
+      "calm",
+      "那我把紙縫進她的袖口。演完了，翻過來就能寫她自己的。",
+      "I’ll sew the paper into her cuff. She can turn it over and write her own cues."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "收到你的信，她在最後補了一行。「讓掌聲多留三秒。」",
+     "She read your letter and added one last cue. “Give the applause three more seconds.”"
+    ],
+    "reason": [
+     "guest",
+     "shy",
+     "我得回車上把提示交給她。信寄到巡演那一站，我們一起拆。",
+     "I have to get back on the bus with her cues. Send a letter there. We’ll open it together."
+    ],
+    "hint": [
+     "碧雅隨團離開後再寄封信，下次探親再談。",
+     "Send Bea a new letter once she’s back on tour. Ask on a later visit."
+    ]
+   }
+  ]
+ },
+ "bkchef": {
+  "title": [
+   "留給誰的那一角",
+   "Who Gets the Last Slice?"
+  ],
+  "min": 2,
+  "intro": [
+   [
+    "guest",
+    "calm",
+    "我哥從前總留一角給收桌的人。露西亞，妳現在留給誰？",
+    "My brother saved a slice for whoever cleared up. Lucia, who gets it these days?"
+   ],
+   [
+    "host",
+    "shy",
+    "我留給自己。叔公，你每次一回來就把我那份也做了。",
+    "Me. Every time you come home, Uncle Gino, you do my share of the work too."
+   ],
+   [
+    "guest",
+    "surprised",
+    "哎呀。要是天天見，我這雙手該往哪裡擺？",
+    "Oh dear. If I’m here every day, where am I supposed to put these hands?"
+   ]
+  ],
+  "trust": [
+   "guest",
+   "calm",
+   "你老是趕著替我收盤。改天多坐一會兒，我還有個故事沒講完。",
+   "You’re always so quick to clear my plate. Sit a little longer. I’ve got a story to finish."
+  ],
+  "routes": [
+   {
+    "need": "chat",
+    "later": false,
+    "seasons": [],
+    "answer": [
+     "坐下來聊，等她開口叫你幫忙。",
+     "Sit down for a chat. Let her ask for help."
+    ],
+    "reply": [
+     [
+      "host",
+      "happy",
+      "那就請你坐我對面。別把圍裙捏得跟餅皮一樣薄啦！",
+      "Sit across from me, then. You’re stretching that apron thinner than pizza dough!"
+     ],
+     [
+      "guest",
+      "happy",
+      "成，誰陪我聊聊？話一多，我就得騰出兩隻手來比。",
+      "Who’ll chat with me? Once I start talking, I need both hands for the gestures."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "跟你那一聊，等到她喊「叔公，幫忙吃！」這差事我行！",
+     "While we chatted she finally yelled, “Uncle, help me eat!” Now that I can do!"
+    ],
+    "reason": [
+     "guest",
+     "calm",
+     "我一個人坐著，眼睛老往那疊盤子瞟。來陪我聊兩句？",
+     "Sitting alone, I keep eyeing that stack of plates. Come talk me out of it?"
+    ],
+    "hint": [
+     "和吉諾聊完近況或一家人聊聊，聊過也算。",
+     "Finish a catch-up or family chat with Gino. An earlier chat counts."
+    ]
+   },
+   {
+    "need": "family",
+    "later": false,
+    "seasons": [],
+    "answer": [
+     "問露西亞想把哪一班交給你。",
+     "Find out which shift Lucia would trust you with."
+    ],
+    "reply": [
+     [
+      "guest",
+      "calm",
+      "妳老叫我歇著。換個跟妳熟的朋友來問，妳肯說真話嗎？",
+      "All I get is “Take it easy.” Would you tell a friend what you really need?"
+     ],
+     [
+      "host",
+      "calm",
+      "肯呀。尤其是知道我每天幾點起來生火的朋友。",
+      "Sure. Especially one who knows what time I get up to light the oven."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "她拿給我一串鑰匙。嘿，你這朋友交得好，她終於肯睡個懶覺。",
+     "She gave me the keys. I’m glad you two are friends. She can finally sleep in."
+    ],
+    "reason": [
+     "guest",
+     "calm",
+     "你跟露西亞熟了，幫我聽聽，她最想把哪個早晨空出來？",
+     "Get to know Lucia. Find out which morning she’d like to have all to herself."
+    ],
+    "hint": [
+     "找露西亞聊一會兒，和她有交情就能再談。",
+     "Chat with Lucia to earn her friendship. If you’re already friends, ask now."
+    ]
+   }
+  ]
+ },
+ "qnkeeper": {
+  "title": [
+   "小鞋子朝哪邊",
+   "Which Way the Little Shoes Point"
+  ],
+  "min": 5,
+  "intro": [
+   [
+    "guest",
+    "calm",
+    "昨晚女兒打來，小傢伙把鞋排在門口，鞋尖都朝屋裡。",
+    "My daughter called last night. The little one lined up his shoes pointing indoors."
+   ],
+   [
+    "host",
+    "worried",
+    "等著妳從多倫多那扇門走進去呀？",
+    "Waiting for you to come through that door in Toronto?"
+   ],
+   [
+    "guest",
+    "worried",
+    "嗯。女兒要復工了。早上誰陪他出門，晚上誰牽他回來？",
+    "Mm. She’s going back to work. Who’ll walk him out in the morning and bring him home?"
+   ]
+  ],
+  "trust": [
+   "guest",
+   "calm",
+   "我連鞋尖的事都跟你說了。等咱們再熟些，換我講講自己的打算。",
+   "I’ve told you about those shoes. When we’re closer, I’ll tell you my own plans too."
+  ],
+  "routes": [
+   {
+    "need": "letter",
+    "later": true,
+    "seasons": [],
+    "answer": [
+     "剪一條去托兒所的路，陪他認門。",
+     "Cut a paper path to the nursery. Walk it with him."
+    ],
+    "reply": [
+     [
+      "guest",
+      "calm",
+      "我回去陪女兒看幾家。你寄封信來，信封正好剪成一排小房子。",
+      "I’ll tour a few with my daughter. Send a letter. I can cut houses from the envelope."
+     ],
+     [
+      "host",
+      "happy",
+      "信封角留給我。折個郵筒，他就曉得走到哪裡要轉彎。",
+      "Save me a corner. I’ll fold a mailbox so he knows where to turn."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "他把你寄來的信封剪成學校，在郵票旁畫了一個揮手的外婆。",
+     "He cut a school out of your envelope and drew Grandma waving beside the stamp."
+    ],
+    "reason": [
+     "guest",
+     "worried",
+     "我得先回多倫多。等你的信到了，陪他把這條路走熟了再說。",
+     "Toronto first. Once your letter arrives, we can practice the walk together."
+    ],
+    "hint": [
+     "秀蘭回多倫多後寄一封新信，下次探親再談。",
+     "Send Lan a new letter after she leaves for Toronto. Ask on a later visit."
+    ]
+   },
+   {
+    "need": "call",
+    "later": true,
+    "seasons": [],
+    "answer": [
+     "全家排好接送，再讓小傢伙點名。",
+     "Make a family pickup rota and let him call roll."
+    ],
+    "reply": [
+     [
+      "host",
+      "calm",
+      "一人剪個紙娃娃。今天誰來接，就把誰夾在書包上。",
+      "Cut a doll for each of us. Clip today’s pickup person to his bag."
+     ],
+     [
+      "guest",
+      "happy",
+      "好，我帶回去試試。你打來的時候，就聽他點名吧。",
+      "I’ll try it when I get back. Give me a call and you can listen to him take attendance."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "你打來那回，他點到外婆，說「今天妳放假」。我聽了兩遍。",
+     "When you called, he got to me and said, “Grandma, day off.” I made him say it twice."
+    ],
+    "reason": [
+     "guest",
+     "worried",
+     "女兒常常得加班。我得回去把接送排好，到時你再打來。",
+     "My girl often works late. Let me get back and sort out pickups. Call me then."
+    ],
+    "hint": [
+     "秀蘭回多倫多後打給她，下次探親再談接送。",
+     "Call Lan once she’s back in Toronto. Ask about pickups when she visits again."
+    ]
+   }
+  ]
+ },
+ "bxcook": {
+  "title": [
+   "芭樂樹上的鈴鐺",
+   "The Bell in the Guava Tree"
+  ],
+  "min": 1,
+  "intro": [
+   [
+    "guest",
+    "surprised",
+    "瑪雅，妳還記得院子裡那串鈴鐺嗎？昨晚響了足足一小時！",
+    "Maya, remember the bells in my garden? They rang for a whole hour last night!"
+   ],
+   [
+    "host",
+    "surprised",
+    "隔壁兩姊妹又爬上樹啦？",
+    "Were the sisters next door up that tree again?"
+   ],
+   [
+    "guest",
+    "calm",
+    "她們練習套袋呢。外婆想跟妳種豆子，也怕那樹芭樂沒人收。",
+    "Practicing bagging fruit. I’d love to grow beans with you, but who’ll pick my guavas?"
+   ]
+  ],
+  "trust": [
+   "guest",
+   "calm",
+   "你再陪我種幾回豆子？我想知道咱們能不能從下雨聊到天晴。",
+   "Plant beans with me sometime. I want to see if we can talk a rainstorm away."
+  ],
+  "routes": [
+   {
+    "need": "none",
+    "later": false,
+    "seasons": [
+     2
+    ],
+    "answer": [
+     "等秋天收完這批果子再決定。",
+     "Wait for the fall harvest before you decide."
+    ],
+    "reply": [
+     [
+      "guest",
+      "calm",
+      "我跟她們說好了，這批果子收完，籃子就歸她們。",
+      "I made a deal with the sisters. Once this crop’s in, the baskets are theirs."
+     ],
+     [
+      "host",
+      "happy",
+      "那我替妳備個小籃子。秋天來，看看我一把能摘幾根豆。",
+      "I’ll get you a small one. Come in fall and see how many beans I can pick in a fist."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "最後那籃她們分好了。留給我一顆，剛好塞滿妳的小籃子！",
+     "They split the last basket. They saved me one guava, just big enough to fill yours!"
+    ],
+    "reason": [
+     "guest",
+     "calm",
+     "我跟那棵樹約好了，秋天收完果子，才把籃子交出去。",
+     "I made that tree a promise. The baskets change hands at the fall harvest."
+    ],
+    "hint": [
+     "秋天探親時再談，等露茲把收成的籃子交出去。",
+     "Ask during a fall visit, when Luz can hand over her harvest baskets."
+    ]
+   },
+   {
+    "need": "invite",
+    "later": true,
+    "seasons": [],
+    "answer": [
+     "請兩姊妹試著自己顧一回院子。",
+     "Let the sisters try a stretch on their own."
+    ],
+    "reply": [
+     [
+      "guest",
+      "happy",
+      "我先回去把鑰匙交出去。挑個節日請我來，咱們看她們的本事。",
+      "I’ll go back and pass on the keys. Invite me for a festival. Let’s see how they do."
+     ],
+     [
+      "host",
+      "shy",
+      "外婆，妳得答應我，這次別每隔五分鐘就打電話。",
+      "Promise me you won’t call home every five minutes this time, Grandma."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "你約我來過節，她們就寄來兩瓶芭樂醬。瓶蓋還畫了鈴鐺！",
+     "Your invite came, then two jars of guava jam from the sisters. Bells on both lids!"
+    ],
+    "reason": [
+     "guest",
+     "calm",
+     "我得先回波多黎各交鑰匙。等你約我過節，我就放手讓她們試試。",
+     "I have to take the keys back to Puerto Rico. Invite me for a holiday and we’ll try it."
+    ],
+    "hint": [
+     "等露茲下次應邀回來過節再談。已約好的也算。",
+     "Ask at Luz’s next invited festival. An invitation already sent counts."
+    ]
+   }
+  ]
+ },
+ "siseller": {
+  "title": [
+   "靠窗那半張桌",
+   "Half a Table by the Window"
+  ],
+  "min": 5,
+  "intro": [
+   [
+    "guest",
+    "calm",
+    "黛西，波士頓的窯主問我，下一批杯子還要替我留位置嗎？",
+    "Daisy, the kiln owner in Boston wants to know if I need space for my next batch of cups."
+   ],
+   [
+    "host",
+    "happy",
+    "我量過島上陶舍的長桌。靠窗這一半，妳的東西全擺得下。",
+    "I measured the long table at the island pottery. Your things fit on the window half."
+   ],
+   [
+    "guest",
+    "sad",
+    "小時候我們也這樣分桌子。到最後，妳只剩下放手肘的地方。",
+    "We split a table like that as kids. By the end you had just enough room for one elbow."
+   ]
+  ],
+  "trust": [
+   "guest",
+   "sad",
+   "我搬過太多次家了。能不能再陪我等幾趟船，哪怕誰也不用走？",
+   "I’ve moved so often. Could we wait for a few more boats, even if nobody has to leave?"
+  ],
+  "routes": [
+   {
+    "need": "family",
+    "later": false,
+    "seasons": [],
+    "answer": [
+     "讓黛西先挑她想坐的那一邊。",
+     "Let Daisy choose her side of the table first."
+    ],
+    "reply": [
+     [
+      "host",
+      "calm",
+      "我想坐右邊，方便刻花。跟我熟的人都聽過好幾遍啦。",
+      "I like the right side for carving. My friends have heard me say that a hundred times."
+     ],
+     [
+      "guest",
+      "calm",
+      "我想聽她跟朋友怎麼說。在我面前，她總說哪邊都好。",
+      "I’d like to hear what she tells a friend. With me, it’s always “Either side is fine.”"
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "她跟你說的那一邊，今天她自己搶先坐了。手肘還伸過了線。",
+     "She claimed the side she told you about. Her elbow even crossed the line."
+    ],
+    "reason": [
+     "guest",
+     "sad",
+     "等你跟黛西熟一點，聽聽她想坐哪邊，好嗎？",
+     "Once you get to know Daisy, will you listen for which side she really wants?"
+    ],
+    "hint": [
+     "找黛西聊一會兒，和她有交情就能再談。",
+     "Chat with Daisy to earn her friendship. If you’re already friends, ask now."
+    ]
+   },
+   {
+    "need": "invite",
+    "later": false,
+    "seasons": [],
+    "answer": [
+     "過節一起搭渡輪，試著捏一艘船。",
+     "Take the holiday ferry together and sculpt the boat."
+    ],
+    "reply": [
+     [
+      "guest",
+      "happy",
+      "我想照小時候那樣，她捏船頭，我捏船尾。中間留給誰呢？",
+      "Like when we were kids. She makes the bow, I make the stern. Who gets the middle?"
+     ],
+     [
+      "host",
+      "happy",
+      "當然是請妳回來過節的人。那排靠窗的座位，留一個給你。",
+      "Whoever invites you home for the holiday, of course. We’ll save you a window seat."
+     ]
+    ],
+    "result": [
+     "guest",
+     "happy",
+     "你約我過節那趟，我們竟然捏了兩個船頭。這下兩邊都能回家。",
+     "The time you invited me, we made two bows by mistake. Now both ends can go home."
+    ],
+    "reason": [
+     "guest",
+     "calm",
+     "等有一趟船是應你的邀請回來過節，我想再試試兩個人一起做陶。",
+     "Invite me home for a festival. I want to try making something with her on that trip."
+    ],
+    "hint": [
+     "邀艾芮絲回來過節，赴約後再談。以前來過也算。",
+     "Invite Iris to a festival and ask once she arrives. Earlier visits by invitation count."
+    ]
+   }
+  ]
+ }
+}

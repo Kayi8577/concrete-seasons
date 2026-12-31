@@ -1,0 +1,130 @@
+// Offline WebKit, after building the QA bundle with node build.mjs --dev.
+import {webkit} from 'playwright'
+import {strict as assert} from 'node:assert'
+import {invitations,incoming} from '../src/invitations.js'
+import {valid} from '../src/story.js'
+const browser=await webkit.launch()
+const errors=[]
+try{
+ const p=await browser.newPage({hasTouch:true,offline:true,viewport:{width:1024,height:700}})
+ p.setDefaultTimeout(9500)
+ p.on('pageerror',e=>{errors.push(e.message);console.error(e.stack?.slice(0,280))})
+ const ready=()=>p.waitForFunction(()=>window.Q&&document.querySelector('#load').hidden)
+ await p.goto(new URL('./output/dev.html',import.meta.url).href)
+ await ready()
+ const card=p.locator('#card')
+ const tap=op=>card.locator('[data-do="ny:'+op+'"]').first().tap()
+ const ping=p.locator('#datePing')
+ const state=()=>p.evaluate(()=>Q.state())
+ const snap=async name=>{
+  await p.waitForTimeout(350)
+  await p.screenshot({path:'qa/output/Ask-'+name+'.png',animations:'disabled'})
+ }
+ const reload=async()=>{await p.reload();await ready()}
+ const prepare=async(day,who,seed=2)=>{
+  await p.evaluate(({day,who,seed})=>{
+   Q.command('close')
+   const s=Q.state(),c=s.ny
+   c.cityDay=day;c.here='island';c.townSeed=seed;s.time=700
+   for(const field of ['festivalOffers','festivalPlans','festivalDates','festivalBest'])delete c[field]
+   for(const key in s.bonds)s.bonds[key]=key===who?10:0
+   Q.engine.reset();Q.refresh()
+  },{day,who,seed})
+ }
+ const line=()=>card.locator('p').first().innerText()
+ const dialog=id=>p.waitForSelector('#card[data-dialog="'+id+'"]')
+ const fit=async()=>{
+  const clipped=await p.evaluate(()=>{
+   const c=document.getElementById('card')
+   const nodes=[c,...c.querySelectorAll('button,.recall')]
+   return nodes.filter(el=>el.scrollWidth>el.clientWidth+2||el.getBoundingClientRect().x<-.1||el.getBoundingClientRect().right>innerWidth+.1).map(el=>el.innerText.slice(0,65))
+  })
+  assert.deepEqual(clipped,[])
+ }
+ const a=incoming(await state())
+ assert(a&&!a.romantic)
+ await ping.tap();await dialog('festRead')
+ assert.equal(await line(),invitations[a.who].ask[0].replace('%s',a.event.title[0]))
+ await tap('festReply:no');await dialog('festAnswered')
+ assert.equal(await line(),invitations[a.who].no[0])
+ assert.equal(await card.locator('header img').getAttribute('data-mood'),invitations[a.who].noMood)
+ await tap('festDismiss')
+ assert(await ping.isHidden())
+ await reload()
+ assert(await ping.isHidden())
+ await prepare(39,'mina')
+ await snap('ping')
+ await p.locator('#people').tap();await tap('profile:mina');await tap('festRead:mina')
+ await dialog('festRead')
+ assert.equal(await line(),invitations.mina.fourth[0])
+ await snap('fourth')
+ await tap('festReply:later')
+ const frozen=(await state()).ny.festivalOffers.fourth
+ assert.equal(frozen.status,'later')
+ await reload()
+ assert.deepEqual((await state()).ny.festivalOffers.fourth,frozen)
+ await p.locator('#people').tap();await tap('festivals')
+ await snap('inbox')
+ await tap('festRead:mina')
+ assert.equal(await line(),invitations.mina.fourth[0])
+ await tap('festReply:no');await dialog('festAnswered')
+ assert.equal(await line(),invitations.mina.softNo[0])
+ assert.equal(await card.locator('header img').getAttribute('data-mood'),invitations.mina.mood)
+ assert.equal((await state()).bonds.mina,10)
+ await snap('declined')
+ await tap('festDetail:fourth');await tap('festAnswered:fourth');await dialog('festAnswered')
+ await tap('festDismiss')
+ await reload()
+ assert.equal((await state()).ny.festivalOffers.fourth.status,'no')
+ assert(await ping.isHidden())
+ await prepare(97,'theo')
+ await ping.tap();await dialog('festRead')
+ assert.equal(await line(),invitations.theo.drop[0])
+ await snap('midnight')
+ await tap('festReply:yes')
+ assert.equal(await line(),invitations.theo.yes[0])
+ assert.equal(await card.locator('header img').getAttribute('data-mood'),invitations.theo.yesMood)
+ await snap('accepted')
+ await tap('festDetail:drop');await tap('festUntil:drop');await tap('festConfirm')
+ const booked=await state()
+ assert.deepEqual(booked.ny.festivalPlans.drop,{who:'theo',day:101})
+ await tap('select:times');await tap('depart:times:tram')
+ await p.evaluate(()=>Q.command('ny:skip'))
+ await p.locator('#festBanner').tap()
+ await tap('festJoin');await tap('festChoose:0');await tap('festivals')
+ await tap('festPlay:drop')
+ assert.equal((await state()).time,1260)
+ await p.locator('[data-start]').tap()
+ await p.evaluate(()=>{const g=Q.play;g.tick(7-g.s.t);g.paintHUD();g.render()})
+ await snap('together')
+ await p.evaluate(()=>{const g=Q.play;g.tick(10.01-g.s.t);g.down(0,'tap');g.up('tap');g.tick(3.3);g.tick(1)})
+ await dialog('festFinish')
+ assert.equal((await state()).ny.cityDay,102)
+ assert.equal((await state()).time,480)
+ await reload()
+ assert.deepEqual((await state()).ny.festivalDates,[{day:101,who:'theo'}])
+ assert(valid(await state()))
+ assert(await p.locator('#festBanner').isHidden())
+ await p.locator('#people').tap();await tap('festivals');await tap('festBook');await tap('festTogether:101')
+ await dialog('festFinish')
+ assert(await ping.isHidden())
+ console.log('welcome, profile, later, calendar, response, travel, NYE and reload passed')
+ for(const [width,height] of [[320,568],[844,390],[390,844]]){
+  await p.setViewportSize({width,height})
+  await prepare(43,'mina')
+  await snap('hud-'+width)
+  const rect=await ping.boundingBox()
+  assert(rect&&rect.y+rect.height<=height&&rect.x+rect.width<=width)
+  assert(await p.locator('#festBanner').isVisible())
+  await ping.tap();await dialog('festRead');await fit();await snap('message-'+width)
+  await tap('festReply:yes');await fit()
+  await tap('festDetail:fourth');await tap('festPeople:fourth');await tap('festCancel:fourth')
+  assert.equal((await state()).ny.festivalOffers.fourth.status,'closed')
+  assert(!incoming(await state()))
+  await prepare(39,'theo')
+  await p.locator('#people').tap();await tap('festRead:theo');await fit()
+  await tap('festReply:no');await fit();await snap('reply-'+width)
+  console.log(width,'touch UI, cancellation & decline OK')
+ }
+ assert.deepEqual(errors,[])
+}finally{await browser.close()}

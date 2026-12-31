@@ -131,11 +131,6 @@ export function neighbors(api,btn,full,tour,tourMap,households){
      full('regular:'+id,'先看看這裡',''))
    return true
   }
-  if(localNames[id]&&id!=='cat'){
-   const q=errands.find(q=>q.owner===id)
-   modal('talk',name(id)+'　♥ '+state().bonds[id],roomNames[engine.room]||labels[engine.room]||'羅斯福島',id,'<p>'+(next(q)?q.intro:q.end)+'</p>'+full('quest:'+q.id,q.name+'　'+progress(ny(),q)+'/4','gold')+full('talk:'+id,'聊一會兒　♥ +1')+full('profile:'+id,'看看今天的作息',''))
-   return true
-  }
   const item=placesRI[id]
   if(!item)return false
   const [title,text,action,kind]=item

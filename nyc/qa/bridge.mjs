@@ -1,6 +1,6 @@
 // Exercise the shipping files with a real browser and service worker.
 // Run from nyc/ via node qa/bridge.mjs. All saves live in a new test profile.
-import {chromium} from 'playwright'
+import {chromium,webkit} from 'playwright'
 import assert from 'node:assert/strict'
 import {readFile,mkdir} from 'node:fs/promises'
 import {createServer} from 'node:http'
@@ -8,15 +8,18 @@ import {once} from 'node:events'
 import {fileURLToPath,pathToFileURL} from 'node:url'
 import {resolve,extname,sep} from 'node:path'
 
-const root=fileURLToPath(new URL('../../',import.meta.url))
-const output=resolve(root,'nyc/qa/output')
+const sourceRoot=fileURLToPath(new URL('../../',import.meta.url))
+const root=process.argv[2]||sourceRoot
+const output=resolve(sourceRoot,'nyc/qa/output')
 await mkdir(output,{recursive:true})
+let stallLaunch=false
 const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png'}
 const server=createServer(async(req,res)=>{
  try{
   const path=new URL(req.url,'http://localhost').pathname.replace(/^\/concrete-seasons\//,'')
   const file=resolve(root,path||'index.html')
   if(!file.startsWith(root)||file.includes(sep+'.git')||!types[extname(file)])throw Error()
+  if(stallLaunch&&(file===resolve(root,'index.html')||file===resolve(root,'nyc/index.html')))await new Promise(resolve=>setTimeout(resolve,5000))
   const body=await readFile(file)
   res.writeHead(200,{'content-type':types[extname(file)]});res.end(body)
  }catch{res.writeHead(404);res.end()}
@@ -61,6 +64,7 @@ try {
  await p.goto(url)
  await p.waitForFunction(()=>!!navigator.serviceWorker.controller)
  assert(await p.evaluate(async()=>!!await caches.match('./nyc/index.html')))
+ await p.locator('#offline-status[data-ready="true"]').waitFor()
  await shot(p,'title')
  // Create an unlinked trip then start a classic farm using only the controls.
  let f=await city(p)
@@ -165,6 +169,26 @@ try {
  assert.deepEqual(copy.newYork.ny.records,['island'])
  assert.deepEqual((await farm(p,solo)).ny.records,['island'])
  console.log('Optional solo trip copy into a third farm OK')
+ // Four nights outside the city should deliver a letter and a missed call once.
+ const linkedKey='concreteSeasons_slot2'
+ copy.newYork.ny.visits={ricook:{nights:0,choice:1}}
+ copy.time.day+=4
+ await p.evaluate(({linkedKey,copy})=>localStorage.setItem(linkedKey,JSON.stringify(copy)),{linkedKey,copy})
+ await p.reload()
+ for(let i=0;i<2;i++){
+  await p.locator('#city-profile').selectOption('2')
+  f=await city(p)
+  await f.locator('#people').click()
+  await f.locator('[data-do="ny:mail"]').click()
+  await f.locator('[data-do="ny:mailFrom:ricook"]').click()
+  assert.match(await f.locator('#card').innerText(),/未接來電/)
+  await f.locator('#card .exit').click()
+  await leave(p,f)
+  const now=(await farm(p,linkedKey)).newYork.ny
+  assert.equal(now.cityDay,copy.newYork.ny.cityDay+4)
+  assert.equal(now.correspondence.ricook.departed,copy.newYork.ny.cityDay)
+ }
+ console.log('Linked farm advances correspondence only once')
  await p.evaluate(k=>localStorage.setItem(k,'broken json'),slot)
  await p.reload()
  assert.ok((await farm(p)).newYork.ny.records.length)
@@ -178,10 +202,38 @@ try {
  assert.ok(await p.locator('#city-start').isVisible())
  console.log('Corrupt-save restoration and offline PWA OK')
  await ctx.close()
+ // A weak connection can leave fetches hanging without reporting "offline".
+ // A warm install must still launch both games from local assets immediately.
+ const signal=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true})
+ const sp=await signal.newPage();listen(sp)
+ await sp.goto(url)
+ await sp.locator('#offline-status[data-ready="true"]').waitFor()
+ stallLaunch=true
+ const rootStart=Date.now()
+ await sp.reload()
+ await sp.locator('#offline-status[data-ready="true"]').waitFor()
+ assert(Date.now()-rootStart<4500,'weak signal delayed cached title screen')
+ const cityStart=Date.now()
+ await city(sp)
+ assert(Date.now()-cityStart<4500,'weak signal delayed cached New York chapter')
+ stallLaunch=false
+ await signal.close()
+ console.log('Warm install starts from cache during a stalled connection OK')
+ const direct=await browser.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true})
+ const dp=await direct.newPage();listen(dp)
+ await dp.goto(url+'nyc/index.html')
+ await dp.waitForFunction(()=>!!navigator.serviceWorker.controller)
+ assert(await dp.evaluate(async()=>!!await caches.match(location.href)))
+ await direct.setOffline(true)
+ await dp.reload()
+ await dp.locator('#load[hidden]').waitFor({state:'attached'})
+ await direct.close()
+ console.log('Direct New York link installs and reopens offline OK')
  for(const width of [390,320]){
   const mobile=await browser.newContext({viewport:{width,height:width===390?844:640},hasTouch:true,isMobile:true})
   const m=await mobile.newPage();listen(m)
   await m.goto(width===390?url:pathToFileURL(resolve(root,'index.html')).href)
+  assert(await m.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'title fits '+width+'px')
   await shot(m,'title-'+width)
   const v=await city(m)
   await m.waitForTimeout(400);await shot(m,'trip-'+width)
@@ -193,5 +245,23 @@ try {
   await mobile.close()
   console.log('Mobile',width,'and standalone file OK')
  }
+ const safari=await webkit.launch()
+ try{
+  const ios=await safari.newContext({viewport:{width:390,height:844},hasTouch:true,isMobile:true})
+  const ip=await ios.newPage();listen(ip)
+  await ip.goto(url)
+  await ip.locator('#offline-status[data-ready="true"]').waitFor({timeout:30000})
+  if(await ip.locator('#offline-keep').isVisible()){
+   await ip.locator('#offline-keep').tap()
+   assert.match(await ip.locator('#offline-storage').innerText(),/持久儲存|定期匯出/)
+  }
+  await ios.setOffline(true)
+  await ip.reload()
+  await ip.locator('#offline-status[data-ready="true"]').waitFor()
+  const ic=await city(ip)
+  await ic.locator('#where strong').waitFor()
+  await ios.close()
+  console.log('WebKit phone-sized offline Home Screen path OK')
+ }finally{await safari.close()}
  assert.deepEqual(errors,[])
 } finally {await browser.close();server.close()}

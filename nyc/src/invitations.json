@@ -1,0 +1,1857 @@
+{
+ "partnered": [
+  "cpchef",
+  "tshost",
+  "qnkeeper"
+ ],
+ "people": {
+  "bkbaker": {
+   "mood": "worried",
+   "favorite": "tree",
+   "nerve": 4,
+   "ask": [
+    "烤盤上有兩個長得像蒜頭的東西。帶去「%s」吃？你挑一個。",
+    "I’ve got two suspiciously garlic-shaped buns. Want to split the batch at %s? You get first pick."
+   ],
+   "fourth": [
+    "我想帶兩朵麵包玫瑰去看煙火。你要是肯當我的約會對象，就不用我一個人吃完了。",
+    "I’d like to bring two bread roses to the fireworks. Will you be my date and save me from eating both?"
+   ],
+   "drop": [
+    "我們去時報廣場倒數好嗎？散場再去我常走的那條街，一起聞清晨的花。",
+    "Spend midnight in Times Square with me? Just us. Afterward I’ll take you down my street to smell the first flowers of the morning."
+   ],
+   "no": [
+    "好呀，那我趁麵包還熱，分給隔壁。",
+    "All right. I’ll take these next door while they’re warm."
+   ],
+   "softNo": [
+    "啊，我在圍裙上捏出一朵花了。緊張的時候就會這樣。謝謝你跟我說實話。",
+    "Oh, I’ve pinched a flower into my apron. Nervous habit. Thanks for being straight with me."
+   ],
+   "yes": [
+    "那我明早走遠一點，去花店挑朵真的給你。",
+    "I’ll take the long way tomorrow morning and pick you out a real rose."
+   ],
+   "noMood": "calm",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "calm"
+  },
+  "bkchef": {
+   "mood": "surprised",
+   "favorite": "parade",
+   "nerve": 3,
+   "ask": [
+    "跟我去「%s」吧？我有個賭要打，看誰先聞到街上有攤子在賣披薩。",
+    "Join me at %s? I bet I can smell the first pizza stand before you do."
+   ],
+   "fourth": [
+    "我想約你去看煙火。先去碼頭分一片披薩？連最後那口脆邊也分你一半。",
+    "Can I take you out for fireworks? We’ll split a slice on the pier. I’ll even go halves on the last crunchy bit of crust."
+   ],
+   "drop": [
+    "跨年給我留個位置好嗎？想跟你兩個人看球落下來。今年我想記住的事，就差這一件了。",
+    "Save me a spot at the ball drop? Just us. There’s room for one more memory on my list for this year."
+   ],
+   "no": [
+    "那就算和局。路過我家店可別捏著鼻子，我看得見！",
+    "Call it a tie. And no holding your nose when you pass my place. I can see you!"
+   ],
+   "softNo": [
+    "咦，我竟然先點頭了。看來我光顧著練怎麼問，忘了練怎麼聽了。知道啦。",
+    "Oh, I nodded before you even answered. I practiced asking so much I forgot to practice listening. I hear you."
+   ],
+   "yes": [
+    "我要拿支鉛筆把今天記下來。對，今天，因為你剛才點頭了。",
+    "Let me grab a pencil and mark this day down. Yes, today. The day you said yes."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "shy"
+  },
+  "bkcook": {
+   "mood": "shy",
+   "favorite": "run",
+   "nerve": 3,
+   "ask": [
+    "有空跟我去「%s」嗎？回程繞一下，陪我跟街角那隻老狗打個招呼。",
+    "Up for %s with me? We can take the long way back and say hi to the old dog on the corner."
+   ],
+   "fourth": [
+    "想不想跟我去河邊看煙火？我想試一次，兩隻手都空著，一隻牽你。",
+    "Can I take you down to the fireworks? I’d like to go empty-handed for once. Leaves a hand free for yours."
+   ],
+   "drop": [
+    "今年跨年，我想把最後一桌留給咱倆。吃完去時報廣場倒數，你說好不好？",
+    "I’d like to save the last table of the year for the two of us. Dinner and the ball drop in Times Square?"
+   ],
+   "no": [
+    "行，那我多陪班尼坐一會兒。牠今天好像有話要說。",
+    "Sure. I’ll sit with Benny a little longer. He looks like he’s got news."
+   ],
+   "softNo": [
+    "好。平常這時候我就問你餓不餓，岔開話題。今天讓我臉紅一下好了。",
+    "Okay. Usually I’d change the subject and ask if you’ve eaten. Today I’ll just let myself blush."
+   ],
+   "yes": [
+    "太好了！你人到就好。這句話我練得比翻肉還熟。",
+    "Great! Just bring yourself. I’ve practiced that line more than I’ve flipped burgers."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "worried"
+  },
+  "bkhost": {
+   "mood": "sad",
+   "favorite": "pride",
+   "nerve": 2,
+   "ask": [
+    "有個位置留給你，在「%s」，就在我旁邊。賞臉嗎？",
+    "There’s a spot for you at %s. Right next to me. What do you say?"
+   ],
+   "fourth": [
+    "想聽你貼著我耳朵說話。這算不算一個很好的理由，約你去看那麼吵的煙火？",
+    "I’d like to hear you talking right into my ear. Pretty good excuse to ask you out to the loudest fireworks in town, right?"
+   ],
+   "drop": [
+    "今年跨年我不接演出。想把午夜那首歌只唱給你聽，你肯來時報廣場嗎？",
+    "I’m turning down gigs for New Year’s Eve. I want to sing the midnight song just for you. Meet me in Times Square?"
+   ],
+   "no": [
+    "行！那我去前排跟人搶個好位子，尖叫的份也包了。",
+    "All right! I’ll fight my way to the front and do enough screaming for two."
+   ],
+   "softNo": [
+    "哎，笑早了。今晚大概得在排練室唱幾首慢歌。你放心，我唱完就好了。",
+    "Ah, smiled too soon. I’ve got a few slow songs to sing out in the rehearsal room tonight. I’ll be okay."
+   ],
+   "yes": [
+    "聽見沒？剛剛那聲破音是我說「好」！",
+    "Hear that voice crack? That was me saying yes!"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "shy"
+  },
+  "bkkeeper": {
+   "mood": "worried",
+   "favorite": "streets",
+   "nerve": 5,
+   "ask": [
+    "我想印一張「%s」的明信片。陪我去找個有意思的角度？",
+    "I want to print a postcard of %s. Come help me find a good angle?"
+   ],
+   "fourth": [
+    "東河的煙火，一眨眼就沒了。我想有個人跟我記得同一朵。你願意跟我單獨去嗎？",
+    "The East River fireworks vanish in a blink. I want someone to remember the same one I do. Will you be my date?"
+   ],
+   "drop": [
+    "我刻了兩張跨年票，背面寫著「限兩人」。好啦，時報廣場不用票。我在約你。去嗎？",
+    "I made two New Year’s tickets stamped “Party of two.” Okay, Times Square doesn’t need tickets. I’m asking you out. Interested?"
+   ],
+   "no": [
+    "沒問題，我拿張紙挖個洞，自己去找景。回來寄你一張！",
+    "No problem. I’ll cut a little viewfinder out of paper and go looking. Expect a postcard!"
+   ],
+   "softNo": [
+    "知道了。差點又想拿「限量」開玩笑。唉，這回我是認真的。謝謝你聽完。",
+    "I see. Nearly made another limited-edition joke. I meant what I asked, though. Thanks for hearing me out."
+   ],
+   "yes": [
+    "那就說定了。咦，我怎麼把日期印在手背上了？",
+    "It’s a date. Huh. How’d I get the date stamped on the back of my hand?"
+   ],
+   "noMood": "calm",
+   "yesMood": "surprised",
+   "askMood": "happy",
+   "dateMood": "shy"
+  },
+  "bkseller": {
+   "mood": "worried",
+   "favorite": "bikes",
+   "nerve": 5,
+   "ask": [
+    "叮叮！這回按鈴是問你，要不要陪我去「%s」？",
+    "Ding ding! That’s my way of asking if you’d come to %s with me."
+   ],
+   "fourth": [
+    "我找到一段安靜的河岸，推車就能到。想跟你兩個人去看煙火，好嗎？",
+    "I found a quiet stretch of river we can walk our bikes to. Fireworks there, just you and me?"
+   ],
+   "drop": [
+    "時報廣場我有點怕。可是想到能牽著你的手倒數，我又想去了。你呢？",
+    "Times Square scares me a little. Then I picture holding your hand through the countdown and I want to go. Do you?"
+   ],
+   "no": [
+    "好，收到！我繞去橋下，看看今天能騎多遠。",
+    "Got it! I’ll head under the bridge and see how far I get today."
+   ],
+   "softNo": [
+    "嗯……我手指還壓在鈴上呢。沒事，讓我慢慢鬆開就好。",
+    "Oh. My thumb’s still on the bell. It’s okay. Give me a second to let go."
+   ],
+   "yes": [
+    "你答應啦？好，這一聲是開心的。叮！",
+    "You’re in? Okay, this one’s for joy. Ding!"
+   ],
+   "noMood": "happy",
+   "yesMood": "surprised",
+   "askMood": "calm",
+   "dateMood": "shy"
+  },
+  "bkvendor": {
+   "mood": "calm",
+   "favorite": "art",
+   "nerve": 4,
+   "ask": [
+    "「%s」那天，借我一雙眼睛？我老挑同一種紅，想看看你會挑什麼。",
+    "Lend me your eyes at %s? I always pick the same red. I want to see what you’d pick."
+   ],
+   "fourth": [
+    "煙火亮起來時，你臉上會是什麼顏色？我想靠近一點看。願意跟我約會嗎？",
+    "What color will the fireworks paint your face? I’d like to see up close. Will you go on a date with me?"
+   ],
+   "drop": [
+    "跨年那晚把手套戴上，跟我去等降球好嗎？我做了一只杯子，兩邊都能握。",
+    "Gloves on for the ball drop? Come be my date. I made us a mug with a handle on each side."
+   ],
+   "no": [
+    "知道了。我帶幾塊色樣回來，改天擺在窗邊給你看。",
+    "Got it. I’ll bring back a few swatches for you to see in the window."
+   ],
+   "softNo": [
+    "嗯。原來鉛筆在我手裡轉了這麼多圈。把今天圈起來吧，難得我敢先開口。",
+    "Oh. I’ve been twirling this pencil the whole time. I’ll circle today on my calendar. I found the nerve to ask."
+   ],
+   "yes": [
+    "我一高興就伸手捧臉。現在連酒窩裡都是陶土了！",
+    "I put my hands to my cheeks when you said yes. Now I’ve got clay in my dimples!"
+   ],
+   "noMood": "calm",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "worried"
+  },
+  "bxbaker": {
+   "mood": "worried",
+   "favorite": "tree",
+   "nerve": 6,
+   "ask": [
+    "今天換我出題。「%s」想跟誰去？答案就在櫃檯這邊，四個字母。",
+    "My turn to write a clue. “Your companion for %s.” Four letters, right behind this counter. Interested?"
+   ],
+   "fourth": [
+    "想約你看煙火。我從磨豆子練到打奶泡，最後那句還是會小聲一點……就我們兩個，好嗎？",
+    "I practiced asking you to the fireworks from the first grind to the last bit of foam. Here’s the quiet part… just us two?"
+   ],
+   "drop": [
+    "我想在時報廣場跟你一起倒數。要是你願意，今年第一杯咖啡，我想坐到你那一邊喝。",
+    "Count down with me in Times Square? If you’d like, I’ll come sit on your side of the counter for our first coffee of the year."
+   ],
+   "no": [
+    "那題先空著吧。我去看看瓊今天的直排填完了沒。",
+    "We’ll leave that one blank. I’ll go see how June’s doing on the down clues."
+   ],
+   "softNo": [
+    "好。手一緊，把鉛筆芯按斷了。讓我削一削，話說出口，反而沒那麼緊張了。",
+    "Okay. I gripped the pencil so hard the lead snapped. Let me sharpen it. I’m less nervous now that I’ve asked."
+   ],
+   "yes": [
+    "答對了。這一格請用原子筆，我不想擦掉。",
+    "Correct! Use ink on this one, please. I don’t want it rubbing off."
+   ],
+   "noMood": "calm",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "calm"
+  },
+  "bxchef": {
+   "mood": "sad",
+   "favorite": "run",
+   "nerve": 4,
+   "ask": [
+    "我想去「%s」那邊湊個熱鬧。願意陪我嗎？這回咱倆排隊等人家盛飯。",
+    "I’d like a piece of the action at %s. Keep me company? This time we’ll stand in line and let somebody else serve us."
+   ],
+   "fourth": [
+    "不管你支持哪一隊，這次想跟誰看煙火，我倒有個答案。你。肯跟我去嗎？",
+    "Whatever team you root for, I know who I want beside me under the fireworks. You. Will you be my date?"
+   ],
+   "drop": [
+    "時報廣場幾萬人一起喊新年快樂。等他們喊完，我想靠過去，單獨跟你說一句。一起去吧？",
+    "Thousands of people yelling “Happy New Year” in Times Square. Then I’d like to lean in and say it just to you. Come with me?"
+   ],
+   "no": [
+    "那我去約客隊那幾個。別看他們球場上凶，出門連點菜都會害羞。",
+    "I’ll ask some of the visiting team. Tough on the field, too shy to order lunch."
+   ],
+   "softNo": [
+    "哎，是有點難過。你瞧，這回洋蔥還沒切呢。讓我歇一歇就好。",
+    "Ah, I’m a little sad. See, I haven’t even cut the onions yet. I’ll be fine after a short break."
+   ],
+   "yes": [
+    "太好啦。今天多煮的那一鍋，讓他們自己洗，誰也別來叫我。",
+    "Wonderful. They can scrub that extra pot themselves. Nobody’s calling me back in today."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "shy"
+  },
+  "bxcook": {
+   "mood": "surprised",
+   "favorite": "streets",
+   "nerve": 2,
+   "ask": [
+    "「%s」要不要一起去？我帶兩種玉米餅，你閉著眼睛選一張，敢不敢？",
+    "Come to %s with me? I’ll bring two kinds of tortillas. Dare you to pick one with your eyes closed."
+   ],
+   "fourth": [
+    "我想約你去看東河煙火。紅的那朵一亮，我就告訴你上次臉紅，跟辣椒有沒有關係。好嗎？",
+    "Fireworks on the East River, you and me? First red burst and I’ll tell you if it was really the peppers that made me blush."
+   ],
+   "drop": [
+    "陪我去時報廣場跨年吧？想跟你拍張雙人照給外婆看。她老問我講到誰就笑成這樣。",
+    "Be my date for New Year’s in Times Square? I want a photo of us for Grandma. She keeps asking who makes me grin like that."
+   ],
+   "no": [
+    "好呀，那我帶回攤上跟隔壁換。說不定今天換得到一袋辣椒！",
+    "Okay, I’ll trade them at the next stall. Maybe I can get a whole bag of peppers today!"
+   ],
+   "softNo": [
+    "哇，心口辣了一下。沒關係，牛奶我自己有。你肯說真話，我很高興。",
+    "Oof, a little heat right here in my chest. It’s okay, I’ve got milk. I’m glad you told me the truth."
+   ],
+   "yes": [
+    "等一下，我得換隻手拿電話。外婆一聽到肯定要拍手，我也要！",
+    "Hang on, switching hands on the phone. Grandma’s going to clap when she hears, and so am I!"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "bxhost": {
+   "mood": "shy",
+   "favorite": "pride",
+   "nerve": 3,
+   "ask": [
+    "嘿，「%s」那天要不要跟我出去玩？碰面暗號，手機燈閃三下！",
+    "Hey, come hang out with me at %s? Three flashes of the phone light so we can find each other!"
+   ],
+   "fourth": [
+    "我想約你去河邊看煙火。只要你點頭，我今晚就能開心得把對面三樓的燈跳亮！",
+    "Can I take you out for fireworks by the river? Say yes and I could dance till the third floor across the street lights up!"
+   ],
+   "drop": [
+    "跨年第一支舞，肯留給我嗎？就咱倆，時報廣場再擠也夠我們跳兩步。",
+    "Save the first dance of the year for me? Times Square’s got room for a two-step. Just us."
+   ],
+   "no": [
+    "收到！那我去舞圈外頭拉幾個人進來。還空一大塊呢。",
+    "Got it! I’ll pull a few people in from the edge of the dance circle. Plenty of room."
+   ],
+   "softNo": [
+    "喔。腳尖又一直在地上畫圈了。你別擔心，我跳一跳就能消化這個心情。",
+    "Oh. There go my toes drawing little circles again. I’ll be okay. I can dance my way through this feeling."
+   ],
+   "yes": [
+    "嘿嘿，我忍不住先轉了一圈。等我站穩，你再說一遍好不好？",
+    "Ha! Spun around before I could help it. Say it again once I get my balance?"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "calm"
+  },
+  "bxkeeper": {
+   "mood": "calm",
+   "favorite": "opener",
+   "nerve": 4,
+   "ask": [
+    "「%s」我打算穿六號，紀念六歲第一次上場。想不想跟我組隊？",
+    "I’m wearing number six to %s, for the age I first took the field. Want to team up?"
+   ],
+   "fourth": [
+    "球隊訂單都縫完了。能約你去看煙火嗎？那晚我想跟你並肩坐，連記分板都不用看。",
+    "Team jerseys are done. Can I take you to the fireworks? Just us, shoulder to shoulder, with no scoreboard to check."
+   ],
+   "drop": [
+    "我想和你一起在時報廣場迎接新年。可不可以把咱們兩個的名字，繡在同一條圍巾上？",
+    "I’d love to ring in the year with you in Times Square. Can I stitch both our names on the same scarf?"
+   ],
+   "no": [
+    "行，我去問問板凳那頭的替補。他老說輪不到他選節目。",
+    "Sure. I’ll ask the sub at the end of the bench. He says he never gets to pick what we do."
+   ],
+   "softNo": [
+    "嗯，我聽懂了。讓我低頭收個線，緩一緩。下次量身高還是照算頭髮。",
+    "I hear you. Give me a minute to tie off this thread and collect myself. Your hair still counts next time I measure you."
+   ],
+   "yes": [
+    "真好。這行字我要用最耐洗的線來繡，過幾年還看得清。",
+    "Good. I’ll use my most colorfast thread for this one. I want to read it years from now."
+   ],
+   "noMood": "calm",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "worried"
+  },
+  "bxseller": {
+   "mood": "surprised",
+   "favorite": "opener",
+   "nerve": 2,
+   "ask": [
+    "看帽簷底下！「%s」，先發兩人。另一個名字，我可以繡你的嗎？",
+    "Look under the brim! “%s.” Two starters. Can I stitch your name in next to mine?"
+   ],
+   "fourth": [
+    "想跟你去看煙火。那晚我會把帽簷抬得高高的，你也能看清我有多喜歡你。敢來嗎？",
+    "Come to the fireworks with me? I’ll tip my cap way back so you can see exactly how much I like you. Game?"
+   ],
+   "drop": [
+    "今年最後十分鐘，我想和你擠在時報廣場。大夥抬頭看球的時候，我想看看你。好嗎？",
+    "Spend the last ten minutes of the year with me in Times Square? While everyone’s looking up at the ball I want to look at you."
+   ],
+   "no": [
+    "了解！我繡顆星星先佔著空位，還能挑個亮一點的藍。",
+    "Got it! I’ll fill the gap with a star. Maybe a brighter blue this time."
+   ],
+   "softNo": [
+    "哎呀，帽簷一下子就壓低了。讓我躲在底下三秒。好啦，謝謝你直說。",
+    "Whoa, down went my brim. Let me hide under here for three seconds. Okay, thanks for telling me straight."
+   ],
+   "yes": [
+    "別動！你剛才笑起來那個樣子，我得記牢。",
+    "Hold still! I need to remember exactly how you smiled just then."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "shy"
+  },
+  "bxvendor": {
+   "mood": "worried",
+   "favorite": "lunar",
+   "nerve": 5,
+   "ask": [
+    "去「%s」的路上，每個紅燈挑一段街上的聲音。跟我玩不玩？",
+    "On the way to %s, let’s pick a sound from the street at every red light. Want to play?"
+   ],
+   "fourth": [
+    "我想約你去看煙火。這回不帶錄音機。你在我旁邊笑的聲音，留給我一個人聽，行嗎？",
+    "A fireworks date? I’ll leave my recorder home. I’d like the sound of you laughing next to me all to myself. Okay?"
+   ],
+   "drop": [
+    "時報廣場倒數到一，會有短短一拍特別安靜。那一拍，我想牽你的手。陪我去嗎？",
+    "On “one” there’s a tiny hush in Times Square. I want to hold your hand for that beat. Will you come with me?"
+   ],
+   "no": [
+    "好，綠燈了。你先走，我還想留在這兒聽完這段。",
+    "Okay, there’s the green. Go ahead. I’d like to stay and hear the end of this bit."
+   ],
+   "softNo": [
+    "嗯。以前一緊張就把開頭剪掉。這次想留著，至少我把心裡的話唱出來了。",
+    "Okay. I used to cut the intro whenever I got nervous. This time I’m keeping it. I got the words out."
+   ],
+   "yes": [
+    "我腦子裡把你那聲「好」重播三遍了。還想再來一遍。",
+    "I’ve played that yes back in my head three times already. One more."
+   ],
+   "noMood": "calm",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "calm"
+  },
+  "cpbaker": {
+   "favorite": "parade",
+   "nerve": 6,
+   "mood": "shy",
+   "ask": [
+    "我在紙袋上寫了「%s」，提醒自己要問你。那天能不能跟我一起去呀？",
+    "I wrote “%s” on a paper bag to remind myself to ask you. Could we go together that day?"
+   ],
+   "fourth": [
+    "我怕第一聲煙火，可是又很想跟你去。如果你願意坐我身邊，就我們兩個，我想試試看。",
+    "The first boom scares me, but I really want to see the fireworks with you. If you’d sit beside me, just us, I’d like to try."
+   ],
+   "drop": [
+    "跨年那晚可以只約你嗎？我想趁大家喊到十的時候，先偷偷說一句喜歡你。",
+    "Can I ask just you out for New Year’s Eve? While everyone’s shouting “Ten!” I want to sneak in a little “I like you.”"
+   ],
+   "no": [
+    "好呀。那我把紙袋翻過來，畫一隻小麻雀。這樣就記得我問過啦。",
+    "Okay! I’ll turn the bag over and draw a sparrow. That way I’ll remember I asked."
+   ],
+   "softNo": [
+    "喔……臉好熱。我要躲到麵包架後面一下。等會兒出來，我還是會先跟你打招呼的。",
+    "Oh… my face is so hot. I’ll duck behind the bread rack for a moment. I’ll still say hi first when I come out."
+   ],
+   "yes": [
+    "答應了！我可以在袋子上畫兩頂橡果帽了。",
+    "You said yes! I get to draw two acorn caps on the bag."
+   ],
+   "noMood": "shy",
+   "yesMood": "happy",
+   "askMood": "calm",
+   "dateMood": "worried"
+  },
+  "cpchef": {
+   "favorite": "tree",
+   "nerve": 4,
+   "mood": "calm",
+   "ask": [
+    "我想去「%s」走走，茶亭的朋友也說好要來。你來湊一桌嗎？",
+    "I’m heading to %s with some friends from the tea pavilion. Would you join our table?"
+   ],
+   "fourth": [
+    "我們要去東河看煙火，還缺個會挑茶點的朋友。你願不願意來幫忙？",
+    "We’re going to watch the fireworks on the East River. Could we enlist a friend with good taste in tea snacks? Want to come?"
+   ],
+   "drop": [
+    "要不要跟大夥去跨年？我帶保溫壺，你幫我數數這次要帶幾只杯子。",
+    "Want to join the gang for the countdown? I’ll bring the thermos. Help me count how many cups we need this time."
+   ],
+   "no": [
+    "好，我記下了。下回經過茶亭，我再泡一壺給你嚐。",
+    "All right, noted. Next time you pass the pavilion I’ll brew a pot for you to try."
+   ],
+   "softNo": [
+    "有點可惜，難得能把大家湊在一起。等你有空，茶亭還有老位子。",
+    "A shame. We rarely get the whole gang together. Your old spot at the tea pavilion will be there when you’re free."
+   ],
+   "yes": [
+    "那就多帶一只杯子。這回上頭畫顆太陽的留給你。",
+    "One more cup it is. You get the one with the little sun this time."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "cpcook": {
+   "favorite": "streets",
+   "nerve": 3,
+   "mood": "worried",
+   "ask": [
+    "要去「%s」嗎？我帶午飯，走累了隨便找個臺階就能野餐。",
+    "Coming to %s with me? I’ll pack lunch. Any stoop will do for a picnic when we get tired."
+   ],
+   "fourth": [
+    "我有張小地圖，只標了一個看煙火的地方。想約你去，這回毯子上只坐我們兩個，好嗎？",
+    "I’ve got a little map with just one fireworks spot marked. Can I take you there? Just the two of us on the blanket this time."
+   ],
+   "drop": [
+    "跟我去倒數吧？我把回程每個能躲風的轉角都找好了，想和你慢慢走完。",
+    "Will you come to the countdown with me? I’ve found every sheltered corner on the way back. I want to take that walk slowly, with you."
+   ],
+   "no": [
+    "行啊，午飯照樣有你的份。路過就帶走，別餓著了。",
+    "Sure. Your lunch is still packed. Grab it if you’re passing by. Don’t go hungry."
+   ],
+   "softNo": [
+    "我是不是一口氣說太多啦？嗯，不用解釋。我就想讓你知道，聽你說不也沒關係。",
+    "Did I say too much at once? You don’t owe me an explanation. I just want you to know it’s okay to say no."
+   ],
+   "yes": [
+    "太好了，我去洗兩顆蘋果。瞧我，這麼早洗做什麼！",
+    "Great! I’ll wash two apples. Listen to me, washing them this early!"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "cphost": {
+   "favorite": "pumpkins",
+   "nerve": 5,
+   "mood": "sad",
+   "ask": [
+    "我想去「%s」看看。那麼多人抬頭的時候，你能陪我留意一下屋簷嗎？",
+    "Want to come to %s with me? While everyone’s looking up, we could keep an eye on the eaves."
+   ],
+   "fourth": [
+    "我知道一處離鳥巢遠、又看得清楚煙火的地方。能和你兩個人去嗎？這回我想靠著你看。",
+    "I know a place to see the fireworks well away from the nests. Could we go alone? I’d like to lean against you while we watch."
+   ],
+   "drop": [
+    "一起去倒數好嗎？人多的地方我不一定聽得清楚。能讓我握著你的手，數最後十下嗎？",
+    "Will you come to the countdown with me? I can miss sounds in a crowd. Could I hold your hand and count the last ten beats with you?"
+   ],
+   "no": [
+    "好，那我帶支短鉛筆。兩隻手都忙的時候，還能夾在耳朵上。",
+    "All right, I’ll take a short pencil. I can tuck it behind my ear when both hands are busy."
+   ],
+   "softNo": [
+    "嗯。這一行就先空著吧。知道你的心意，也算是今天很重要的事。",
+    "Mm. I’ll leave this line blank. Finding out how you feel was an important part of today too."
+   ],
+   "yes": [
+    "那天我會帶兩張折凳。你要是先到，替我留一點點位置就好。",
+    "I’ll bring two folding stools that day. If you get there first, save me just a little room."
+   ],
+   "noMood": "sad",
+   "yesMood": "calm",
+   "askMood": "happy",
+   "dateMood": "shy"
+  },
+  "cpkeeper": {
+   "favorite": "bikes",
+   "nerve": 4,
+   "mood": "worried",
+   "ask": [
+    "我把修車的預約挪開了。「%s」那天有空，陪我去一趟嗎？",
+    "I moved a couple of repairs. I’m free for %s. Feel like going with me?"
+   ],
+   "fourth": [
+    "車行鑰匙有人接了。這次我想好好約你，一起去東河看煙火，只有我們倆。怎麼樣？",
+    "Someone’s covering the shop. This time I want to ask you out properly. Fireworks on the East River, just the two of us. What do you say?"
+   ],
+   "drop": [
+    "我想帶你去時報廣場迎新年。工具箱裡有兩雙乾淨手套，還差你點個頭。",
+    "I’d like to take you to Times Square for New Year’s. Two clean pairs of gloves in the toolbox. All I need is your yes."
+   ],
+   "no": [
+    "好。難得空出一天，我還是去騎一圈，試試那條新鋪的路。",
+    "Okay. A day off’s a rare thing. I’ll take a spin on the newly paved road."
+   ],
+   "softNo": [
+    "嗯，明白了。開口以前我做了好幾次深呼吸。現在好像還需要再來一次。",
+    "I understand. It took a few deep breaths to ask. I think I’ll need one more now."
+   ],
+   "yes": [
+    "好！這一天我自己在排班表上畫條粗線，誰也別想加塞。",
+    "Good! I’m drawing a thick line across that day on the schedule. No squeezing in another job."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "cpseller": {
+   "favorite": "run",
+   "nerve": 2,
+   "mood": "surprised",
+   "ask": [
+    "「%s」那天，咱們從公園出發好不好？走慢一點算我贏，敢不敢比？",
+    "Let’s head to %s from the park. Slower walker wins. Think you can beat me?"
+   ],
+   "fourth": [
+    "我找到一塊看煙火的好地方，風只會把你的頭髮吹向我。兩個人去試試？",
+    "I found a fireworks spot where the breeze will blow your hair my way. Want to test it out, just the two of us?"
+   ],
+   "drop": [
+    "想不想跟我去跨年？人擠的時候我想跟你牽手。嗯，人散了也想。",
+    "Want to go to the countdown with me? I’d like to hold your hand in the crowd. And, well, after the crowd goes home too."
+   ],
+   "no": [
+    "好啊，那今天跟影子比。它老跟我打平手。",
+    "Okay, I’ll race my shadow today. We always tie."
+   ],
+   "softNo": [
+    "哦！我以為自己不會緊張，鞋帶都打成死結了。等我解開就好。",
+    "Oh! I thought I was taking this in stride. Tied my laces in a knot. Give me a second to work it out."
+   ],
+   "yes": [
+    "走！……等一下，還沒到那天。我先去公園跑兩圈！",
+    "Let’s go! …Oh, it’s not today. I’ll go run a few laps first!"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "cpvendor": {
+   "favorite": "art",
+   "nerve": 4,
+   "mood": "calm",
+   "ask": [
+    "我想去「%s」找點配釉的靈感。和我一起去嗎？你的眼睛總能多看出一種顏色。",
+    "I’m going glaze hunting at %s. Join me? You always see one more color than I do."
+   ],
+   "fourth": [
+    "陪我去河邊看煙火好嗎？大家都問我喜歡哪種釉色。這回我想悄悄告訴你，我喜歡誰。",
+    "Will you watch the fireworks by the river with me? Everyone asks which glaze I like. This time I want to tell you, in private, who I like."
+   ],
+   "drop": [
+    "我在兩只小杯子底下刻了明年的年份。想跟我去倒數嗎？回來就我們兩個拿它們乾杯。",
+    "I carved the new year into the base of two little cups. Come to the countdown with me? We can try them out with a private toast afterward."
+   ],
+   "no": [
+    "那我隨身帶幾塊試色片去。對著比一比，應該不會記錯。",
+    "I’ll take a few glaze tiles with me then. If I match them on the spot I won’t forget."
+   ],
+   "softNo": [
+    "有一點難過。手上這團泥還是暖的，讓我捧一會兒就好了。",
+    "I’m a little sad. This clay’s still warm from my hands. I’ll hold it a while."
+   ],
+   "yes": [
+    "那天手洗得再乾淨，指甲邊還是會有一圈藍。你認那個就找得到我了。",
+    "No matter how hard I scrub, I’ll have blue around my nails that day. That’s how you’ll know it’s me."
+   ],
+   "noMood": "calm",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "worried"
+  },
+  "jun": {
+   "favorite": "lunar",
+   "nerve": 2,
+   "mood": "sad",
+   "ask": [
+    "去「%s」的路上有家水果攤，老闆每次看見我都說算我便宜。陪我去驗驗真假？",
+    "On the way to %s there’s a fruit seller who swears I get a special price. Come help me catch him out?"
+   ],
+   "fourth": [
+    "我想約你看煙火。這次不揪街坊了，我要騰出一隻手牽你。好不好？",
+    "I want to take you to see the fireworks. Let’s leave the gang at home. I’d like to keep one hand free for yours. May I?"
+   ],
+   "drop": [
+    "媽說跨年夜要跟心裡惦記的人過。我就想到你了。一起去時報廣場倒數吧？",
+    "Mom says to spend New Year’s Eve with the person on your mind. That’s you. Times Square for the countdown?"
+   ],
+   "no": [
+    "好呀，你忙你的。我去跟他殺價，正好練練嘴皮子。",
+    "All right, go do your thing. I’ll get some bargaining practice in."
+   ],
+   "softNo": [
+    "唉，我這張嘴說得爽快，心倒是慢了半拍。沒事，你照自己的意思過。",
+    "Ah, my heart’s a step behind my big mouth. I’ll be okay. Do what feels right for you."
+   ],
+   "yes": [
+    "那就這麼說好啦！我把日期圈起來，免得露絲又拿日曆墊書。",
+    "We’re on! I’ll circle the date before Ruth sticks the calendar under a stack of books."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "shy"
+  },
+  "mhbaker": {
+   "favorite": "tree",
+   "nerve": 4,
+   "mood": "shy",
+   "ask": [
+    "我想去「%s」。這次先說我想要的了！那你呢，要一起嗎？",
+    "I want to go to %s. There, I said what I wanted first! What about you? Come along?"
+   ],
+   "fourth": [
+    "我想了好久，在東河邊看煙火，手裡拿一杯冰拿鐵，身邊是你。想跟我約會嗎？",
+    "I know what I want. Fireworks over the East River, an iced latte in my hand, you beside me. Can we make it a date?"
+   ],
+   "drop": [
+    "我想跟你兩個人去倒數。新年第一杯，我點熱巧克力，一半的棉花糖給你。好不好？",
+    "I’d like it to be just us for the countdown. My first drink of the year will be hot chocolate. Want half my marshmallows?"
+   ],
+   "no": [
+    "好，謝謝你跟我說。我還是想去，難得有這麼想去的地方。",
+    "Okay, thanks for telling me. I’ll still go. It’s rare I want to go somewhere this much."
+   ],
+   "softNo": [
+    "嗯，有點難為情。不過我沒把「隨便」兩個字說出口。我很喜歡你，這句也是真的。",
+    "Well, I’m blushing. At least I didn’t say “whatever.” I really like you. I meant that part too."
+   ],
+   "yes": [
+    "太好啦。我要把我們的名字寫在同一個杯子上，貼在排班表旁邊。",
+    "Wonderful! I’ll put both our names on one cup and pin it next to the shift schedule."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "worried"
+  },
+  "mhchef": {
+   "favorite": "opener",
+   "nerve": 3,
+   "mood": "sad",
+   "ask": [
+    "老坐在店裡聽人說「%s」有多熱鬧。這回咱們親自去看看，怎麼樣？",
+    "People at the counter keep telling me how much fun %s is. How about we go see for ourselves?"
+   ],
+   "fourth": [
+    "我想請你看煙火。桌號嘛，東河邊那張長椅，兩位。願不願意跟我約個會？",
+    "I’d like to take you out for fireworks. Table for two, that bench by the East River. Will you be my date?"
+   ],
+   "drop": [
+    "我可以換班。願意跟我兩個人去倒數嗎？新年第一聲，我想聽你喊我的名字。",
+    "I can trade shifts. Would you go to the countdown with me, just us? I’d like to start the year hearing you call my name."
+   ],
+   "no": [
+    "沒事，回頭聽客人講，比新聞跑馬燈還精彩。",
+    "No problem. The stories my customers bring back beat the news ticker anyway."
+   ],
+   "softNo": [
+    "哎，胸口有點酸。讓我擦完這排杯子吧。你的老位子隨時都在。",
+    "Ah, that stings a little. Let me finish drying these glasses. Your usual seat’s always yours."
+   ],
+   "yes": [
+    "說定啦！我把名字寫在餐巾上。別笑，店裡的大事都這樣記。",
+    "Done! I’m writing it on a napkin. Don’t laugh, that’s how we record the big occasions here."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "mhcook": {
+   "favorite": "lunar",
+   "nerve": 4,
+   "mood": "calm",
+   "ask": [
+    "我查過車了，搭慢車正好到「%s」附近。想一起去嗎？路上幫我認個站。",
+    "I checked. The local stops near %s. Want to come with me? Help me spot our stop."
+   ],
+   "fourth": [
+    "陪我去看煙火，回程一起搭慢車好嗎？我想單獨跟你多坐幾站。",
+    "Come see the fireworks with me? Let’s take the local home. I’d love a few extra stops with you all to myself."
+   ],
+   "drop": [
+    "跨年那晚我想跟你一起數到零。只有我們兩個。回來我給你煮碗長長久久的麵，好嗎？",
+    "Can we count down to zero together, just the two of us? I’ll make you a bowl of long noodles for good luck when we get back."
+   ],
+   "no": [
+    "行。那我自己坐窗邊，到了那站記得抬頭就好。",
+    "All right. I’ll sit by the window and remember to look up when we get there."
+   ],
+   "softNo": [
+    "嗯。我去等水開，坐一會兒心就靜了。謝謝你沒讓我猜。",
+    "Mm. I’ll sit by the kettle till it boils. That settles me. Thanks for not leaving me guessing."
+   ],
+   "yes": [
+    "那我調個出門的鬧鐘。這回寫上你的名字，就不會當成泡香菇的了。",
+    "I’ll set an alarm to leave. With your name on it I won’t mix it up with the mushroom timer."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "mhhost": {
+   "favorite": "pride",
+   "nerve": 3,
+   "mood": "sad",
+   "ask": [
+    "能陪我去「%s」找個拍照的角度嗎？上次光顧著往後退，差點坐進花盆。",
+    "Scout a camera angle with me at %s? Last time I backed right into a flowerpot."
+   ],
+   "fourth": [
+    "我只剩一張底片了。想跟你去看煙火，把它留給我們兩個。願意當我的約會對象嗎？",
+    "I’ve got one frame left. I want to save it for the two of us at the fireworks. Will you be my date?"
+   ],
+   "drop": [
+    "想跟我一起去時報廣場倒數嗎？我想在那麼亮的地方，好好看一次你的眼睛。",
+    "Will you count down with me in Times Square? I’d like a good look at your eyes in all that light."
+   ],
+   "no": [
+    "好，這次我會先低頭看看。上回那盆天竺葵應該還記得我。",
+    "Okay, I’ll look down first this time. That geranium probably remembers me."
+   ],
+   "softNo": [
+    "原來是我會錯意了。讓我緩一緩，今天這一卷我晚點再洗。",
+    "I read that wrong. Give me a minute. I’ll develop today’s roll a little later."
+   ],
+   "yes": [
+    "好！等等，你剛才那個表情……算了，我自己記住就好。",
+    "Yes! Wait, that look on your face… Never mind. I’ll remember it myself."
+   ],
+   "noMood": "sad",
+   "yesMood": "surprised",
+   "askMood": "happy",
+   "dateMood": "shy"
+  },
+  "mhkeeper": {
+   "favorite": "art",
+   "nerve": 5,
+   "mood": "shy",
+   "ask": [
+    "我想去「%s」看看大家穿什麼顏色。要不要陪我挑一組，回來包束花？",
+    "I’d love to see what colors people wear to %s. Want to pick a few with me for a bouquet?"
+   ],
+   "fourth": [
+    "想把東河邊那晚留給你。願意跟我單獨去看煙火嗎？你喜歡哪一朵，我就照那個顏色包給你。",
+    "May I save that evening by the East River for you? Come see the fireworks with me, just us. I’ll make a bouquet to match your favorite burst."
+   ],
+   "drop": [
+    "今年最後一束花，我想親手交給你。可以跟我一起去倒數，等它在新年開嗎？",
+    "I’d like to give you my last bouquet of the year in person. Will you count down with me and wait for it to open in the new year?"
+   ],
+   "no": [
+    "那我去記幾種顏色。你經過花店時，可以猜猜看我選了哪一組。",
+    "I’ll jot down a few colors. When you pass the shop, see if you can guess which ones I chose."
+   ],
+   "softNo": [
+    "謝謝你輕輕地說。嗯，我想回窗邊整理一下花，整理好了就沒事了。",
+    "Thanks for saying it gently. I’d like to go tend the flowers by the window. I’ll feel better after that."
+   ],
+   "yes": [
+    "好開心。我要挑一朵當天才會開的，這樣每天都能盼著看它一眼。",
+    "I’m so glad. I’ll pick a bud that’ll open that day. That gives me a reason to peek at it every morning."
+   ],
+   "noMood": "shy",
+   "yesMood": "happy",
+   "askMood": "calm",
+   "dateMood": "worried"
+  },
+  "mhseller": {
+   "favorite": "art",
+   "nerve": 6,
+   "mood": "worried",
+   "ask": [
+    "我把邀請詞刪到只剩一句了。要不要一起去「%s」？",
+    "I edited my invitation down to one line. Want to come to %s with me?"
+   ],
+   "fourth": [
+    "要不要跟我看煙火？啊，漏念最重要那行了。只有你跟我，算是……約會。",
+    "Want to see the fireworks with me? Oh, I skipped the important line. Just you and me. On a… date."
+   ],
+   "drop": [
+    "一起去時報廣場跨年好嗎？我有句很短很短的話，只想在十二點說給你聽。",
+    "Times Square for New Year’s Eve, together? I’ve got the shortest speech in the world for midnight. It’s just for you."
+   ],
+   "no": [
+    "了解。省下來的時間，正好夠我把那本短篇讀完。",
+    "Understood. That leaves me just enough time to finish my short stories."
+   ],
+   "softNo": [
+    "啊，這段沒練過。等我想想……謝謝你坦白告訴我。這句是真心的。",
+    "Oh, I didn’t rehearse this part. Let me think… Thank you for being honest. I really mean that."
+   ],
+   "yes": [
+    "你答應了？我還有兩站才到家，這兩站我要一路笑回去。",
+    "You said yes? I’ve got two stops till home and I’m going to grin through both."
+   ],
+   "noMood": "calm",
+   "yesMood": "surprised",
+   "askMood": "happy",
+   "dateMood": "shy"
+  },
+  "mhvendor": {
+   "favorite": "parade",
+   "nerve": 2,
+   "mood": "surprised",
+   "ask": [
+    "「%s」那天陪我去數帽子吧？看誰先在人堆裡找到一頂我做的。",
+    "Come count hats with me at %s? Let’s see who spots one of mine first."
+   ],
+   "fourth": [
+    "我打算戴頂窄帽簷的去看煙火。你想靠近點也碰不著。肯賞光跟我約個會嗎？",
+    "I’m wearing a narrow brim for the fireworks. You can lean in as close as you like. May I take you on a date?"
+   ],
+   "drop": [
+    "陪我去跨年吧。十二點我想試試，兩頂帽子的影子靠在一起，是不是真像一顆心。",
+    "Spend New Year’s Eve with me? At midnight I want to see if our hats really do cast a heart-shaped shadow together."
+   ],
+   "no": [
+    "好，那我找個矮一點的搭檔，小孩子找起帽子來可厲害了。",
+    "All right, I’ll find a shorter teammate. Kids are wizards at spotting hats."
+   ],
+   "softNo": [
+    "哎呀，我連配色都想好了。容我嘆口氣……好，謝謝你跟我說實話。",
+    "Oh, and I had our colors picked out! Let me sigh a little… There. Thanks for being honest."
+   ],
+   "yes": [
+    "漂亮！你就穿自己最喜歡的那套，我來配你。",
+    "Lovely! Wear whatever makes you happiest. I’ll match you."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "shy"
+  },
+  "mina": {
+   "favorite": "art",
+   "nerve": 5,
+   "mood": "sad",
+   "ask": [
+    "電台缺一段「%s」的現場聲音。你願意跟我去聽聽，幫我挑一段嗎？",
+    "The station needs a sound clip from %s. Come listen with me and help me choose one?"
+   ],
+   "fourth": [
+    "煙火亮起來到聽見聲音，中間有幾秒鐘。我想趁那幾秒跟你說句悄悄話。兩個人去，好嗎？",
+    "There’s a gap between the flash and the boom. I’d like to whisper something to you then. Shall we go see the fireworks, just us?"
+   ],
+   "drop": [
+    "我練習了好幾遍，還是會結巴。你……願意跟我去倒數，讓我把第一聲新年快樂說給你聽嗎？",
+    "I rehearsed this and I’m still stumbling. Will you… count down with me? I want you to hear my first “Happy New Year.”"
+   ],
+   "no": [
+    "知道了。要是錄到什麼有趣的，我會留在片尾。",
+    "Okay. If I catch anything funny, I’ll put it at the end of the show."
+   ],
+   "softNo": [
+    "嗯，我聽見了。讓我安靜一小會兒就好。謝謝你聽我說完。",
+    "Mm. I heard you. I just need a little quiet. Thank you for letting me finish."
+   ],
+   "yes": [
+    "……我剛剛在笑，忘了回答。好，說定了！",
+    "…I was smiling so hard I forgot to answer. It’s a plan!"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "qnbaker": {
+   "mood": "surprised",
+   "favorite": "pride",
+   "nerve": 2,
+   "ask": [
+    "我在杯膜上寫了「一起去%s嗎？」結果字太小，乾脆當面問你啦！",
+    "I wrote “Go to %s with me?” on a cup seal. Too tiny to read, so here I am asking in person!"
+   ],
+   "fourth": [
+    "這回先說我想要什麼。三分糖、少冰、跟你兩個人去看煙火。你呢？",
+    "I’ll go first this time. Thirty percent sugar, light ice, fireworks with you. Just us. What do you want?"
+   ],
+   "drop": [
+    "我好想跟你去跨年！數到零的時候，我可以做第一個抱你的人嗎？",
+    "I really want to ring in the new year with you! When we hit zero, can I be the first to give you a hug?"
+   ],
+   "no": [
+    "好唷！今天這杯你慢慢選，後面沒人排隊。",
+    "Okay! No rush picking your drink, by the way. Nobody’s in line."
+   ],
+   "softNo": [
+    "欸，心跳好大聲。好，我知道了。能先說出自己想要什麼，我還是有點得意。",
+    "Whoa, my heart’s loud. Okay, I hear you. I’m still a little proud I said what I wanted out loud."
+   ],
+   "yes": [
+    "等一下，我要翻過杯子，在杯底畫一個超大的笑臉！",
+    "Hang on, I need to flip this cup over and draw the biggest smile on the bottom!"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "shy"
+  },
+  "qnchef": {
+   "mood": "sad",
+   "favorite": "parade",
+   "nerve": 3,
+   "ask": [
+    "把「%s」那天留給我好不好？咱們吃完第一籠就出門，省得又拖到收工。",
+    "Can I have your company at %s? Let’s head out after the first basket before I get stuck till closing."
+   ],
+   "fourth": [
+    "我們去碼頭看煙火吧？那天我想坐在你身邊，兩個人靠得近近的，連轉盤都用不上。",
+    "A fireworks date on the pier? I want to sit so close to you we can pass each other dim sum without the lazy Susan."
+   ],
+   "drop": [
+    "跨年那晚我想跟你單獨去時報廣場。家裡的電話我晚一分鐘再打，第一聲祝福想留給你。好嗎？",
+    "Times Square for two on New Year’s Eve? I’ll call home a minute late. I want my first “Happy New Year” to be yours."
+   ],
+   "no": [
+    "行，改天到店裡坐。再忙也有工夫讓你先挑一籠。",
+    "Sure. Stop by the restaurant sometime. I’m never too busy to let you pick the first basket."
+   ],
+   "softNo": [
+    "好吧，我是有點失落。今天想先給自己留一整籠蝦餃，慢慢吃。",
+    "Okay. I am a little disappointed. I think I’ll save a whole basket of har gow for myself today and take my time over it."
+   ],
+   "yes": [
+    "那我得早點起來。咦，難得三個鬧鐘裡有一個是為了去玩！",
+    "I’d better get up early. Imagine that, one of my three alarms is for something fun!"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "qncook": {
+   "mood": "calm",
+   "favorite": "streets",
+   "nerve": 4,
+   "ask": [
+    "哪天肯陪我慢慢吃一頓？我看「%s」那天就挺好。一起去？",
+    "When can we sit down to a nice slow meal? %s looks like a good day for it. Come along?"
+   ],
+   "fourth": [
+    "看煙火，兩個人。這幾個字我倒不用查字典。就是想約你，肯嗎？",
+    "Fireworks, table for two. That much I can say without a dictionary. Will you go out with me?"
+   ],
+   "drop": [
+    "跨年我想提早熄火，陪你去時報廣場等十二點。回來給你下一碗長壽麵，成嗎？",
+    "How about I turn off the stove early and take you to Times Square for midnight? Long-life noodles for you when we get back."
+   ],
+   "no": [
+    "知道了。你要是趕時間，湯還是照舊分兩碗，涼得快。",
+    "Understood. If you’re in a hurry I’ll still split your soup into two bowls. Cools faster."
+   ],
+   "softNo": [
+    "唉，心裡是有點空。好在話說清楚了。下回進店，想吃什麼照樣喊我。",
+    "Ah, I feel a little hollow. Glad we spoke plainly. Next time you come in, call out your order like always."
+   ],
+   "yes": [
+    "好！那天咱們誰也不催誰。坐到湯都涼了，我再給你熱。",
+    "Good! Nobody’s rushing anybody that day. If the soup goes cold I’ll heat it up again."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "qnhost": {
+   "mood": "surprised",
+   "favorite": "lunar",
+   "nerve": 2,
+   "ask": [
+    "「%s」那天我要拍張合照。請問，你肯來站我旁邊嗎？",
+    "I’m lining up a group photo at %s. Any chance you’d take the spot next to me?"
+   ],
+   "fourth": [
+    "這次看煙火我想拍張雙人照。另一個人我早就挑好了。你答不答應呀？",
+    "I want a photo for two under the fireworks. Already picked the other person. Will you say yes?"
+   ],
+   "drop": [
+    "時報廣場倒數十秒，剛好夠我寫完「喜歡你」。要不要來看我寫？只給你看。",
+    "Ten seconds in Times Square is just enough to write “I like you.” Come watch? It’ll be for your eyes only."
+   ],
+   "no": [
+    "好！那你下次看照片，猜猜我媽又在誰頭上貼了個字。",
+    "Okay! When you see the photo, guess whose head Mom stuck a character over this time."
+   ],
+   "softNo": [
+    "咦？好，先把筆蓋蓋起來。我得去洗個臉，鼻尖好像比紅紙還紅。",
+    "Oh! Okay, cap back on the pen. I need a splash of water. My nose feels redder than my lucky paper."
+   ],
+   "yes": [
+    "真的？我去跟我媽說……不行，她一開心整棟樓都會知道！",
+    "Really? Let me tell Mom… Wait, the whole building will hear her celebrating!"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "qnkeeper": {
+   "mood": "calm",
+   "favorite": "lunar",
+   "nerve": 5,
+   "ask": [
+    "「%s」那天，跟明叔去逛一圈？我答應了秀蘭，帶點街上的新鮮事回來講。",
+    "Walk around %s with me? I promised Lan I’d bring home some good stories."
+   ],
+   "fourth": [
+    "陪我去看煙火吧？我想挑一朵做成燈送太太，得找個眼光好的人幫我看。",
+    "Join me for the fireworks? I want to turn one into a lantern for my wife. I could use your good eye."
+   ],
+   "drop": [
+    "跨年要不要跟大夥去時報廣場？你幫我看那顆球怎麼掛，我好回去教徒弟。",
+    "Come to Times Square with the gang for New Year’s? Help me figure out how they hang that ball so I can show my apprentice."
+   ],
+   "no": [
+    "成！我去問問徒弟。嘿，這小子一聽說不用顧店，跑得比誰都快。",
+    "Right you are! I’ll ask my apprentice. Say the words “day off” and he’s out the door like a shot."
+   ],
+   "softNo": [
+    "不礙事。回頭我畫張圖給你看。要是畫得太誇張，記得提醒我。",
+    "No trouble. I’ll draw it for you later. Pull me up if I start exaggerating."
+   ],
+   "yes": [
+    "說好了啊。回來講給秀蘭聽，有你作證，她就信了！",
+    "Good! When I tell Lan all about it I’ll have you to back me up!"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "qnseller": {
+   "mood": "sad",
+   "favorite": "art",
+   "nerve": 6,
+   "ask": [
+    "我在書籤上寫了「%s」，下面留了一行。可以寫「和你一起去」嗎？",
+    "I wrote “%s” on a bookmark. May I put “with you” on the line below?"
+   ],
+   "fourth": [
+    "煙火在河面上會倒著開。我想跟你一人看一邊，再換過來。只有我們倆，行嗎？",
+    "Fireworks bloom upside down in the river. Let’s each watch one side, then trade. Just the two of us?"
+   ],
+   "drop": [
+    "你願意跟我去時報廣場倒數嗎？走散的話，我在七號線出口等你。要是能牽著手，大概就不會走散了。",
+    "Will you count down with me in Times Square? If we get lost I’ll wait by the 7 exit. Maybe we could hold hands so we won’t."
+   ],
+   "no": [
+    "好，我把書籤夾回去了。那天我想坐七號線，讀到哪站算哪站。",
+    "Okay, back in the book it goes. I might ride the 7 that day and see how far a chapter takes me."
+   ],
+   "softNo": [
+    "嗯。這話我寫了好多遍，念給你聽倒是頭一回。讓我安靜一下就好了。",
+    "Okay. I wrote those words so many times. First time reading them out loud to you. Just give me a quiet minute."
+   ],
+   "yes": [
+    "糟糕，回程要念給你聽的那一頁，我現在就想翻給你看了。",
+    "Oh dear. I was saving a page for the ride home and I already want to show it to you."
+   ],
+   "noMood": "calm",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "worried"
+  },
+  "qnvendor": {
+   "mood": "worried",
+   "favorite": "pumpkins",
+   "nerve": 6,
+   "ask": [
+    "「%s」那天想找個地方，坐下來泡一壺桂花烏龍。你要不要一起去？",
+    "I’d like to find somewhere to sit with a pot of osmanthus oolong at %s. Would you join me?"
+   ],
+   "fourth": [
+    "看煙火時，能不能讓我挨著你坐？河邊人多，我只想跟你輕輕說話。就我們倆。",
+    "May I sit close to you at the fireworks? The riverfront gets crowded. I’d like a quiet conversation for two."
+   ],
+   "drop": [
+    "我站著說話容易忘詞。可我還是想站在時報廣場，親口告訴你我喜歡你。陪我去跨年，好嗎？",
+    "I lose my words standing up. Still, I want to stand in Times Square and tell you I like you. Spend New Year’s Eve with me?"
+   ],
+   "no": [
+    "好啊。那我把茶葉分你一小包，你有空再慢慢泡。",
+    "Of course. I’ll wrap a little tea for you to brew when you have time."
+   ],
+   "softNo": [
+    "嗯，我聽見了。杯子先放桌上吧，我手有點抖。等茶涼一點就好。",
+    "I understand. I’ll put my cup down. My hands are shaking a little. I’ll be fine by the time the tea cools."
+   ],
+   "yes": [
+    "這回等水涼的時候，我就有個人可以慢慢聊了。",
+    "Now I’ll have someone to talk to while we wait for the water to cool."
+   ],
+   "noMood": "calm",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "calm"
+  },
+  "ribaker": {
+   "favorite": "pumpkins",
+   "nerve": 4,
+   "mood": "sad",
+   "ask": [
+    "我把鬧鐘往後撥了一小時。難得不用趕著睡，一起去「%s」玩好嗎？",
+    "I set my alarm an hour later. For once I can stay out. Come to %s with me?"
+   ],
+   "fourth": [
+    "那晚我能把酵母託給隔壁。你願意跟我去看煙火嗎？我想有個只屬於我們的晚上。",
+    "The neighbors can watch my starter that night. Would you come see the fireworks? I want an evening all to ourselves."
+   ],
+   "drop": [
+    "我午睡過就能撐到十二點。一起去跨年好嗎？要是我打瞌睡，可以借我靠一下嗎？",
+    "With a nap I can make it to twelve. Want to ring in the year together? Could I borrow your shoulder if I doze off?"
+   ],
+   "no": [
+    "好喔，那多出來的一小時我拿來泡澡。麵粉都跑進頭髮裡了。",
+    "Okay, I’ll spend the extra hour in the tub. There’s flour in my hair again."
+   ],
+   "softNo": [
+    "有點可惜。我連想穿哪條裙子都想好了。嗯，改天上班穿也很好看。",
+    "Oh, I’d even picked out a skirt. A little disappointing, but it’ll look good at the bakery too."
+   ],
+   "yes": [
+    "等等，我洗個手才能打勾。上次麵糰沾在日曆上，整個禮拜都撕不開。",
+    "Let me wash up before I mark the date. Last time I got dough on the calendar and glued a week together."
+   ],
+   "noMood": "worried",
+   "yesMood": "happy",
+   "askMood": "calm",
+   "dateMood": "shy"
+  },
+  "ricook": {
+   "favorite": "fourth",
+   "nerve": 3,
+   "mood": "calm",
+   "ask": [
+    "我想去「%s」嚐嚐攤子上的東西。你跟我去，一人點一樣，能多試一種。",
+    "I want to try the food around %s. Come along? We can order two different things and split them."
+   ],
+   "fourth": [
+    "陪我去東河看煙火吧，兩個人就好。我有一對新做的耳環，想讓你第一個看。",
+    "Come see the fireworks on the East River with me, just the two of us? I made new earrings and I want you to see them first."
+   ],
+   "drop": [
+    "我想在時報廣場跟你跨年。倒數完去吃宵夜，坐同一邊那種。你說呢？",
+    "Ring in the year in Times Square with me? Then a late supper, sitting on the same side of the booth. How about it?"
+   ],
+   "no": [
+    "那我得在鹹的和甜的中間選一個了。八成還是兩樣都買。",
+    "Then it’s sweet or savory for me. Knowing me, I’ll still get both."
+   ],
+   "softNo": [
+    "明白。心裡是有點空，不過能好好問完這句，我也挺高興的。",
+    "I hear you. I feel a little hollow, but I’m glad I finally got the words out."
+   ],
+   "yes": [
+    "成。我下了班先去換件襯衫。你一扭頭就能認出來，印滿了魚。",
+    "Deal. I’ll change after my shift. You’ll spot me right away. It’s the shirt covered in fish."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "riseller": {
+   "favorite": "bikes",
+   "nerve": 2,
+   "mood": "surprised",
+   "ask": [
+    "「%s」那天想不想跟我走河邊那條路？我知道哪裡可以少等三個紅燈！",
+    "Want to take the river route to %s with me? I know a way to skip three red lights!"
+   ],
+   "fourth": [
+    "看煙火那晚，我想牽著車陪你慢慢走。就我們倆。欸，這算約會喔，去嗎？",
+    "On fireworks night I want to walk my bike beside you. Just us. And yeah, I’m asking you on a date. You in?"
+   ],
+   "drop": [
+    "過年給你個新暗號。數到一，我伸手，你要不要牽？先答應跟我去倒數吧！",
+    "New signal for New Year’s. On one, I hold my hand out. Will you take it? Want to go count down together?"
+   ],
+   "no": [
+    "好！那我試試走另一條路，回來跟你報哪條快。",
+    "Got it! I’ll time the other route and tell you which one wins."
+   ],
+   "softNo": [
+    "咦……我剛剛是不是講得有點快？好，知道了。下回見到你我還是會按鈴喔。",
+    "Oh… I did come in a little fast, huh? Got it. I’ll still ring my bell when I see you."
+   ],
+   "yes": [
+    "太好了！我會提早到。要是繞著街口打轉，那是在消磨時間啦。",
+    "Yes! I’ll be early. If you see me circling the block, I’m just killing time."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "shy"
+  },
+  "rivendor": {
+   "favorite": "tree",
+   "nerve": 5,
+   "mood": "shy",
+   "ask": [
+    "輪到我挑下回讀什麼了。可以破例挑「%s」的節目單嗎？一起去讀。",
+    "My turn to pick our next read. Can I pick the program for %s? Come read it with me."
+   ],
+   "fourth": [
+    "約你看煙火這句話，我在舊書背面寫了三遍。這次當面問，你願意跟我單獨去嗎？",
+    "I wrote this three times on the back of an old book. Here goes. Would you go see the fireworks with me, just us?"
+   ],
+   "drop": [
+    "新年第一頁，我想寫「我和你在時報廣場」。可以和我一起去倒數嗎？",
+    "I’d like the first page of the year to say “You and me in Times Square.” Count down with me?"
+   ],
+   "no": [
+    "那我另外挑一本。薄的，這回保證。",
+    "I’ll pick a book after all. A short one, I promise."
+   ],
+   "softNo": [
+    "嗯。寫在紙上還比較容易呢。謝謝你肯當面告訴我。",
+    "Mm. It was easier on paper. Thanks for telling me in person."
+   ],
+   "yes": [
+    "我去拿鉛筆記下來。這一頁，我怕自己會忍不住摺角。",
+    "Let me pencil that in. I might actually dog-ear this page."
+   ],
+   "noMood": "shy",
+   "yesMood": "happy",
+   "askMood": "calm",
+   "dateMood": "worried"
+  },
+  "sibaker": {
+   "mood": "sad",
+   "favorite": "parade",
+   "nerve": 3,
+   "ask": [
+    "想跟我去「%s」嗎？我把兩顆小麵捲排在窗邊，等你決定要不要上船。",
+    "Join me for %s? Two little rolls are lined up by the window, waiting to see if you’re coming aboard."
+   ],
+   "fourth": [
+    "我想約你看煙火。渡輪靠岸前，能不能讓我靠著你肩膀睡十分鐘？保證第一朵就醒。",
+    "Can I take you to the fireworks? Ten minutes on your shoulder before the ferry docks and I’ll be wide awake for the first one."
+   ],
+   "drop": [
+    "我想撐到十二點，看看你聽見新年第一聲鐘響的表情。陪我去時報廣場約會好嗎？",
+    "I want to stay up till midnight and see your face when the new year rings in. Be my date in Times Square?"
+   ],
+   "no": [
+    "好喔，乘客剩一位。咦，另一顆麵捲呢？啊，我吃了。",
+    "Okay, one passenger. Wait, where did the other roll go? Oh. I ate it."
+   ],
+   "softNo": [
+    "有點失望是真的。不過明早起來聞到第一盤麵包香，我應該又會笑了。",
+    "I am a little disappointed. But I know that first tray in the morning will have me smiling again."
+   ],
+   "yes": [
+    "我從來沒這麼期待過鬧鐘響。得挑個好聽的鈴聲！",
+    "I’ve never looked forward to an alarm this much. I’d better pick a good tune!"
+   ],
+   "noMood": "surprised",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "worried"
+  },
+  "sichef": {
+   "mood": "worried",
+   "favorite": "streets",
+   "nerve": 5,
+   "ask": [
+    "有人答應幫忙照看店門口那碗水了。要不要陪我去「%s」走走？",
+    "Someone’s offered to keep the water bowl full out front. Fancy a stroll with me at %s?"
+   ],
+   "fourth": [
+    "碼頭有條平緩的小路，一直通到能看見煙火的地方。那晚我想牽著你的手走過去，好嗎？",
+    "There’s a gentle path along the pier to a lovely fireworks spot. Would you let me hold your hand all the way there?"
+   ],
+   "drop": [
+    "我想跟你去時報廣場跨年。等人群散了，咱們一起慢慢走回渡輪站。就你跟我，願意嗎？",
+    "Come ring in the year with me in Times Square? When the crowd thins we can walk down to the ferry, nice and slow. Just us."
+   ],
+   "no": [
+    "好，那我帶老朋友去散個步。牠走得慢，正好讓我多看看這條街。",
+    "All right. I’ll walk my old four-legged friend. At that pace I get a good look at the neighborhood."
+   ],
+   "softNo": [
+    "嗯，謝謝你直接告訴我。要是明天見面我還有點彆扭，給我一碗湯的工夫就好。",
+    "Thank you for telling me plainly. If I’m a little awkward tomorrow, give me the time it takes to finish a bowl of soup."
+   ],
+   "yes": [
+    "這下也輪到我有個盼頭了。每天走去碼頭，我都會想起你剛才的笑。",
+    "Now I’ve got something to look forward to. I’ll think of that smile every time I walk to the ferry."
+   ],
+   "noMood": "calm",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "calm"
+  },
+  "sicook": {
+   "mood": "shy",
+   "favorite": "opener",
+   "nerve": 4,
+   "ask": [
+    "我把海螺推到你這邊了。怕你沒看懂，還是問一句。跟我去「%s」嗎？",
+    "I slid the conch over to your side. In case that wasn’t clear, will you come to %s with me?"
+   ],
+   "fourth": [
+    "兩只扇貝，並排，尖尖的那頭朝著東河。猜到了？嗯，想單獨約你看煙火。你答應嗎？",
+    "Two scallop shells side by side, tips toward the East River. Guessed it? I’m asking you out for fireworks, just us. Will you come?"
+   ],
+   "drop": [
+    "這回不讓你猜。我喜歡你，想和你去時報廣場倒數。輪到你走這一步了，願意嗎？",
+    "No guessing this time. I like you. I’d love to count down with you in Times Square. Your move. Are you in?"
+   ],
+   "no": [
+    "好，貝殼收回口袋。這盤先休息，我去市場看看今天的蛤蜊。",
+    "Okay, shells back in my pocket. Time out while I see what clams came in today."
+   ],
+   "softNo": [
+    "我把貝殼翻過來了，手心還有點熱。幸好直接問了你，今晚不用猜到天亮。",
+    "Shells turned over, palms still warm. I’m glad I asked outright. I won’t be guessing till dawn."
+   ],
+   "yes": [
+    "聽，口袋裡的貝殼都在響。我一高興，腳就停不下來。",
+    "Hear the shells rattling in my pocket? My feet won’t keep still when I’m happy."
+   ],
+   "noMood": "shy",
+   "yesMood": "happy",
+   "askMood": "calm",
+   "dateMood": "worried"
+  },
+  "sihost": {
+   "mood": "calm",
+   "favorite": "bikes",
+   "nerve": 4,
+   "ask": [
+    "我把收工時間往前挪了挪，想去「%s」。你來嗎？路線我查過了。",
+    "I can knock off early for %s. Want to come with me? I’ve checked the route."
+   ],
+   "fourth": [
+    "我想和你去看煙火。坦白講，找個好泊位容易，開口約你倒花了我一星期。去嗎？",
+    "I’d love to take you to the fireworks. Finding a good berth was easy. Asking you out took me a week. Interested?"
+   ],
+   "drop": [
+    "有件事得兩個人試。等時報廣場的球落下來，看看戴著手套能不能十指相扣。跟我試試？",
+    "I’ve got a two-person test for the ball drop in Times Square. Can two gloved hands lace fingers? Try it with me?"
+   ],
+   "no": [
+    "了解。我去船場繞一圈，看誰剛好輪休。",
+    "Understood. I’ll stop by the yard and see who’s off duty."
+   ],
+   "softNo": [
+    "好。這種時候手上有點活兒比較好過。我去把模型的甲板磨平。",
+    "Okay. It helps to have something to do with my hands. I’ll go sand the deck on that model."
+   ],
+   "yes": [
+    "喀噠。聽到了嗎？工具箱鎖好了，我可要準時收工了。",
+    "Click. Hear that? Toolbox locked. I’m clocking out on time."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "sikeeper": {
+   "mood": "calm",
+   "favorite": "fourth",
+   "nerve": 6,
+   "ask": [
+    "我有兩個橘子，去「%s」的路上吃正好。要不要來分一個？",
+    "I’ve got two oranges for the trip to %s. Come claim one?"
+   ],
+   "fourth": [
+    "我想約你到河邊看煙火。兩張摺椅要隔多遠？我想挨在一起，你呢？",
+    "I’d like a fireworks date by the river. How far apart should the chairs be? I was hoping they could touch. What do you think?"
+   ],
+   "drop": [
+    "我平常等汽笛就回家了。今年想跟你多等一會兒，等時報廣場那顆球落下來。陪我嗎？",
+    "I usually head home at the ferry whistle. This year I’d like to wait with you till the ball drops in Times Square. Join me?"
+   ],
+   "no": [
+    "成，那我帶去碼頭。總有人忘了帶點心。",
+    "Sure. I’ll take them to the pier. Somebody always forgets a snack."
+   ],
+   "softNo": [
+    "嗯，心裡像空了一小塊。待會兒去海邊坐坐，這次我會記得抬頭看夕陽。",
+    "Feels a little empty in here. I’ll sit by the water awhile. This time I’ll remember to look up at sunset."
+   ],
+   "yes": [
+    "好。剝個橘子慶祝吧。這一瓣最甜，給你。",
+    "Good. Let’s peel an orange to celebrate. Sweetest piece is yours."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "siseller": {
+   "mood": "shy",
+   "favorite": "art",
+   "nerve": 4,
+   "ask": [
+    "「%s」那天要不要一起出門？我想收集幾個有趣的紋路，回來印在杯子上。",
+    "Come along to %s? I’d love to find a few interesting textures to press into my cups."
+   ],
+   "fourth": [
+    "看煙火那晚，想戴你挑的耳環，讓你第一個看見。你願意單獨跟我去嗎？",
+    "I’d like to wear the earrings you pick to the fireworks and have you see them first. Will you go with me, just us?"
+   ],
+   "drop": [
+    "陪我去時報廣場倒數好嗎？想在新年第一分鐘握你的手，看看哪個位置，拇指放著剛剛好。",
+    "Count down with me in Times Square? In the first minute of the year I’d like to hold your hand and find where my thumb fits best."
+   ],
+   "no": [
+    "好呀。回頭我把找到的花紋壓在小碟子上，讓你猜是什麼。",
+    "Okay. I’ll press what I find into a little dish. You can guess what made the marks."
+   ],
+   "softNo": [
+    "嗯。幸好我這會兒手上有塊土。捏一捏，心裡那個結也鬆了一點。",
+    "I’m glad I have a lump of clay handy. Kneading it loosens that little knot in my chest."
+   ],
+   "yes": [
+    "我一高興把這塊土都捏扁了。正好，壓個貝殼印，把今天留下來。",
+    "I squeezed this clay flat with excitement. Perfect. I’ll press a shell into it to remember today."
+   ],
+   "noMood": "shy",
+   "yesMood": "happy",
+   "askMood": "calm",
+   "dateMood": "worried"
+  },
+  "sivendor": {
+   "mood": "shy",
+   "favorite": "pumpkins",
+   "nerve": 5,
+   "ask": [
+    "「%s」那天，想請你當我的領航員。我帶紙筆，往哪邊走你決定。一起嗎？",
+    "Be my navigator at %s? I’ll bring paper and pencils. You decide which way we go."
+   ],
+   "fourth": [
+    "我在海圖上畫了兩個小人，肩膀挨著肩膀看煙火。你願意跟我去河邊，把這幅畫補完嗎？",
+    "I drew two figures on my chart, shoulder to shoulder under fireworks. Come to the river with me and help me finish the picture?"
+   ],
+   "drop": [
+    "我想畫一條從聖喬治到時報廣場的線。今年最後一段路，可以和你兩個人走嗎？",
+    "I want to draw a line from St. George to Times Square. Will you walk the last stretch of the year with me, just us two?"
+   ],
+   "no": [
+    "那我自己掌舵啦。這次試試把地圖倒過來，沒準會發現新大陸。",
+    "Then I’ll steer. Maybe I’ll turn the map upside down and discover a new continent."
+   ],
+   "softNo": [
+    "嗯，這一小段我先留白。現在我知道了，霧散開以後，還有好多路能走。",
+    "Okay, I’ll leave this little stretch blank. I know now how many ways there are to go once the fog lifts."
+   ],
+   "yes": [
+    "好，橘色鉛筆給你。從這裡開始，這條線咱們一起畫。",
+    "Here’s the orange pencil. From this point on, we draw the line together."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "calm"
+  },
+  "theo": {
+   "favorite": "streets",
+   "nerve": 4,
+   "mood": "sad",
+   "ask": [
+    "我有個空班，正好趕上「%s」。想跟我出去晃晃嗎？回程我知道哪裡還有熱湯。",
+    "A gap in my shifts lines up with %s. Want to wander around with me? I know where we can get hot soup afterward."
+   ],
+   "fourth": [
+    "看完煙火那段回家的路，我一個人走了好多次。這次想跟你從第一朵看到最後，再一起走。好嗎？",
+    "I’ve walked home alone after the fireworks a lot. This time I’d like to watch every last one with you and walk back together. Would you?"
+   ],
+   "drop": [
+    "今年想換我等你下班。我們兩個去倒數，過了十二點，還能慢慢聊到天亮。願意嗎？",
+    "Let me wait for you after work this year. Just us for the countdown, then we can talk till dawn. Would you like that?"
+   ],
+   "no": [
+    "行，老樣子，我沿著河隨便走走。聞到哪家香就停下來。",
+    "Sure. I’ll take my usual walk along the river and stop wherever it smells good."
+   ],
+   "softNo": [
+    "我本來很盼著這一晚。嗯……謝謝你說清楚，我就不在路口等了。",
+    "I was looking forward to that night. Well… thanks for being straight with me. I won’t wait at the corner."
+   ],
+   "yes": [
+    "好啊。那我到時候把手機收好，廚房少了我一晚也能轉。",
+    "Good. I’ll put my phone away when we go. The kitchen can get by without me for a night."
+   ],
+   "noMood": "calm",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "worried"
+  },
+  "tsbaker": {
+   "favorite": "parade",
+   "nerve": 4,
+   "mood": "worried",
+   "ask": [
+    "「%s」要開場了，兩位請進！啊，說順口了。你願意跟我湊成兩位嗎？",
+    "Two for %s, right this way! Oh, force of habit. Would you make it two by coming with me?"
+   ],
+   "fourth": [
+    "我能請你看煙火嗎？想跟你約會這句話，我在後台已經練到咖啡都涼了。",
+    "Can I take you to the fireworks? I’ve rehearsed asking you out backstage so long my coffee’s gone cold."
+   ],
+   "drop": [
+    "這次跨年我想當你的搭檔。只排我們兩個，台詞從十念到一。願意跟我上場嗎？",
+    "Be my partner for New Year’s Eve? A cast of two, just ten lines to learn, from ten down to one. Shall we go on?"
+   ],
+   "no": [
+    "收到了。那我先去問問後台，總有人想看場外的熱鬧。",
+    "Got it. I’ll ask around backstage. Someone’s bound to want a little offstage fun."
+   ],
+   "softNo": [
+    "我剛才一直捏著圍裙嗎？呼，終於可以鬆手了。謝謝你聽我把整句話說完。",
+    "Have I been clutching my apron this whole time? Whew. I can let go now. Thanks for hearing the whole line."
+   ],
+   "yes": [
+    "真的？這裡本來要鞠個躬的，我怎麼轉了兩圈！",
+    "Really? I was supposed to take a bow. How did I end up spinning around twice?"
+   ],
+   "noMood": "worried",
+   "yesMood": "surprised",
+   "askMood": "happy",
+   "dateMood": "shy"
+  },
+  "tschef": {
+   "favorite": "pride",
+   "nerve": 4,
+   "mood": "sad",
+   "ask": [
+    "我想聽聽「%s」的人群是什麼節奏。你能跟我去嗎？我記旋律，你幫我打拍子。",
+    "I’d like to hear the rhythm of the crowd at %s. Come with me? I’ll catch the tune if you keep the beat."
+   ],
+   "fourth": [
+    "想趁東河煙火把我們的聲音都蓋住，靠近一點唱首情歌給你聽。肯跟我單獨去嗎？",
+    "While the fireworks drown us out, I’d like to lean close and sing you a love song. Would you go with me, just us?"
+   ],
+   "drop": [
+    "這回我想先問你。願意和我去倒數，當我新年第一首二重唱的搭檔嗎？就我們兩個。",
+    "I want to ask you first this time. Come to the countdown and be my first duet of the year? Just you and me."
+   ],
+   "no": [
+    "好，那我一邊走一邊打拍子。鞋底厚一點，聽起來比較穩。",
+    "Okay. I’ll keep time with my feet. My thick soles make a good steady beat."
+   ],
+   "softNo": [
+    "嗯，讓這裡停兩拍吧。我有點失落，不過把這句唱出來，我還是很高興。",
+    "Mm, let’s rest for two beats here. I’m a little blue, but I’m still glad I sang that line out loud."
+   ],
+   "yes": [
+    "好！今晚我大概得對著冰箱唱到打烊，隔壁才睡得著。",
+    "Yes! I’ll be singing into the fridge till closing so the neighbors can sleep."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "shy"
+  },
+  "tscook": {
+   "favorite": "opener",
+   "nerve": 2,
+   "mood": "surprised",
+   "ask": [
+    "「%s」那天我想試條新路。陪我去吧？只要不轉錯彎，保證趕在漢堡涼掉之前到！",
+    "I want to try a new route to %s. Join me? One fewer wrong turn and we’ll get there while the burgers are hot!"
+   ],
+   "fourth": [
+    "想跟你去東河看煙火。要是你肯跟我約會，我保證換件沒烤洋蔥味的外套。怎麼樣？",
+    "Let’s see the fireworks on the East River. If you’ll be my date, I promise to find a jacket that doesn’t smell like grilled onions. Deal?"
+   ],
+   "drop": [
+    "陪我去跨年好不好？數到八就牽手，跳完那八拍，正好來得及問你能不能抱一下。",
+    "Want to ring in the year with me? Hold hands on eight, dance the last eight beats, and I’ll have just enough time to ask for a hug."
+   ],
+   "no": [
+    "沒問題！那就讓我先探路，回來再告訴你哪一站下車最省事。",
+    "No sweat! I’ll scout ahead and tell you which stop’s easiest."
+   ],
+   "softNo": [
+    "啊，這下踩錯拍了。等我站穩……好，謝謝你直說。下回照樣跟我擊掌啊。",
+    "Whoa, missed a step there. Let me get my footing… Okay. Thanks for being straight with me. We’re still good for high fives."
+   ],
+   "yes": [
+    "好耶！我得找個人擊掌。欸，你就在這裡嘛！",
+    "Yes! I need someone to high-five. Hey, there you are!"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "surprised",
+   "dateMood": "shy"
+  },
+  "tshost": {
+   "favorite": "art",
+   "nerve": 3,
+   "mood": "calm",
+   "ask": [
+    "我們幾個想去「%s」挑點新花樣。你也來吧？有些顏色得多幾雙眼睛才看得出來。",
+    "A few of us are off to %s for fresh ideas. Come along? Some colors take an extra pair of eyes."
+   ],
+   "fourth": [
+    "劇院的朋友們想去看煙火，說要比誰先認出銀線的顏色。你也來當評審好嗎？",
+    "Some friends from the theater are going to the fireworks. We’re racing to spot the color of silver thread. Will you be our judge?"
+   ],
+   "drop": [
+    "今年大家想從側門走出去，親自喊一回倒數。要不要和我們一起去跨年？",
+    "This year the crew wants to step out the stage door and shout the countdown in person. Want to ring in the year with us?"
+   ],
+   "no": [
+    "行，我帶幾張色樣回來給你瞧。記得拿到燈底下轉半圈。",
+    "Sure, I’ll bring back a few swatches to show you. Remember to turn them under the light."
+   ],
+   "softNo": [
+    "好可惜，原本還想把你介紹給幾個老朋友。沒關係，哪天來側門坐坐吧。",
+    "A pity. I’d hoped to introduce you to a few old friends. No worries. Stop by the stage door for a chat sometime."
+   ],
+   "yes": [
+    "太好了！我給你別一顆銀星星，這樣大家一看就知道你是我們這隊的。",
+    "Great! I’ll pin a silver star on you so everyone knows you’re one of us."
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "tskeeper": {
+   "favorite": "drop",
+   "nerve": 3,
+   "mood": "surprised",
+   "ask": [
+    "請翻開你手裡那張牌。上頭寫著「%s」，下面還有一行小字。願意陪奧茲去嗎？",
+    "Turn over the card in your hand. It says “%s.” Now for the fine print. Will you go with Oz?"
+   ],
+   "fourth": [
+    "看煙火那晚願意跟我約會嗎？我的兩隻手都放在你看得見的地方。要牽哪一隻，由你挑。",
+    "Will you be my date for the fireworks? Both hands will be in plain sight. You get to pick which one to hold."
+   ],
+   "drop": [
+    "想跟我去時報廣場倒數嗎？那晚我唯一想變的魔術，是把跟你獨處的十秒鐘變長一點。",
+    "Count down with me in Times Square? The only trick I want to try that night is stretching ten seconds alone with you a little longer."
+   ],
+   "no": [
+    "好，那這張牌就回牌堆裡。你看，兩邊袖口都是空的。",
+    "Right, back in the deck it goes. See? Both sleeves empty."
+   ],
+   "softNo": [
+    "哎呀，猜錯了。我剛才其實緊張得連牌都沒洗好。謝謝你讓我知道答案。",
+    "Ah, guessed wrong. I was so nervous I bungled the shuffle. Thanks for giving me a straight answer."
+   ],
+   "yes": [
+    "成功了！這一回我什麼手法都沒用。可以讓我自己鼓個掌嗎？",
+    "It worked! And without a single sleight of hand. May I give myself a round of applause?"
+   ],
+   "noMood": "calm",
+   "yesMood": "happy",
+   "askMood": "shy",
+   "dateMood": "shy"
+  },
+  "tsseller": {
+   "favorite": "pumpkins",
+   "nerve": 6,
+   "mood": "sad",
+   "ask": [
+    "你要去「%s」嗎？人多我有點怕找不到路。如果你也去，我想和你結個伴。",
+    "Are you going to %s? Crowds get me a little turned around. If you’re going, I’d like to come with you."
+   ],
+   "fourth": [
+    "想約你一起去看煙火。只有我們的話，我就敢抬頭一直看著你了。你願意嗎？",
+    "May I take you to the fireworks? If it’s just us, I think I could finally hold your gaze. Would you like that?"
+   ],
+   "drop": [
+    "可以在劇院側門等我，一起去倒數嗎？那麼多人裡，我只想讓你看見我許願的樣子。",
+    "Would you meet me at the stage door for the countdown? In all that crowd, you’re the only one I’d like to see my wishing face."
+   ],
+   "no": [
+    "嗯，我懂了。我先畫一張小地圖，到時候也能自己去走走。",
+    "Mm, I understand. I’ll draw a little map so I can still go for a walk on my own."
+   ],
+   "softNo": [
+    "要是戴著狐狸面具，左耳現在應該垂下來了。沒關係，我自己會把它拉起來。",
+    "If I had my fox mask on, the left ear would be drooping now. It’s okay. I know how to lift it back up."
+   ],
+   "yes": [
+    "那我用左手跟你打招呼。你也揮左手，我就知道你看見我了。",
+    "I’ll wave with my left hand. Wave back with yours so I know you’ve spotted me."
+   ],
+   "noMood": "calm",
+   "yesMood": "shy",
+   "askMood": "happy",
+   "dateMood": "worried"
+  },
+  "tsvendor": {
+   "favorite": "pride",
+   "nerve": 3,
+   "mood": "sad",
+   "ask": [
+    "我在挑去「%s」路上聽的唱片。跟我同行吧？回程那一面讓你挑。",
+    "I’m picking a record for the trip to %s. Ride with me? You can pick the flip side for the way back."
+   ],
+   "fourth": [
+    "跟我去看煙火吧。我想試試我們兩個人靠在一起，心跳會不會跟著那幾聲低音走。",
+    "Watch the fireworks with me? I want to lean in close and feel if our hearts keep time with the bass."
+   ],
+   "drop": [
+    "願意跟我單獨去跨年嗎？那晚的日期我記得住，以後每年都能找張同一天發行的唱片送你。",
+    "Will you be my date on New Year’s Eve? That’s one date I can remember. Every year I could find you a record released that day."
+   ],
+   "no": [
+    "好吧，回程我就把正面再聽一遍。好歌哪有只聽一次的道理。",
+    "All right, I’ll play side A again on the way home. Who listens to a great song just once?"
+   ],
+   "softNo": [
+    "眼睛有點酸。嗯，我連聽唱片都會哭，你知道的。讓我緩一首歌的時間。",
+    "My eyes are stinging a bit. You know me, I even cry over records. Give me the length of a song."
+   ],
+   "yes": [
+    "好！這回連年份都要寫上去。這麼好的日子，值得收進我的私人珍藏。",
+    "Yes! I’m writing down the year too. A day this good belongs in my private collection."
+   ],
+   "noMood": "sad",
+   "yesMood": "happy",
+   "askMood": "calm",
+   "dateMood": "shy"
+  }
+ }
+}

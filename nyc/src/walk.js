@@ -44,7 +44,7 @@ export function walk(canvas,io){
   const key=next+'-'+season
   if(key!==locationKey){
    const keep=next===district&&district!=='roof'&&{x:pos.x,z:pos.z}
-   const area=v.locate(next,season)
+   const area=v.locate(next,season,s.ny)
    district=next;locationKey=key
    stop();pan=null;act=null;partyEnd=0;glow.visible=false
    for(const id of Object.keys(byId))delete byId[id]
@@ -54,12 +54,13 @@ export function walk(canvas,io){
    for(let a of targets)byId[a.id]=a
    blocks.splice(0,blocks.length,...(area?[...area.blocks,...locals.map(a=>rect(a.x,a.z,a.id==='cat'?1.05:1.37,a.id==='cat'?.94:1.23))]:roofBlocks))
    blocks.bounds=inside?{X:5.6,Z:3.64}:next==='island'?{X:53,Z:5.84}:areas[next]?{X:48,Z:5.84}:undefined
-   setClock=next==='roof'?null:crowd(s.ny.here,inside,blocks,byId,targets,v)
+   setClock=next==='roof'?null:crowd(s.ny.here,inside,blocks,byId,targets,v,()=>io.state().ny)
    const at=keep||spawn
    resetCam();hero.rotation.y=.165;pos.set(at.x,next==='park'?.107:.03,at.z)
    Object.assign(cam,{x:pos.x,z:0,y:1.89,yaw:goalAngle,pitch:goalPitch,zoom})
   }
   setClock?.(s.time)
+  v.syncFestival(s.ny)
   v.crops(s.plots)
   if(next==='roof')blocks.length=roofBlocks.length
   for(let i=0;next==='roof'&&i<s.tracks.length;i++){
@@ -191,6 +192,7 @@ export function walk(canvas,io){
  }
  function frame(now){
   const dt=Math.min(.075,(now-last)/1000);last=now;elapsed+=dt
+  if(v.flags.festivalPlay){requestAnimationFrame(frame);return}
   step(dt)
   if(!manual){
    let rangeX=inside?clamp(6.65-innerWidth/v.scale*.5,0,4.25):district==='island'?clamp(54.5-innerWidth/v.scale*.39,44,51.8):areas[district]?clamp(49.6-innerWidth/v.scale*.39,39,47.1):clamp(9.75-innerWidth/v.scale*.435,0,7.65)
@@ -268,7 +270,7 @@ export function walk(canvas,io){
  addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()))
  addEventListener('blur',()=>{keys.clear();pan=null})
  sync();requestAnimationFrame(frame)
- return {reschedule:time=>setClock?.(time),jump,enter,leave,avatar(){return center(pos,1.47)},get room(){return inside},get dragging(){return !!pan?.drag},go,stop,sync,animate,project,zoomBy,resetCam,portrait:v.portrait,
+ return {festivalSign:v.festivalSign,reschedule:time=>setClock?.(time),jump,enter,leave,avatar(){return center(pos,1.47)},get room(){return inside},get dragging(){return !!pan?.drag},go,stop,sync,animate,project,zoomBy,resetCam,portrait:v.portrait,
   flags:v.flags,travel:v.travel,targets,
   lookAt(x,z,amt=1.22){manual=true;focus={x,z};zoom=amt},
   partyFor(duration){partyEnd=elapsed+duration},

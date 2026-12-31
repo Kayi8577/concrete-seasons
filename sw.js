@@ -1,7 +1,7 @@
-/* Concrete Seasons — service worker.
-   Network-first so the game is fully playable offline / in airplane mode.
+/* Concrete Seasons — complete local game bundle.
+   Installed assets start from the device, including on a weak connection.
    Bump CACHE_VERSION on every release so clients pick up new files. */
-const CACHE_VERSION = 'cs-v44';
+const CACHE_VERSION = 'cs-v62';
 const ASSETS = [
   './',
   './index.html',
@@ -21,6 +21,7 @@ const ASSETS = [
   './js/game.js',
   './js/ui.js',
   './js/main.js',
+  './js/offline.js',
   './js/radio.js',
   './nyc/index.html',
   './manifest.json',
@@ -90,6 +91,7 @@ const ASSETS = [
   './assets/portraits/nia_happy.png',
   './assets/portraits/claire_happy.png',
 ];
+const PRELOADED = new Set(ASSETS.map(path => new URL(path, self.registration.scope).pathname));
 
 self.addEventListener('install', (e) => {
   e.waitUntil(
@@ -105,21 +107,33 @@ self.addEventListener('activate', (e) => {
   );
 });
 
-/* Network-first, cache fallback: online players always get the newest build,
-   offline players (airplane mode) get the last cached one. */
+// The title screen asks the active worker to verify the entire install, not
+// just the landing page. A half-downloaded update never reports ready.
+self.addEventListener('message', (e) => {
+  if (e.data?.type !== 'offline-check' || !e.ports[0]) return;
+  e.waitUntil((async () => {
+    const cache = await caches.open(CACHE_VERSION);
+    const found = await Promise.all(ASSETS.map(path => cache.match(path)));
+    e.ports[0].postMessage({ type: 'offline-check', ready: found.every(Boolean), version: CACHE_VERSION });
+  })());
+});
+
+/* Every shipped game file is local first. A new worker installs a whole new
+   version in the background; the current game never waits on subway signal. */
 self.addEventListener('fetch', (e) => {
   if (e.request.method !== 'GET' || !e.request.url.startsWith(self.registration.scope)) return;
-  e.respondWith(
-    // no-cache: always revalidate with the server when online (avoids the
-    // browser's heuristic HTTP cache serving stale JS); offline falls back
-    // to the last cached copy.
-    fetch(e.request, { cache: 'no-cache' })
-      .then((res) => {
-        if (!res.ok) return res;
-        const copy = res.clone();
-        caches.open(CACHE_VERSION).then((c) => c.put(e.request, copy));
-        return res;
-      })
-      .catch(() => caches.match(e.request, { ignoreSearch: true }))
-  );
+  e.respondWith((async () => {
+    const cache = await caches.open(CACHE_VERSION);
+    if (PRELOADED.has(new URL(e.request.url).pathname)) {
+      const local = await cache.match(e.request, { ignoreSearch: true });
+      if (local) return local;
+    }
+    try {
+      const response = await fetch(e.request, { cache: 'no-cache' });
+      if (response.ok) await cache.put(e.request, response.clone()).catch(() => {});
+      return response;
+    } catch {
+      return await cache.match(e.request, { ignoreSearch: true }) || Response.error();
+    }
+  })());
 });

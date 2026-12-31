@@ -19,7 +19,7 @@ Select **Explore in 3D** on the title screen, or visit New York Radio from the f
 
 - **Quick:** open `index.html` in a browser (double-click works).
 - **Dev server:** any static server, e.g. `python3 -m http.server 8642` then open `http://localhost:8642`.
-- **Phone / offline:** host the folder anywhere (GitHub Pages works out of the box), open it once on your phone, then "Add to Home Screen." The service worker caches everything for airplane-mode play. Saves live in `localStorage` on the device.
+- **iPhone / offline:** open the site in Safari while connected, choose **Add to Home Screen**, then open the Home Screen app while still connected. Wait for the green **完整遊戲已下載** message. Try closing and reopening it in Airplane Mode before a subway trip. Tap **保護本機存檔** if offered, and export a save periodically. The game files and saves live on the device; iOS may still clear site data under storage pressure.
 
 ## Deploy to GitHub Pages
 

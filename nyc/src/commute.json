@@ -1,0 +1,1638 @@
+{
+ "cards": [
+  {
+   "key": "sevenStalled",
+   "district": "queens",
+   "mode": "subway",
+   "delay": 24,
+   "extra": 10,
+   "end": 600,
+   "title": [
+    "7 號線前車故障",
+    "Disabled train on the 7"
+   ],
+   "detail": [
+    "前車卡在月台，往返法拉盛的列車走走停停。",
+    "A train stuck at the platform is holding up service to and from Flushing."
+   ],
+   "alt": [
+    "轉搭長島鐵路",
+    "Switch to the LIRR"
+   ],
+   "lines": [
+    [
+     "qnhost",
+     "worried",
+     "阿哲，幫我收一下攤前那塊「馬上回來」。我在同一扇車門前站了三首歌了。",
+     "Can you take down my “Back in five” sign? Three songs now, same subway door."
+    ],
+    [
+     "qnseller",
+     "calm",
+     "收了。有位阿姨問那四個字一張賣多少，她兒子開洗衣店。",
+     "Got it. A lady wants to buy that sign for her son’s laundromat."
+    ],
+    [
+     "qnhost",
+     "happy",
+     "她真的買了。還訂了一張「烘衣機好了，記得來拿」。",
+     "She bought it! Ordered a second one. “Your clothes are dry. Come get them.”"
+    ]
+   ]
+  },
+  {
+   "key": "tramCrowd",
+   "district": "island",
+   "mode": "tram",
+   "delay": 18,
+   "extra": 6,
+   "end": 606,
+   "title": [
+    "纜車只開一邊",
+    "One tram cabin running"
+   ],
+   "detail": [
+    "另一個車廂正在檢修，東 60 街站的隊伍排到樓下了。",
+    "One cabin is in the shop. The line at East 60th runs down the stairs."
+   ],
+   "alt": [
+    "改搭過河地鐵",
+    "Subway under the river"
+   ],
+   "lines": [
+    [
+     "mina",
+     "worried",
+     "我在纜車這邊，電台連線再五分鐘就開始。你那邊有安靜的地方嗎？",
+     "Still in the tram line. I’m on air in five. Got a quiet spot?"
+    ],
+    [
+     "theo",
+     "surprised",
+     "我把手機塞進空的外帶袋了。現在呢？",
+     "I put my phone in an empty takeout bag. How’s that?"
+    ],
+    [
+     "mina",
+     "happy",
+     "早上的聽眾投票，最想再聽一次的是袋子裡那聲「兩顆蛋怎麼煎」。",
+     "The listeners voted. They want an encore of “How d’you want your eggs?” from inside that bag."
+    ]
+   ]
+  },
+  {
+   "key": "bedfordHold",
+   "district": "brooklyn",
+   "mode": "metro",
+   "delay": 22,
+   "extra": 12,
+   "end": 610,
+   "title": [
+    "L 線號誌異常",
+    "Signal trouble on the L"
+   ],
+   "detail": [
+    "貝德福大道附近正檢查號誌，進出河底隧道的列車減速。",
+    "Trains are creeping through the tunnel while crews check a signal near Bedford Ave."
+   ],
+   "alt": [
+    "繞到馬西大道搭 J 線",
+    "Take the J via Marcy Ave"
+   ],
+   "lines": [
+    [
+     "bkvendor",
+     "worried",
+     "房東說今天要帶人看房。我還困在 L 線上。你能不能幫我把門口那箱杯子搬進去？",
+     "Landlord’s showing the place today. Still stuck on the L. Can you bring my box of mugs inside?"
+    ],
+    [
+     "bkkeeper",
+     "surprised",
+     "箱子拿了。來看房的人問，你那格窗台也算一間臥室嗎？",
+     "Got ’em. The guy touring the place asked if the windowsill counts as a bedroom."
+    ],
+    [
+     "bkvendor",
+     "calm",
+     "那扇窗下午兩點會曬到太陽。我看了六間房，只有這間能把陶土曬乾。",
+     "Sun hits that window at two. Six apartments I saw, and only this one gets my clay dry."
+    ]
+   ]
+  },
+  {
+   "key": "whitehallGate",
+   "district": "staten",
+   "mode": "orange",
+   "delay": 26,
+   "extra": 13,
+   "end": 615,
+   "title": [
+    "橘色渡輪延後登船",
+    "Late boarding at Whitehall"
+   ],
+   "detail": [
+    "白廳碼頭正在檢查登船橋，下一班橘色渡輪也受影響。",
+    "A ramp inspection at Whitehall is holding up the next Staten Island Ferry too."
+   ],
+   "alt": [
+    "改搭聖喬治線渡輪",
+    "NYC Ferry via St. George"
+   ],
+   "lines": [
+    [
+     "sibaker",
+     "worried",
+     "白廳還沒開閘。幫我看一下麵包房外面，那個穿藍制服的有沒有走？",
+     "Gates still shut at Whitehall. Is the guy in blue outside the bakery still there?"
+    ],
+    [
+     "sichef",
+     "calm",
+     "他在我這兒。點了杯熱水，兩隻手捧著，快睡著了。",
+     "He’s here. Asked for hot water. He’s falling asleep with both hands around the cup."
+    ],
+    [
+     "sibaker",
+     "shy",
+     "我把他那份包好，沒叫醒他。他值了一整夜，麵包涼了可以再烤。",
+     "I wrapped his usual and let him sleep. He’d worked all night. I can always warm up a roll."
+    ]
+   ]
+  },
+  {
+   "key": "lexDoor",
+   "district": "manhattan",
+   "mode": "metro",
+   "delay": 16,
+   "extra": 9,
+   "end": 602,
+   "title": [
+    "6 號線車門故障",
+    "Door trouble on the 6"
+   ],
+   "detail": [
+    "列星頓大道慢車在站內檢修車門，後方列車依序等候。",
+    "Local trains are queued on Lexington Ave while crews fix a door."
+   ],
+   "alt": [
+    "改搭第二大道 Q 線",
+    "Take the Second Ave Q"
+   ],
+   "lines": [
+    [
+     "mhhost",
+     "surprised",
+     "地鐵停了。又到我每天拍窗戶的時間了，妳能幫我拍一張嗎？",
+     "Train’s stopped. It’s almost time for my daily window shot. Could you take it on your phone?"
+    ],
+    [
+     "mhvendor",
+     "shy",
+     "拍了。玻璃反光，正中間有我一張臉。要重拍嗎？",
+     "Got it. There’s a big reflection of my face right in the middle. Retake?"
+    ],
+    [
+     "mhhost",
+     "happy",
+     "沒有重拍。你看看這排照片，只有今天，窗裡有人對你笑。",
+     "We kept it. Look down this row of photos. Today’s the only one where somebody smiles back."
+    ]
+   ]
+  },
+  {
+   "key": "stadiumSteps",
+   "district": "bronx",
+   "mode": "metro",
+   "delay": 19,
+   "extra": 8,
+   "end": 608,
+   "title": [
+    "球場站月台擁擠",
+    "Crowding at Yankee Stadium"
+   ],
+   "detail": [
+    "161 街球場站的 4 號線月台人潮多，列車停站較久。",
+    "Crowds on the 4 platform at 161 St–Yankee Stadium are slowing boarding."
+   ],
+   "alt": [
+    "改搭 D 線",
+    "Take the D train"
+   ],
+   "lines": [
+    [
+     "bxkeeper",
+     "worried",
+     "卡在球場這站。場邊那個背紅書包的，今天第一次來試打，麻煩帶他進去。",
+     "Stuck at the stadium stop. Kid by the fence, red backpack. First tryout. Walk him in?"
+    ],
+    [
+     "bxhost",
+     "calm",
+     "他說要等你。我們在練進場姿勢，現在練到第三種了。",
+     "He wants to wait for you. We’ve been practicing entrances. We’re on number three."
+    ],
+    [
+     "bxkeeper",
+     "happy",
+     "你見過有人用太空步上打擊區嗎？我今天見識了。",
+     "Ever see somebody moonwalk into the batter’s box? I have now."
+    ]
+   ]
+  },
+  {
+   "key": "sevenRadio",
+   "district": "times",
+   "mode": "subway",
+   "delay": 20,
+   "extra": 8,
+   "end": 613,
+   "title": [
+    "7 號線隧道慢行",
+    "Slow going on the 7"
+   ],
+   "detail": [
+    "東河隧道內的列車暫時拉大車距，時報廣場站候車時間較長。",
+    "Trains are spaced farther apart through the East River tunnel. Expect a wait at Times Square."
+   ],
+   "alt": [
+    "長島鐵路轉接駁線",
+    "LIRR and 42nd St Shuttle"
+   ],
+   "lines": [
+    [
+     "tskeeper",
+     "surprised",
+     "車停在隧道裡，我表演硬幣消失。現場有個六歲的說要掃碼付小費。",
+     "Train stopped in the tunnel. I did the vanishing coin. A six-year-old asked for my tip QR code."
+    ],
+    [
+     "tsseller",
+     "calm",
+     "跟他說，變回來的那枚就是了。",
+     "Tell him it’s the coin that reappears."
+    ],
+    [
+     "tskeeper",
+     "shy",
+     "他堅持要看我把硬幣放進口袋。今天第一筆收入，還真是我自己的錢。",
+     "He made me pocket it while he watched. First tip of the day came out of my own wallet."
+    ]
+   ]
+  },
+  {
+   "key": "parkWestPower",
+   "district": "park",
+   "mode": "metro",
+   "delay": 17,
+   "extra": 7,
+   "end": 600,
+   "title": [
+    "中央公園西側慢車延誤",
+    "Central Park West local delays"
+   ],
+   "detail": [
+    "西 72 街附近的慢車等候調度，站內看板暫時不顯示到站時間。",
+    "Local trains are being held near West 72nd. The countdown clocks have gone blank."
+   ],
+   "alt": [
+    "走到百老匯搭 1 號線",
+    "Take the 1 on Broadway"
+   ],
+   "lines": [
+    [
+     "cpkeeper",
+     "worried",
+     "看板全空了。單車課那個小女生要是先到，麻煩別讓她爸先把輔助輪拆了。",
+     "Board’s blank. If my student beats me there, don’t let her dad take off the training wheels yet."
+    ],
+    [
+     "cphost",
+     "calm",
+     "她已經把扳手藏好了。我答應保密。",
+     "She’s already hidden the wrench. I’m sworn to secrecy."
+    ],
+    [
+     "cpkeeper",
+     "happy",
+     "她今天肯騎過那段小斜坡了。下課才還我扳手，坐墊底下藏得真好。",
+     "She rode down the little hill today. Gave me the wrench back after class. Right under the seat!"
+    ]
+   ]
+  },
+  {
+   "key": "rooseveltLocal",
+   "district": "queens",
+   "mode": "subway",
+   "delay": 28,
+   "extra": 13,
+   "end": 616,
+   "title": [
+    "7 號線快車改慢車",
+    "7 express running local"
+   ],
+   "detail": [
+    "羅斯福大道沿線進行軌道檢查，快車改為每站都停。",
+    "A track inspection along Roosevelt Ave has express trains making every local stop."
+   ],
+   "alt": [
+    "改搭長島鐵路",
+    "Use the LIRR"
+   ],
+   "lines": [
+    [
+     "qnvendor",
+     "shy",
+     "坐到每站都停的那班。媽在視訊裡盯著我，說我後面那個人很像舅舅。",
+     "On a local. Mom’s on video insisting the man behind me looks just like my uncle."
+    ],
+    [
+     "qnkeeper",
+     "calm",
+     "別轉手機。妳舅舅剛剛才來換燈泡。",
+     "Don’t turn the camera. Your uncle just came in for a light bulb."
+    ],
+    [
+     "qnvendor",
+     "happy",
+     "我媽連聲音都壓低了，怕吵到那個陌生人。隔著半個地球耶。",
+     "Mom whispered the whole rest of the call so she wouldn’t bother him. From half a world away."
+    ]
+   ]
+  },
+  {
+   "key": "astoriaWake",
+   "district": "island",
+   "mode": "ferry",
+   "delay": 23,
+   "extra": 11,
+   "end": 605,
+   "title": [
+    "阿斯托里亞線靠岸延誤",
+    "Astoria route docking delay"
+   ],
+   "detail": [
+    "羅斯福島浮橋臨時檢查，NYC Ferry 船班等候靠岸。",
+    "A float inspection at Roosevelt Island is keeping NYC Ferry boats off the landing."
+   ],
+   "alt": [
+    "地鐵轉接駁車",
+    "Subway and a bus connection"
+   ],
+   "lines": [
+    [
+     "ricook",
+     "worried",
+     "船就在眼前。我手上的冰已經快化了，妳那兒還有保冷箱嗎？",
+     "I can see the boat from here. My ice is melting. Got a spare cooler?"
+    ],
+    [
+     "jun",
+     "happy",
+     "桃子那個，拿去。上面寫「別碰」，是寫給我自己的。",
+     "Take the peach cooler. The “Hands off” note is for me."
+    ],
+    [
+     "ricook",
+     "shy",
+     "那箱子裡有一顆桃子，寫著我的名字。她連我沒吃早餐都知道。",
+     "One peach in there with my name on it. How’d she know I skipped breakfast?"
+    ]
+   ]
+  },
+  {
+   "key": "marcyBridge",
+   "district": "brooklyn",
+   "mode": "metro",
+   "delay": 25,
+   "extra": 9,
+   "end": 618,
+   "title": [
+    "威廉斯堡橋列車慢行",
+    "Slow trains over the bridge"
+   ],
+   "detail": [
+    "威廉斯堡橋上有軌道檢查，經馬西大道的列車放慢速度。",
+    "A track inspection on the Williamsburg Bridge is slowing trains through Marcy Ave."
+   ],
+   "alt": [
+    "改搭貝德福大道 L 線",
+    "Take the L at Bedford Ave"
+   ],
+   "lines": [
+    [
+     "bkhost",
+     "sad",
+     "車子在橋上慢慢爬。剛收到錄音室續租的信，我想把合成器賣了。",
+     "Crawling over the bridge. Studio lease renewal just hit my inbox. Think I’ll sell the synth."
+    ],
+    [
+     "bkseller",
+     "calm",
+     "先別掛網。車行樓上那間平日空著，妳介意樓下有打氣聲嗎？",
+     "Hold off on listing it. Upstairs at the bike shop is empty weekdays. Mind a little tire pump noise?"
+    ],
+    [
+     "bkhost",
+     "shy",
+     "剛去聽了一下。樓下打氣的拍子，比我們上一個鼓手穩。",
+     "Just had a listen. That pump downstairs keeps better time than our last drummer."
+    ]
+   ]
+  },
+  {
+   "key": "harborSpacing",
+   "district": "staten",
+   "mode": "orange",
+   "delay": 30,
+   "extra": 15,
+   "end": 620,
+   "title": [
+    "港內船班間隔拉長",
+    "Longer gaps in the harbor"
+   ],
+   "detail": [
+    "出入港船隻較多，聖喬治與白廳兩端的橘色渡輪都晚開。",
+    "Harbor traffic is delaying Staten Island Ferry departures at both terminals."
+   ],
+   "alt": [
+    "轉乘曼哈頓快速公車",
+    "Manhattan express bus"
+   ],
+   "lines": [
+    [
+     "sihost",
+     "calm",
+     "還沒開船。船廠群組一直問幾點到，我回了張自由女神的照片。",
+     "Still docked. The yard chat kept asking for my ETA. I sent a picture of Lady Liberty."
+    ],
+    [
+     "sivendor",
+     "happy",
+     "我看到第二張了。她一公分都沒動。",
+     "Saw the second one. She hasn’t budged an inch."
+    ],
+    [
+     "sihost",
+     "surprised",
+     "後來大家都開始傳窗外的照片。原來每天跟我同一班船的同事有四個。",
+     "Then everybody sent pictures out their windows. Turns out four people from the yard ride my boat."
+    ]
+   ]
+  },
+  {
+   "key": "qBrake",
+   "district": "manhattan",
+   "mode": "metro",
+   "delay": 21,
+   "extra": 8,
+   "end": 603,
+   "title": [
+    "第二大道 Q 線臨時停車",
+    "Q held on Second Avenue"
+   ],
+   "detail": [
+    "列車煞車系統正在重設，經東 86 街的班次延後。",
+    "A brake reset is holding up Q trains through East 86th Street."
+   ],
+   "alt": [
+    "步行轉列星頓大道線",
+    "Walk to the Lexington Ave line"
+   ],
+   "lines": [
+    [
+     "mhkeeper",
+     "worried",
+     "列車還沒動。夜班護士剛傳來「今天還有花嗎」，我回完才發現她把訂單取消了。",
+     "Train hasn’t moved. The night nurse texted “Any flowers today?” By the time I replied she’d canceled."
+    ],
+    [
+     "mhbaker",
+     "calm",
+     "她在這裡，手機沒電了。花留著，等她喝完這杯我陪她去拿。",
+     "She’s here. Phone died. Hold the flowers. I’ll walk her over after her coffee."
+    ],
+    [
+     "mhkeeper",
+     "shy",
+     "她說今天剛好輪休，總算可以親自挑一束。平常她都只看得到外送的照片。",
+     "A day off. She finally got to choose her own bouquet. Usually all she sees is the delivery photo."
+    ]
+   ]
+  },
+  {
+   "key": "concourseWait",
+   "district": "bronx",
+   "mode": "metro",
+   "delay": 15,
+   "extra": 6,
+   "end": 610,
+   "title": [
+    "D 線班次間隔拉長",
+    "Gaps on the D train"
+   ],
+   "detail": [
+    "大廣場大道沿線列車正在重新調度，往球場的車比平常少。",
+    "Dispatchers are spacing trains along the Grand Concourse. Fewer trains are reaching the stadium."
+   ],
+   "alt": [
+    "改搭 4 號線",
+    "Switch to the 4"
+   ],
+   "lines": [
+    [
+     "bxbaker",
+     "worried",
+     "咖啡機要晚點開了。外送平板還在響嗎？我找不到暫停接單那一頁。",
+     "Coffee machine’s starting late. Is the delivery tablet still pinging? Can’t find the pause button."
+    ],
+    [
+     "bxseller",
+     "surprised",
+     "只剩一張單。兩杯黑咖啡，備註寫「一杯給等車的老闆」。",
+     "One ticket left. Two black coffees. Note says “One’s for the guy waiting on the train.”"
+    ],
+    [
+     "bxbaker",
+     "happy",
+     "收件地址是隔壁帽店。妮娜還給了五顆星，說我今天終於肯坐下來喝。",
+     "Delivery address was the hat shop next door. Five stars from Nina for finally sitting down to drink it."
+    ]
+   ]
+  },
+  {
+   "key": "timesSquareCrowd",
+   "district": "times",
+   "mode": "subway",
+   "delay": 18,
+   "extra": 8,
+   "end": 606,
+   "title": [
+    "時報廣場 7 號線分流",
+    "Crowding on the 7 at Times Sq"
+   ],
+   "detail": [
+    "42 街月台暫時分批放行，轉乘通道也在排隊。",
+    "Staff are letting riders onto the 42nd Street platform in groups. Transfer lines are backing up."
+   ],
+   "alt": [
+    "長島鐵路轉接駁線",
+    "LIRR and 42nd St Shuttle"
+   ],
+   "lines": [
+    [
+     "tshost",
+     "worried",
+     "排隊轉車。妳有空去側門看一下嗎？今天第一天上工的替補，通行證上名字印錯了。",
+     "Stuck in the transfer line. Can you check the stage door? It’s the understudy’s first day. Wrong name on her pass."
+    ],
+    [
+     "tschef",
+     "calm",
+     "認出來了。捧著一盒甜甜圈，明明自己緊張得吃不下。",
+     "Found her. Brought a box of doughnuts and she’s too nervous to eat one."
+    ],
+    [
+     "tshost",
+     "happy",
+     "我把她的名字繡在外套裡了。她確認了兩遍，一個字母都沒少。",
+     "I stitched her name into her jacket. She checked twice. Every letter there."
+    ]
+   ]
+  },
+  {
+   "key": "museumStop",
+   "district": "park",
+   "mode": "metro",
+   "delay": 24,
+   "extra": 11,
+   "end": 609,
+   "title": [
+    "博物館站臨時過站不停",
+    "Trains skipping the museum stop"
+   ],
+   "detail": [
+    "西 81 街站月台臨時封閉，乘客需從鄰站折返。",
+    "The platform at 81 St–Museum of Natural History is closed. Riders must double back from another stop."
+   ],
+   "alt": [
+    "轉搭 M79 橫向公車",
+    "Connect to the M79 bus"
+   ],
+   "lines": [
+    [
+     "cpvendor",
+     "surprised",
+     "坐過頭了，手上兩袋茶碗，每走一步都像有人在拍手。",
+     "Missed my stop. Two bags of teacups. Every step sounds like applause."
+    ],
+    [
+     "cpchef",
+     "calm",
+     "去公車站等我。我帶了茶亭那條長圍巾，剛好可以把杯子一只只隔開。",
+     "Wait by the bus stop. I’ve got that long scarf from the tea stand. We’ll weave it between the cups."
+    ],
+    [
+     "cpvendor",
+     "happy",
+     "全數平安。圍巾倒是多了八個圓圈，悠說正好拿來教人擺茶席。",
+     "All safe. The scarf has eight rings on it. Perfect for showing people where to set the cups, apparently."
+    ]
+   ]
+  },
+  {
+   "key": "sevenAnnouncement",
+   "district": "queens",
+   "mode": "subway",
+   "delay": 19,
+   "extra": 7,
+   "end": 605,
+   "title": [
+    "7 號線臨時清車",
+    "7 train taken out of service"
+   ],
+   "detail": [
+    "一輛列車在傑克森高地清車，月台擠滿了等下一班車的乘客。",
+    "A train was emptied at Jackson Heights. Riders are waiting for room on the next train."
+   ],
+   "alt": [
+    "轉搭長島鐵路",
+    "Switch to the LIRR"
+   ],
+   "lines": [
+    [
+     "qnchef",
+     "worried",
+     "廣播一響大家都下車了。有對老夫妻沒聽懂，抓著我問，法拉盛還在嗎？",
+     "Everybody got off at the announcement. An older couple caught my sleeve. “Is Flushing still there?”"
+    ],
+    [
+     "qnhost",
+     "calm",
+     "妳傳語音來，我錄一段廣東話給他們聽。我媽也在旁邊。",
+     "Send me a voice note. I’ll record the directions in Cantonese. Mom’s here too."
+    ],
+    [
+     "qnchef",
+     "happy",
+     "最後那段我存了。她媽媽連到了茶樓該點哪一籠都講得清清楚楚。",
+     "I saved the last part. Her mom even told them which basket to order when they got to the tea house."
+    ]
+   ]
+  },
+  {
+   "key": "tramTap",
+   "district": "island",
+   "mode": "tram",
+   "delay": 14,
+   "extra": 5,
+   "end": 612,
+   "title": [
+    "纜車閘門讀卡異常",
+    "Tram reader trouble"
+   ],
+   "detail": [
+    "島上纜車站部分感應閘門暫停使用，旅客共用其餘通道。",
+    "Some tap readers are offline at the island tram station. Riders are sharing the remaining gates."
+   ],
+   "alt": [
+    "改搭 63 街地鐵",
+    "Subway via 63rd St"
+   ],
+   "lines": [
+    [
+     "rivendor",
+     "shy",
+     "刷手機沒反應。後面一整排都在看，我居然對著閘門說了三次對不起。",
+     "Tapped my phone. Nothing. Whole line watching. I apologized to the turnstile three times."
+    ],
+    [
+     "riseller",
+     "happy",
+     "我在隊伍後面。第四次那聲是我，剛踩到自己的鞋帶。",
+     "I’m at the back of the line. That fourth “sorry” was me. Stepped on my own lace."
+    ],
+    [
+     "rivendor",
+     "calm",
+     "進書店才發現，剛才排我後面的人也來了。他先跟門口那摞書說了聲對不起。",
+     "A man from the line came into the bookshop. First thing he did was apologize to a stack of books."
+    ]
+   ]
+  },
+  {
+   "key": "metropolitanQueue",
+   "district": "brooklyn",
+   "mode": "metro",
+   "delay": 17,
+   "extra": 6,
+   "end": 606,
+   "title": [
+    "L 線轉乘月台壅塞",
+    "L train transfer crowds"
+   ],
+   "detail": [
+    "洛里默街的轉乘人潮尚未散去，L 線列車延長停站時間。",
+    "L trains are holding at Lorimer Street to clear a crowd of transferring riders."
+   ],
+   "alt": [
+    "繞到馬西大道搭 J 線",
+    "Connect to the J at Marcy Ave"
+   ],
+   "lines": [
+    [
+     "bkbaker",
+     "worried",
+     "我的耳機掉了一隻。定位顯示它已經到曼哈頓了，我本人還在布魯克林。",
+     "Dropped an earbud. The map says it’s in Manhattan. I personally am still in Brooklyn."
+    ],
+    [
+     "bkchef",
+     "surprised",
+     "外送員在你家樓梯間撿到一隻。上面是你畫的小麥穗嗎？",
+     "Our delivery guy found one on your stairs. Is that your little wheat drawing on it?"
+    ],
+    [
+     "bkbaker",
+     "happy",
+     "對，那是我的。地圖上那隻是昨天借給室友的，他剛好也在找我。",
+     "That one’s mine. The map was tracking the one I lent my roommate yesterday. He’s been looking for me, too."
+    ]
+   ]
+  },
+  {
+   "key": "boatSwap",
+   "district": "staten",
+   "mode": "orange",
+   "delay": 21,
+   "extra": 10,
+   "end": 604,
+   "title": [
+    "橘色渡輪臨時換船",
+    "Staten Island Ferry boat swap"
+   ],
+   "detail": [
+    "原訂船隻回泊檢修，聖喬治碼頭的乘客正在等替代船隻。",
+    "A boat is in for repairs. St. George passengers are waiting for a replacement."
+   ],
+   "alt": [
+    "轉搭 NYC Ferry",
+    "Switch to NYC Ferry"
+   ],
+   "lines": [
+    [
+     "sikeeper",
+     "calm",
+     "換船了。我旁邊那位阿伯把便當打開，問我會不會下棋。",
+     "They’re swapping boats. The guy next to me opened his lunch box and asked if I play chess."
+    ],
+    [
+     "sichef",
+     "surprised",
+     "你先問他，吃掉一顆棋子，是哪一種吃？",
+     "Ask him what he means by “take a piece.”"
+    ],
+    [
+     "sikeeper",
+     "happy",
+     "他帶的是磁鐵棋盤。我輸了兩盤，贏了半個茄子三明治。",
+     "Magnetic chess set. Lost two games, won half an eggplant sandwich."
+    ]
+   ]
+  },
+  {
+   "key": "lexWork",
+   "district": "manhattan",
+   "mode": "metro",
+   "delay": 27,
+   "extra": 12,
+   "end": 620,
+   "title": [
+    "列星頓大道快車改道",
+    "Lexington express rerouted"
+   ],
+   "detail": [
+    "4、5 號線部分列車改走慢車軌道，東城各站陸續塞車。",
+    "Some 4 and 5 trains are using local tracks. Trains are backing up on the East Side."
+   ],
+   "alt": [
+    "改搭第二大道 Q 線",
+    "Ride the Second Ave Q"
+   ],
+   "lines": [
+    [
+     "mhchef",
+     "worried",
+     "快車比我煎蛋還慢。能不能幫我看一下，餐車館窗邊那張桌子有人嗎？",
+     "I could fry an egg faster than this express. Is somebody at my diner’s window table?"
+    ],
+    [
+     "mhhost",
+     "surprised",
+     "有。穿西裝外套配運動褲，拿三本菜單墊高筆電。",
+     "Yep. Blazer and sweatpants. Laptop propped on three menus."
+    ],
+    [
+     "mhchef",
+     "shy",
+     "他今天遠端面試。我把磨豆機關了八分鐘，等他比了個讚才敢開。",
+     "He had a video interview. I left the grinder off for eight minutes till he gave me a thumbs-up."
+    ]
+   ]
+  },
+  {
+   "key": "stadiumSwitch",
+   "district": "bronx",
+   "mode": "metro",
+   "delay": 23,
+   "extra": 11,
+   "end": 615,
+   "title": [
+    "4 號線轉轍器待修",
+    "Switch trouble on the 4"
+   ],
+   "detail": [
+    "球場附近切換軌道需要較長時間，進站列車在站外等候。",
+    "Crews are checking a switch near the stadium. Trains are waiting outside the station."
+   ],
+   "alt": [
+    "改搭 D 線",
+    "Take the D train instead"
+   ],
+   "lines": [
+    [
+     "bxvendor",
+     "sad",
+     "車上有人外放我爸的歌。我正想跟他說，手機就沒電了。他的。",
+     "A guy was playing Dad’s song out loud on the train. I was about to tell him when his phone died. His."
+    ],
+    [
+     "bxcook",
+     "happy",
+     "你會唱啊。從那個很長的「喔」接下去就好。",
+     "You know the words. Pick up at that really long “oh.”"
+    ],
+    [
+     "bxvendor",
+     "shy",
+     "我只哼了一小節。居然有人接下一句，還是我爸現場才會唱的那版。",
+     "I hummed one bar. Somebody took the next line. The version Dad only did live."
+    ]
+   ]
+  },
+  {
+   "key": "bryantWait",
+   "district": "times",
+   "mode": "subway",
+   "delay": 22,
+   "extra": 10,
+   "end": 607,
+   "title": [
+    "7 號線列車折返",
+    "7 trains turning back"
+   ],
+   "detail": [
+    "部分列車提前折返，布萊恩公園和時報廣場的月台排起長隊。",
+    "Some trains are turning back early. Lines are growing at Bryant Park and Times Square."
+   ],
+   "alt": [
+    "長島鐵路轉步行",
+    "LIRR and a walk"
+   ],
+   "lines": [
+    [
+     "tsbaker",
+     "worried",
+     "卡在布萊恩公園這站。店裡有人來拿六杯冰咖啡的話，跟他說等我一下。",
+     "Stuck at Bryant Park. If somebody comes for six iced coffees, ask him to wait for me."
+    ],
+    [
+     "tsvendor",
+     "surprised",
+     "他說他也在布萊恩公園。手上拿著空杯架，戴紫帽子。",
+     "He says he’s at Bryant Park too. Empty cup carrier. Purple hat."
+    ],
+    [
+     "tsbaker",
+     "happy",
+     "我們隔著一根柱子互傳了十幾則訊息。後來一人提三杯走回劇院。",
+     "A dozen texts with a single pillar between us. We carried three coffees apiece back to the theater."
+    ]
+   ]
+  },
+  {
+   "key": "parkWestRepair",
+   "district": "park",
+   "mode": "metro",
+   "delay": 20,
+   "extra": 9,
+   "end": 608,
+   "title": [
+    "公園西側列車待檢",
+    "Train inspection west of the park"
+   ],
+   "detail": [
+    "中央公園西側一列慢車等待檢查，部分乘客改搭公車。",
+    "A local train is being inspected along Central Park West. Some riders are switching to buses."
+   ],
+   "alt": [
+    "轉搭 M72 橫向公車",
+    "Connect to the M72 bus"
+   ],
+   "lines": [
+    [
+     "cpbaker",
+     "worried",
+     "包裹顯示已送達。照片裡那扇紅門我不認識，車又停了。裡面是我訂的餅乾模。",
+     "“Delivered.” Never seen that red door in the photo. Train’s stuck too. My cookie cutters are in there."
+    ],
+    [
+     "cpseller",
+     "happy",
+     "紅門底下是不是有一截綠線？是我的風箏線。包裹在我腳邊。",
+     "Green thread under the door? That’s my kite string. The box is right by my feet."
+    ],
+    [
+     "cpbaker",
+     "happy",
+     "代收費是一片風箏餅乾。那條綠線好畫，糖霜尾巴打了三個結才像。",
+     "Pickup fee was one kite cookie. The green string was easy. Took three knots of icing to get the tail right."
+    ]
+   ]
+  }
+ ],
+ "chats": [
+  {
+   "day": 1,
+   "district": "island",
+   "title": [
+    "誰家的門墊？",
+    "Whose doormat?"
+   ],
+   "lines": [
+    [
+     "mina",
+     "worried",
+     "包裹顯示送到了。照片裡有隻穿雨鞋的鴨子。誰家門墊長這樣？",
+     "My package says delivered. There’s a duck in rain boots in the photo. Whose doormat is that?"
+    ],
+    [
+     "jun",
+     "surprised",
+     "我家！門牌是 6B，你們那棟也有個 6B 吧？",
+     "Mine! I’m 6B. Are you 6B in the other building?"
+    ],
+    [
+     "mina",
+     "happy",
+     "拿到啦，是錄音筆。第一段錄到阿珍隔著門喊「鴨子在這裡！」",
+     "Got it! It’s a recorder. First clip is Jun yelling “Over here by the duck!” through the door."
+    ]
+   ]
+  },
+  {
+   "day": 3,
+   "district": "brooklyn",
+   "title": [
+    "續租那封信",
+    "The renewal"
+   ],
+   "lines": [
+    [
+     "bkkeeper",
+     "worried",
+     "房東寄來新租約。看完才發現我一直拿鑰匙在開隔壁的門。",
+     "Read the new rent on my way up. Spent a whole minute trying to unlock the wrong apartment."
+    ],
+    [
+     "bkvendor",
+     "calm",
+     "我算過了。工作室那半張桌子可以退，先別把印刷機賣掉。",
+     "I ran the numbers. I can give up my half table at the studio. Hold off on selling the press."
+    ],
+    [
+     "bkkeeper",
+     "shy",
+     "今晚一起算吧。我怕的是你也打算搬走。",
+     "Let’s do the math together tonight. I was scared you were leaving too."
+    ]
+   ]
+  },
+  {
+   "day": 4,
+   "district": "manhattan",
+   "title": [
+    "烘衣機還有一分鐘",
+    "One minute left"
+   ],
+   "lines": [
+    [
+     "mhhost",
+     "worried",
+     "樓下洗衣店那台烘衣機，從我買咖啡前就顯示剩一分鐘。",
+     "The dryer downstairs has said one minute since before I got coffee."
+    ],
+    [
+     "mhbaker",
+     "surprised",
+     "三號？拍張照傳我。我要給每次說「再一分鐘」的客人看。",
+     "Number three? Send me a picture. I need it for customers who say “one more minute.”"
+    ],
+    [
+     "mhhost",
+     "happy",
+     "修好了。老闆替我多烘一輪，現在我的襪子只適合套在鏡頭上。",
+     "Fixed. The owner ran it again for free. My socks fit my camera lenses now."
+    ]
+   ]
+  },
+  {
+   "day": 6,
+   "district": "queens",
+   "title": [
+    "收款碼旁邊",
+    "Next to the QR code"
+   ],
+   "lines": [
+    [
+     "qnbaker",
+     "worried",
+     "阿姨每週都來。今天看到點餐要掃碼，站在門口又走了。",
+     "My regular came by, saw the QR menu and turned around at the door."
+    ],
+    [
+     "qnhost",
+     "calm",
+     "把以前那塊黑板擦乾淨。我午休過去寫大一點。",
+     "Dust off that old chalkboard. I’ll come by at lunch and write it big."
+    ],
+    [
+     "qnbaker",
+     "happy",
+     "她帶了三個朋友來。四杯都點半糖，還糾正了我一個錯字。",
+     "She came back with three friends. Four half-sugar teas, and she caught a typo."
+    ]
+   ]
+  },
+  {
+   "day": 9,
+   "district": "bronx",
+   "title": [
+    "移車搭檔",
+    "The parking relay"
+   ],
+   "lines": [
+    [
+     "bxvendor",
+     "worried",
+     "街道清掃那邊已經排了兩排車。我找了二十分鐘，還在自家窗戶下面。",
+     "Everyone’s double-parked for street cleaning. Twenty minutes looking for a spot and I’m still under my own window."
+    ],
+    [
+     "bxkeeper",
+     "calm",
+     "下次敲我窗。我縫完一隻手套的時間，剛好夠你把車繞回來。",
+     "Knock next time. One lap around the block is about how long I need to finish stitching a glove."
+    ],
+    [
+     "bxvendor",
+     "happy",
+     "終於停好了。走回來的路上聽完了整張 B 面。",
+     "Found a spot. Got through the entire B-side on the walk home."
+    ]
+   ]
+  },
+  {
+   "day": 11,
+   "district": "park",
+   "title": [
+    "你在視訊裡嗎",
+    "Are you on that call?"
+   ],
+   "lines": [
+    [
+     "cphost",
+     "surprised",
+     "公園長椅上有五個人在開視訊會議，背景全都選辦公室。",
+     "Five people on a park bench taking video calls. Every single one has an office background."
+    ],
+    [
+     "cpchef",
+     "happy",
+     "穿襯衫配慢跑褲那個，每次輪到他報告就把茶杯借我保管。",
+     "The guy in a dress shirt and running shorts hands me his tea every time he has to present."
+    ],
+    [
+     "cphost",
+     "shy",
+     "他問我能不能把今天的鳥叫錄給他。他說在家工作時，屋子太安靜了。",
+     "He asked if I’d record the birds for him. Says his apartment gets too quiet on workdays."
+    ]
+   ]
+  },
+  {
+   "day": 15,
+   "district": "times",
+   "title": [
+    "兩張抽籤票",
+    "Two lottery seats"
+   ],
+   "lines": [
+    [
+     "tsbaker",
+     "surprised",
+     "抽中今晚的票了！兩張。現在誰能跟我換晚班？",
+     "I won the ticket lottery! Two seats tonight. Who can cover my closing shift?"
+    ],
+    [
+     "tschef",
+     "calm",
+     "我五點能過去。你幫我留一張節目單就好。",
+     "I can take over at five. Just save me a playbill."
+    ],
+    [
+     "tsbaker",
+     "happy",
+     "節目單拿到了。還有，隔壁座位那個人，是你一直想合作的鋼琴手。",
+     "Got your playbill. And guess who’s in the next seat? That pianist you’ve wanted to work with."
+    ]
+   ]
+  },
+  {
+   "day": 17,
+   "district": "staten",
+   "title": [
+    "最後一格電",
+    "One percent"
+   ],
+   "lines": [
+    [
+     "sivendor",
+     "worried",
+     "手機剩 1%。誰能替我跟碼頭那位買模型的客人說，我穿紅外套？",
+     "Phone’s at 1%. Can someone tell the model boat buyer at the terminal I’m in a red coat?"
+    ],
+    [
+     "sihost",
+     "happy",
+     "問到了三個紅外套。最後我是靠你袖口那塊黏乾的白膠認出你的。",
+     "Found three red coats. The dried glue on your cuff gave you away."
+    ],
+    [
+     "sivendor",
+     "shy",
+     "謝啦。明天我會記得帶行動電源。今天已經記得了，忘了帶線。",
+     "Thanks. I’ll remember my power bank tomorrow. Remembered it today too. Forgot the cable."
+    ]
+   ]
+  },
+  {
+   "day": 21,
+   "district": "island",
+   "title": [
+    "電梯的紙條",
+    "The elevator note"
+   ],
+   "lines": [
+    [
+     "jun",
+     "worried",
+     "電梯又停了。我在大廳，旁邊有兩袋菜和一顆比我還重的西瓜。",
+     "Elevator’s out again. I’m in the lobby with two bags of groceries and a watermelon heavier than I am."
+    ],
+    [
+     "riseller",
+     "calm",
+     "等我。修車架上有條背帶，剛好能把瓜背上去。",
+     "Wait up. There’s a strap on the bike stand. We can put that melon on my back."
+    ],
+    [
+     "rivendor",
+     "happy",
+     "有人把維修通知翻到背面，寫了「六樓有切好的西瓜」。",
+     "Somebody turned the repair notice over. It says “Sliced watermelon on six.”"
+    ]
+   ]
+  },
+  {
+   "day": 27,
+   "district": "manhattan",
+   "title": [
+    "轉角的貓值班",
+    "Bodega night shift"
+   ],
+   "lines": [
+    [
+     "mhchef",
+     "surprised",
+     "誰把我的早餐三明治拍上網？底下五百個留言都在問貓叫什麼。",
+     "Who posted my breakfast sandwich? Five hundred comments and everyone wants the cat’s name."
+    ],
+    [
+     "mhkeeper",
+     "happy",
+     "店裡那隻？老闆叫牠房東。每個月第一天，牠就睡在收銀機上。",
+     "The bodega cat? The owner calls him Landlord. First of the month, he sleeps on the register."
+    ],
+    [
+     "mhchef",
+     "calm",
+     "跟各位更新一下。房東現在趴在我帽子上，我今天得戴髮網了。",
+     "Update. Landlord’s on my cap. Hairnet for me today."
+    ]
+   ]
+  },
+  {
+   "day": 33,
+   "district": "queens",
+   "title": [
+    "家裡的八點",
+    "Eight back home"
+   ],
+   "lines": [
+    [
+     "qnkeeper",
+     "sad",
+     "昨天等到打烊才敢打視訊。家裡已經唱完生日歌，桌上剩一把塑膠刀。",
+     "Waited until closing to video call home. They’d sung happy birthday. All I saw was a plastic knife."
+    ],
+    [
+     "qnvendor",
+     "calm",
+     "下次把攤子交給我十分鐘。你每年都只看到空桌子。",
+     "Hand me the stall for ten minutes next time. Every year you get the empty table."
+    ],
+    [
+     "qnkeeper",
+     "shy",
+     "我妹剛傳了影片。她叫大家慢一點吹，說要留一根蠟燭給我。",
+     "My sister sent a video. She told everyone to slow down and leave me one candle."
+    ]
+   ]
+  },
+  {
+   "day": 39,
+   "district": "brooklyn",
+   "title": [
+    "窗型冷氣",
+    "The window unit"
+   ],
+   "lines": [
+    [
+     "bkcook",
+     "worried",
+     "二手群組那台冷氣還在嗎？昨晚熱到我去洗衣店坐了半小時。",
+     "Did anyone take the AC from the swap group? I sat in the laundromat for half an hour just to cool down last night."
+    ],
+    [
+     "bkchef",
+     "surprised",
+     "在。賣家說「輕鬆自取」。我剛問了，在五樓，沒電梯。",
+     "Still there. Listing says “easy pickup.” Just asked. Fifth-floor walk-up."
+    ],
+    [
+     "bkseller",
+     "happy",
+     "借到推車了。樓梯那段，披薩店的兩位師傅說下班一起來。",
+     "Got a hand truck. Two guys from the pizza shop offered to help on the stairs after work."
+    ]
+   ]
+  },
+  {
+   "day": 45,
+   "district": "bronx",
+   "title": [
+    "鏡頭往下挪一點",
+    "A little lower"
+   ],
+   "lines": [
+    [
+     "bxhost",
+     "worried",
+     "今晚夜市那支舞想拍直式短片。有個女生說她很想跳，可是不想讓人認出來。",
+     "We’re filming a dance at the night market. One girl really wants in but doesn’t want her face online."
+    ],
+    [
+     "bxcook",
+     "calm",
+     "鏡頭放我攤子底下試試。從這裡只看得見鞋子，我光看鞋就知道誰會跳。",
+     "Try filming from under my cart. All I see down here is shoes. You can tell who can dance."
+    ],
+    [
+     "bxchef",
+     "happy",
+     "祖伊，那雙銀球鞋剛剛一轉身，我們這排攤子全跟著轉。她說這段可以發。",
+     "Zoey, the girl in silver sneakers spun and every vendor on our row spun with her. She said we can post that one."
+    ]
+   ]
+  },
+  {
+   "day": 52,
+   "district": "park",
+   "title": [
+    "我在大草坪這邊",
+    "I’m on the Great Lawn"
+   ],
+   "lines": [
+    [
+     "cpcook",
+     "worried",
+     "客人丟了定位給我。野餐籃送到那個藍點，草地上只有一隻松鼠。",
+     "Got to the pin my customer sent. It’s just me, a picnic basket and a squirrel."
+    ],
+    [
+     "cpbaker",
+     "calm",
+     "叫她用前鏡頭拍張照。我認得大草坪旁邊每一個壘包。",
+     "Ask her for a selfie. I know every base on those Great Lawn ball fields."
+    ],
+    [
+     "cpcook",
+     "shy",
+     "找到她了。她傳了張我們的合照。我站在她背後，放大地圖放得好認真。",
+     "Found her. She sent a selfie of us both. There I am right behind her, zooming way in on my map."
+    ]
+   ]
+  },
+  {
+   "day": 58,
+   "district": "times",
+   "title": [
+    "十五秒的謝幕",
+    "A fifteen-second curtain call"
+   ],
+   "lines": [
+    [
+     "tshost",
+     "shy",
+     "今晚六點，時報廣場那塊大螢幕有十五秒是我們的。後台湊錢買的，先別跟裁縫師傅說。",
+     "We’ve got fifteen seconds on a Times Square billboard at six. Backstage chipped in. Don’t tell our tailor yet."
+    ],
+    [
+     "tsseller",
+     "happy",
+     "我約了師傅去紅階梯，說有件戲服要他看看。他連針線都帶了。",
+     "I asked him to meet me on the red steps to look at a costume. He’s even bringing his sewing kit."
+    ],
+    [
+     "tscook",
+     "surprised",
+     "照片一亮他就站起來了。指著年輕時的自己說，那件外套是他媽媽做的。",
+     "He stood up the second his picture came on. Pointed to his younger self and said his mom made that coat."
+    ]
+   ]
+  },
+  {
+   "day": 64,
+   "district": "staten",
+   "title": [
+    "少了一張長椅",
+    "Where the bench was"
+   ],
+   "lines": [
+    [
+     "siseller",
+     "worried",
+     "車站那張長椅拆掉了。隔壁奶奶昨天提著兩袋東西，站著等了三班車。",
+     "They took out the bench at the bus stop. My neighbor stood there with two bags while three full buses went by."
+    ],
+    [
+     "sicook",
+     "calm",
+     "我用 311 報了。收到的編號好長，先貼在群組，大家都能查進度。",
+     "I put in a 311 request. The number’s a mile long. I’ll leave it here so we can all check on it."
+    ],
+    [
+     "sikeeper",
+     "calm",
+     "等消息這幾天，釣具店門口有兩張摺疊椅。坐著看得到公車來。",
+     "While we wait to hear back, I put two folding chairs outside the tackle shop. You can see the bus coming."
+    ]
+   ]
+  },
+  {
+   "day": 78,
+   "district": "queens",
+   "title": [
+    "外帶單上的名字",
+    "The name on the ticket"
+   ],
+   "lines": [
+    [
+     "qncook",
+     "surprised",
+     "外帶單上有位客人叫「不要香菜」。整個夏天沒來，今天突然訂了兩碗，還勾了加香菜。",
+     "A pickup customer goes by “No Cilantro.” Gone all summer. Today he ordered two bowls and checked “Extra cilantro.”"
+    ],
+    [
+     "qnseller",
+     "calm",
+     "他剛帶女兒來挑開學用的字典。陳師傅，你猜她指著哪個字說「這個我最愛」？",
+     "He just brought his daughter in for a school dictionary. Chen, guess which word she pointed to and said “My favorite!”"
+    ],
+    [
+     "qnchef",
+     "happy",
+     "剛經過麵館，父女倆坐在外面的長椅上。爸爸正把自己碗裡的香菜一根根夾給她。",
+     "Saw them on the bench outside the noodle shop. Dad was moving the cilantro from his bowl to hers, one sprig at a time."
+    ]
+   ]
+  },
+  {
+   "day": 91,
+   "district": "brooklyn",
+   "title": [
+    "暖氣管的取樣費",
+    "A sample from the radiator"
+   ],
+   "lines": [
+    [
+     "bkbaker",
+     "worried",
+     "昨晚暖氣管敲到半夜。樓下傳訊息來問，我們是不是在排練新歌。",
+     "The radiator banged half the night. Downstairs just texted asking if we’re rehearsing something new."
+    ],
+    [
+     "bkhost",
+     "shy",
+     "有一半是我。我剪了四小節反覆放，以為聲音只進耳機，結果是客廳的藍牙喇叭。",
+     "Half of that was me. I looped four bars. Thought I was on headphones. Turns out it was the living room speaker."
+    ],
+    [
+     "bkbaker",
+     "happy",
+     "我去敲門道歉了。樓下說今晚十點前都行，他想拿那四小節練貝斯。",
+     "Went down to apologize. He says any time before ten tonight is good. Wants to practice bass over those four bars."
+    ]
+   ]
+  },
+  {
+   "day": 102,
+   "district": "island",
+   "title": [
+    "紅巴士上的左手",
+    "A left hand on the Red Bus"
+   ],
+   "lines": [
+    [
+     "ribaker",
+     "sad",
+     "有人在紅巴士上撿到左手的毛線手套嗎？灰色的，拇指比平常長一截。我媽織的。",
+     "Anyone find a gray left mitten on the Red Bus? Thumb’s a little too long. My mom made it."
+    ],
+    [
+     "theo",
+     "surprised",
+     "島上失物群組有張照片，這隻嗎？拇指裡還塞著一小張紙。",
+     "Just saw a photo in the island lost and found chat. This one? There’s a piece of paper tucked in the thumb."
+    ],
+    [
+     "ricook",
+     "shy",
+     "剛看艾薇把紙抽出來，是她小時候的手印。她把整隻手攤上去比了好久。",
+     "I just watched Ivy unfold it. An outline of her hand as a kid. She held her palm over it for the longest time."
+    ]
+   ]
+  },
+  {
+   "day": 112,
+   "district": "manhattan",
+   "title": [
+    "鷹架拆了以後",
+    "The day the scaffolding came down"
+   ],
+   "lines": [
+    [
+     "mhseller",
+     "surprised",
+     "書店門口的鷹架拆了。今天第一位客人進門就問，我們什麼時候開的？",
+     "The scaffolding outside the bookstore came down. First customer through the door asked when we opened."
+    ],
+    [
+     "mhcook",
+     "calm",
+     "我剛翻到五年前的街景圖，你們招牌只露出半個字，旁邊是我在吃午飯。",
+     "Found a street view from five years ago. Half a letter of your sign and me eating lunch next to it."
+    ],
+    [
+     "mhvendor",
+     "happy",
+     "快去看看現在的櫥窗。凱文把店裡所有書名有「光」的都挑出來了。",
+     "Go see the window now. Kevin pulled every book in the store with “light” in the title."
+    ]
+   ]
+  },
+  {
+   "day": 129,
+   "district": "bronx",
+   "title": [
+    "比分先別說",
+    "No spoilers"
+   ],
+   "lines": [
+    [
+     "bxbaker",
+     "worried",
+     "今天球賽我要下班再看重播。比分通知全關了。拜託，進咖啡店先別說。",
+     "Watching the replay after work. Score alerts are off. Please, nobody say a word when you come in."
+    ],
+    [
+     "bxseller",
+     "calm",
+     "胡安，你那扇窗正對著球場。上次他們打了支全壘打，整條街都在叫，連我家的狗都知道。",
+     "Juan, your window faces the stadium. Last homer set off the whole block. Even my dog knew."
+    ],
+    [
+     "bxbaker",
+     "happy",
+     "沒忍住。第七局我把收音機打開了。有個外送員繞回來三趟，最後把車鎖了坐下聽。",
+     "I caved in the seventh and turned on the radio. A delivery rider came back three times, then locked up and sat down to listen."
+    ]
+   ]
+  },
+  {
+   "day": 147,
+   "district": "times",
+   "title": [
+    "缺了最後一軌",
+    "The missing track"
+   ],
+   "lines": [
+    [
+     "tsvendor",
+     "sad",
+     "劇院街那張老合輯，串流上最後一首變灰了。以前每天收店都靠它提醒我關燈。",
+     "The last song on that old Broadway compilation is grayed out on streaming. That was my cue to kill the lights every night."
+    ],
+    [
+     "tskeeper",
+     "calm",
+     "你借我那張黑膠還在。中午我帶過去。封套裡有一張你寫的魔術教學。",
+     "I still have the vinyl you lent me. I’ll bring it by at lunch. There’s a magic trick in your handwriting inside the sleeve."
+    ],
+    [
+     "tsvendor",
+     "shy",
+     "那是你第一次教我的。最後一首放完，剛好夠我把一整副牌照原樣排回去。",
+     "That’s the first trick you taught me. The last song gives me just enough time to put a whole deck back in order."
+    ]
+   ]
+  },
+  {
+   "day": 168,
+   "district": "staten",
+   "title": [
+    "冰箱裡的半條麵包",
+    "Half a loaf"
+   ],
+   "lines": [
+    [
+     "sibaker",
+     "worried",
+     "我昨晚放進社區冰箱的麵包都還在。有人留言問，有沒有半條的。",
+     "All the bread I left in the community fridge last night is still there. Someone left a note asking for half loaves."
+    ],
+    [
+     "sichef",
+     "calm",
+     "我一個人住那年，最怕拿了整條吃不完。你試試一包裝四片，我這裡有小紙袋。",
+     "When I lived alone I hated taking a loaf I couldn’t finish. Try four slices to a bag. I’ve got little bags here."
+    ],
+    [
+     "sibaker",
+     "calm",
+     "四片裝的都拿完了。冰箱門上有人用三種語言寫了「謝謝」。我把明早的鬧鐘調早一點。",
+     "All the four-packs went. Someone wrote “Thank you” on the fridge in three languages. I set tomorrow’s alarm a little earlier."
+    ]
+   ]
+  },
+  {
+   "day": 193,
+   "district": "park",
+   "title": [
+    "跑出來的風箏",
+    "A kite in the running log"
+   ],
+   "lines": [
+    [
+     "cpseller",
+     "happy",
+     "晨跑團想用定位軌跡在中央公園畫一隻風箏。我跑右半邊，誰接左邊？",
+     "The running club’s drawing a kite in Central Park with our GPS tracks. I’ll run the right half. Who’s got the left?"
+    ],
+    [
+     "cpkeeper",
+     "worried",
+     "左邊騎完了。經過旋轉木馬停下來找朋友，地圖上多了三個圈。",
+     "Rode the left half. Stopped to look for a friend by the carousel. My map has three extra loops."
+    ],
+    [
+     "cpvendor",
+     "happy",
+     "別刪！我把兩張圖疊起來印在陶片上了。那三個圈剛好是尾巴上的蝴蝶結。",
+     "Don’t delete it! I overlaid both tracks and pressed them into a tile. Those loops make perfect bows on the tail."
+    ]
+   ]
+  }
+ ]
+}

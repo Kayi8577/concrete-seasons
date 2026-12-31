@@ -1,7 +1,10 @@
+import {eventOn} from './festivals.js'
+import {decorateStreet} from './festivalArt.js'
+import {shelf} from './mementos.js'
 import {portraitStudio} from './portraits.js'
 import {extendAvenues} from './avenueArt.js'
 import {avenueRoom} from './avenueRooms.js'
-import {extraDoors,people} from './routines.js'
+import {extraDoors,people,guests} from './routines.js'
 import {venues,residents} from './neighborhoods.js'
 import {expandDistrict} from './districtArt.js'
 import {districtRoom} from './districtRooms.js'
@@ -47,7 +50,7 @@ export function view(canvas){
   root.traverse(obj=>{if(obj.material?.map&&!obj.material.map.userData.keep)obj.material.map.dispose()})
   disposeGroup(root)
  }
- function locate(id,season){
+ function locate(id,season,ny){
   const key=id+'-'+season
   const parent=venues[id]?.district||(roomNames[id]?'island':null)
   if(key===activeKey)return area
@@ -74,6 +77,7 @@ export function view(canvas){
    }
    area.locals=area.locals.filter(n=>!people[n.kind])
    if(area.indoors){
+    if(ny)shelf(area.root,ny,id,portrait)
     const shadow=blob(area.root,0,.4,23,16,.68,-.88)
     shadow.renderOrder=-1
    }
@@ -81,7 +85,7 @@ export function view(canvas){
   }
   upstairs.visible=!area
   for(const [kind,a] of Object.entries(npcs)){
-   if(residents[kind]&&residents[kind].district!==(parent||id)){
+   if((residents[kind]||guests[kind])&&(residents[kind]||guests[kind]).district!==(parent||id)){
     a.root.removeFromParent()
     a.root.traverse(o=>o.geometry?.dispose())
     a.shade.removeFromParent()
@@ -101,6 +105,21 @@ export function view(canvas){
   }
   return area
  }
+ function syncFestival(ny){
+  if(!area||area.indoors)return
+  const e=eventOn(ny?.cityDay??1)
+  const current=e?.district===area.id?e:null
+  if(area.festival?.base.userData.event===current?.key)return
+  if(area.festival)release(area.festival.base)
+  area.festival=current?decorateStreet(area,current):null
+ }
+ function festivalSign(){
+  if(!area?.festival)return null
+  const {x,z}=area.festival.base.position
+  const center=screen(x,4.49,z+.22)
+  const edge=screen(x+2.74,4.49,z+.22)
+  return {x:center.x,y:center.y+18,half:Math.abs(edge.x-center.x),clearance:Math.abs(edge.y-center.y)+25+height/span*.53}
+ }
  function actorFor(id){
   if(npcs[id])return npcs[id]
   const a=npcs[id]=makeActor(id)
@@ -115,7 +134,7 @@ export function view(canvas){
  }
  function placePerson(p,park){
   const a=actorFor(p.id)
-  a.walking=p.moving
+  a.walking=p.moving;a.family=p.family
   a.root.visible=a.shade.visible=true
   a.root.position.set(p.x,park?.115:.034,p.z)
   a.shade.position.set(p.x,park?.13:.047,p.z)
@@ -177,10 +196,10 @@ export function view(canvas){
    const offset=t+i++*.4
    const dx=player.root.position.x-a.root.position.x,dz=player.root.position.z-a.root.position.z
    const close=Math.hypot(dx,dz)<(id==='cat'?1.38:1.95)
-   const face=a.walking?a.baseAngle:celebrate?cam.yaw:close?Math.atan2(dx,dz):a.baseAngle+Math.sin(offset*.75)*.1
+   const face=a.walking||a.family!=null?a.baseAngle:celebrate?cam.yaw:close?Math.atan2(dx,dz):a.baseAngle+Math.sin(offset*.75)*.1
    const delta=face-a.root.rotation.y
    a.root.rotation.y+=Math.atan2(Math.sin(delta),Math.cos(delta))*.13
-   const phase=(offset%11.5)/1.45
+   const phase=a.family==null?(offset%11.5)/1.45:((t+a.family*3.9)%7.8)/1.6
    if(a.walking){a.update(offset,1,null,0);continue}
    a.update(offset,0,celebrate?'dance':close&&id==='cat'?'pet':phase<1?'wave':null,celebrate||id==='cat'?(t%1.6)/1.6:phase)
   }
@@ -188,11 +207,12 @@ export function view(canvas){
    flags.mural=s.ny.mural
    flags.splash=flags.splash||s.ny.here==='brooklyn'&&s.season===1
    area.update(t,night,flags)
+   area.festival?.update(t)
   }else roof(t,s.season,night,celebrate)
   city(t,night,dusk,s.season,s.rain,area?null:train,s.ny?.here==='island')
   effects(t,s,night,celebrate,cam.x,area?.indoors)
   renderer.render(scene,camera)
  }
  const portrait=portraitStudio(renderer)
- return {locate,placePerson,hidePerson,travel,flags,scene,camera,renderer,cam,render,portrait,player,npcs,crops,screen,ground,get scale(){return height/span}}
+ return {locate,syncFestival,festivalSign,placePerson,hidePerson,travel,flags,scene,camera,renderer,cam,render,portrait,player,npcs,crops,screen,ground,get scale(){return height/span}}
 }

@@ -22,6 +22,11 @@ body {
 h1 { font-size:38px; color:#3d3229; letter-spacing:-1px; line-height:1.05; }
 h1 span { color:#5c8a6f; }
 .subtitle { color:#8a7361; margin-top:6px; font-size:14px; }
+.offline-status { max-width:360px; margin:12px auto 0; padding:9px 12px; border-radius:10px; background:#fff8e9; color:#845332; font-size:12px; line-height:1.45; }
+.offline-status[data-ready="true"] { background:#e1f2df; color:#20553d; }
+.offline-care { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:5px 9px; margin:7px auto 0; color:#78664e; font-size:11px; line-height:1.4; }
+.offline-care button { border:1px solid #5c8a6f; border-radius:9px; padding:6px 9px; background:#fffdf5; color:#245944; font:inherit; font-size:12px; font-weight:700; cursor:pointer; }
+.offline-care button[hidden] { display:none; }
 .slot-list { display:flex; flex-direction:column; gap:12px; }
 .slot-card {
   background:#fffdf8; border:2px solid #e0cdb4; border-radius:16px;

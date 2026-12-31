@@ -5,6 +5,7 @@ import {
   newCity, checkCity, ensureCity, citySeason, trip, arrive, collect, stamp, buy, fileStory
 } from '../src/atlas.js'
 import {fresh,valid,tick,tend,rest,deliver,broadcast,goal} from '../src/story.js'
+import {visits} from '../src/visits.js'
 import {routeMap} from '../src/routeMap.js'
 
 const ids=['island','manhattan','park','times','brooklyn','queens','bronx','staten','roof']
@@ -316,6 +317,8 @@ test('the passport rejects field recordings attributed to places the player neve
 test('every listed place interaction and resident stamp survives serialization and rejects duplicates',()=>{
   const c=newCity()
   for(const id of ids) arrive(c,id,'walk')
+  for(const id of Object.keys(visits))noChange(c,()=>stamp(c,'guest-'+id))
+  c.visits=Object.fromEntries(Object.entries(visits).map(([id,v])=>[id,{nights:0,choice:v.choices.findIndex(a=>a.stay)}]))
   const known=[...Object.keys(labels),...Object.keys(localNames)]
   for(const id of known) {
     assert.equal(stamp(c,id),true,id)

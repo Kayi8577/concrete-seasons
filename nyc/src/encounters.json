@@ -1,0 +1,355 @@
+{
+  "island": {
+    "title": ["兩雙筷子", "Two Pairs of Chopsticks"],
+    "lead": "rivendor",
+    "other": "jun",
+    "intro": [
+      ["rivendor", "happy", "你上次翻的《東河的橋》，我還替你留著。", "I saved Bridges of the East River for you. The one you were leafing through."],
+      ["rivendor", "surprised", "最後一章夾了張打孔的纜車票。你看背面。", "There's a punched tram ticket in the last chapter. Look on the back."],
+      ["rivendor", "calm", "「剛搬來嗎？中午一起吃飯吧。我在河邊的紅椅子。阿珍」", "“New here? Come have lunch with me at noon. Red bench by the river. Jun.”"],
+      ["rivendor", "shy", "我搬來島上那年，就讀過這張字條了。", "I read this very note the year I moved to the island."]
+    ],
+    "meeting": [
+      ["jun", "surprised", "原來妳看過！那年夏天我天天帶兩雙筷子。", "You saw it? I packed two pairs of chopsticks every day that summer."],
+      ["rivendor", "shy", "我繞了三圈。看到妳真的坐在那裡，反而不敢過去。", "I walked past three times. When I saw you actually sitting there, I lost my nerve."],
+      ["jun", "happy", "後來還不是天天一起吃。連房租都一起繳了。", "And now we share every dinner. Even the rent."],
+      ["rivendor", "worried", "那張椅子都漆成綠的了。剛搬來的人，怎麼找得到我們？", "They painted that bench green. How's anyone new going to find us?"]
+    ],
+    "choices": [
+      {
+        "answer": ["在車票背面添一行字", "Add a line to the ticket"],
+        "response": [
+          ["jun", "happy", "我寫「綠椅子」。露絲，剩下的妳寫。", "I'll put “green bench.” Ruth, you write the rest."],
+          ["rivendor", "shy", "「害羞的話，帶這本書來。我們會先打招呼。」", "“If you're shy, bring this book. We'll say hello first.”"]
+        ],
+        "ending": [
+          ["rivendor", "happy", "早上來換書的那個男孩，站在門口翻了好久。", "The boy who came in to trade books this morning stood in the doorway reading for ages."],
+          ["rivendor", "surprised", "走的時候，他把車票露出來一點，還特地指給我看。", "On his way out he let the ticket peek out a little. Made sure I saw it, too."],
+          ["rivendor", "calm", "我答應要先開口的。剛才對著錄音機練了五遍。", "I promised I'd say hello first. I've practiced into the tape deck five times."]
+        ],
+        "after": ["聽見翻書聲，偶爾還是會想起我那五聲「你好」。", "Sometimes a page turning reminds me of those five hellos."]
+      },
+      {
+        "answer": ["一起上東河電台邀大家來", "Invite the island on East River Radio"],
+        "response": [
+          ["rivendor", "worried", "等一下，收音機先關小聲。我聽見自己的聲音會笑。", "Turn the radio down first. I laugh when I hear myself."],
+          ["jun", "happy", "妳笑也沒關係。我來說椅子換了什麼顏色。", "Go ahead and laugh. I'll tell them what color the bench is."]
+        ],
+        "ending": [
+          ["rivendor", "shy", "昨晚播到一半，我真的笑了。阿珍笑得比我還大聲。", "I did laugh halfway through last night's broadcast. Jun laughed even louder."],
+          ["rivendor", "surprised", "今早書店一開門，就有人送來兩張摺凳。", "Someone brought us two folding stools the minute I opened the bookstore."],
+          ["rivendor", "happy", "他說，聽起來那張椅子肯定坐不下。", "He said it sounded like one bench wouldn't be enough."]
+        ],
+        "after": ["門邊那兩張摺凳，午休時借走就好。記得帶筷子。", "Borrow those folding stools by the door for lunch. Bring chopsticks."]
+      }
+    ]
+  },
+  "manhattan": {
+    "title": ["輪到我挑花", "A Flower for Ellie"],
+    "lead": "mhkeeper",
+    "other": "mhvendor",
+    "intro": [
+      ["mhkeeper", "calm", "每天九點來挑花的夜班護士，明天就轉白班了。", "The night nurse who stops in at nine goes on days tomorrow."],
+      ["mhkeeper", "happy", "她臨走前說，這次換她送我一朵。問我喜歡什麼。", "On her way out she said it was her turn to give me a flower. Asked me my favorite."],
+      ["mhkeeper", "shy", "我把整張價目表背給她聽了。連稅都算進去。", "I recited my whole price list. Including tax."]
+    ],
+    "meeting": [
+      ["mhvendor", "happy", "艾莉，妳剛才在鋼琴上彈的那三個音，包花時也常哼。", "Ellie, those three notes you just played on the piano. You hum them when you wrap flowers."],
+      ["mhkeeper", "shy", "我媽剪小蒼蘭時都這樣哼。第三個音一落，喀嚓。", "Mom used to hum that when she cut freesias. On the third note, snip."],
+      ["mhvendor", "surprised", "難怪妳每次經過第三大道那個花攤，都會慢下來。", "So that's why you slow down at that flower stand on Third Avenue."],
+      ["mhkeeper", "worried", "好久沒人問我喜歡什麼了。我想好好回答她。", "It's been so long since anyone asked what I like. I want to give her a real answer."]
+    ],
+    "choices": [
+      {
+        "answer": ["跟她說，想要一枝小蒼蘭", "Ask her for a stem of freesia"],
+        "response": [
+          ["mhkeeper", "shy", "白的。下面兩朵剛開，上面還是小骨朵。", "A white one. Two flowers open at the bottom, little buds up top."],
+          ["mhvendor", "happy", "妳看，連要開幾朵都知道。快回她電話。", "You even know how many blooms. Call her back."]
+        ],
+        "ending": [
+          ["mhkeeper", "surprised", "早上她託人送來了。下面兩朵，剛剛好。", "She sent it over this morning. Two blooms at the bottom, just right."],
+          ["mhkeeper", "happy", "我拿了個牛奶瓶，擺在櫃檯裡面，只有我看得到的地方。", "I put it in a milk bottle on my side of the counter, where only I can see it."],
+          ["mhkeeper", "shy", "還差點在瓶子上貼了價錢。", "I nearly put a price sticker on the bottle."]
+        ],
+        "after": ["我每天一開店就先換那瓶水，再去算昨天的帳。", "First thing every morning I change the water in my bottle. Then I do the books."]
+      },
+      {
+        "answer": ["把曲子彈給她聽，讓她挑", "Play her the tune and let her pick"],
+        "response": [
+          ["mhvendor", "happy", "我舉著電話，妳兩隻手都可以彈了。", "I'll hold the phone. Now you can play with both hands."],
+          ["mhkeeper", "happy", "那第三個音，妳幫我拿剪刀喀嚓一下。", "On the third note, give those scissors a snip for me."]
+        ],
+        "ending": [
+          ["mhkeeper", "surprised", "她送了三朵金魚草。一朵比一朵高，照著音排的。", "She sent three snapdragons. Each one a little taller, just like the notes."],
+          ["mhkeeper", "happy", "隔壁小女孩一看就懂，伸手在櫃檯上彈了一遍。", "The little girl next door got it right away. Played them on the counter."],
+          ["mhkeeper", "shy", "我替她剪了最後那一下。", "I did the snip at the end for her."]
+        ],
+        "after": ["今天想聽哪首？你哼慢一點，我用花排給你看。", "What shall we play today? Hum it slowly and I'll arrange it in flowers."]
+      }
+    ]
+  },
+  "park": {
+    "title": ["風在幾點唱歌", "When the Wind Sings"],
+    "lead": "cpseller",
+    "other": "cpchef",
+    "intro": [
+      ["cpseller", "happy", "昨天起了西風，我帶這隻紙燕子去大草坪試飛。", "Yesterday's west wind was perfect for testing this paper swallow on the Great Lawn."],
+      ["cpseller", "worried", "尾巴上那支竹哨，連湖邊茶亭都聽得見。悠說有人把茶灑了。", "That bamboo whistle on its tail carries all the way to the tea pavilion. Yu said someone spilled their tea."],
+      ["cpseller", "sad", "可有個孩子說，低頭綁鞋帶時，還能聽見燕子在飛。", "But one kid could still hear it flying when he bent down to tie his shoe."]
+    ],
+    "meeting": [
+      ["cpchef", "shy", "茶是我灑的。我以為水壺又燒開了。", "It was my tea. I thought the kettle was boiling over again."],
+      ["cpseller", "surprised", "難怪你跑那麼快。那我還是把哨子拆了吧。", "No wonder you ran. I guess I'll take the whistle off."],
+      ["cpchef", "worried", "等等。那孩子今天在柳樹下坐了兩個鐘頭，等你的燕子。", "Wait. That kid sat under the willow for two hours today, waiting for your swallow."],
+      ["cpseller", "calm", "我想讓他聽得到，也想讓你坐下來好好喝杯茶。", "I want him to hear it. I want you to get to sit down with your tea, too."]
+    ],
+    "choices": [
+      {
+        "answer": ["約好每天十點吹一回", "Give the whistle a ten o'clock solo"],
+        "response": [
+          ["cpchef", "happy", "十點好。我會先把水壺拿下來。", "Ten's good. I'll take the kettle off first."],
+          ["cpseller", "happy", "我在畫架上寫好時間，明早搬到草坪邊。", "I'll put the time on the easel and set it by the lawn in the morning."]
+        ],
+        "ending": [
+          ["cpseller", "surprised", "今早孩子們來借燕子，還帶了一個小鬧鐘。", "The kids came to borrow the swallow this morning. They brought a little alarm clock."],
+          ["cpseller", "happy", "他們排了班。一個放線，一個看鐘，最小的負責喊「風來了」。", "They've got jobs. One flies, one watches the clock. The littlest gets to yell “Wind!”"]
+        ],
+        "after": ["十點那一聲過後，湖上就只剩划槳聲。悠最喜歡那一刻。", "After the ten o'clock whistle, all you hear is oars on the lake. That's Yu's favorite part."]
+      },
+      {
+        "answer": ["讓線軸在手裡輕輕響", "Make the reel sing softly in his hands"],
+        "response": [
+          ["cpseller", "surprised", "拿張硬紙片碰著線軸，放得越快，聲音越密。", "A bit of card against the reel. The faster you let go, the faster it ticks."],
+          ["cpchef", "happy", "這盒茶喝完了。盒蓋剪給你。", "We're out of this tea. Here, take the lid off the box."]
+        ],
+        "ending": [
+          ["cpseller", "happy", "那孩子今早來試線軸，把耳朵貼得好近。", "The boy came to try the reel this morning. Put his ear right up to it."],
+          ["cpseller", "surprised", "他說手心裡有一隻很小很小的啄木鳥。", "He said there was a very tiny woodpecker in his palm."],
+          ["cpseller", "calm", "我們在店裡放了一早上的風箏，一扇窗也沒開。", "We spent the morning flying kites in the shop. Didn't open a single window."]
+        ],
+        "after": ["線軸裡那隻啄木鳥，沒風的日子也肯唱。", "That woodpecker in the reel will sing even on a still day."]
+      }
+    ]
+  },
+  "times": {
+    "title": ["面具裡的名字", "The Name Inside"],
+    "lead": "tsseller",
+    "other": "tschef",
+    "intro": [
+      ["tsseller", "calm", "每張面具裡面，我都會寫上演員的名字。", "I write the performer's name inside every mask."],
+      ["tsseller", "shy", "朱恩約我今晚十一點去爵士廳唱一首。輪到寫自己，筆就停了。", "Jules asked me to sing at the jazz club at eleven tonight. I got to my own name and the pen stopped."],
+      ["tsseller", "worried", "上次在百老匯試唱，才聽見他們喊「芙蘿」，我就開始打嗝。", "Last time I auditioned on Broadway, they called “Flo” and I got the hiccups."]
+    ],
+    "meeting": [
+      ["tschef", "calm", "這張伴奏唱片，第一圈有八拍空白。妳可以慢慢來。", "There's an eight-count of silence on this backing track. Take your time."],
+      ["tsseller", "worried", "你能不能別報我的名字？", "Could you leave my name out of the introduction?"],
+      ["tschef", "happy", "行。要我介紹這張金面具嗎？", "Sure. Shall I introduce the gold mask?"],
+      ["tsseller", "sad", "可我練了那麼久，又好想有人知道是我。", "But I've practiced for so long. I really want someone to know it's me."]
+    ],
+    "choices": [
+      {
+        "answer": ["唱完再自己報名字", "Say your own name after the song"],
+        "response": [
+          ["tsseller", "shy", "唱完就好辦了。到時候我已經知道他們喜不喜歡了。", "Afterward I can do it. By then I'll know if they liked it."],
+          ["tschef", "happy", "最後那盞燈我替妳留著。", "I'll leave that last light on for you."]
+        ],
+        "ending": [
+          ["tsseller", "surprised", "昨晚唱完，大家一直拍手。我拿下面具，說了三次「我是芙蘿」。", "They kept clapping last night. I took off the mask and said “I'm Flo” three times."],
+          ["tsseller", "happy", "第三次終於有人聽見了。他喊「芙蘿，再來一首！」", "Someone finally heard the third time. He yelled, “One more, Flo!”"],
+          ["tsseller", "shy", "這回是唱完第二首才打嗝。", "The hiccups held off till after the second song."]
+        ],
+        "after": ["這張金面具我想自己留著。裡頭簽了三次名。", "I'm keeping the gold mask. I signed it three times inside."]
+      },
+      {
+        "answer": ["把名字唱進開頭那八拍", "Sing your name in those first eight beats"],
+        "response": [
+          ["tschef", "happy", "我唱「誰來了」，妳接下去。先對著鏡子試一次？", "I'll sing “Who's here?” You take it from there. Try it in the mirror?"],
+          ["tsseller", "happy", "「芙——蘿！」咦，拉長音就不怕了。", "“Flo-o-o!” Oh. I'm fine if I hold the note."]
+        ],
+        "ending": [
+          ["tsseller", "happy", "昨晚朱恩一開口，我就接上了。八拍唱得滿滿的。", "Jules started and I came right in. Filled every one of those eight beats."],
+          ["tsseller", "surprised", "今天門鈴一響，外頭有人唱「誰來了」。我差點把金粉吹掉。", "Today the shop bell rang and someone outside sang “Who's here?” I nearly blew the gold dust away."],
+          ["tsseller", "shy", "我還戴著工作圍裙，就跟他唱完了。", "We finished the song right there. I still had my apron on."]
+        ],
+        "after": ["下次來敲門，記得唱第一句。第二句永遠是我的。", "Sing the first line next time you knock. The second one's always mine."]
+      }
+    ]
+  },
+  "brooklyn": {
+    "title": ["《空房間》的鼓手", "The Drummer in the Empty Room"],
+    "lead": "bkbaker",
+    "other": "bkhost",
+    "intro": [
+      ["bkbaker", "happy", "露比把威廉斯堡這間老紡織廠的聲音錄進歌裡了。你聽，這是樓下的機器。", "Ruby put our old Williamsburg mill in a song. Hear that? The machines downstairs."],
+      ["bkbaker", "surprised", "後面那幾下，啪、啪、啪，是我天還沒亮就在摔麵糰。", "Then that slap, slap, slap. That's me working dough before sunrise."],
+      ["bkbaker", "sad", "她把這段取名叫《空房間》。原來她一直不知道我在。", "She called that part “Empty Room.” All that time, she didn't know I was there."]
+    ],
+    "meeting": [
+      ["bkhost", "surprised", "那是你？我每天收工前都往牆上敲兩下，想聽它回我。", "That was you? I'd knock twice on the wall at the end of every session, hoping it'd answer."],
+      ["bkbaker", "shy", "那兩下是妳？我還跟房東抱怨暖氣管太吵。", "I thought it was the radiator. I even complained to the landlord."],
+      ["bkhost", "worried", "唱片明天要送去河邊市集。你想把這段拿掉嗎？", "The record's due at the waterfront market tomorrow. Want me to take that part out?"],
+      ["bkbaker", "shy", "我想跟妳合奏一次。可是妳睡覺的時候，我正好要起床。", "I'd like to play with you just once. But you go to bed right when I get up."]
+    ],
+    "choices": [
+      {
+        "answer": ["留八拍，讓米洛隔著牆接奏", "Leave eight beats for Milo through the wall"],
+        "response": [
+          ["bkhost", "happy", "明早五點，我敲兩下。這次知道是誰了吧？", "Five tomorrow morning. Two knocks. You'll know who it is this time?"],
+          ["bkbaker", "happy", "知道。還有，別急著關錄音機。", "I will. And leave the tape running a little longer."]
+        ],
+        "ending": [
+          ["bkbaker", "happy", "今天五點整，牆響了兩下。我拿兩團麵，一手一個。", "At five on the dot the wall knocked twice. I had dough in both hands."],
+          ["bkbaker", "surprised", "最後一下沒接住。露比在隔壁笑到喘，那段也錄進去了。", "Missed the last catch. Ruby was wheezing with laughter next door. That's on the tape too."],
+          ["bkbaker", "shy", "這張新封套上寫著「鼓手，米洛」。", "Look at the new sleeve. “Milo on drums.”"]
+        ],
+        "after": ["暖氣真的響時，我還是會回它兩拍。怕露比在等。", "Even when it really is the radiator, I knock twice back. In case Ruby's waiting."]
+      },
+      {
+        "answer": ["今晚把唱盤搬到揉麵桌旁", "Bring the turntable to the workbench tonight"],
+        "response": [
+          ["bkbaker", "surprised", "現在？那我把明早的橄欖麵包提早開工。", "Now? I'll get a head start on tomorrow's olive bread."],
+          ["bkhost", "happy", "我拿唱盤。你教我怎麼摔，別讓麵粉跑進唱針。", "I'll get the turntable. Show me how to slap the dough without flouring the needle."]
+        ],
+        "ending": [
+          ["bkbaker", "happy", "昨晚我倆一人揉一半。唱片轉完一面，麵糰也剛好揉完。", "We each worked half the dough last night. Finished just as the record reached the end of side one."],
+          ["bkbaker", "shy", "你看這條麵包，左邊的辮子鬆鬆的。露比第一次編。", "See the loose braid on the left of this loaf? Ruby's first try."],
+          ["bkbaker", "calm", "我把它留著。等她睡醒，一起撕開吃。", "I'm saving it. When she wakes up we'll tear it in two."]
+        ],
+        "after": ["我們有張只在揉麵時放的唱片。翻面的人負責洗手。", "There's a record we only play when we knead. Whoever flips it has to wash up first."]
+      }
+    ]
+  },
+  "queens": {
+    "title": ["第二剪之後", "After the Second Snip"],
+    "lead": "qnkeeper",
+    "other": "qnvendor",
+    "intro": [
+      ["qnkeeper", "calm", "記得我小時候做的那盞歪梨燈嗎？每年都掛在家裡那盆蘭花旁。", "Remember the crooked pear lantern I made as a boy? Every year it hangs beside our orchid."],
+      ["qnkeeper", "worried", "明天法拉盛的孩子要來看我做的第一盞燈。我一拿下來，紙就裂了。", "Some kids from Flushing are coming tomorrow to see my first lantern. The paper split when I took it down."],
+      ["qnkeeper", "sad", "我媽的指印還在上頭。黃黃的一點，沾了漿糊的。", "Mom's fingerprint is still there. A little yellow mark from the paste."]
+    ],
+    "meeting": [
+      ["qnvendor", "calm", "明叔，我泡了三回茶了。你怎麼每剪兩刀就停下來？", "Ming, I'm on my third pot of tea. Why do you stop every two snips?"],
+      ["qnkeeper", "shy", "小時候我剪兩刀，我媽就幫我把紙轉一下。", "When I was little, I'd cut twice and Mom would turn the paper for me."],
+      ["qnkeeper", "sad", "過了這麼多年，手還在等她。", "All these years later, my hands still wait for her."],
+      ["qnvendor", "calm", "茶涼了再泡就好。把紙往我這邊挪一點。", "The tea can go cold. Slide the paper this way."]
+    ],
+    "choices": [
+      {
+        "answer": ["兩人剪一片葉子，補在裂口上", "Cut a leaf together to mend the tear"],
+        "response": [
+          ["qnkeeper", "worried", "葉尖得往左偏一點，才不會蓋到那個指印。", "The tip needs to bend left a little, so it won't cover the print."],
+          ["qnvendor", "happy", "好。喀嚓、喀嚓。換我轉了。", "All right. Snip, snip. Now I turn the paper."]
+        ],
+        "ending": [
+          ["qnkeeper", "happy", "燈一亮，昨晚補的那片葉子，連葉脈都看得清清楚楚。", "When I lit the lantern, you could see every vein in the leaf we patched it with last night."],
+          ["qnkeeper", "surprised", "有個孩子數出兩個指印。一個是我媽的，一個是秀蓮的。", "One child counted two fingerprints. Mom's and Xiulian's."],
+          ["qnkeeper", "shy", "我也沾了點漿糊，在旁邊按了一下。", "I dabbed a little paste on my thumb and pressed it beside theirs."]
+        ],
+        "after": ["孩子們現在叫它三個人做的梨。仔細一想，還真是。", "The kids call it the three-person pear now. Come to think of it, they're right."]
+      },
+      {
+        "answer": ["照著老梨燈，再做一顆小梨", "Make a little pear from the old pattern"],
+        "response": [
+          ["qnvendor", "happy", "大的留在蘭花旁休息。小的要不要也做歪一點？", "The big one can rest by the orchid. Should we give the little one a tilt too?"],
+          ["qnkeeper", "happy", "不用特地歪。我剪出來自然就歪了。", "No need to try. It'll come out crooked if I'm cutting."]
+        ],
+        "ending": [
+          ["qnkeeper", "happy", "我帶了老燈的照片來。孩子們把小梨拿去跟照片比，說像極了。", "I brought a photo of the old lantern. The kids held the little pear up to it. A perfect match, they said."],
+          ["qnkeeper", "surprised", "剛教他們剪紙，才剪兩刀，旁邊一隻小手就伸過來幫我轉。", "I started showing them how to cut. Two snips in, a little hand reached over to turn the paper."],
+          ["qnkeeper", "shy", "這次我沒等多久。", "I didn't have to wait long this time."]
+        ],
+        "after": ["每個來學做燈的孩子，都要先學怎麼替別人轉紙。", "Every kid I teach starts by learning to turn the paper for somebody else."]
+      }
+    ]
+  },
+  "bronx": {
+    "title": ["輪到九號", "Number Nine Is Up"],
+    "lead": "bxkeeper",
+    "other": "bxvendor",
+    "intro": [
+      ["bxkeeper", "happy", "還記得剛升上先發的九號嗎？他來挑球棒，還借走了我以前的進場曲。", "Remember number nine, the new starter? He came in for a bat and borrowed my old walk-up song."],
+      ["bxkeeper", "shy", "嗯，上一個穿九號的是我。", "Yeah. I wore nine before him."],
+      ["bxkeeper", "sad", "剛才店裡一播前奏，我順手就把架上的球衣往身上套。", "The intro came on in the shop just now. I pulled a jersey off the rack and had it halfway on."]
+    ],
+    "meeting": [
+      ["bxvendor", "worried", "安德烈，要不我替那孩子換首歌？明早球場試音，還來得及。", "Andre, should I pick the kid another song? Sound check at the field is tomorrow morning. There's time."],
+      ["bxkeeper", "calm", "讓他用吧。開頭那三下康加鼓，從前都是我爸領著看台上的人一起敲的。", "Let him have it. Dad used to get everyone in the bleachers tapping along to those first three conga hits."],
+      ["bxvendor", "calm", "那明天你想坐哪裡？", "Where do you want to sit tomorrow?"],
+      ["bxkeeper", "shy", "我想念的是散場時，有人拍一下我的背，說「明天見」。", "What I miss is that pat on the back after a game. Someone saying “See you tomorrow.”"]
+    ],
+    "choices": [
+      {
+        "answer": ["坐上看台，接手爸爸的三拍", "Lead your dad's three beats in the stands"],
+        "response": [
+          ["bxkeeper", "shy", "我爸都坐第三排。那裡的鋁板特別響。", "Dad always sat in row three. The aluminum's extra loud there."],
+          ["bxvendor", "happy", "我坐你旁邊。來，先敲給我聽。", "I'll sit beside you. Go on, show me the beat."]
+        ],
+        "ending": [
+          ["bxkeeper", "surprised", "早上試音，我才敲一下，第三排就有人接了後面兩下。", "At sound check this morning I tapped once. Someone in row three finished the other two beats."],
+          ["bxkeeper", "happy", "以前賣花生的太太。她還記得我爸每次都買兩包。", "The woman who used to sell peanuts. She remembered Dad always bought two bags."],
+          ["bxkeeper", "shy", "她叫我明天早點來，替她佔個位子。", "She asked me to come early tomorrow and save her a seat."]
+        ],
+        "after": ["第三排靠走道那兩個位子有人了。你要來，我再挪一個。", "Those two aisle seats in row three are taken. I'll scoot over if you're coming."]
+      },
+      {
+        "answer": ["替新九號錄一段進場介紹", "Record an introduction for the new nine"],
+        "response": [
+          ["bxvendor", "happy", "我把擴音箱接上了。來，試著喊他的名字。", "The amp's hooked up. Try calling his name."],
+          ["bxkeeper", "worried", "等一下。他姓氏的重音在最後，我想先跟他確認。", "Hold on. I think the stress goes at the end of his last name. Let me check with him."]
+        ],
+        "ending": [
+          ["bxkeeper", "happy", "今早球場播了那段錄音。他媽媽跑來店裡，說終於有人把姓唸對了。", "They played it at the field this morning. His mom came by to say someone finally got their name right."],
+          ["bxkeeper", "surprised", "她把整隊的名單攤在櫃檯上，叫我明天接著錄。", "She spread the whole roster across my counter and asked me to record the rest tomorrow."],
+          ["bxkeeper", "shy", "我把替補也抄上去了。", "I copied down the bench players too."]
+        ],
+        "after": ["你聽，這段前奏夠長。連最長的名字，我都能慢慢唸完。", "Hear how long this intro is? Even the longest name gets all the time it needs."]
+      }
+    ]
+  },
+  "staten": {
+    "title": ["留一個給白廳街", "One for Whitehall Street"],
+    "lead": "sibaker",
+    "other": "sihost",
+    "intro": [
+      ["sibaker", "calm", "姊姊以前每天九點從白廳街搭渡輪過來。", "My sister used to take the nine o'clock ferry over from Whitehall every day."],
+      ["sibaker", "happy", "一聽到汽笛，我就替她留一個海鹽奶油捲。", "Soon as I heard the horn, I'd save her a sea salt roll."],
+      ["sibaker", "sad", "她昨天搬去亞利桑那了。今天我還是多裝了一袋。", "She moved to Arizona yesterday. Today I still bagged an extra roll."],
+      ["sibaker", "shy", "剛才她打來，我問她那邊的船幾點到。她笑了好久。", "When she called, I asked what time the ferry got in over there. She laughed for ages."]
+    ],
+    "meeting": [
+      ["sihost", "calm", "奧利，你看。這艘模型的窗戶，第三扇有個小刮痕。", "Ollie, look. See the little scratch on the third window of this model?"],
+      ["sibaker", "surprised", "姊姊每次都坐那裡。妳連刮痕都記得？", "That's where my sister always sat. You even remembered the scratch?"],
+      ["sihost", "happy", "當然。船艙裡還放得下一個小錄音盒。你想讓她帶走哪段聲音？", "Of course. There's room for a tiny recorder in the cabin too. What sound would you send her?"],
+      ["sibaker", "sad", "她說最想念的，是下船到推開店門之間的那幾分鐘。", "She said she misses those few minutes between stepping off the ferry and opening the bakery door."]
+    ],
+    "choices": [
+      {
+        "answer": ["明早走一次她的路，錄下沿途聲音", "Record her walk from the ferry tomorrow"],
+        "response": [
+          ["sihost", "happy", "我帶錄音機去聖喬治碼頭。她走左邊的樓梯吧？", "I'll take the recorder to St. George. She took the stairs on the left, right?"],
+          ["sibaker", "happy", "對。倒數第二階要跳過去。她從小就這樣。", "Right. Skip the second-to-last step. She's done that since we were kids."]
+        ],
+        "ending": [
+          ["sibaker", "happy", "艾達把錄音送來了。汽笛、腳步、門上的小鈴，一路都在。", "Ada brought the recording. The horn, the footsteps, the little bell over the door. The whole walk."],
+          ["sibaker", "surprised", "樓梯那裡空了一拍。我一聽，腳也跟著抬起來了。", "There's a beat missing on the stairs. My foot lifted all by itself."],
+          ["sibaker", "shy", "小船我包好了。姊姊最愛的靠窗座位，我塞了張小紙條。", "I've wrapped the boat. Tucked a note into her favorite window seat."]
+        ],
+        "after": ["每次聽到門鈴，我就想，姊姊那邊也能讓它響了。", "Every time the doorbell rings, I think how my sister can ring it from there now."]
+      },
+      {
+        "answer": ["請她親口帶我們走一趟", "Ask her to talk you through the walk"],
+        "response": [
+          ["sibaker", "happy", "現在打給她，請她從下船那一步開始說。", "I'll call her now. Ask her to start with the first step off the boat."],
+          ["sihost", "happy", "我來學汽笛。先說好，不准笑。", "I'll do the horn. Promise you won't laugh."]
+        ],
+        "ending": [
+          ["sibaker", "surprised", "姊姊說，她每天都會在轉角停下來，看我在櫥窗裡撒鹽。", "My sister said she used to stop at the corner every morning to watch me sprinkle salt in the window."],
+          ["sibaker", "shy", "我一直以為她嫌我動作慢。她說，那是她一天裡最喜歡的半分鐘。", "I always thought she was waiting for me to hurry up. She said those were her favorite thirty seconds of the day."],
+          ["sibaker", "happy", "她叫我把小船留在店裡。按一下，就輪到她帶我回家。", "She told me to keep the boat here. One push and it's her turn to walk me home."]
+        ],
+        "after": ["今天撒鹽慢了一點。想讓那半分鐘再長一點。", "I took my time with the salt today. Wanted those thirty seconds to last a little longer."]
+      }
+    ]
+  }
+}

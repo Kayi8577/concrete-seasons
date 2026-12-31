@@ -176,10 +176,12 @@
       if (session !== job) return;
       const origin = location.protocol === 'file:' ? '*' : location.origin;
       frame.contentWindow.postMessage({type:'harbor', data, backup, playing, linked:!!farm,
-        season:farm?.time.seasonIndex, harvest:!!farm?.flags?.firstHarvest, quiet:farm?.settings?.sound === false},
+        season:farm?.time.seasonIndex,
+        farmDay:farm && ((farm.time.year-1)*120+farm.time.seasonIndex*30+farm.time.day),
+        harvest:!!farm?.flags?.firstHarvest, quiet:farm?.settings?.sound === false},
         origin, [port2]);
     }, {once:true});
-    frame.src = 'nyc/index.html?v=44#harbor';
+    frame.src = 'nyc/index.html?v=62#harbor';
     loading('Crossing the East River…');
     win.showModal();
     CS.audio.pauseForCity();

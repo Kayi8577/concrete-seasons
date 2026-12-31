@@ -1,0 +1,1251 @@
+{
+ "families": {
+  "ricook": {
+   "letters": [
+    {
+     "title": [
+      "耳環的影子",
+      "Earring shadows"
+     ],
+     "text": [
+      "妮可，纜車經過時，兩扇窗的影子掛在我耳邊。借妳當新款！",
+      "Nico, two tram windows cast shadows like earrings on me. A new design for you!"
+     ],
+     "response": [
+      "guest",
+      "happy",
+      "先別動！我去借個太陽，把另一邊也照出來。",
+      "Hold still! Let me borrow a bit of sun for the other ear."
+     ]
+    },
+    {
+     "title": [
+      "馬克的小碟子",
+      "Marc’s little dish"
+     ],
+     "text": [
+      "今天馬克拿小碟子裝零錢。碟底有一顆妳常用的藍珠子。",
+      "Marc kept his change in a dish today. There was one of your blue beads at the bottom."
+     ],
+     "response": [
+      "guest",
+      "shy",
+      "爸還留著呀？我學串珠那天，打翻了整盒。",
+      "Dad kept it? I knocked over a whole box the day I learned to string beads."
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "攤子開張了嗎？",
+      "Open for business?"
+     ],
+     "opening": [
+      "guest",
+      "happy",
+      "聽得見嗎？起風了，攤上三十對耳環都想跟你說話！",
+      "Hear that? The wind picked up and thirty pairs of earrings want to say hello!"
+     ],
+     "choices": [
+      {
+       "answer": [
+        "讓最小的先說。",
+        "Smallest one first."
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "噓……它說，有人把它跟另一半分到兩邊去了。",
+        "Shh… It says somebody put its other half at the far end of the table."
+       ]
+      },
+      {
+       "answer": [
+        "換我晃晃這串鑰匙。",
+        "I’ll jingle my keys back."
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "咦，叮、叮、噹。你是不是還掛著那枚纜車吊飾？",
+        "Wait. Ting, ting, tong. Do you still have that little tram on your key ring?"
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "收攤後想去哪？",
+      "After closing"
+     ],
+     "opening": [
+      "guest",
+      "shy",
+      "今天沒人約我吃飯。你那邊呢，河邊的長椅還空著嗎？",
+      "No dinner plans tonight. Is that bench by the river free on your side?"
+     ],
+     "choices": [
+      {
+       "answer": [
+        "我去替妳占個位子。",
+        "I’ll save you a spot."
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "那我也把攤子旁邊的摺椅打開。隔著河坐一會兒吧！",
+        "I’ll open the folding chair by my stall. Let’s sit across the river from each other!"
+       ]
+      },
+      {
+       "answer": [
+        "要一起聽纜車進站嗎？",
+        "Listen to the tram pull in with me?"
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "好。等你那邊門一開，告訴我車上還剩幾個人。",
+        "Sure. When the doors open, tell me how many people are still aboard."
+       ]
+      }
+     ]
+    }
+   ],
+   "gifts": [
+    [
+     "guest",
+     "happy",
+     "我拿一片換了朵雛菊。剩下的全歸我啦！",
+     "I traded one for a daisy. The rest are all mine!"
+    ],
+    [
+     "guest",
+     "calm",
+     "這張橋的線條真好看。借我描在銀片上好嗎？",
+     "I love the lines of this bridge. May I trace them onto a sheet of silver?"
+    ],
+    [
+     "guest",
+     "shy",
+     "你怎麼知道我拿紙巾包耳環？今晚每一對都有床睡了。",
+     "How did you know I wrap my earrings in tissues? Tonight every pair gets a bed."
+    ]
+   ],
+   "invite": [
+    "guest",
+    "happy",
+    "好呀！過節那天我會回島上。你跟爸記得抬頭看纜車！",
+    "Yes! I’ll come home for the festival. You and Dad better look up at the tram!"
+   ],
+   "welcome": [
+    "guest",
+    "shy",
+    "你邀我的時候，我就把這對耳環收起來，留到今天才戴。",
+    "When you invited me, I put these earrings aside just so I could wear them today."
+   ],
+   "hesitate": [
+    "guest",
+    "shy",
+    "我還捨不得對岸的攤子。再陪我收幾回攤，聽我慢慢說好嗎？",
+    "I’m attached to my stall across the river. Keep me company while I figure things out?"
+   ],
+   "favorite": 2
+  },
+  "mhcook": {
+   "letters": [
+    {
+     "title": [
+      "少一個角",
+      "One corner short"
+     ],
+     "text": [
+      "健伯，我照您教的包餛飩。數來數去，總少一個角。",
+      "Jian, I tried folding wontons your way. I keep coming up one corner short."
+     ],
+     "response": [
+      "guest",
+      "happy",
+      "把手抬起來瞧瞧。那個角十有八九黏在你小指頭上。",
+      "Hold up your hand. I’ll bet that corner’s stuck to your little finger."
+     ]
+    },
+    {
+     "title": [
+      "麵屋的新規矩",
+      "A new house rule"
+     ],
+     "text": [
+      "阿健今天讓第一個進店的人選音樂。您來的話，會放哪一首？",
+      "Ken let the first customer pick the music today. What would you play?"
+     ],
+     "response": [
+      "guest",
+      "calm",
+      "我挑他小時候哼的那首。詞全忘了，調子還在。",
+      "I’d pick the one he hummed as a boy. Forgot the words. Still got the tune."
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "今天教什麼？",
+      "Today’s lesson"
+     ],
+     "opening": [
+      "guest",
+      "surprised",
+      "哎，你怎麼知道我剛下課？學生問我，麵要多長才好。",
+      "How’d you know class just ended? A student asked how long a noodle ought to be."
+     ],
+     "choices": [
+      {
+       "answer": [
+        "您以前怎麼教阿健？",
+        "What did you tell Ken?"
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "擀到他踮著腳也提不起來。那小子立刻搬了張凳子來。",
+        "Long enough he couldn’t lift it on tiptoe. He went straight for a stool."
+       ]
+      },
+      {
+       "answer": [
+        "讓他們自己下鍋試試？",
+        "Let them cook a batch and see?"
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "成。每人一根，等第一個吃完的人替我看鐘。",
+        "All right. One noodle each. First to finish gets to watch the clock for me."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "聽得見鍋聲嗎？",
+      "The kitchen sounds"
+     ],
+     "opening": [
+      "guest",
+      "calm",
+      "你把電話湊近一點。阿健那口鍋，還是每隔三下就響一聲？",
+      "Hold the phone closer. Does Ken’s pot still rattle every third beat?"
+     ],
+     "choices": [
+      {
+       "answer": [
+        "您跟我一起數。",
+        "Let’s count together."
+       ],
+       "response": [
+        "guest",
+        "surprised",
+        "一、二……咦？到第五下才響。這孩子換了鍋蓋啊。",
+        "One, two… Oh! Five beats now. The boy got a new lid."
+       ]
+      },
+      {
+       "answer": [
+        "我替您問問他。",
+        "I’ll ask him for you."
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "甭說是我問的。上次他怕我念，隔天寄了整套鍋子來。",
+        "Don’t tell him I asked. Last time he sent me a whole set of pans to stop my fussing."
+       ]
+      }
+     ]
+    }
+   ],
+   "gifts": [
+    [
+     "guest",
+     "happy",
+     "這餅蘸茶，數到三正好。我給阿健留了兩片，旁人休想碰。",
+     "Dip these in tea for a count of three. I’ve saved two for Ken. Hands off, everyone!"
+    ],
+    [
+     "guest",
+     "surprised",
+     "這個路口我認得！上回阿健繞了三圈，硬說在帶我觀光。",
+     "I know this corner! Ken went around it three times. Said we were sightseeing."
+    ],
+    [
+     "guest",
+     "calm",
+     "放我的老花鏡正合適。這回麵粉沾不上了。",
+     "Just right for my reading glasses. That’ll keep the flour off."
+    ]
+   ],
+   "invite": [
+    "guest",
+    "happy",
+    "這頓我來吃！過節就回紐約，你跟阿健也得坐下來啊。",
+    "Count me in! I’ll be back for the festival. You and Ken sit down with me this time."
+   ],
+   "welcome": [
+    "guest",
+    "surprised",
+    "你約我回來過節，我一說要調課，學生們連車票都替我查了。",
+    "I told the class you’d invited me back. They looked up tickets before I could blink."
+   ],
+   "hesitate": [
+    "guest",
+    "calm",
+    "搬家這事，我還得想想。咱們多聊幾回，讓我把難處說明白。",
+    "I need time to think about moving. Let’s talk again so I can explain what’s hard."
+   ],
+   "favorite": 0
+  },
+  "cpchef": {
+   "letters": [
+    {
+     "title": [
+      "湖邊的空白",
+      "A gap by the lake"
+     ],
+     "text": [
+      "晴人，我試著畫湖邊的樹。那根空枝留給你添一隻鳥。",
+      "Haru, I sketched the trees by the lake. I left one bare branch for you to add a bird."
+     ],
+     "response": [
+      "guest",
+      "shy",
+      "我畫了隻翠鳥。牠站得很靠邊，怕擋住你畫的湖。",
+      "I drew a kingfisher. It’s perched at the tip so it won’t block your lake."
+     ]
+    },
+    {
+     "title": [
+      "今天的水溫",
+      "Water temperature"
+     ],
+     "text": [
+      "悠說今天的湖水有點涼。她把手放進口袋，摸出一支你的鉛筆。",
+      "Yu says the lake is chilly today. She put a hand in her pocket and found your pencil."
+     ],
+     "response": [
+      "guest",
+      "happy",
+      "原來在那裡。難怪我畫海，怎麼都少了一種灰。",
+      "So that’s where it went. No wonder I’ve been a shade of gray short at sea."
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "有鳥經過嗎？",
+      "Any birds passing?"
+     ],
+     "opening": [
+      "guest",
+      "calm",
+      "先別掛。有一隻鷗，從我接起電話就站在這兒。",
+      "Stay on the line. A gull’s been standing here since I picked up."
+     ],
+     "choices": [
+      {
+       "answer": [
+        "要替牠畫張像嗎？",
+        "Will you draw its portrait?"
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "畫好了。現在得等牠換一隻腳站，才畫得完另一頁。",
+        "Already did. I need it to switch legs so I can finish the other page."
+       ]
+      },
+      {
+       "answer": [
+        "我小聲一點。",
+        "I’ll keep my voice down."
+       ],
+       "response": [
+        "guest",
+        "shy",
+        "沒關係。你一開口，牠就把頭歪向電話這邊。",
+        "It’s all right. Whenever you speak, it tilts its head toward the phone."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "借我聽聽海",
+      "Let me hear the sea"
+     ],
+     "opening": [
+      "guest",
+      "shy",
+      "海風太大了。我把電話藏進袖子裡，你聽見什麼？",
+      "It’s windy. I’ve tucked the phone up my sleeve. What can you hear?"
+     ],
+     "choices": [
+      {
+       "answer": [
+        "像鉛筆在紙上跑。",
+        "A pencil racing over paper."
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "被你聽出來了。我剛在袖口畫了一條浪。",
+        "You caught me. I just drew a wave on my cuff."
+       ]
+      },
+      {
+       "answer": [
+        "好像有人在哼歌。",
+        "Someone humming, I think."
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "悠教我的。唱完一遍，潮水剛好漫過第三級臺階。",
+        "Yu taught me that tune. By the last note the water’s reached the third step."
+       ]
+      }
+     ]
+    }
+   ],
+   "gifts": [
+    [
+     "guest",
+     "calm",
+     "吃了一片，手指上還有花香。今天的素描也沾到了一點。",
+     "I had one. There’s a floral scent on my fingers and a little on today’s sketch."
+    ],
+    [
+     "guest",
+     "happy",
+     "每張都有天空。把它們排成一列，我就能畫一隻鳥飛過紐約。",
+     "Sky in every one! Lined up, they’ll let me draw a bird flying all the way across New York."
+    ],
+    [
+     "guest",
+     "shy",
+     "裡面縫了一道邊。我把最短的那支鉛筆藏進去了。",
+     "There’s a seam inside. I’ve slipped my shortest pencil into it."
+    ]
+   ],
+   "invite": [
+    "guest",
+    "happy",
+    "我會回去過節。那天的湖光，想跟你和悠一起看。",
+    "I’ll come back for the festival. I want to see the light on the lake with you and Yu."
+   ],
+   "welcome": [
+    "guest",
+    "calm",
+    "接到你的邀請，我在圖鑑那天的格子裡，畫了三個人的腳印。",
+    "When you invited me, I drew three sets of footprints in today’s box in my field guide."
+   ],
+   "hesitate": [
+    "guest",
+    "shy",
+    "我還拿不定主意。陪我多走幾趟湖邊吧，有些話走著才說得出來。",
+    "I’m undecided. Walk by the lake with me again? Some things are easier to say on foot."
+   ],
+   "favorite": 1
+  },
+  "tshost": {
+   "letters": [
+    {
+     "title": [
+      "散場以後",
+      "After the curtain"
+     ],
+     "text": [
+      "碧雅，散場時有人留在座位上，把最後八小節輕輕唱完了。",
+      "Bea, someone stayed in their seat after the show and sang the last eight bars softly."
+     ],
+     "response": [
+      "guest",
+      "shy",
+      "最後那段是我寫的。有人記得，我可得去後臺躲一下了。",
+      "I wrote that bit. Someone remembers it? I need a minute backstage."
+     ]
+    },
+    {
+     "title": [
+      "薇拉的剪刀",
+      "Vera’s scissors"
+     ],
+     "text": [
+      "我跟薇拉打賭，妳光聽聲音就知道她用的是哪一把剪刀。",
+      "I bet Vera you could name her scissors by sound alone."
+     ],
+     "response": [
+      "guest",
+      "happy",
+      "賭什麼？要是咖啡，先問她今天剪的是不是緞帶。",
+      "What’s at stake? If it’s coffee, find out if she’s cutting ribbon today."
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "巡演車到哪了？",
+      "Where’s the tour bus?"
+     ],
+     "opening": [
+      "guest",
+      "calm",
+      "正過一座橋。等一下，你聽聽輪子壓過接縫的聲音。",
+      "Crossing a bridge. Hang on. Listen to the tires hitting the seams."
+     ],
+     "choices": [
+      {
+       "answer": [
+        "我替妳打拍子。",
+        "I’ll keep time for you."
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "正好四拍！等我敲醒後座的鼓手，這段能拿來開場。",
+        "Four beats exactly! Let me wake the drummer in back. We can open with that."
+       ]
+      },
+      {
+       "answer": [
+        "讓我猜橋有多長。",
+        "Let me guess how long the bridge is."
+       ],
+       "response": [
+        "guest",
+        "shy",
+        "從第一聲到現在，剛好夠我把想家的話吞回去兩次。",
+        "Since the first thump, I’ve had time to swallow the words “I miss home” twice."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "借一分鐘試音",
+      "A one-minute sound check"
+     ],
+     "opening": [
+      "guest",
+      "happy",
+      "一分鐘歸你。這裡有座空劇院，你想把什麼聲音送到最後一排？",
+      "You’ve got a minute in an empty theater. What shall we send to the back row?"
+     ],
+     "choices": [
+      {
+       "answer": [
+        "紐約街頭的叫賣聲。",
+        "A New York street vendor."
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "等我加點回音。好了，樓座也買得到熱騰騰的椒鹽捲餅了。",
+        "A touch of echo… there. Now even the balcony can get hot pretzels."
+       ]
+      },
+      {
+       "answer": [
+        "替我跟薇拉說晚安。",
+        "Say good night to Vera for me."
+       ],
+       "response": [
+        "guest",
+        "shy",
+        "這句我要留一軌給自己。你先說，我接在後面。",
+        "I’d like a track of my own for that. You go first. I’ll come in right after you."
+       ]
+      }
+     ]
+    }
+   ],
+   "gifts": [
+    [
+     "guest",
+     "happy",
+     "咔嚓！這個脆度值得收音。再試一片，保險起見。",
+     "Crunch! That deserves a recording. Better try another, just to be safe."
+    ],
+    [
+     "guest",
+     "calm",
+     "我把街景貼上混音台。第五軌現在叫時報廣場。",
+     "I taped the street scenes to my console. Channel five is Times Square now."
+    ],
+    [
+     "guest",
+     "shy",
+     "每條線都有袋子，只有我的耳機沒有。你怎麼留意到的？",
+     "All my cables have bags. Only my headphones went without. How did you notice?"
+    ]
+   ],
+   "invite": [
+    "guest",
+    "happy",
+    "收到邀請！過節那天我會回來，換你在側門給我暗號。",
+    "Invitation received! I’ll be back for the festival. You give me the cue at the side door."
+   ],
+   "welcome": [
+    "guest",
+    "happy",
+    "你邀我回來這一趟，我故意把耳機留在車上。今天想聽現場。",
+    "You invited me back, so I left my headphones on the bus. I want to hear it all live."
+   ],
+   "hesitate": [
+    "guest",
+    "shy",
+    "巡演還沒走完，我沒法點頭。多打幾通電話吧，換我等你出聲。",
+    "The tour’s still going. I can’t say yes yet. Call me again? I’ll listen for you."
+   ],
+   "favorite": 2
+  },
+  "bkchef": {
+   "letters": [
+    {
+     "title": [
+      "哪一角最香？",
+      "The best corner"
+     ],
+     "text": [
+      "吉諾，露西亞讓我挑一角披薩。我挑了您以前站的那一邊。",
+      "Gino, Lucia let me pick a slice. I took one from your side."
+     ],
+     "response": [
+      "guest",
+      "happy",
+      "識貨！我老把羅勒往那邊撒。我哥到最後都沒發現。",
+      "Good eye! I always put extra basil on that side. My brother never did catch on."
+     ]
+    },
+    {
+     "title": [
+      "那塊地磚",
+      "The loose tile"
+     ],
+     "text": [
+      "店門口那塊地磚，踩下去還會響。聽起來真像有人在敲門。",
+      "That loose tile still clacks outside the shop. It sounds like someone knocking."
+     ],
+     "response": [
+      "guest",
+      "surprised",
+      "還響啊！我哥說修好要兩塊錢，留著倒能省下一個門鈴。",
+      "Still clacking? My brother said it cost two bucks to fix. Saved us buying a doorbell!"
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "佛州今天誰掌廚？",
+      "Who’s cooking in Florida?"
+     ],
+     "opening": [
+      "guest",
+      "surprised",
+      "等會兒，我在追一顆番茄！它從桌上滾到鄰居家啦。",
+      "Hang on, I’m chasing a tomato! It rolled off the table and into the neighbor’s yard."
+     ],
+     "choices": [
+      {
+       "answer": [
+        "順便請鄰居來吃飯？",
+        "Invite the neighbor to dinner?"
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "請了！他帶了四把椅子。看來番茄比我早一步去邀人啦！",
+        "I did! He brought four chairs. Looks like the tomato invited people before I could!"
+       ]
+      },
+      {
+       "answer": [
+        "捉到了要怎麼煮？",
+        "How will you cook it if you catch it?"
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "切兩半，灑點鹽。這麼會跑的番茄，得嚐嚐它自己的味道。",
+        "Halve it. Pinch of salt. A tomato that fast deserves a taste all on its own."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "教我轉個麵團",
+      "Teach me to toss dough"
+     ],
+     "opening": [
+      "guest",
+      "happy",
+      "好，先抬頭看！你家天花板離你有幾個披薩那麼高？",
+      "First, look up! How many pizzas fit between your head and the ceiling?"
+     ],
+     "choices": [
+      {
+       "answer": [
+        "頂多兩個半。",
+        "Two and a half, tops."
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "夠啦。先用手背托著它。別急，讓麵團先認得你。",
+        "Plenty. Rest it on the backs of your hands. Easy now. Let the dough get to know you."
+       ]
+      },
+      {
+       "answer": [
+        "我去外頭練好了。",
+        "I’d better practice outside."
+       ],
+       "response": [
+        "guest",
+        "surprised",
+        "等一下！先看看樹上有幾隻鴿子，別像我當年那樣。",
+        "Wait! Count the pigeons in the tree first. Learn from my mistakes."
+       ]
+      }
+     ]
+    }
+   ],
+   "gifts": [
+    [
+     "guest",
+     "happy",
+     "蜂蜜餅乾！我哥以前偷藏在麵粉罐裡。看，我也有一罐了。",
+     "Honey cookies! My brother used to hide these in the flour tin. Now I’ve got my own stash!"
+    ],
+    [
+     "guest",
+     "surprised",
+     "布魯克林那張，放大給我看看。招牌上那撇鬍子還在嗎？",
+     "Can I get a closer look at Brooklyn? Is the mustache still on our sign?"
+    ],
+    [
+     "guest",
+     "calm",
+     "裝得下我跟我哥那張合照。明天去打牌，我帶他一起去。",
+     "Our photo fits in here. Tomorrow I’ll take my brother along to the card game."
+    ]
+   ],
+   "invite": [
+    "guest",
+    "happy",
+    "好！過節我回布魯克林。訂位簿上替我寫個大大的吉諾！",
+    "Yes! I’m coming home for the festival. Put GINO in big letters in the reservation book!"
+   ],
+   "welcome": [
+    "guest",
+    "surprised",
+    "你一邀我，我就跟佛州那幫人炫耀。結果他們全託我帶餅！",
+    "I bragged about your invitation to the Florida crowd. Now they all want pizza!"
+   ],
+   "hesitate": [
+    "guest",
+    "calm",
+    "佛州那桌人還等我吃飯呢。再陪我坐幾回，搬家的事咱們慢慢談。",
+    "My table in Florida still expects me for dinner. Sit with me again. We can talk it over."
+   ],
+   "favorite": 0
+  },
+  "qnkeeper": {
+   "letters": [
+    {
+     "title": [
+      "窗上的小客人",
+      "A visitor in the window"
+     ],
+     "text": [
+      "秀蘭，明叔店裡的紙兔子多了一條小尾巴。是他拿收據摺的。",
+      "Lan, the paper rabbit at Ming’s shop has a new tail. He folded it out of a receipt."
+     ],
+     "response": [
+      "guest",
+      "happy",
+      "替我瞧瞧背面印了多少錢。那老頭找那張收據找了三天。",
+      "Check the price on the back for me. He spent three days looking for that receipt."
+     ]
+    },
+    {
+     "title": [
+      "想學剪花",
+      "A first paper flower"
+     ],
+     "text": [
+      "我想學剪一朵蘭花，貼在法拉盛的窗上。第一刀該從哪兒下？",
+      "I’d like to cut a paper orchid for a window in Flushing. Where do I start?"
+     ],
+     "response": [
+      "guest",
+      "calm",
+      "先折出一條細細的莖。你喜歡它朝哪邊開，就往哪邊剪。",
+      "Fold a thin stem first. Cut toward the side where you want the flower to open."
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "小傢伙學了什麼？",
+      "What’s the little one learned?"
+     ],
+     "opening": [
+      "guest",
+      "happy",
+      "他會把電話貼在耳朵上了。剛剛拿的是一塊吐司。",
+      "He’s learned to hold a phone to his ear. A moment ago it was a slice of toast."
+     ],
+     "choices": [
+      {
+       "answer": [
+        "那我打給吐司先生。",
+        "Let me speak to Mr. Toast."
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "吐司先生說請稍等。他得先從果醬裡爬出來。",
+        "Mr. Toast says please hold. He’s got to climb out of the jam first."
+       ]
+      },
+      {
+       "answer": [
+        "要替外公捎句話嗎？",
+        "Any message for Grandpa?"
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "他說「抱」。你就這麼跟老明講，一個字他準懂。",
+        "He said “Hug.” Tell Ming exactly that. One word will do."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "妳還在剪紙嗎？",
+      "Still cutting paper?"
+     ],
+     "opening": [
+      "guest",
+      "worried",
+      "嗯。剪完一排小人，才發現老明那隻手跟我斷開了。",
+      "Yes. I finished a row of paper dolls and found Ming’s hand had come loose from mine."
+     ],
+     "choices": [
+      {
+       "answer": [
+        "我想看你們牽條紅線。",
+        "How about a red thread between you?"
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "細細一根，夠從多倫多牽到法拉盛就好。",
+        "A fine one. Just long enough to reach from Toronto to Flushing."
+       ]
+      },
+      {
+       "answer": [
+        "中間再添個人呢？",
+        "Could you add someone between you?"
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "你肯站中間嗎？那我得記得把你的袖口剪寬一點。",
+        "Would you stand in the middle? I’ll have to remember to cut your cuffs a bit wider."
+       ]
+      }
+     ]
+    }
+   ],
+   "gifts": [
+    [
+     "guest",
+     "happy",
+     "外孫才剛學會分一半。你瞧瞧，我分到半塊，再加一堆碎屑。",
+     "He’s just learned to share. Look, I got half a cookie and a mountain of crumbs."
+    ],
+    [
+     "guest",
+     "calm",
+     "我照著這幾張剪屋頂，連老明店門上的小雨棚也剪進去了。",
+     "I used these to cut a row of rooftops. Even the awning over Ming’s shop made it in."
+    ],
+    [
+     "guest",
+     "happy",
+     "這排小針腳，跟我教女兒的一樣。正好收我那把小剪刀。",
+     "I taught my daughter that very stitch! It’s a perfect home for my little scissors."
+    ]
+   ],
+   "invite": [
+    "guest",
+    "happy",
+    "我會回去過節。你幫我留扇窗，我帶一疊紅紙來。",
+    "I’ll come home for the festival. Save me a window. I’ll bring a stack of red paper."
+   ],
+   "welcome": [
+    "guest",
+    "calm",
+    "收到你的邀請，我就剪了這個「聚」字。來，幫我扶一下。",
+    "I cut the word “together” when you invited me. Here, hold this edge for me."
+   ],
+   "hesitate": [
+    "guest",
+    "worried",
+    "我還放心不下女兒。你多寫幾封信，陪我想想兩邊怎麼安排。",
+    "I still worry about my daughter. Write again and help me think through both homes."
+   ],
+   "favorite": 2
+  },
+  "bxcook": {
+   "letters": [
+    {
+     "title": [
+      "花盆底下",
+      "Under the pot"
+     ],
+     "text": [
+      "露茲，我幫瑪雅搬花盆，在底下找到一張牌。紅心皇后是妳的嗎？",
+      "Luz, I helped Maya move a pot and found a playing card. Is the queen of hearts yours?"
+     ],
+     "response": [
+      "guest",
+      "surprised",
+      "怪不得我連輸三把！下回跟她打牌，我先查花盆。",
+      "No wonder I lost three hands! Next time I play her, I’m checking the pots first."
+     ]
+    },
+    {
+     "title": [
+      "陽台的新鄰居",
+      "A balcony neighbor"
+     ],
+     "text": [
+      "有隻麻雀天天來陽台偷看瑪雅澆水。妳猜她給牠取了什麼名字？",
+      "A sparrow comes to watch Maya water the balcony every day. Guess what she named it?"
+     ],
+     "response": [
+      "guest",
+      "happy",
+      "露茲二號？牠要是跟我一樣，早就插嘴說水澆多啦！",
+      "Luz the Second? If she takes after me, she’s already chirping “Too much water!”"
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "辣椒紅了沒？",
+      "Are the peppers red yet?"
+     ],
+     "opening": [
+      "guest",
+      "happy",
+      "紅了三顆。一顆給瑪雅，一顆給我，第三顆你敢吃嗎？",
+      "Three red ones! One for Maya, one for me. Are you brave enough for the third?"
+     ],
+     "choices": [
+      {
+       "answer": [
+        "我帶一大杯牛奶來。",
+        "I’m bringing a tall glass of milk."
+       ],
+       "response": [
+        "guest",
+        "surprised",
+        "你比瑪雅聰明。她頭一次還拿辣醬來解辣！",
+        "You’ve got more sense than Maya. Her first time she tried to cool off with hot sauce!"
+       ]
+      },
+      {
+       "answer": [
+        "我們一人咬一口。",
+        "Let’s take a bite each."
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "好。第一口留給你，我來吃有籽的那頭。",
+        "Deal. First bite’s yours. I’ll take the end with the seeds."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "教我拍玉米餅",
+      "Teach me to pat tortillas"
+     ],
+     "opening": [
+      "guest",
+      "calm",
+      "跟著我的手。啪、啪，轉一下。嘿，電話可別跟著轉！",
+      "Follow my hands. Pat, pat, turn. Hey, don’t turn the phone along with it!"
+     ],
+     "choices": [
+      {
+       "answer": [
+        "我拍出一顆心了。",
+        "Mine’s shaped like a heart."
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "千萬別把它拍圓！瑪雅小時候專挑這種吃。",
+        "Don’t you dare make it round! Maya used to pick those out as a girl."
+       ]
+      },
+      {
+       "answer": [
+        "我怎麼越拍越像跳舞？",
+        "Why does this feel like dancing?"
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "腰也跟著動了吧？你已經學會我們家第二道菜啦！",
+        "Your hips moving too? You’ve learned our family’s second course!"
+       ]
+      }
+     ]
+    }
+   ],
+   "gifts": [
+    [
+     "guest",
+     "happy",
+     "蜂蜜餅乾夾上我的芭樂醬！哎，這一口，值得我把食譜寄給你。",
+     "Honey cookies with my guava jam! For a bite like that, you’re getting the recipe."
+    ],
+    [
+     "guest",
+     "calm",
+     "這張布朗克斯街景，我貼在花盆邊，讓薄荷也認認老家。",
+     "I put the Bronx card by my pot so the mint could get to know the old neighborhood."
+    ],
+    [
+     "guest",
+     "surprised",
+     "布袋裡還藏著一個小口袋！我的豆子和辣椒籽終於能分家啦。",
+     "A pocket inside a pocket! I can finally keep my beans and pepper seeds apart."
+    ]
+   ],
+   "invite": [
+    "guest",
+    "happy",
+    "我回去過節！快告訴瑪雅，把陽台上那把小椅子擦一擦。",
+    "I’m coming home for the festival! Tell Maya to dust off that little balcony chair."
+   ],
+   "welcome": [
+    "guest",
+    "happy",
+    "一收到你的邀請，我就挑好了跳舞的鞋。今天你可得陪我跳一首！",
+    "I picked my dancing shoes the minute you invited me. You owe me a dance today!"
+   ],
+   "hesitate": [
+    "guest",
+    "calm",
+    "我還掛念著院子。咱們多聊聊，等我想好要把地交給誰。",
+    "I’m still thinking about my garden. Let’s talk again while I work out who can tend it."
+   ],
+   "favorite": 0
+  },
+  "siseller": {
+   "letters": [
+    {
+     "title": [
+      "船尾的白線",
+      "The ferry’s wake"
+     ],
+     "text": [
+      "艾芮絲，今天渡輪離岸時，我想起妳杯子上那道白釉。",
+      "Iris, when the ferry pulled out today, I thought of that streak of white on your cup."
+     ],
+     "response": [
+      "guest",
+      "calm",
+      "那道釉是手滑才流下去的。原來我也會無意間畫出一艘船。",
+      "My hand slipped and the glaze ran. I suppose I can paint a boat by accident."
+     ]
+    },
+    {
+     "title": [
+      "黛西留的位子",
+      "A place beside Daisy"
+     ],
+     "text": [
+      "陶舍的長桌上有個左手印。黛西說誰也不許把它擦掉。",
+      "There’s a left handprint on the long table at the studio. Daisy won’t let us wipe it off."
+     ],
+     "response": [
+      "guest",
+      "sad",
+      "我記得那天。她追到門口，才想起來要跟我擊掌。",
+      "I remember that day. She chased me to the door for a high five she’d forgotten."
+     ]
+    }
+   ],
+   "calls": [
+    {
+     "title": [
+      "聽聽那只杯子",
+      "Let me hear that cup"
+     ],
+     "opening": [
+      "guest",
+      "calm",
+      "我剛開窯。拿指節敲它一下，你幫我聽，好嗎？",
+      "I just opened the kiln. I’ll tap the cup with a knuckle. Listen for me?"
+     ],
+     "choices": [
+      {
+       "answer": [
+        "像兩艘船在打招呼。",
+        "Like two boats greeting each other."
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "那我也敲一下旁邊那只。你聽，這艘回話慢了半拍。",
+        "I’ll tap the one beside it. Listen, this boat answers half a beat late."
+       ]
+      },
+      {
+       "answer": [
+        "最後一聲拖得好長。",
+        "That last note lingers."
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "我也喜歡那一聲。敲完以後，手拿開了，聲音還在。",
+        "I like that note too. You take your hand away and the sound stays."
+       ]
+      }
+     ]
+    },
+    {
+     "title": [
+      "波士頓起霧了嗎？",
+      "Fog in Boston?"
+     ],
+     "opening": [
+      "guest",
+      "sad",
+      "嗯，港口什麼都看不見。你那邊呢，能看見船嗎？",
+      "Yes. I can’t see a thing in the harbor. How about your side? Any boats?"
+     ],
+     "choices": [
+      {
+       "answer": [
+        "有一艘，剛好橘色的。",
+        "One. It’s orange."
+       ],
+       "response": [
+        "guest",
+        "happy",
+        "替我數數甲板上有幾頂帽子。以前我跟黛西總比誰數得快。",
+        "Count the hats on deck for me. Daisy and I used to race to see who could count faster."
+       ]
+      },
+      {
+       "answer": [
+        "我聽得見船笛，陪妳聽？",
+        "I hear a horn. Want to listen together?"
+       ],
+       "response": [
+        "guest",
+        "calm",
+        "好，電話先別收。我想等那一聲慢慢過去。",
+        "Please. Keep the line open. I’d like to hear it fade."
+       ]
+      }
+     ]
+    }
+   ],
+   "gifts": [
+    [
+     "guest",
+     "happy",
+     "有一片碎成兩半。下回給黛西也帶這種，我們就不用猜拳了。",
+     "One broke in two. I’ll get Daisy some so we can skip the rock-paper-scissors next time."
+    ],
+    [
+     "guest",
+     "happy",
+     "這張碼頭的橘色，正是我試了六窯都調不出的釉色。謝謝你！",
+     "That orange by the pier! Six firings and I still haven’t matched it. Thank you!"
+    ],
+    [
+     "guest",
+     "calm",
+     "我把試釉的小瓷片放進去了。隔著布摸，還分得清哪片是海。",
+     "I put my glaze samples inside. Even through the cloth I can feel which one is the sea."
+    ]
+   ],
+   "invite": [
+    "guest",
+    "happy",
+    "我會回島上過節。那天，能請你跟黛西在碼頭等我嗎？",
+    "I’ll come back to the island for the festival. Will you wait at the pier with Daisy?"
+   ],
+   "welcome": [
+    "guest",
+    "calm",
+    "你邀我回來，我搭船時就靠左邊站。這樣能早一點看見你們。",
+    "You invited me back, so I stood on the left of the ferry to spot you both sooner."
+   ],
+   "hesitate": [
+    "guest",
+    "sad",
+    "我還沒準備好搬家。再陪我等幾班船，好嗎？我想多聽聽你的聲音。",
+    "I’m not ready to move yet. Stay till a few more boats pass? I’d like to hear your voice."
+   ],
+   "favorite": 1
+  }
+ },
+ "gifts": [
+  {
+   "name": [
+    "蜂蜜餅乾",
+    "Honey cookies"
+   ],
+   "cost": 3
+  },
+  {
+   "name": [
+    "紐約街景明信片組",
+    "NYC postcard set"
+   ],
+   "cost": 4
+  },
+  {
+   "name": [
+    "手縫小布袋",
+    "Hand-sewn pouch"
+   ],
+   "cost": 5
+  }
+ ]
+}

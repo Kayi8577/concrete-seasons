@@ -1,0 +1,1660 @@
+{
+ "events": [
+  {
+   "key": "opener",
+   "day": 4,
+   "district": "bronx",
+   "host": "bxseller",
+   "style": "baseball",
+   "title": [
+    "布朗克斯棒球開幕戰",
+    "Opening Day in the Bronx"
+   ],
+   "site": [
+    "洋基球場六號門外｜東 161 街與河濱大道",
+    "Yankee Stadium Gate 6 · E 161st & River Ave"
+   ],
+   "act": [
+    "去做開幕戰球帽",
+    "Make an Opening Day cap"
+   ],
+   "years": [
+    {
+     "mood": "happy",
+     "prompt": [
+      "第一聲歡呼從高架站上傳下來了！我帶了兩頂素帽子，咱們替第一場球留個記號吧。",
+      "Hear that cheer from the elevated tracks? I’ve got two blank caps. Let’s mark the first game."
+     ],
+     "options": [
+      {
+       "label": [
+        "繡上第一球的時間",
+        "Stitch the first pitch time"
+       ],
+       "outcome": [
+        "你繡到最後一針，旁邊的老先生才收起懷錶。他說一秒都沒差。",
+        "The man beside you checked his watch as you finished. Right to the second, he says."
+       ],
+       "item": [
+        "開球時刻帽",
+        "First Pitch Cap"
+       ],
+       "mood": "surprised"
+      },
+      {
+       "label": [
+        "畫出進場的路",
+        "Draw the walk to the gate"
+       ],
+       "outcome": [
+        "你把熱狗攤也畫進去了！照這張圖走，沒人會餓著肚子進球場。",
+        "You even drew the hot dog cart! Nobody following your map is going in hungry."
+       ],
+       "item": [
+        "六號門路線帽",
+        "Gate Six Map Cap"
+       ],
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "mood": "worried",
+     "prompt": [
+      "隔壁那對雙胞胎的球帽又戴反了。兩個人都說自己是投手，你有別的辦法分嗎？",
+      "The twins swapped caps again. They both insist they’re the pitcher. How do we tell the caps apart?"
+     ],
+     "options": [
+      {
+       "label": [
+        "請他們各自簽名",
+        "Ask for autographs"
+       ],
+       "outcome": [
+        "一個簽得小小的，一個簽到帽簷外面去。他們也替你簽了一張開幕戰球員卡。",
+        "One signed tiny. The other ran right off the brim. They signed a rookie card for you, too."
+       ],
+       "item": [
+        "雙投手簽名卡",
+        "Twin Aces Card"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "縫上左右手套",
+        "Sew on glove patches"
+       ],
+       "outcome": [
+        "你一問才知道，左投的那位戴右手套。他舉著帽子跟每個經過的人解釋。",
+        "Good catch! Our lefty wears his glove on the right. He’s holding up his cap to explain it to everyone."
+       ],
+       "item": [
+        "左投手布章",
+        "Southpaw Patch"
+       ],
+       "mood": "surprised"
+      }
+     ]
+    },
+    {
+     "mood": "shy",
+     "prompt": [
+      "我留了一盒沒人來領的舊球帽。今天在門外擺張桌子，陪我替它們找個新主人好嗎？",
+      "I’ve got a box of unclaimed caps. Will you help me find them new owners outside the gates?"
+     ],
+     "options": [
+      {
+       "label": [
+        "替舊帽改尺寸",
+        "Resize the caps"
+       ],
+       "outcome": [
+        "被你收小的那頂，剛好戴在第一次來看球的小腦袋上。他爸拍了三十張背影。",
+        "The cap you took in fits a first-timer. His dad took thirty photos of the back of his head."
+       ],
+       "item": [
+        "迷你調節扣",
+        "Tiny Cap Buckle"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "掛出球帽故事卡",
+        "Hang story tags"
+       ],
+       "outcome": [
+        "有人認出你寫的那行「帽簷燙焦」。原來主人找它找了兩季，今天剛好回來看球。",
+        "“Scorched brim” caught somebody’s eye. Two seasons looking for that cap, and here he is today."
+       ],
+       "item": [
+        "失而復得吊牌",
+        "Home Again Tag"
+       ],
+       "mood": "surprised"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "bikes",
+   "day": 21,
+   "district": "staten",
+   "host": "sihost",
+   "style": "bike",
+   "title": [
+    "紐約五區單車巡遊",
+    "Five Boro Bike Tour"
+   ],
+   "site": [
+    "史泰登島｜沃茲沃思堡終點會場",
+    "Fort Wadsworth · Finish Festival"
+   ],
+   "act": [
+    "去迎接完騎車隊",
+    "Welcome the finishers"
+   ],
+   "years": [
+    {
+     "mood": "surprised",
+     "prompt": [
+      "橋那頭又來了一大群！我帶了修船的工具箱，裡面還有幾樣東西能派上用場。",
+      "Another wave off the bridge! I brought my boat repair kit. A few things might come in handy."
+     ],
+     "options": [
+      {
+       "label": [
+        "拿船鈴迎接車隊",
+        "Ring the ship’s bell"
+       ],
+       "outcome": [
+        "你敲一下，整排單車鈴回你兩下。我在船廠都沒聽過這麼整齊的回音。",
+        "One peal from you, two rings back from every bike. I’ve never heard an echo like that at the yard."
+       ],
+       "item": [
+        "五區船鈴別針",
+        "Five Boro Bell Pin"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "用帆布搭拍照背景",
+        "Hang a sail for photos"
+       ],
+       "outcome": [
+        "你綁好的舊船帆一鼓起來，照片裡那對騎協力車的，看著像要渡海了。",
+        "The sail you hung caught the breeze. That tandem couple looks ready to cross the Atlantic."
+       ],
+       "item": [
+        "鼓帆合照",
+        "Full Sail Snapshot"
+       ],
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "mood": "calm",
+     "prompt": [
+      "最後一段上坡累壞人了。有人下車第一件事就是找一起出發的朋友，來搭把手？",
+      "That last climb took it out of them. Everybody’s looking for the friends they started with. Help?"
+     ],
+     "options": [
+      {
+       "label": [
+        "舉起車隊集合牌",
+        "Hold up a team sign"
+       ],
+       "outcome": [
+        "你那塊「慢慢騎」剛舉起來，有人笑著衝過來了。他說他們全隊只有他騎得快。",
+        "Your “Take It Slow” sign got a man running. He says he’s the only fast one on the whole team."
+       ],
+       "item": [
+        "慢慢騎小旗",
+        "Slow Crew Pennant"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "畫車衣尋人圖",
+        "Sketch the missing jersey"
+       ],
+       "outcome": [
+        "你畫的那件甜甜圈車衣太好認了。人還沒走近，兩個朋友已經張開手等他。",
+        "That doughnut jersey in your sketch was unmistakable. Two friends had their arms open before he got here."
+       ],
+       "item": [
+        "甜甜圈車衣速寫",
+        "Doughnut Jersey Sketch"
+       ],
+       "mood": "shy"
+      }
+     ]
+    },
+    {
+     "mood": "happy",
+     "prompt": [
+      "我用廢木料做了五小段路，想把今天的騎行縮到巴掌大。最後一段交給你？",
+      "I carved five scraps of wood into a pocket ride. Want to finish the last stretch?"
+     ],
+     "options": [
+      {
+       "label": [
+        "裝上跨海大橋",
+        "Fit the bridge span"
+       ],
+       "outcome": [
+        "你把橋面架得好高。剛騎完的人拿手指爬了一次，說腿又開始痠了。",
+        "You set that span high! A finisher walked two fingers up it and said his legs hurt all over again."
+       ],
+       "item": [
+        "海峽橋模型",
+        "Narrows Bridge Model"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "刻下輪胎的紋路",
+        "Carve tire tracks"
+       ],
+       "outcome": [
+        "你留了兩道一寬一窄的車痕。剛才那對父女看了，都說騎在前面的是自己。",
+        "One wide track, one narrow. That dad and daughter both swear they’re the one in front."
+       ],
+       "item": [
+        "雙輪木刻",
+        "Twin Tracks Woodcut"
+       ],
+       "mood": "surprised"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pride",
+   "day": 37,
+   "district": "manhattan",
+   "host": "mhkeeper",
+   "style": "pride",
+   "title": [
+    "紐約同志驕傲遊行",
+    "NYC Pride March"
+   ],
+   "site": [
+    "第五大道與西 25 街",
+    "Fifth Avenue & W 25th Street"
+   ],
+   "act": [
+    "去分送彩虹胸花",
+    "Share Pride flowers"
+   ],
+   "years": [
+    {
+     "mood": "happy",
+     "prompt": [
+      "今天花攤搬到第五大道。有兩位太太要一起走她們婚後第一場遊行，幫我配胸花吧。",
+      "Two wives at my stand are marching for the first time since their wedding. Help me pair their flowers?"
+     ],
+     "options": [
+      {
+       "label": [
+        "各配半道彩虹",
+        "Split a rainbow in two"
+       ],
+       "outcome": [
+        "你配的兩束一靠攏，六個顏色就齊了。她們為了拍照，從路口一路挽著手。",
+        "Your two bouquets make all six colors side by side. They linked arms for the photo and kept walking that way."
+       ],
+       "item": [
+        "雙人彩虹壓花",
+        "Paired Rainbow Pressing"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "繫上結婚當天的緞帶",
+        "Tie on their wedding ribbon"
+       ],
+       "outcome": [
+        "你把那條舊緞帶分成兩份。她們一人拿一頭，又在街上跳了一次婚禮開場舞。",
+        "You split their old ribbon in two. With one end each, they danced their first dance again right here."
+       ],
+       "item": [
+        "共舞緞帶結",
+        "First Dance Bow"
+       ],
+       "mood": "shy"
+      }
+     ]
+    },
+    {
+     "mood": "shy",
+     "prompt": [
+      "有個人第一次來 Pride，想跟大家一起走，又怕被拍到。陪我問問怎麼做最自在？",
+      "Somebody here for their first Pride wants to join in without being photographed. Let’s see what feels right."
+     ],
+     "options": [
+      {
+       "label": [
+        "一起挑口袋裡的花",
+        "Pick a pocket bloom"
+       ],
+       "outcome": [
+        "你們選的那顆小花苞躲在口袋裡。每次鼓聲靠近，我就看見一隻手跟著打拍子。",
+        "You tucked a bud inside their pocket. Every time the drums come close, I see a hand tapping along."
+       ],
+       "item": [
+        "口袋花苞",
+        "Pocket Bud"
+       ],
+       "mood": "calm"
+      },
+      {
+       "label": [
+        "陪對方找安靜的角落",
+        "Find a quiet spot together"
+       ],
+       "outcome": [
+        "你們挑了花攤後面。剛才有人把「很高興你來了」寫在紙上，從隊伍裡高高舉起來。",
+        "You found room behind my stall. Someone in the march held up a handwritten “Glad you’re here.”"
+       ],
+       "item": [
+        "歡迎手寫卡",
+        "Glad You’re Here Card"
+       ],
+       "mood": "shy"
+      }
+     ]
+    },
+    {
+     "mood": "calm",
+     "prompt": [
+      "有位大叔每年都來替過世的先生挑一朵花。今年他想把那座小花園分給大家。",
+      "Every year he picks a flower for his late husband. Today he wants to share the garden they grew."
+     ],
+     "options": [
+      {
+       "label": [
+        "包一疊種子袋",
+        "Make seed packets"
+       ],
+       "outcome": [
+        "你在每包都寫了他們兩人的名字。大叔留下一包，說明年自家窗台也要種。",
+        "You wrote both names on each packet. He kept one to sow on his windowsill next year."
+       ],
+       "item": [
+        "窗台花種",
+        "Windowsill Seeds"
+       ],
+       "mood": "calm"
+      },
+      {
+       "label": [
+        "把花園畫在布旗上",
+        "Paint their garden on a flag"
+       ],
+       "outcome": [
+        "你連那兩張褪色的椅子都畫了。他指著左邊那張說，這張下午曬得到太陽。",
+        "You even painted the two faded chairs. He pointed to the one on the left. “That one gets the afternoon sun.”"
+       ],
+       "item": [
+        "花園小布旗",
+        "Garden Pennant"
+       ],
+       "mood": "shy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fourth",
+   "day": 43,
+   "district": "brooklyn",
+   "host": "bkkeeper",
+   "style": "fireworks",
+   "title": [
+    "美國獨立日東河煙火",
+    "Fourth of July Fireworks"
+   ],
+   "site": [
+    "布魯克林大橋公園一號碼頭",
+    "Brooklyn Bridge Park · Pier 1"
+   ],
+   "act": [
+    "去印東河煙火",
+    "Print the fireworks"
+   ],
+   "years": [
+    {
+     "mood": "happy",
+     "prompt": [
+      "我把小印刷台搬到東河邊了。第一朵煙火開的時候，替我選個地方落墨吧！",
+      "I brought my little press to the East River. Pick a spot for the ink when the first shell opens!"
+     ],
+     "options": [
+      {
+       "label": [
+        "印在橋塔上方",
+        "Print above the towers"
+       ],
+       "outcome": [
+        "你那團金色剛好落在兩座橋塔中間。路過的小孩說，橋上長出蒲公英了。",
+        "Your gold landed right between the towers. A kid says the bridge is growing dandelions."
+       ],
+       "item": [
+        "金色橋塔版畫",
+        "Gold Towers Print"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "印在河面倒影上",
+        "Print the reflection"
+       ],
+       "outcome": [
+        "你把藍墨拖長了一點，浪就動起來了。我看得連下一朵煙火都錯過了。",
+        "You stretched the blue ink into a ripple. I was still looking when the next shell burst."
+       ],
+       "item": [
+        "東河藍波版畫",
+        "Blue Ripple Print"
+       ],
+       "mood": "surprised"
+      }
+     ]
+    },
+    {
+     "mood": "worried",
+     "prompt": [
+      "今晚有位小觀眾戴著大耳罩，想知道河對岸聽起來像什麼。我們把聲音印給他吧。",
+      "A kid in earmuffs wants to know what the other bank sounds like. Let’s make a print he can read."
+     ],
+     "options": [
+      {
+       "label": [
+        "畫出每一聲低音",
+        "Draw the deep booms"
+       ],
+       "outcome": [
+        "你畫的圓圈越來越大，他把手放在胸前說，這種聲音我也感覺得到。",
+        "Your circles grew with each boom. He put a hand on his chest. “I can feel that sound too.”"
+       ],
+       "item": [
+        "心跳圓印",
+        "Heartbeat Stamp"
+       ],
+       "mood": "shy"
+      },
+      {
+       "label": [
+        "把掌聲印成星星",
+        "Print applause as stars"
+       ],
+       "outcome": [
+        "你每聽見一次拍手就蓋一顆星。最後他也拍起手來，自己添了好大一片銀河。",
+        "A star for every clap. He joined in and added a whole galaxy of his own."
+       ],
+       "item": [
+        "掌聲星圖",
+        "Applause Star Chart"
+       ],
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "mood": "calm",
+     "prompt": [
+      "今年想印一張煙火散場以後的明信片。我們坐到人少一點，看看誰還留在河邊？",
+      "I want a postcard of the river after the show. Stay a bit? Let’s see who’s left."
+     ],
+     "options": [
+      {
+       "label": [
+        "描下收攤的小推車",
+        "Trace the closing carts"
+       ],
+       "outcome": [
+        "你畫的三把傘都收起來了。冰品攤大姐拿走一張，說她終於也進了風景照。",
+        "You folded all three umbrellas in the print. The ice vendor took one. “I’m finally in the picture.”"
+       ],
+       "item": [
+        "收攤明信片",
+        "Last Cart Postcard"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "印最後一艘船的燈",
+        "Print the last boat lights"
+       ],
+       "outcome": [
+        "你留在紙上那兩點紅，慢慢沿著折痕合在一起。闔起來，船就靠岸了。",
+        "Your two red dots meet at the crease. Close the card and the boat docks."
+       ],
+       "item": [
+        "靠岸摺卡",
+        "Dockside Foldout"
+       ],
+       "mood": "calm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "streets",
+   "day": 54,
+   "district": "manhattan",
+   "host": "mhvendor",
+   "style": "bike",
+   "title": [
+    "紐約夏日開放街道",
+    "Summer Streets"
+   ],
+   "site": [
+    "公園大道與東 72 街",
+    "Park Avenue & E 72nd Street"
+   ],
+   "act": [
+    "去逛無車大道",
+    "Explore car-free Park Ave"
+   ],
+   "years": [
+    {
+     "mood": "surprised",
+     "prompt": [
+      "公園大道今天聽得見鞋底聲！我帶了一袋帽店剩的布，想試試這條街的風。",
+      "I can hear footsteps on Park Avenue! I brought scraps from the hat shop to see which way the wind blows."
+     ],
+     "options": [
+      {
+       "label": [
+        "綁上單車飄帶",
+        "Tie bike streamers"
+       ],
+       "outcome": [
+        "你那對黃飄帶一飛起來，後面幾輛車也跟著排成一列。遠看像條長長的計程車。",
+        "Your yellow tails picked up a whole line of cyclists. From here they look like one very long cab."
+       ],
+       "item": [
+        "黃車飄帶",
+        "Taxi Streamer"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "做一只迷你風向袋",
+        "Make a tiny windsock"
+       ],
+       "outcome": [
+        "你縫的袋口正好接住轉角的風。好多跑者停下來，研究回程該走哪一邊。",
+        "Your little sock caught the cross breeze. Runners are using it to plan which side to take back."
+       ],
+       "item": [
+        "街角風向袋",
+        "Corner Windsock"
+       ],
+       "mood": "surprised"
+      }
+     ]
+    },
+    {
+     "mood": "worried",
+     "prompt": [
+      "有位常客今天第一次學直排輪，說整條街的人都在看他。你能陪他滑一小段嗎？",
+      "My regular’s first time on inline skates. He thinks the whole avenue is watching. Go a little way with him?"
+     ],
+     "options": [
+      {
+       "label": [
+        "陪他數過斑馬線",
+        "Count the stripes together"
+       ],
+       "outcome": [
+        "你數到第八條，他忽然自己往前滑了。我在對街替你們把剩下的全數完了。",
+        "At stripe eight he glided ahead on his own. I finished counting for you from across the street."
+       ],
+       "item": [
+        "八道白線貼紙",
+        "Eight Stripes Sticker"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "跟著路邊鼓聲搖擺",
+        "Sway to a street drummer"
+       ],
+       "outcome": [
+        "你們兩個先原地搖了半首歌。後來他問我，下一個街口還有沒有鼓手。",
+        "You swayed in place for half a song. Now he wants to know if there’s a drummer on the next block."
+       ],
+       "item": [
+        "鼓點輪鞋徽章",
+        "Drumbeat Skate Pin"
+       ],
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "mood": "calm",
+     "prompt": [
+      "每次開放街道，大家都忙著往前跑。我想沿路畫一排最值得停下來的地方。你挑第一站。",
+      "Everybody races down the avenue. I’m drawing a guide to places worth stopping for. Pick the first one."
+     ],
+     "options": [
+      {
+       "label": [
+        "標出最涼的樹蔭",
+        "Mark the coolest shade"
+       ],
+       "outcome": [
+        "你畫的那塊綠，剛好夠四輛嬰兒車停成一排。今天這裡多了個午睡站。",
+        "Four strollers fit in your patch of green. We’ve got a nap stop now."
+       ],
+       "item": [
+        "午睡站地圖",
+        "Nap Stop Map"
+       ],
+       "mood": "calm"
+      },
+      {
+       "label": [
+        "標出最好聽的回音",
+        "Mark the best echo"
+       ],
+       "outcome": [
+        "你在石牆旁吹了聲口哨。現在連遛狗的人都繞過來，看看是誰叫了兩次。",
+        "You whistled by the stone wall. Even the dog walkers are coming over to see who called twice."
+       ],
+       "item": [
+        "雙聲口哨卡",
+        "Double Echo Card"
+       ],
+       "mood": "surprised"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "art",
+   "day": 64,
+   "district": "island",
+   "host": "mina",
+   "style": "art",
+   "title": [
+    "羅斯福島秋季藝術節",
+    "Fall for Arts Festival"
+   ],
+   "site": [
+    "羅斯福島靜思草坪",
+    "Roosevelt Island · Meditation Lawn"
+   ],
+   "act": [
+    "去畫現場壁畫",
+    "Paint a live mural"
+   ],
+   "years": [
+    {
+     "mood": "shy",
+     "prompt": [
+      "我平常用麥克風記住這座島。今天分到這麼大一面畫板，你能先替我畫個聲音嗎？",
+      "I usually record the island with a mic. Now I’ve got this huge panel. Paint a sound to get me started?"
+     ],
+     "options": [
+      {
+       "label": [
+        "畫纜索的顫音",
+        "Paint the cable hum"
+       ],
+       "outcome": [
+        "你那道細紅線一抖，整面牆像有了聲音。我忍不住把耳朵貼上去，沾到一點紅。",
+        "Your red line trembled and I could hear the wall. I put my ear to it. It’s a bit red now."
+       ],
+       "item": [
+        "纜索紅線書籤",
+        "Cable Hum Bookmark"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "畫紅巴士的煞車聲",
+        "Paint Red Bus brakes"
+       ],
+       "outcome": [
+        "你畫的長彎突然停在一個黑點上。司機經過還補了一筆，說這才是開門聲。",
+        "Your long curve stopped at a dot. A driver added one little stroke for the doors opening."
+       ],
+       "item": [
+        "巴士彎道小畫",
+        "Red Bus Miniature"
+       ],
+       "mood": "surprised"
+      }
+     ]
+    },
+    {
+     "mood": "surprised",
+     "prompt": [
+      "草坪那頭爵士樂一響，隔壁畫板的顏色都跳過來了。來幫我接住這一段獨奏！",
+      "The jazz band started and the next panel’s colors jumped right over. Catch this solo with me!"
+     ],
+     "options": [
+      {
+       "label": [
+        "用海綿拍出低音",
+        "Dab in the bass"
+       ],
+       "outcome": [
+        "你拍出來的那排深藍腳印，讓低音提琴手笑到差點忘了下一拍。",
+        "Your row of navy footprints nearly made the bass player laugh right through his cue."
+       ],
+       "item": [
+        "低音藍拓片",
+        "Bass Blue Rubbing"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "用滾筒拉長尾音",
+        "Roll out the last note"
+       ],
+       "outcome": [
+        "你從這頭一路滾到那頭，樂手看著你，硬是把那個音吹到你停手。",
+        "You rolled from edge to edge. The horn player watched you and held that note all the way."
+       ],
+       "item": [
+        "長音色票",
+        "Long Note Swatch"
+       ],
+       "mood": "surprised"
+      }
+     ]
+    },
+    {
+     "mood": "calm",
+     "prompt": [
+      "今年我把畫板邊角留給每天路過的人。你想先讓誰在這座小島上留下筆跡？",
+      "I saved the edges for people who pass here every day. Who gets the first brush?"
+     ],
+     "options": [
+      {
+       "label": [
+        "請晨跑的人畫腳步",
+        "Invite the morning runners"
+       ],
+       "outcome": [
+        "你遞出去的筆傳了半圈，最後那位慢慢走的人也畫了一步。我最喜歡那一步。",
+        "Your brush went halfway around the lawn. The last walker added one careful step. My favorite."
+       ],
+       "item": [
+        "晨跑路線摺頁",
+        "Morning Loop Foldout"
+       ],
+       "mood": "calm"
+      },
+      {
+       "label": [
+        "請鄰居畫自家窗戶",
+        "Invite neighbors to paint windows"
+       ],
+       "outcome": [
+        "你先畫了扇亮著燈的窗，旁邊一下子長出一整棟樓。我認得晾著紫襪子的那戶。",
+        "You lit one window and a whole building grew beside it. I know that pair of purple socks."
+       ],
+       "item": [
+        "亮窗磁鐵",
+        "Lit Window Magnet"
+       ],
+       "mood": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pumpkins",
+   "day": 79,
+   "district": "park",
+   "host": "cpvendor",
+   "style": "pumpkin",
+   "title": [
+    "中央公園萬聖節南瓜船隊",
+    "Halloween Pumpkin Flotilla"
+   ],
+   "site": [
+    "中央公園北端哈林湖",
+    "Central Park · Harlem Meer"
+   ],
+   "act": [
+    "替南瓜船設計表情",
+    "Design a pumpkin face"
+   ],
+   "years": [
+    {
+     "mood": "happy",
+     "prompt": [
+      "捏陶土最怕氣泡，今天倒能光明正大做一張破洞的臉！我們的南瓜該怎麼笑？",
+      "I spend all year keeping holes out of clay. Today we get to put them in! How should our pumpkin smile?"
+     ],
+     "options": [
+      {
+       "label": [
+        "留一顆大門牙",
+        "Leave one big tooth"
+       ],
+       "outcome": [
+        "燈一亮，你留的門牙就在湖面多了一顆。旁邊的小孩立刻跑去找自己掉的牙。",
+        "When the light came on, your tooth got a twin in the lake. A kid beside us went looking for his missing one."
+       ],
+       "item": [
+        "大門牙陶扣",
+        "Toothy Clay Button"
+       ],
+       "mood": "surprised"
+      },
+      {
+       "label": [
+        "刻一彎月亮嘴",
+        "Carve a crescent grin"
+       ],
+       "outcome": [
+        "你畫的彎月滑過湖面，剛好接住水裡那顆星。拍到了，這張留給你。",
+        "Your crescent sailed right under a reflected star and caught it. Got the picture! This one’s yours."
+       ],
+       "item": [
+        "含星南瓜照",
+        "Starcatcher Photo"
+       ],
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "mood": "worried",
+     "prompt": [
+      "天一黑，兩排南瓜跟著小艇出發，我每次都認不出自己那顆。幫我想個暗號吧。",
+      "Two rows of pumpkins behind a kayak and I always lose mine in the dark. Help me give it a signal?"
+     ],
+     "options": [
+      {
+       "label": [
+        "把眼睛畫成兩座橋",
+        "Draw two bridge eyes"
+       ],
+       "outcome": [
+        "你畫的橋洞一上一下，遠遠看過去，像整條東河搬到哈林湖來了。",
+        "Your two arches bob side by side. It looks like the East River moved into the Meer."
+       ],
+       "item": [
+        "雙橋圖樣紙",
+        "Twin Arches Pattern"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "只留一隻眼睛眨著",
+        "Give it a wink"
+       ],
+       "outcome": [
+        "每次小艇轉彎，你那顆就朝岸上眨一次眼。現在整排觀眾都會眨回去了。",
+        "Every turn of the kayak sends a wink ashore. Now the whole bank knows to wink back."
+       ],
+       "item": [
+        "眨眼陶片",
+        "Winking Tile"
+       ],
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "mood": "shy",
+     "prompt": [
+      "姊姊想看今晚的船隊。我想帶一小片湖光回去，放在下次寄給她的信裡。你有主意嗎？",
+      "My sister wants to see the flotilla. How do we tuck a little lake light into her next letter?"
+     ],
+     "options": [
+      {
+       "label": [
+        "剪一張透光窗花",
+        "Cut a paper silhouette"
+       ],
+       "outcome": [
+        "你剪的小洞對著燈一照，桌上就有一排橘色的船。我多剪一張讓你帶走。",
+        "Hold your cutouts to a lamp and an orange fleet sails across the table. I made you a copy."
+       ],
+       "item": [
+        "湖光剪紙",
+        "Meer Lantern Cutout"
+       ],
+       "mood": "calm"
+      },
+      {
+       "label": [
+        "畫一本翻頁小書",
+        "Draw a flipbook"
+       ],
+       "outcome": [
+        "你最後那張把南瓜畫得好小。她只要倒著翻，整支船隊就會回來接她。",
+        "They’re tiny by your last page. She can flip backward and the whole fleet will come back for her."
+       ],
+       "item": [
+        "小艇翻頁書",
+        "Kayak Flipbook"
+       ],
+       "mood": "shy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "run",
+   "day": 83,
+   "district": "brooklyn",
+   "host": "bkhost",
+   "style": "run",
+   "title": [
+    "紐約馬拉松",
+    "New York City Marathon"
+   ],
+   "site": [
+    "威廉斯堡｜貝德福大道與南三街",
+    "Williamsburg · Bedford Ave & S 3rd St"
+   ],
+   "act": [
+    "去替跑者加油",
+    "Cheer on the runners"
+   ],
+   "years": [
+    {
+     "mood": "happy",
+     "prompt": [
+      "今天我的唱片攤變成加油站啦。第一批印著名字的背心來了，你想怎麼招呼他們？",
+      "My record stand’s a cheer station today. Here come the first names on shirts. How do we greet them?"
+     ],
+     "options": [
+      {
+       "label": [
+        "帶大家喊名字",
+        "Start a name chant"
+       ],
+       "outcome": [
+        "你喊到第三次，她終於摘下耳機。那個笑啊，我隔著整條貝德福大道都看得見。",
+        "On your third call she took out her earbuds. I could see that smile clear across Bedford."
+       ],
+       "item": [
+        "手寫名字腕帶",
+        "Name Chant Wristband"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "打出跑步節拍",
+        "Drum a running beat"
+       ],
+       "outcome": [
+        "你拿空唱片箱敲了四拍，路過的跑者剛好踩上第五拍。這段我要錄下來。",
+        "Four beats on your empty record crate and a runner landed on the fifth. I’m recording that one."
+       ],
+       "item": [
+        "四拍錄音帶",
+        "Four Beat Tape"
+       ],
+       "mood": "surprised"
+      }
+     ]
+    },
+    {
+     "mood": "worried",
+     "prompt": [
+      "手繪的加油牌被喝水的人潑濕了，只剩一個大大的「你」。快幫我把這句話接完。",
+      "A splash wiped out my sign. All I’ve got left is a giant “YOU.” Quick, finish the sentence!"
+     ],
+     "options": [
+      {
+       "label": [
+        "寫「你跑，我上班」",
+        "“You run, I’m at work”"
+       ],
+       "outcome": [
+        "你剛舉起來，一位跑者就指著我笑。他說他跟老闆請的是牙醫假。",
+        "As soon as you held it up, a runner pointed at me and laughed. He’s supposed to be at the dentist."
+       ],
+       "item": [
+        "牙醫假貼紙",
+        "Dentist Day Sticker"
+       ],
+       "mood": "surprised"
+      },
+      {
+       "label": [
+        "寫「你後面還有我」",
+        "“You’ve got me behind you”"
+       ],
+       "outcome": [
+        "你把牌子轉向慢下來的人。他看了一會兒，舉手跟我們約好在下一個街口再見。",
+        "You turned it toward a runner who’d slowed to a walk. He waved and said he’d meet us on the next block."
+       ],
+       "item": [
+        "同行布條",
+        "With You Banner"
+       ],
+       "mood": "calm"
+      }
+     ]
+    },
+    {
+     "mood": "calm",
+     "prompt": [
+      "大隊過了，還有幾位跑者慢慢往這邊來。陪我多留一會兒？他們也該有自己的出場曲。",
+      "The pack’s gone. A few more runners are coming. Stay a little longer? They deserve walk-on music too."
+     ],
+     "options": [
+      {
+       "label": [
+        "挑一首老靈魂樂",
+        "Pick an old soul track"
+       ],
+       "outcome": [
+        "你選的前奏才響兩秒，最後那位大叔就接著唱了。他跑出老遠，我還聽得見。",
+        "Two seconds into your intro and the last guy was singing. I could hear him all the way down the block."
+       ],
+       "item": [
+        "靈魂樂單曲套",
+        "Soul Single Sleeve"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "把麥克風交給家屬",
+        "Hand the mic to the family"
+       ],
+       "outcome": [
+        "你把麥克風放低，一個小女孩唱了媽媽每天哄她睡覺的歌。我們都安靜下來了。",
+        "You lowered the mic. A little girl sang her mom’s bedtime song. We all went quiet."
+       ],
+       "item": [
+        "歌聲波形卡",
+        "Lullaby Wave Card"
+       ],
+       "mood": "shy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "parade",
+   "day": 89,
+   "district": "park",
+   "host": "cpseller",
+   "style": "parade",
+   "title": [
+    "感恩節大遊行",
+    "Thanksgiving Day Parade"
+   ],
+   "site": [
+    "中央公園西路與西 72 街",
+    "Central Park West & W 72nd St"
+   ],
+   "act": [
+    "去迎接大氣球",
+    "Greet the giant balloons"
+   ],
+   "years": [
+    {
+     "mood": "happy",
+     "prompt": [
+      "風箏我看得多，這麼胖的倒是少見。第一顆大氣球快到了，幫我猜它會先往哪邊飄？",
+      "I know kites. Never seen one quite this round! Which way will that first balloon lean?"
+     ],
+     "options": [
+      {
+       "label": [
+        "看樹梢猜風向",
+        "Read the treetops"
+       ],
+       "outcome": [
+        "你指的那根細枝才一彎，大氣球就朝我們點了點頭。後排的人全舉起手來了。",
+        "The twig you picked bent and the balloon nodded right at us. Every hand in the back row went up."
+       ],
+       "item": [
+        "點頭氣球徽章",
+        "Nodding Balloon Pin"
+       ],
+       "mood": "surprised"
+      },
+      {
+       "label": [
+        "跟著地上的影子",
+        "Follow the shadow"
+       ],
+       "outcome": [
+        "你先看見地上那對長耳朵。等大家抬起頭來，整條街已經被一隻兔子蓋住了。",
+        "You spotted the long ears first. By the time we looked up a whole rabbit had covered our block."
+       ],
+       "item": [
+        "長耳影子卡",
+        "Long Ears Shadow Card"
+       ],
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "mood": "worried",
+     "prompt": [
+      "後排那家人只看得到一整排毛帽。我有兩捲畫紙，咱們也給他們一場遊行吧？",
+      "The family behind us can see a row of wool hats. I’ve got two rolls of paper. Give them their own parade?"
+     ],
+     "options": [
+      {
+       "label": [
+        "畫一條氣球長卷",
+        "Draw a balloon scroll"
+       ],
+       "outcome": [
+        "你畫一隻，我就往後傳一段。紙捲傳回來時，上面多了六隻戴毛帽的小鴨。",
+        "You drew and I passed it back. The scroll came home with six extra ducklings in wool hats."
+       ],
+       "item": [
+        "小鴨遊行長卷",
+        "Duckling Scroll"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "折一支紙樂隊",
+        "Fold a paper band"
+       ],
+       "outcome": [
+        "你折的第一支小號歪了點，剛好朝著最後一排。那邊立刻有人替它配了聲音。",
+        "Your first paper horn bent toward the back row. Somebody back there supplied the sound on cue."
+       ],
+       "item": [
+        "歪嘴紙喇叭",
+        "Crooked Paper Horn"
+       ],
+       "mood": "surprised"
+      }
+     ]
+    },
+    {
+     "mood": "shy",
+     "prompt": [
+      "我小時候都跟著遊行在客廳踏步。今天想把西 72 街的聲音寄回去，你來當指揮好嗎？",
+      "I used to march along in our living room. Help me send the sound of 72nd Street back home?"
+     ],
+     "options": [
+      {
+       "label": [
+        "領大家拍軍鼓節奏",
+        "Clap along with the drums"
+       ],
+       "outcome": [
+        "你停手以後，遊行的鼓聲還往南走了好久。家裡剛回傳一段拖鞋踏步的聲音。",
+        "The drums kept going south after you stopped. Home just sent back a recording of marching slippers."
+       ],
+       "item": [
+        "拖鞋進行曲",
+        "Slipper March Tape"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "收一圈感謝的話",
+        "Record a round of thanks"
+       ],
+       "outcome": [
+        "你問大家想謝誰，第一個人謝了替他佔位的姊姊。她就在旁邊，等這句等了十年。",
+        "You asked who we’d thank. One man named the sister who saves his spot. Right beside him, ten years waiting to hear it."
+       ],
+       "item": [
+        "十年座位籤",
+        "Ten Year Place Card"
+       ],
+       "mood": "shy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "tree",
+   "day": 93,
+   "district": "manhattan",
+   "host": "mhhost",
+   "style": "tree",
+   "title": [
+    "洛克斐勒中心聖誕樹點燈",
+    "Rockefeller Center Tree Lighting"
+   ],
+   "site": [
+    "洛克斐勒廣場｜西 49 街與西 50 街之間",
+    "Rockefeller Plaza · W 49th to W 50th St"
+   ],
+   "act": [
+    "去拍亮燈瞬間",
+    "Catch the first lights"
+   ],
+   "years": [
+    {
+     "mood": "shy",
+     "prompt": [
+      "我每年都把鏡頭對著樹，回家才想起來，身邊的人長什麼樣子我全忘了。今天換你取景吧。",
+      "I point my camera at the tree every year and forget the faces beside me. You frame the shot tonight."
+     ],
+     "options": [
+      {
+       "label": [
+        "拍眼鏡裡的小樹",
+        "Catch the tree in glasses"
+       ],
+       "outcome": [
+        "你先問了旁邊那位先生，他還特地擦了鏡片。這下我們有兩棵一模一樣的小樹。",
+        "After you asked, he polished his glasses for us. Two perfect little trees in one frame."
+       ],
+       "item": [
+        "雙樹底片",
+        "Twin Trees Negative"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "拍握在一起的手",
+        "Frame two clasped hands"
+       ],
+       "outcome": [
+        "你拍到亮燈那秒，他們的手忽然握緊了。兩個人看了照片，才知道自己有這個習慣。",
+        "You caught them squeezing hands as the lights came on. Neither knew they did that until they saw your photo."
+       ],
+       "item": [
+        "牽手相片",
+        "Hand in Hand Print"
+       ],
+       "mood": "shy"
+      }
+     ]
+    },
+    {
+     "mood": "worried",
+     "prompt": [
+      "廣場邊的窗玻璃起霧了。從這裡看，樹頂那顆星只剩一團光，這張照片還有救嗎？",
+      "The plaza window’s fogged over. From here, the star on top is a blur. Can we save this shot?"
+     ],
+     "options": [
+      {
+       "label": [
+        "在霧裡留一顆星",
+        "Trace a star in the mist"
+       ],
+       "outcome": [
+        "你在窗霧上畫的星星對準樹頂了。照片裡每一道光，都像是你用手畫出來的。",
+        "Your star on the misty window lined up with the treetop. Every ray looks drawn by hand."
+       ],
+       "item": [
+        "手繪星光卡",
+        "Hand Drawn Star Card"
+       ],
+       "mood": "surprised"
+      },
+      {
+       "label": [
+        "試拍一張散景",
+        "Let the lights blur"
+       ],
+       "outcome": [
+        "你故意把焦點拉近，樹就變成一大把彩色玻璃珠。像我小時候口袋裡那一把。",
+        "You focused in close. The tree turned into a fistful of colored marbles. Just like the ones I kept in my pocket."
+       ],
+       "item": [
+        "玻璃珠相紙",
+        "Marble Lights Print"
+       ],
+       "mood": "calm"
+      }
+     ]
+    },
+    {
+     "mood": "calm",
+     "prompt": [
+      "報亭那位常客今年搬去很遠的地方了。他想看看紐約過節的樣子，你替我挑一張寄給他？",
+      "A regular at my newsstand moved away. He misses New York at the holidays. Pick a picture to send him?"
+     ],
+     "options": [
+      {
+       "label": [
+        "寄溜冰場的倒影",
+        "Send the rink reflection"
+       ],
+       "outcome": [
+        "你挑的冰面上全是歪歪扭扭的光。他回我說，最想念的是第一次摔倒有人拉他一把。",
+        "You picked those wobbly lights on the ice. He wrote back about the stranger who helped him up on his first fall."
+       ],
+       "item": [
+        "冰面郵票貼",
+        "Rink Stamp Sticker"
+       ],
+       "mood": "shy"
+      },
+      {
+       "label": [
+        "寄人群裡的一角",
+        "Send a corner of the crowd"
+       ],
+       "outcome": [
+        "你選了最擠的那張。他一下就認出報亭那把紅傘，連傘骨歪哪邊都記得。",
+        "You chose the busiest shot. He spotted the newsstand umbrella right away. Even remembered which rib was bent."
+       ],
+       "item": [
+        "紅傘明信片",
+        "Red Umbrella Postcard"
+       ],
+       "mood": "happy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "drop",
+   "day": 101,
+   "district": "times",
+   "host": "tsvendor",
+   "style": "ball",
+   "title": [
+    "時報廣場跨年降球",
+    "Times Square Ball Drop"
+   ],
+   "site": [
+    "百老匯大道與西 43 街｜時報廣場一號",
+    "One Times Square · Broadway & W 43rd St"
+   ],
+   "act": [
+    "去陪街坊倒數",
+    "Count down together"
+   ],
+   "years": [
+    {
+     "mood": "happy",
+     "prompt": [
+      "水晶球走完最後一段要一分鐘。我的錄音機剛好還能錄六十秒，一起把它填滿吧。",
+      "The ball takes a minute to drop. I’ve got sixty seconds left on my recorder. Fill it with me?"
+     ],
+     "options": [
+      {
+       "label": [
+        "收進十種語言的倒數",
+        "Record ten languages"
+       ],
+       "outcome": [
+        "你讓十個人輪流喊一個數字。最後那個「一」喊完，大家都聽懂了下一句。",
+        "You gave each number to a different voice. After “one,” everybody knew what came next."
+       ],
+       "item": [
+        "十聲倒數唱片",
+        "Ten Voices Record"
+       ],
+       "mood": "surprised"
+      },
+      {
+       "label": [
+        "跟著光球打拍子",
+        "Tap along with the ball"
+       ],
+       "outcome": [
+        "你敲手套的聲音本來好小，沒想到一路傳到後面去。整個街口都在幫你伴奏。",
+        "Your gloves made the tiniest beat. Then it traveled backward. By the end the whole corner was playing along."
+       ],
+       "item": [
+        "手套節拍音軌",
+        "Mitten Beat Track"
+       ],
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "mood": "worried",
+     "prompt": [
+      "我把新年願望寫了又擦，紙都快破了。隔壁的大姐多給了我一張紙屑，你想寫什麼？",
+      "I nearly erased a hole through my wish. The lady next to us gave me spare confetti. What should we write?"
+     ],
+     "options": [
+      {
+       "label": [
+        "寫一件想學的事",
+        "Write a skill to learn"
+       ],
+       "outcome": [
+        "你一寫下「跳舞」，大姐就教了我們兩步。零點還沒到，願望先實現一半。",
+        "You wrote “dance.” She taught us two steps on the spot. Half a wish granted before midnight."
+       ],
+       "item": [
+        "兩步舞紙屑",
+        "Two Step Confetti"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "替夜班的人許願",
+        "Wish for the night shift"
+       ],
+       "outcome": [
+        "你寫的「明年一起放假」，我拍給還在上班的朋友看了。他回傳一張排班表，圈了明天。",
+        "I sent your “a day off together” to a friend on shift. Back came a work schedule with tomorrow circled."
+       ],
+       "item": [
+        "紅圈願望箋",
+        "Day Off Wish Slip"
+       ],
+       "mood": "shy"
+      }
+     ]
+    },
+    {
+     "mood": "shy",
+     "prompt": [
+      "等球落下，大家都會忙著打電話。我想替今晚在這裡遇見的人留個開場白，幫我想一句？",
+      "Everybody reaches for a phone when the ball drops. Help me find a greeting for the people right here?"
+     ],
+     "options": [
+      {
+       "label": [
+        "問對方今年第一首歌",
+        "Ask for a first song"
+       ],
+       "outcome": [
+        "你問了旁邊那對夫妻。兩個人同時哼起相同的旋律，只是差了整整一個八度。",
+        "You asked the couple beside us. Same tune, same instant, exactly one octave apart."
+       ],
+       "item": [
+        "八度合唱小譜",
+        "Octave Duet Score"
+       ],
+       "mood": "surprised"
+      },
+      {
+       "label": [
+        "問大家怎麼回家",
+        "Ask how they’re getting home"
+       ],
+       "outcome": [
+        "你只問了一句，身邊就湊出七個搭同一班車的人。今晚走去車站有人作伴了。",
+        "One question and you found seven people taking the same train. Nobody’s walking to the station alone tonight."
+       ],
+       "item": [
+        "七人同行票根",
+        "Seven Together Stub"
+       ],
+       "mood": "calm"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "lunar",
+   "day": 115,
+   "district": "queens",
+   "host": "qnkeeper",
+   "style": "lantern",
+   "title": [
+    "法拉盛農曆新年遊行",
+    "Flushing Lunar New Year Parade"
+   ],
+   "site": [
+    "法拉盛緬街｜皇后區公共圖書館前",
+    "Main Street · Flushing Library"
+   ],
+   "act": [
+    "去糊迎春燈籠",
+    "Make a New Year lantern"
+   ],
+   "years": [
+    {
+     "mood": "happy",
+     "prompt": [
+      "舞獅快到緬街了！我這盞燈籠還空著兩面，來幫我留一句過年最想聽的話吧。",
+      "The lions are almost on Main Street! Two panels left on this lantern. What do you want to hear this New Year?"
+     ],
+     "options": [
+      {
+       "label": [
+        "寫「回來吃飯」",
+        "Write “Come home for dinner”"
+       ],
+       "outcome": [
+        "你剛寫好，旁邊那家人就打了通電話。聽他們數椅子的聲音，今晚得多開一桌。",
+        "You’d barely finished when a family made a call. Judging by the chairs they’re counting, they need another table."
+       ],
+       "item": [
+        "團圓燈面",
+        "Family Table Panel"
+       ],
+       "mood": "shy"
+      },
+      {
+       "label": [
+        "寫「慢慢來」",
+        "Write “Take your time”"
+       ],
+       "outcome": [
+        "你寫的三個字讓舞獅隊停了一下。獅頭朝我們慢慢眨了兩次眼，才跟上鼓聲。",
+        "The lion stopped at your three characters, blinked twice in slow motion and caught up with the drums."
+       ],
+       "item": [
+        "慢眨獅頭籤",
+        "Slow Blink Lion Tag"
+       ],
+       "mood": "happy"
+      }
+     ]
+    },
+    {
+     "mood": "worried",
+     "prompt": [
+      "風把燈籠底下的穗子吹散了。手邊只剩幾個空紅包袋和一捆金線，你來挑材料吧。",
+      "The wind took our lantern tassel apart. I’ve got empty red envelopes and gold thread. Pick a material?"
+     ],
+     "options": [
+      {
+       "label": [
+        "把紅包剪成魚尾",
+        "Cut red paper fishtails"
+       ],
+       "outcome": [
+        "你剪的那幾尾小魚跟著鼓聲游過緬街。小朋友在後面喊，這條最大，留給外婆。",
+        "Your little fish swam up Main Street to the drums. A kid called out to save the biggest one for Grandma."
+       ],
+       "item": [
+        "紅紙魚尾",
+        "Red Paper Fishtail"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "用金線編平安結",
+        "Tie a gold lucky knot"
+       ],
+       "outcome": [
+        "你編到一半，隔壁攤阿姨把自己的金線也接上了。這個結，兩邊的攤子都看得見。",
+        "Halfway through, the woman next door added her thread to yours. Now you can see that knot from both stalls."
+       ],
+       "item": [
+        "雙攤平安結",
+        "Two Stall Lucky Knot"
+       ],
+       "mood": "calm"
+      }
+     ]
+    },
+    {
+     "mood": "shy",
+     "prompt": [
+      "以前我爸會在遊行隊伍裡找我做的燈。今年換我站在路邊，幫第一次做燈的人找一找？",
+      "Dad used to pick out my lantern in the parade. This year I’m on the curb. Help a first-timer spot theirs?"
+     ],
+     "options": [
+      {
+       "label": [
+        "找貼歪的月亮",
+        "Look for a crooked moon"
+       ],
+       "outcome": [
+        "你一指，那個小男孩就笑了。他說本來想貼正一點，還好最後歪了這麼一點點。",
+        "You pointed and the boy grinned. He tried to stick it on straight. Now he’s glad it went a little sideways."
+       ],
+       "item": [
+        "歪月亮燈貼",
+        "Crooked Moon Sticker"
+       ],
+       "mood": "happy"
+      },
+      {
+       "label": [
+        "聽一對小鈴鐺",
+        "Listen for two tiny bells"
+       ],
+       "outcome": [
+        "鼓聲一停，你就聽見那兩聲。做燈的奶奶還沒看見自己的作品，先跟著鈴聲揮起手。",
+        "The drums paused and you caught both notes. The grandma who made it was waving before her lantern came into view."
+       ],
+       "item": [
+        "報春雙鈴",
+        "Twin Spring Bells"
+       ],
+       "mood": "shy"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

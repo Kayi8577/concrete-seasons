@@ -1,0 +1,3172 @@
+{
+ "guest-ricook": {
+  "id": "guest-ricook",
+  "host": "ricook",
+  "district": "island",
+  "name": [
+   "妮可",
+   "Nico"
+  ],
+  "role": [
+   "纜車廣場飾品師",
+   "Tram plaza jeweler"
+  ],
+  "job": "tram",
+  "home": "riloft",
+  "route": [
+   {
+    "start": 480,
+    "end": 519,
+    "activity": "home",
+    "from": "riloft",
+    "to": "riloft"
+   },
+   {
+    "start": 519,
+    "end": 565,
+    "activity": "walk",
+    "from": "riloft",
+    "to": "tram"
+   },
+   {
+    "start": 565,
+    "end": 726,
+    "activity": "work",
+    "from": "tram",
+    "to": "tram"
+   },
+   {
+    "start": 726,
+    "end": 758,
+    "activity": "walk",
+    "from": "tram",
+    "to": "diner"
+   },
+   {
+    "start": 758,
+    "end": 797,
+    "activity": "eat",
+    "from": "diner",
+    "to": "diner"
+   },
+   {
+    "start": 797,
+    "end": 831,
+    "activity": "walk",
+    "from": "diner",
+    "to": "tram"
+   },
+   {
+    "start": 831,
+    "end": 999,
+    "activity": "work",
+    "from": "tram",
+    "to": "tram"
+   },
+   {
+    "start": 999,
+    "end": 1030,
+    "activity": "walk",
+    "from": "tram",
+    "to": "ristore"
+   },
+   {
+    "start": 1030,
+    "end": 1086,
+    "activity": "shop",
+    "from": "ristore",
+    "to": "ristore"
+   },
+   {
+    "start": 1086,
+    "end": 1115,
+    "activity": "walk",
+    "from": "ristore",
+    "to": "ferry"
+   },
+   {
+    "start": 1115,
+    "end": 1152,
+    "activity": "leisure",
+    "from": "ferry",
+    "to": "ferry"
+   },
+   {
+    "start": 1152,
+    "end": 1195,
+    "activity": "walk",
+    "from": "ferry",
+    "to": "riloft"
+   },
+   {
+    "start": 1195,
+    "end": 1261,
+    "activity": "home",
+    "from": "riloft",
+    "to": "riloft"
+   }
+  ],
+  "visitRoute": [
+   {
+    "start": 480,
+    "end": 531,
+    "activity": "home",
+    "from": "riloft",
+    "to": "riloft"
+   },
+   {
+    "start": 531,
+    "end": 577,
+    "activity": "walk",
+    "from": "riloft",
+    "to": "tram"
+   },
+   {
+    "start": 577,
+    "end": 726,
+    "activity": "leisure",
+    "from": "tram",
+    "to": "tram"
+   },
+   {
+    "start": 726,
+    "end": 758,
+    "activity": "walk",
+    "from": "tram",
+    "to": "diner"
+   },
+   {
+    "start": 758,
+    "end": 797,
+    "activity": "eat",
+    "from": "diner",
+    "to": "diner"
+   },
+   {
+    "start": 797,
+    "end": 831,
+    "activity": "walk",
+    "from": "diner",
+    "to": "cherry"
+   },
+   {
+    "start": 831,
+    "end": 987,
+    "activity": "leisure",
+    "from": "cherry",
+    "to": "cherry"
+   },
+   {
+    "start": 987,
+    "end": 1018,
+    "activity": "walk",
+    "from": "cherry",
+    "to": "ristore"
+   },
+   {
+    "start": 1018,
+    "end": 1074,
+    "activity": "shop",
+    "from": "ristore",
+    "to": "ristore"
+   },
+   {
+    "start": 1074,
+    "end": 1103,
+    "activity": "walk",
+    "from": "ristore",
+    "to": "ferry"
+   },
+   {
+    "start": 1103,
+    "end": 1140,
+    "activity": "leisure",
+    "from": "ferry",
+    "to": "ferry"
+   },
+   {
+    "start": 1140,
+    "end": 1183,
+    "activity": "walk",
+    "from": "ferry",
+    "to": "riloft"
+   },
+   {
+    "start": 1183,
+    "end": 1261,
+    "activity": "home",
+    "from": "riloft",
+    "to": "riloft"
+   }
+  ],
+  "voice": {
+   "home": [
+    "shy",
+    "鞋底借我看一眼。剛才滾了一顆珠子到沙發底下。",
+    "Mind showing me the sole of your shoe? A bead just rolled under the couch."
+   ],
+   "away": [
+    "happy",
+    "你過河的時候留意一下，有沒有人戴我做的耳環？",
+    "Keep an eye out on the way across. See anyone wearing my earrings?"
+   ],
+   "work": [
+    "calm",
+    "把頭髮撥起來一下？我拿這兩種銀線比給你看。",
+    "Lift your hair a second? Let me show you the difference between these silver wires."
+   ],
+   "replyMood": "happy",
+   "reply": [
+    "有你的尺寸了。來，這副你就算跳繩也甩不掉！",
+    "Got your size now. Try these. You could skip rope in them!"
+   ],
+   "arc": [
+    "一隻耳環也開張",
+    "The One-Earring Club"
+   ],
+   "moments": [
+    {
+     "title": [
+      "空了一格",
+      "An empty slot"
+     ],
+     "lines": [
+      [
+       "calm",
+       "看這塊絨布，每一格都是有人弄丟一隻，留下來的另一隻。",
+       "See the velvet tray? Every earring here lost its twin somewhere."
+      ],
+      [
+       "shy",
+       "我答應過客人，哪天找到一模一樣的就打電話。最久那個，三年了。",
+       "I promised to call if I found an exact match. One customer’s waited three years."
+      ],
+      [
+       "happy",
+       "欸，最上面那顆小月亮呢？你袖子翻一下！",
+       "Hey, where’s the little moon from the top row? Check your cuff!"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "月亮跟什麼",
+      "What goes with the moon?"
+     ],
+     "lines": [
+      [
+       "happy",
+       "抓到了！你的袖口黏了兩隻。一彎月亮，一個小煎鍋。",
+       "Caught you! Two stuck to your cuff. A crescent moon and a frying pan."
+      ],
+      [
+       "calm",
+       "……放在一起，像不像鍋子把月亮拋起來了？",
+       "…Side by side, doesn’t it look like the pan just flipped the moon?"
+      ],
+      [
+       "shy",
+       "我想給兩位失主看一眼。幫我把袖子再伸過來一下。",
+       "I’d love to show the owners. Lend me that sleeve again for a photo?"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "兩個電話",
+      "Two calls"
+     ],
+     "lines": [
+      [
+       "calm",
+       "我打了兩通電話。月亮的主人笑了好久，鍋子的主人倒是沉默了半天。",
+       "I made both calls. The moon’s owner cracked up. The pan’s owner went awfully quiet."
+      ],
+      [
+       "happy",
+       "然後她說，拿去送給月亮吧。我這裡還有顆荷包蛋呢！",
+       "Then she said, give it to the moon. I’ve still got a fried egg!"
+      ],
+      [
+       "shy",
+       "以後想試著配對，就把袖子借給我。你眼光挺好。袖子的眼光啦。",
+       "Come by for another matching session. You’ve got good taste. Well, your sleeve does."
+      ]
+     ]
+    }
+   ],
+   "freeTopics": [
+    {
+     "title": [
+      "陽台上的風鈴",
+      "Balcony chimes"
+     ],
+     "lines": [
+      [
+       "calm",
+       "阿杰把換下來的車鈴給我做風鈴。我穿了五個，掛在陽台。",
+       "Jay gave me old bike bells for a wind chime. I strung five up on the balcony."
+      ],
+      [
+       "happy",
+       "風一吹，爸端著菜往旁邊讓，以為有人要超車。",
+       "One gust and Dad stepped aside with his tray to let somebody pass."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "鏡子背面",
+      "Behind the mirror"
+     ],
+     "lines": [
+      [
+       "shy",
+       "有些人第一次戴耳環，不好意思在人前照鏡子。我懂。",
+       "Some folks feel shy looking in a mirror with their first earrings on. I get it."
+      ],
+      [
+       "calm",
+       "所以你往這邊一轉，整張臉就藏在鏡子後頭了。慢慢看。",
+       "So turn this way and the mirror hides your whole face. Take your time."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "河面上的銀屑",
+      "Silver on the river"
+     ],
+     "lines": [
+      [
+       "happy",
+       "等船的時候我最忙。河上那麼多亮片，每一片都想帶走。",
+       "I’m busiest waiting for the ferry. All that glitter on the river, and I want every bit."
+      ],
+      [
+       "shy",
+       "我在纜車書店買了本素描簿。翻了六頁，全是歪歪扭扭的圈。",
+       "Bought a pad at the tram bookshop. Six pages in, all I’ve got are wobbly circles."
+      ]
+     ]
+    }
+   ],
+   "family": [
+    [
+     "guest",
+     "calm",
+     "爸，你又在餐巾上畫什麼？",
+     "Dad, what are you drawing on that napkin?"
+    ],
+    [
+     "host",
+     "shy",
+     "這個鉤子往裡彎一點，圍巾就不會勾住妳的耳環了。",
+     "Bend this hook in a little and your earring won’t catch on your scarf."
+    ],
+    [
+     "guest",
+     "happy",
+     "有道理。這盤薯條算你的設計費，成交？",
+     "Good call. One plate of fries for the design, deal?"
+    ],
+    [
+     "host",
+     "happy",
+     "加兩包番茄醬。",
+     "Throw in two packets of ketchup."
+    ]
+   ],
+   "familyHome": [
+    [
+     "host",
+     "shy",
+     "妮可，這個抽屜我清空了。給妳放工具。",
+     "Nico, I cleared this drawer for your tools."
+    ],
+    [
+     "guest",
+     "shy",
+     "爸，裡面還有一包糖。",
+     "Dad, there’s a bag of candy in there."
+    ],
+    [
+     "host",
+     "calm",
+     "那是工具。妳想不出花樣的時候，嘴裡得嚼點什麼。",
+     "That’s a tool. When you’re stuck on a design you need something to chew."
+    ]
+   ]
+  }
+ },
+ "guest-mhcook": {
+  "id": "guest-mhcook",
+  "host": "mhcook",
+  "district": "manhattan",
+  "name": [
+   "健伯",
+   "Jian"
+  ],
+  "role": [
+   "麵屋幫手",
+   "Noodle cook"
+  ],
+  "job": "mhgrill",
+  "home": "mhloft",
+  "route": [
+   {
+    "start": 480,
+    "end": 511,
+    "activity": "home",
+    "from": "mhloft",
+    "to": "mhloft"
+   },
+   {
+    "start": 511,
+    "end": 557,
+    "activity": "walk",
+    "from": "mhloft",
+    "to": "mhgrill"
+   },
+   {
+    "start": 557,
+    "end": 730,
+    "activity": "work",
+    "from": "mhgrill",
+    "to": "mhgrill"
+   },
+   {
+    "start": 730,
+    "end": 762,
+    "activity": "walk",
+    "from": "mhgrill",
+    "to": "mhfood"
+   },
+   {
+    "start": 762,
+    "end": 801,
+    "activity": "eat",
+    "from": "mhfood",
+    "to": "mhfood"
+   },
+   {
+    "start": 801,
+    "end": 835,
+    "activity": "walk",
+    "from": "mhfood",
+    "to": "mhgrill"
+   },
+   {
+    "start": 835,
+    "end": 973,
+    "activity": "work",
+    "from": "mhgrill",
+    "to": "mhgrill"
+   },
+   {
+    "start": 973,
+    "end": 1004,
+    "activity": "walk",
+    "from": "mhgrill",
+    "to": "mhshop"
+   },
+   {
+    "start": 1004,
+    "end": 1065,
+    "activity": "shop",
+    "from": "mhshop",
+    "to": "mhshop"
+   },
+   {
+    "start": 1065,
+    "end": 1094,
+    "activity": "walk",
+    "from": "mhshop",
+    "to": "mhview"
+   },
+   {
+    "start": 1094,
+    "end": 1140,
+    "activity": "leisure",
+    "from": "mhview",
+    "to": "mhview"
+   },
+   {
+    "start": 1140,
+    "end": 1183,
+    "activity": "walk",
+    "from": "mhview",
+    "to": "mhloft"
+   },
+   {
+    "start": 1183,
+    "end": 1261,
+    "activity": "home",
+    "from": "mhloft",
+    "to": "mhloft"
+   }
+  ],
+  "visitRoute": [
+   {
+    "start": 480,
+    "end": 527,
+    "activity": "home",
+    "from": "mhloft",
+    "to": "mhloft"
+   },
+   {
+    "start": 527,
+    "end": 573,
+    "activity": "walk",
+    "from": "mhloft",
+    "to": "mhgrill"
+   },
+   {
+    "start": 573,
+    "end": 730,
+    "activity": "leisure",
+    "from": "mhgrill",
+    "to": "mhgrill"
+   },
+   {
+    "start": 730,
+    "end": 762,
+    "activity": "walk",
+    "from": "mhgrill",
+    "to": "mhfood"
+   },
+   {
+    "start": 762,
+    "end": 801,
+    "activity": "eat",
+    "from": "mhfood",
+    "to": "mhfood"
+   },
+   {
+    "start": 801,
+    "end": 835,
+    "activity": "walk",
+    "from": "mhfood",
+    "to": "bagel"
+   },
+   {
+    "start": 835,
+    "end": 957,
+    "activity": "leisure",
+    "from": "bagel",
+    "to": "bagel"
+   },
+   {
+    "start": 957,
+    "end": 988,
+    "activity": "walk",
+    "from": "bagel",
+    "to": "mhshop"
+   },
+   {
+    "start": 988,
+    "end": 1049,
+    "activity": "shop",
+    "from": "mhshop",
+    "to": "mhshop"
+   },
+   {
+    "start": 1049,
+    "end": 1078,
+    "activity": "walk",
+    "from": "mhshop",
+    "to": "mhview"
+   },
+   {
+    "start": 1078,
+    "end": 1124,
+    "activity": "leisure",
+    "from": "mhview",
+    "to": "mhview"
+   },
+   {
+    "start": 1124,
+    "end": 1167,
+    "activity": "walk",
+    "from": "mhview",
+    "to": "mhloft"
+   },
+   {
+    "start": 1167,
+    "end": 1261,
+    "activity": "home",
+    "from": "mhloft",
+    "to": "mhloft"
+   }
+  ],
+  "voice": {
+   "home": [
+    "calm",
+    "鞋尖朝外。明早一穿，頭班車也來得及。",
+    "Toes pointing out. Come morning, slip right in and you’ll make the first train."
+   ],
+   "away": [
+    "surprised",
+    "這麼高了，窗外居然還有人在擦玻璃！",
+    "All the way up here and there’s a fellow outside cleaning the glass!"
+   ],
+   "work": [
+    "calm",
+    "坐。碗先燙過，等你慢慢吃。",
+    "Sit. I warmed the bowl. Take all the time you want."
+   ],
+   "replyMood": "happy",
+   "reply": [
+    "照舊？這次不問了。你一進門我就下鍋了。",
+    "The usual? Didn’t need to ask. Saw you at the door and put it on."
+   ],
+   "arc": [
+    "末班車以後的早飯",
+    "Breakfast After the Last Train"
+   ],
+   "moments": [
+    {
+     "title": [
+      "打烊的牌子",
+      "The closed sign"
+     ],
+     "lines": [
+      [
+       "surprised",
+       "剛才那個穿反光背心的，你瞧見沒？連著三天來了又走。",
+       "See the fellow in the reflective vest? Third day he’s turned around and left."
+      ],
+      [
+       "calm",
+       "他來的時候，我總在掛打烊的牌子。你說我明天慢一點呢？",
+       "I’m always putting up the closed sign when he comes. Think I’ll take my time tomorrow."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "往回撥的鐘",
+      "Turn the clock back"
+     ],
+     "lines": [
+      [
+       "happy",
+       "給他吃上了。他把那碗麵叫早飯。",
+       "Got a bowl into him. Called it breakfast."
+      ],
+      [
+       "calm",
+       "夜裡修軌道的人，天黑才起床。難怪他把我那碟醃瓜也吃完了。",
+       "He fixes tracks all night. Gets up at sundown. No wonder he finished the breakfast pickles."
+      ],
+      [
+       "surprised",
+       "我隨口問他還有幾個人。你猜怎麼著？兩車！",
+       "Asked how many more there were. Two whole vans!"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "夜班的窗口",
+      "The night window"
+     ],
+     "lines": [
+      [
+       "calm",
+       "窗戶推開一半，夠遞一碗麵出去。阿健把窗臺加寬了。",
+       "Halfway open, the window’s wide enough to pass a bowl through. Ken widened the sill."
+      ],
+      [
+       "happy",
+       "掛牌子這差事交給你。翻過來看看，這面寫著「早安」。",
+       "You’re on sign duty. Turn it over. This side says “Good morning.”"
+      ]
+     ]
+    }
+   ],
+   "freeTopics": [
+    {
+     "title": [
+      "老花眼的地圖",
+      "Reading the map"
+     ],
+     "lines": [
+      [
+       "surprised",
+       "頂樓那張地圖，字小得跟芝麻一樣。誰看得清？",
+       "That map upstairs has letters the size of sesame seeds. Who can read it?"
+      ],
+      [
+       "happy",
+       "凱文借我一把看書用的放大鏡。嘿，豆沙包那條街找到了！",
+       "Kevin lent me his book magnifier. Ha! There’s the street with the red bean buns."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "兩根指頭",
+      "Two fingers"
+     ],
+     "lines": [
+      [
+       "calm",
+       "餛飩捏好，兩根指頭拎一下。會往下墜，皮才夠薄。",
+       "Lift a wonton by two fingers. If it droops, the wrapper’s thin enough."
+      ],
+      [
+       "surprised",
+       "你這個……慢著，怎麼打了個結？",
+       "Now yours… Hold on. How’d you tie a knot in it?"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "一枝也賣",
+      "Just one stem"
+     ],
+     "lines": [
+      [
+       "happy",
+       "街角花房肯賣我一枝花。每回帶到眺台，挑棟樓比顏色。",
+       "The corner florist sells me single stems. I take one up to the lookout to match a building."
+      ],
+      [
+       "calm",
+       "曼哈頓的窗戶啊，太陽一落下去，什麼顏色都有。",
+       "Manhattan windows. Every color you could want once the sun goes down."
+      ]
+     ]
+    }
+   ],
+   "family": [
+    [
+     "host",
+     "surprised",
+     "爸，薯餅你拿筷子吃？",
+     "Dad, you eat hash browns with chopsticks?"
+    ],
+    [
+     "guest",
+     "calm",
+     "翻面方便。你下頭那塊都泡軟了。",
+     "Easier to flip them. That bottom one of yours is soggy already."
+    ],
+    [
+     "host",
+     "happy",
+     "你嚐嚐底下那塊再說。",
+     "Try that one before you judge."
+    ],
+    [
+     "guest",
+     "surprised",
+     "哎？有肉汁！",
+     "Oh! Gravy!"
+    ]
+   ],
+   "familyHome": [
+    [
+     "guest",
+     "calm",
+     "六點那個鬧鐘你留著吧。我起來替你泡香菇。",
+     "Keep the six o’clock alarm. I’ll get up and soak the mushrooms."
+    ],
+    [
+     "host",
+     "worried",
+     "你不是要多睡一會兒？",
+     "Weren’t you going to sleep in?"
+    ],
+    [
+     "guest",
+     "happy",
+     "你小時候一到六點就爬上我肚子。睡得著才怪。",
+     "You used to climb onto my stomach at six sharp. Never could sleep past it."
+    ]
+   ]
+  }
+ },
+ "guest-cpchef": {
+  "id": "guest-cpchef",
+  "host": "cpchef",
+  "district": "park",
+  "name": [
+   "晴人",
+   "Haru"
+  ],
+  "role": [
+   "鳥類插畫家",
+   "Bird illustrator"
+  ],
+  "job": "cpwork",
+  "home": "cploft",
+  "route": [
+   {
+    "start": 480,
+    "end": 503,
+    "activity": "home",
+    "from": "cploft",
+    "to": "cploft"
+   },
+   {
+    "start": 503,
+    "end": 553,
+    "activity": "walk",
+    "from": "cploft",
+    "to": "cpwork"
+   },
+   {
+    "start": 553,
+    "end": 685,
+    "activity": "work",
+    "from": "cpwork",
+    "to": "cpwork"
+   },
+   {
+    "start": 685,
+    "end": 717,
+    "activity": "walk",
+    "from": "cpwork",
+    "to": "cpcafe"
+   },
+   {
+    "start": 717,
+    "end": 756,
+    "activity": "eat",
+    "from": "cpcafe",
+    "to": "cpcafe"
+   },
+   {
+    "start": 756,
+    "end": 790,
+    "activity": "walk",
+    "from": "cpcafe",
+    "to": "cpwork"
+   },
+   {
+    "start": 790,
+    "end": 954,
+    "activity": "work",
+    "from": "cpwork",
+    "to": "cpwork"
+   },
+   {
+    "start": 954,
+    "end": 985,
+    "activity": "walk",
+    "from": "cpwork",
+    "to": "cpstore"
+   },
+   {
+    "start": 985,
+    "end": 1058,
+    "activity": "shop",
+    "from": "cpstore",
+    "to": "cpstore"
+   },
+   {
+    "start": 1058,
+    "end": 1087,
+    "activity": "walk",
+    "from": "cpstore",
+    "to": "cpview"
+   },
+   {
+    "start": 1087,
+    "end": 1124,
+    "activity": "leisure",
+    "from": "cpview",
+    "to": "cpview"
+   },
+   {
+    "start": 1124,
+    "end": 1167,
+    "activity": "walk",
+    "from": "cpview",
+    "to": "cploft"
+   },
+   {
+    "start": 1167,
+    "end": 1261,
+    "activity": "home",
+    "from": "cploft",
+    "to": "cploft"
+   }
+  ],
+  "visitRoute": [
+   {
+    "start": 480,
+    "end": 523,
+    "activity": "home",
+    "from": "cploft",
+    "to": "cploft"
+   },
+   {
+    "start": 523,
+    "end": 573,
+    "activity": "walk",
+    "from": "cploft",
+    "to": "cpwork"
+   },
+   {
+    "start": 573,
+    "end": 685,
+    "activity": "leisure",
+    "from": "cpwork",
+    "to": "cpwork"
+   },
+   {
+    "start": 685,
+    "end": 717,
+    "activity": "walk",
+    "from": "cpwork",
+    "to": "cpcafe"
+   },
+   {
+    "start": 717,
+    "end": 756,
+    "activity": "eat",
+    "from": "cpcafe",
+    "to": "cpcafe"
+   },
+   {
+    "start": 756,
+    "end": 790,
+    "activity": "walk",
+    "from": "cpcafe",
+    "to": "museum"
+   },
+   {
+    "start": 790,
+    "end": 934,
+    "activity": "leisure",
+    "from": "museum",
+    "to": "museum"
+   },
+   {
+    "start": 934,
+    "end": 965,
+    "activity": "walk",
+    "from": "museum",
+    "to": "cpstore"
+   },
+   {
+    "start": 965,
+    "end": 1038,
+    "activity": "shop",
+    "from": "cpstore",
+    "to": "cpstore"
+   },
+   {
+    "start": 1038,
+    "end": 1067,
+    "activity": "walk",
+    "from": "cpstore",
+    "to": "cpview"
+   },
+   {
+    "start": 1067,
+    "end": 1104,
+    "activity": "leisure",
+    "from": "cpview",
+    "to": "cpview"
+   },
+   {
+    "start": 1104,
+    "end": 1147,
+    "activity": "walk",
+    "from": "cpview",
+    "to": "cploft"
+   },
+   {
+    "start": 1147,
+    "end": 1261,
+    "activity": "home",
+    "from": "cploft",
+    "to": "cploft"
+   }
+  ],
+  "voice": {
+   "home": [
+    "calm",
+    "這扇窗朝湖。畫紙擱這兒，天色自己會告訴我該用哪個藍。",
+    "This window faces the lake. Lay the paper here and the sky picks the blue for me."
+   ],
+   "away": [
+    "shy",
+    "能借我站在你影子裡嗎？陽光照得紙上什麼也看不見。",
+    "Can I stand in your shadow? There’s so much glare I’m drawing blind."
+   ],
+   "work": [
+    "calm",
+    "望遠鏡調好了。柳枝往左數第三根。",
+    "I’ve focused the binoculars. Third willow branch from the left."
+   ],
+   "replyMood": "happy",
+   "reply": [
+    "今天牠肯讓我畫腳了。你一來，運氣就好。",
+    "It finally let me draw its feet. You bring good luck."
+   ],
+   "arc": [
+    "畫框外的那聲啾",
+    "A Chirp Beyond the Frame"
+   ],
+   "moments": [
+    {
+     "title": [
+      "兩片葉子",
+      "Two leaves"
+     ],
+     "lines": [
+      [
+       "calm",
+       "這一頁留給窗外那隻小鳥。蹲了六天，只畫到兩片葉子。",
+       "This page is for the bird outside our window. Six days in hiding. Two leaves to show for it."
+      ],
+      [
+       "shy",
+       "牠一叫我就抬頭，每次都慢了一點。能幫我看住左邊嗎？",
+       "I look up at the first chirp and I’m always late. Could you watch the left side?"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "誰在學誰",
+      "Who’s copying whom?"
+     ],
+     "lines": [
+      [
+       "happy",
+       "剛才你指的方向，怎麼是我們家廚房？",
+       "You were pointing at our kitchen just now. How come?"
+      ],
+      [
+       "calm",
+       "再聽一遍。啾，啾……喀。",
+       "Listen again. Chirp, chirp… click."
+      ],
+      [
+       "shy",
+       "悠那只舊水壺，壺蓋剛好鬆了一點。我還替牠起了名字。",
+       "The lid on Yu’s old kettle is a little loose. I even gave the bird a name."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "中央公園特有種",
+      "Native to Central Park"
+     ],
+     "lines": [
+      [
+       "shy",
+       "新圖鑑送去印了。有一頁，我怕你笑我。",
+       "The new guide’s gone to print. There’s one page you might laugh at."
+      ],
+      [
+       "happy",
+       "「銀腹短嘴壺，清晨出沒。築巢於爐上，與茶葉共生。」",
+       "“Silver-bellied short-spouted kettle. Active at dawn. Nests on stoves. Feeds on tea.”"
+      ],
+      [
+       "calm",
+       "下面這行是你的名字。發現地點是你指出來的。",
+       "That’s your name underneath. You were the one who found its habitat."
+      ]
+     ]
+    }
+   ],
+   "freeTopics": [
+    {
+     "title": [
+      "衣架上的雲",
+      "Clouds on the line"
+     ],
+     "lines": [
+      [
+       "happy",
+       "修把白襪子全晾在我取景的窗前。湖上忽然多了一排雲。",
+       "Hugh hung his white socks across my view. The lake grew a whole row of clouds."
+      ],
+      [
+       "shy",
+       "等他收走了，我居然有點捨不得。",
+       "When he took them down, I actually missed them."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "飛走以後",
+      "After takeoff"
+     ],
+     "lines": [
+      [
+       "calm",
+       "觀鳥站的小朋友問，畫到一半，鳥飛走了怎麼辦？",
+       "A kid at the bird station asked what to do if a bird flies off halfway through a sketch."
+      ],
+      [
+       "happy",
+       "把翅膀畫上去呀！她想出來的。我一直都只會等。",
+       "Draw the wings! Her idea. All I ever did was wait."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "挑一種白",
+      "A shade of white"
+     ],
+     "lines": [
+      [
+       "shy",
+       "在榆樹陶坊待得太久，店主送了我一片沒上釉的碎瓷。",
+       "I lingered so long at the pottery shop that the owner gave me an unglazed shard."
+      ],
+      [
+       "calm",
+       "靠在石拱橋上拿它比一比，白鷺的羽毛原來帶一點紫。",
+       "Hold it up on the stone bridge. See that hint of violet in the egret’s feathers?"
+      ]
+     ]
+    }
+   ],
+   "family": [
+    [
+     "guest",
+     "calm",
+     "妳先別動。麵包屑停在妳嘴角，像一個小小的逗點。",
+     "Hold still. There’s a crumb at the corner of your mouth like a tiny comma."
+    ],
+    [
+     "host",
+     "shy",
+     "你要畫下來？",
+     "Going to draw it?"
+    ],
+    [
+     "guest",
+     "shy",
+     "我想……替妳拿掉。",
+     "I thought I might… brush it off."
+    ],
+    [
+     "host",
+     "happy",
+     "好。這一頁不准畫。",
+     "All right. No drawing this page."
+    ]
+   ],
+   "familyHome": [
+    [
+     "host",
+     "calm",
+     "晴人，你洗筆的水跟我的茶放得太近了。",
+     "Haru, your rinse water is awfully close to my tea."
+    ],
+    [
+     "guest",
+     "happy",
+     "我給茶杯畫隻鳥吧。",
+     "I could paint a bird on your cup."
+    ],
+    [
+     "host",
+     "happy",
+     "畫條魚。裡面有水，牠才住得舒服。",
+     "Paint a fish. It’ll be happier in all that water."
+    ]
+   ]
+  }
+ },
+ "guest-tshost": {
+  "id": "guest-tshost",
+  "host": "tshost",
+  "district": "times",
+  "name": [
+   "碧雅",
+   "Bea"
+  ],
+  "role": [
+   "劇場音響師",
+   "Sound technician"
+  ],
+  "job": "tswork",
+  "home": "tshome",
+  "route": [
+   {
+    "start": 480,
+    "end": 542,
+    "activity": "home",
+    "from": "tshome",
+    "to": "tshome"
+   },
+   {
+    "start": 542,
+    "end": 588,
+    "activity": "walk",
+    "from": "tshome",
+    "to": "tswork"
+   },
+   {
+    "start": 588,
+    "end": 755,
+    "activity": "work",
+    "from": "tswork",
+    "to": "tswork"
+   },
+   {
+    "start": 755,
+    "end": 787,
+    "activity": "walk",
+    "from": "tswork",
+    "to": "tscafe"
+   },
+   {
+    "start": 787,
+    "end": 826,
+    "activity": "eat",
+    "from": "tscafe",
+    "to": "tscafe"
+   },
+   {
+    "start": 826,
+    "end": 860,
+    "activity": "walk",
+    "from": "tscafe",
+    "to": "tswork"
+   },
+   {
+    "start": 860,
+    "end": 1009,
+    "activity": "work",
+    "from": "tswork",
+    "to": "tswork"
+   },
+   {
+    "start": 1009,
+    "end": 1040,
+    "activity": "walk",
+    "from": "tswork",
+    "to": "tsstore"
+   },
+   {
+    "start": 1040,
+    "end": 1090,
+    "activity": "shop",
+    "from": "tsstore",
+    "to": "tsstore"
+   },
+   {
+    "start": 1090,
+    "end": 1119,
+    "activity": "walk",
+    "from": "tsstore",
+    "to": "tsview"
+   },
+   {
+    "start": 1119,
+    "end": 1151,
+    "activity": "leisure",
+    "from": "tsview",
+    "to": "tsview"
+   },
+   {
+    "start": 1151,
+    "end": 1194,
+    "activity": "walk",
+    "from": "tsview",
+    "to": "tshome"
+   },
+   {
+    "start": 1194,
+    "end": 1261,
+    "activity": "home",
+    "from": "tshome",
+    "to": "tshome"
+   }
+  ],
+  "visitRoute": [
+   {
+    "start": 480,
+    "end": 553,
+    "activity": "home",
+    "from": "tshome",
+    "to": "tshome"
+   },
+   {
+    "start": 553,
+    "end": 599,
+    "activity": "walk",
+    "from": "tshome",
+    "to": "tswork"
+   },
+   {
+    "start": 599,
+    "end": 755,
+    "activity": "leisure",
+    "from": "tswork",
+    "to": "tswork"
+   },
+   {
+    "start": 755,
+    "end": 787,
+    "activity": "walk",
+    "from": "tswork",
+    "to": "tscafe"
+   },
+   {
+    "start": 787,
+    "end": 826,
+    "activity": "eat",
+    "from": "tscafe",
+    "to": "tscafe"
+   },
+   {
+    "start": 826,
+    "end": 860,
+    "activity": "walk",
+    "from": "tscafe",
+    "to": "press"
+   },
+   {
+    "start": 860,
+    "end": 998,
+    "activity": "leisure",
+    "from": "press",
+    "to": "press"
+   },
+   {
+    "start": 998,
+    "end": 1029,
+    "activity": "walk",
+    "from": "press",
+    "to": "tsstore"
+   },
+   {
+    "start": 1029,
+    "end": 1079,
+    "activity": "shop",
+    "from": "tsstore",
+    "to": "tsstore"
+   },
+   {
+    "start": 1079,
+    "end": 1108,
+    "activity": "walk",
+    "from": "tsstore",
+    "to": "tsview"
+   },
+   {
+    "start": 1108,
+    "end": 1140,
+    "activity": "leisure",
+    "from": "tsview",
+    "to": "tsview"
+   },
+   {
+    "start": 1140,
+    "end": 1183,
+    "activity": "walk",
+    "from": "tsview",
+    "to": "tshome"
+   },
+   {
+    "start": 1183,
+    "end": 1261,
+    "activity": "home",
+    "from": "tshome",
+    "to": "tshome"
+   }
+  ],
+  "voice": {
+   "home": [
+    "happy",
+    "找到薇拉的剪刀了。我搖一下沙發，它就叮一聲。",
+    "Found Vera’s scissors. Shake the couch, hear the little ding?"
+   ],
+   "away": [
+    "calm",
+    "這一帶的招牌都在哼歌。走近一點，聽低音。",
+    "The signs around here hum. Come closer. Listen for the bass."
+   ],
+   "work": [
+    "calm",
+    "試音。說句你今天最想讓最後一排聽見的話。",
+    "Sound check. Say the one thing you want the back row to hear today."
+   ],
+   "replyMood": "shy",
+   "reply": [
+    "耳機裡聽慣了。你站得這麼近，我有點不習慣。",
+    "I know your voice in my headphones. Hearing you this close takes some getting used to."
+   ],
+   "arc": [
+    "借我一場雨",
+    "Can I Borrow Some Rain?"
+   ],
+   "moments": [
+    {
+     "title": [
+      "晴天排練",
+      "Clear skies at rehearsal"
+     ],
+     "lines": [
+      [
+       "calm",
+       "小劇場下齣戲要下雨，導演把我做的雷聲全退回來了。",
+       "Our next show needs rain. The director sent back every thunderclap I made."
+      ],
+      [
+       "shy",
+       "他說，想要一場讓人捨不得回家的雨。這要上哪兒錄？",
+       "He wants the kind of rain that makes you linger. Where do I record that?"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "兩個人的屋簷",
+      "Shelter for two"
+     ],
+     "lines": [
+      [
+       "happy",
+       "你鞋底那顆小石頭，剛好敲得出第一滴雨。再走兩步。",
+       "That pebble in your sole sounds just like the first drop. Take two more steps."
+      ],
+      [
+       "calm",
+       "接著是薇拉的頂針，輕輕敲在鐵盒上。好，停。",
+       "Then Vera’s thimble, tapping on a tin. Good. Hold it."
+      ],
+      [
+       "shy",
+       "剛才我們都屏住呼吸了。這段也留著吧。",
+       "We all held our breath just then. Let’s keep that part too."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "燈亮了以後",
+      "When the lights came up"
+     ],
+     "lines": [
+      [
+       "calm",
+       "今晚謝幕，我忘了把雨關掉。",
+       "I forgot to shut the rain off after tonight’s curtain call."
+      ],
+      [
+       "shy",
+       "燈都亮了，還有兩個人在第三排牽著手，一直沒起來。",
+       "The lights came up. Two people in row three sat holding hands and didn’t budge."
+      ],
+      [
+       "happy",
+       "導演給我留了張字條。「明天也請忘記。」",
+       "The director left me a note. “Please forget again tomorrow.”"
+      ]
+     ]
+    }
+   ],
+   "freeTopics": [
+    {
+     "title": [
+      "隔牆的咖啡",
+      "Coffee through the wall"
+     ],
+     "lines": [
+      [
+       "calm",
+       "梅兒早上磨豆子，磨三秒，停兩秒。",
+       "Mel grinds coffee in the morning. Three seconds on, two off."
+      ],
+      [
+       "shy",
+       "有一回她出門早，我睡過頭了。拜託，別告訴她我拿她當鬧鐘。",
+       "She went out early once and I slept in. Please don’t tell her she’s my alarm clock."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "側門的密語",
+      "Code at the stage door"
+     ],
+     "lines": [
+      [
+       "happy",
+       "劇院側門敲三下是送花，兩下是送飯。連敲八下呢？",
+       "Three knocks at the stage door for flowers, two for food. Eight knocks?"
+      ],
+      [
+       "calm",
+       "送飯的忘了拿錢。你還笑，那回追出去的是我。",
+       "The delivery guy forgot to get paid. Laugh all you want. I had to chase him down."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "把城市轉小聲",
+      "Turn the city down"
+     ],
+     "lines": [
+      [
+       "shy",
+       "我去劇場唱片行，老是挑最安靜的一段試聽。",
+       "At the record shop I always try the quietest track."
+      ],
+      [
+       "happy",
+       "戴著耳機看招牌閃，整條街忽然都在跳芭蕾！",
+       "Watching the signs flash with headphones on, the whole block turns into a ballet!"
+      ]
+     ]
+    }
+   ],
+   "family": [
+    [
+     "host",
+     "shy",
+     "碧雅，這杯上面畫的心歪了。",
+     "Bea, the heart on this latte’s crooked."
+    ],
+    [
+     "guest",
+     "happy",
+     "我知道。拉花拉到一半，妳在背後喊我。",
+     "I know. You called my name halfway through the pour."
+    ],
+    [
+     "host",
+     "surprised",
+     "是妳畫的？再喊一次會怎樣？",
+     "You did that? What if I say it again?"
+    ],
+    [
+     "guest",
+     "shy",
+     "……那就只剩一杯熱牛奶了。",
+     "…Then you’ll be drinking plain hot milk."
+    ]
+   ],
+   "familyHome": [
+    [
+     "guest",
+     "calm",
+     "衣櫃裡有沙沙聲。妳藏了什麼？",
+     "I hear rustling in the wardrobe. What are you hiding?"
+    ],
+    [
+     "host",
+     "shy",
+     "一件新外套。妳的。轉過去，當作沒聽見。",
+     "A new jacket. For you. Turn around and pretend you didn’t hear."
+    ],
+    [
+     "guest",
+     "happy",
+     "收到。第一幕，碧雅什麼都沒聽見。",
+     "Copy that. Act one. Bea hears nothing."
+    ]
+   ]
+  }
+ },
+ "guest-bkchef": {
+  "id": "guest-bkchef",
+  "host": "bkchef",
+  "district": "brooklyn",
+  "name": [
+   "吉諾",
+   "Gino"
+  ],
+  "role": [
+   "披薩店幫手",
+   "Pizzeria assistant"
+  ],
+  "job": "bkfood",
+  "home": "bkloft",
+  "route": [
+   {
+    "start": 480,
+    "end": 509,
+    "activity": "home",
+    "from": "bkloft",
+    "to": "bkloft"
+   },
+   {
+    "start": 509,
+    "end": 556,
+    "activity": "walk",
+    "from": "bkloft",
+    "to": "bkfood"
+   },
+   {
+    "start": 556,
+    "end": 693,
+    "activity": "work",
+    "from": "bkfood",
+    "to": "bkfood"
+   },
+   {
+    "start": 693,
+    "end": 725,
+    "activity": "walk",
+    "from": "bkfood",
+    "to": "bkcafe"
+   },
+   {
+    "start": 725,
+    "end": 764,
+    "activity": "eat",
+    "from": "bkcafe",
+    "to": "bkcafe"
+   },
+   {
+    "start": 764,
+    "end": 798,
+    "activity": "walk",
+    "from": "bkcafe",
+    "to": "bkfood"
+   },
+   {
+    "start": 798,
+    "end": 981,
+    "activity": "work",
+    "from": "bkfood",
+    "to": "bkfood"
+   },
+   {
+    "start": 981,
+    "end": 1012,
+    "activity": "walk",
+    "from": "bkfood",
+    "to": "bkstore"
+   },
+   {
+    "start": 1012,
+    "end": 1061,
+    "activity": "shop",
+    "from": "bkstore",
+    "to": "bkstore"
+   },
+   {
+    "start": 1061,
+    "end": 1090,
+    "activity": "walk",
+    "from": "bkstore",
+    "to": "bkview"
+   },
+   {
+    "start": 1090,
+    "end": 1120,
+    "activity": "leisure",
+    "from": "bkview",
+    "to": "bkview"
+   },
+   {
+    "start": 1120,
+    "end": 1163,
+    "activity": "walk",
+    "from": "bkview",
+    "to": "bkloft"
+   },
+   {
+    "start": 1163,
+    "end": 1261,
+    "activity": "home",
+    "from": "bkloft",
+    "to": "bkloft"
+   }
+  ],
+  "visitRoute": [
+   {
+    "start": 480,
+    "end": 523,
+    "activity": "home",
+    "from": "bkloft",
+    "to": "bkloft"
+   },
+   {
+    "start": 523,
+    "end": 570,
+    "activity": "walk",
+    "from": "bkloft",
+    "to": "bkfood"
+   },
+   {
+    "start": 570,
+    "end": 693,
+    "activity": "leisure",
+    "from": "bkfood",
+    "to": "bkfood"
+   },
+   {
+    "start": 693,
+    "end": 725,
+    "activity": "walk",
+    "from": "bkfood",
+    "to": "bkcafe"
+   },
+   {
+    "start": 725,
+    "end": 764,
+    "activity": "eat",
+    "from": "bkcafe",
+    "to": "bkcafe"
+   },
+   {
+    "start": 764,
+    "end": 798,
+    "activity": "walk",
+    "from": "bkcafe",
+    "to": "flea"
+   },
+   {
+    "start": 798,
+    "end": 967,
+    "activity": "leisure",
+    "from": "flea",
+    "to": "flea"
+   },
+   {
+    "start": 967,
+    "end": 998,
+    "activity": "walk",
+    "from": "flea",
+    "to": "bkstore"
+   },
+   {
+    "start": 998,
+    "end": 1047,
+    "activity": "shop",
+    "from": "bkstore",
+    "to": "bkstore"
+   },
+   {
+    "start": 1047,
+    "end": 1076,
+    "activity": "walk",
+    "from": "bkstore",
+    "to": "bkview"
+   },
+   {
+    "start": 1076,
+    "end": 1106,
+    "activity": "leisure",
+    "from": "bkview",
+    "to": "bkview"
+   },
+   {
+    "start": 1106,
+    "end": 1149,
+    "activity": "walk",
+    "from": "bkview",
+    "to": "bkloft"
+   },
+   {
+    "start": 1149,
+    "end": 1261,
+    "activity": "home",
+    "from": "bkloft",
+    "to": "bkloft"
+   }
+  ],
+  "voice": {
+   "home": [
+    "happy",
+    "門口那雙拖鞋，露西亞繡了兩片披薩。我的腳一併，起司就牽絲啦！",
+    "Lucia stitched pizza on my slippers. Feet together and the cheese stretches!"
+   ],
+   "away": [
+    "calm",
+    "這手臂以前能端六個盤子。現在呢？你先把路讓開。",
+    "I used to carry six plates on this arm. These days? Stand clear."
+   ],
+   "work": [
+    "surprised",
+    "誰把我的麵粉換成糖了？噢，眼鏡在我頭上。",
+    "Who swapped my flour for sugar? Oh. Glasses are on my head."
+   ],
+   "replyMood": "happy",
+   "reply": [
+    "你來得正好！幫我嚐嚐，露西亞已經不信我說的「一點點蒜」了。",
+    "Perfect timing! Taste this. Lucia no longer trusts my “hint of garlic.”"
+   ],
+   "arc": [
+    "欠了四十年的一張餅",
+    "Forty Years on the Tab"
+   ],
+   "moments": [
+    {
+     "title": [
+      "老帳本",
+      "The old ledger"
+     ],
+     "lines": [
+      [
+       "calm",
+       "磚窯旁邊那塊鬆動的磚，一抽出來，哈，當年的賒帳簿！",
+       "Pulled a loose brick out beside the oven. Ha! Our old book of tabs."
+      ],
+      [
+       "surprised",
+       "你看最後一行。吉諾，一張大餅。老哥連我的帳都記？",
+       "Last line there. Gino, one large pie. My own brother put me on the tab?"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "名字下面",
+      "Under my name"
+     ],
+     "lines": [
+      [
+       "calm",
+       "我記得了。那天我在門口等一個姑娘。捧著餅，等到起司都硬了。",
+       "I remember. I waited out front for a girl. Held the pie till the cheese went hard."
+      ],
+      [
+       "surprised",
+       "你指的那行小字？……「已付。陪弟弟吃完。」",
+       "That little line you’re pointing to? …“Paid. Ate it with my kid brother.”"
+      ],
+      [
+       "calm",
+       "他陪我坐了一整晚，連店門都沒開。",
+       "He sat there with me all evening. Never even opened up."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "今晚請客",
+      "On the house"
+     ],
+     "lines": [
+      [
+       "happy",
+       "我把帳結了。每回店裡有人等到餅涼，我就請他吃一張熱的。",
+       "Settled my debt. Anyone who waits till their pie goes cold gets a hot one on me."
+      ],
+      [
+       "calm",
+       "有時他們想一個人坐著。我就背過身，慢慢擦那扇窗。",
+       "Sometimes they want to sit alone. I turn my back and take my time washing that window."
+      ],
+      [
+       "happy",
+       "這扇窗啊，如今能照出我頭頂上還剩幾根頭髮！",
+       "You can count the hairs left on my head in that window now!"
+      ]
+     ]
+    }
+   ],
+   "freeTopics": [
+    {
+     "title": [
+      "閣樓的指揮",
+      "The loft conductor"
+     ],
+     "lines": [
+      [
+       "surprised",
+       "樓上鼓打到一半就停了！我拿著兩支叉子，手還舉著呢。",
+       "The drummer upstairs stopped mid-song! Left me with two forks up in the air."
+      ],
+      [
+       "happy",
+       "琪拉把碗往我面前一擺，說該我獨奏了。",
+       "Kira set a bowl in front of me. Said it was time for my solo."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "收桌的學問",
+      "The art of clearing tables"
+     ],
+     "lines": [
+      [
+       "calm",
+       "客人說吃飽了，手還搭在餅皮上，盤子就先別收。",
+       "If a customer says they’re full but keeps a hand on the crust, leave the plate."
+      ],
+      [
+       "happy",
+       "我做過紀錄。人說完吃飽，平均還能再吃三口。",
+       "I kept count. After “I’m full,” the average person has three bites left."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "大盤子過橋",
+      "A platter on the river"
+     ],
+     "lines": [
+      [
+       "happy",
+       "磚牆陶工室那只大盤子，剛好能盛一張全家福披薩。",
+       "There’s a platter at the pottery studio just big enough for a family pie."
+      ],
+      [
+       "surprised",
+       "你問我怎麼搬？河邊那台吊車還能動吧？",
+       "How am I getting it home? That crane by the river still works, right?"
+      ]
+     ]
+    }
+   ],
+   "family": [
+    [
+     "guest",
+     "calm",
+     "這塊麵包，敲下去聽見沒有？空空的，好。",
+     "Hear that when I tap the loaf? Hollow. Good."
+    ],
+    [
+     "host",
+     "happy",
+     "叔公，你以前也這樣敲我的頭。",
+     "Uncle Gino, you used to knock on my head like that."
+    ],
+    [
+     "guest",
+     "surprised",
+     "妳還記得？",
+     "You remember?"
+    ],
+    [
+     "host",
+     "happy",
+     "記得呀。你說這一顆裝得滿滿的，可以出爐了。",
+     "Sure. You said this one was packed full and ready for the oven."
+    ]
+   ],
+   "familyHome": [
+    [
+     "host",
+     "worried",
+     "叔公，怎麼又站在樓梯上吃餅？",
+     "Uncle Gino, why are you eating on the stairs again?"
+    ],
+    [
+     "guest",
+     "happy",
+     "蘇菲在樓梯上綁鞋帶，綁了五分鐘。我餓了嘛。",
+     "Sofie’s been tying her shoes on the stairs for five minutes. I got hungry."
+    ],
+    [
+     "host",
+     "surprised",
+     "糟了！今晚最後一片輪到我啊！",
+     "Oh no! It was my turn for the last slice!"
+    ]
+   ]
+  }
+ },
+ "guest-qnkeeper": {
+  "id": "guest-qnkeeper",
+  "host": "qnkeeper",
+  "district": "queens",
+  "name": [
+   "秀蘭",
+   "Lan"
+  ],
+  "role": [
+   "剪紙師傅",
+   "Paper-cut artist"
+  ],
+  "job": "qnshop",
+  "home": "qnflat",
+  "route": [
+   {
+    "start": 480,
+    "end": 501,
+    "activity": "home",
+    "from": "qnflat",
+    "to": "qnflat"
+   },
+   {
+    "start": 501,
+    "end": 547,
+    "activity": "walk",
+    "from": "qnflat",
+    "to": "qnshop"
+   },
+   {
+    "start": 547,
+    "end": 680,
+    "activity": "work",
+    "from": "qnshop",
+    "to": "qnshop"
+   },
+   {
+    "start": 680,
+    "end": 712,
+    "activity": "walk",
+    "from": "qnshop",
+    "to": "qngrill"
+   },
+   {
+    "start": 712,
+    "end": 751,
+    "activity": "eat",
+    "from": "qngrill",
+    "to": "qngrill"
+   },
+   {
+    "start": 751,
+    "end": 785,
+    "activity": "walk",
+    "from": "qngrill",
+    "to": "qnshop"
+   },
+   {
+    "start": 785,
+    "end": 962,
+    "activity": "work",
+    "from": "qnshop",
+    "to": "qnshop"
+   },
+   {
+    "start": 962,
+    "end": 993,
+    "activity": "walk",
+    "from": "qnshop",
+    "to": "qnmart"
+   },
+   {
+    "start": 993,
+    "end": 1035,
+    "activity": "shop",
+    "from": "qnmart",
+    "to": "qnmart"
+   },
+   {
+    "start": 1035,
+    "end": 1064,
+    "activity": "walk",
+    "from": "qnmart",
+    "to": "qnview"
+   },
+   {
+    "start": 1064,
+    "end": 1107,
+    "activity": "leisure",
+    "from": "qnview",
+    "to": "qnview"
+   },
+   {
+    "start": 1107,
+    "end": 1150,
+    "activity": "walk",
+    "from": "qnview",
+    "to": "qnflat"
+   },
+   {
+    "start": 1150,
+    "end": 1261,
+    "activity": "home",
+    "from": "qnflat",
+    "to": "qnflat"
+   }
+  ],
+  "visitRoute": [
+   {
+    "start": 480,
+    "end": 519,
+    "activity": "home",
+    "from": "qnflat",
+    "to": "qnflat"
+   },
+   {
+    "start": 519,
+    "end": 565,
+    "activity": "walk",
+    "from": "qnflat",
+    "to": "qnshop"
+   },
+   {
+    "start": 565,
+    "end": 680,
+    "activity": "leisure",
+    "from": "qnshop",
+    "to": "qnshop"
+   },
+   {
+    "start": 680,
+    "end": 712,
+    "activity": "walk",
+    "from": "qnshop",
+    "to": "qngrill"
+   },
+   {
+    "start": 712,
+    "end": 751,
+    "activity": "eat",
+    "from": "qngrill",
+    "to": "qngrill"
+   },
+   {
+    "start": 751,
+    "end": 785,
+    "activity": "walk",
+    "from": "qngrill",
+    "to": "seven"
+   },
+   {
+    "start": 785,
+    "end": 944,
+    "activity": "leisure",
+    "from": "seven",
+    "to": "seven"
+   },
+   {
+    "start": 944,
+    "end": 975,
+    "activity": "walk",
+    "from": "seven",
+    "to": "qnmart"
+   },
+   {
+    "start": 975,
+    "end": 1017,
+    "activity": "shop",
+    "from": "qnmart",
+    "to": "qnmart"
+   },
+   {
+    "start": 1017,
+    "end": 1046,
+    "activity": "walk",
+    "from": "qnmart",
+    "to": "qnview"
+   },
+   {
+    "start": 1046,
+    "end": 1089,
+    "activity": "leisure",
+    "from": "qnview",
+    "to": "qnview"
+   },
+   {
+    "start": 1089,
+    "end": 1132,
+    "activity": "walk",
+    "from": "qnview",
+    "to": "qnflat"
+   },
+   {
+    "start": 1132,
+    "end": 1261,
+    "activity": "home",
+    "from": "qnflat",
+    "to": "qnflat"
+   }
+  ],
+  "voice": {
+   "home": [
+    "worried",
+    "你坐下先看看，沙發上有一隻紙老虎。我才剪到一半。",
+    "Check the couch before you sit. There’s half a paper tiger on it."
+   ],
+   "away": [
+    "happy",
+    "剛從書屋出來。你挑一本，我替你配張窗花做書籤。",
+    "Just left the bookshop. Pick a book and I’ll cut you a paper flower to mark your place."
+   ],
+   "work": [
+    "calm",
+    "紙轉，剪刀別轉。來，你把手靠到我手上試試。",
+    "Turn the paper. Keep the scissors still. Here, try it with your hand on mine."
+   ],
+   "replyMood": "happy",
+   "reply": [
+    "今天剪你。別動，笑起來那道紋得留下。",
+    "Your silhouette today. Hold still. I want to catch that little smile line."
+   ],
+   "arc": [
+    "燈底下的名字",
+    "A Name Beneath the Lamp"
+   ],
+   "moments": [
+    {
+     "title": [
+      "明師傅的喜鵲",
+      "Master Ming’s magpies"
+     ],
+     "lines": [
+      [
+       "worried",
+       "有個客人拿了對舊喜鵲來，要「明師傅」再剪一對。",
+       "Someone brought in two old paper magpies. Wants “Master Ming” to cut another pair."
+      ],
+      [
+       "calm",
+       "你看鳥尾這道小缺口。四十年前我剪的，剪刀崩了一角。",
+       "See that notch in the tail? I cut those forty years ago. A chip in my scissors."
+      ],
+      [
+       "worried",
+       "那時候燈底下，只印得下一個名字。",
+       "Back then there was room for one name under a lamp."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "手心大小的招牌",
+      "A palm-sized sign"
+     ],
+     "lines": [
+      [
+       "calm",
+       "明叔把店章磨掉半邊，說這下有地方刻我的名字了。",
+       "Ming ground away half the shop seal. Said there was room for my name now."
+      ],
+      [
+       "worried",
+       "哎，怎麼跟他說呢。我也想有塊自己的招牌。",
+       "Oh, how do I tell him? I’d like a sign of my own."
+      ],
+      [
+       "happy",
+       "你幫我把這張紅紙攤開。就照我手掌大小剪一塊。",
+       "Spread that red paper out for me. I’ll cut a sign the size of my palm."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "秀蘭的窗",
+      "Lan’s window"
+     ],
+     "lines": [
+      [
+       "happy",
+       "聽見沒？剛才有人進門，問「秀蘭師傅在嗎？」",
+       "Did you hear? Someone came in asking for Master Lan!"
+      ],
+      [
+       "calm",
+       "明叔把我的小招牌掛在燈前面。天一黑，整扇窗都是我的名字。",
+       "Ming hung my little sign in front of the lamp. After dark my name fills the whole window."
+      ],
+      [
+       "happy",
+       "他還嫌不夠大，說七號線上看不清楚。",
+       "Still too small for him. Says you can’t read it from the 7 train."
+      ]
+     ]
+    }
+   ],
+   "freeTopics": [
+    {
+     "title": [
+      "冰箱裡的蘭花",
+      "Orchids in the fridge"
+     ],
+     "lines": [
+      [
+       "worried",
+       "冰箱裡那包寫著「蘭」的東西，我差點拿去給秀蓮種。",
+       "I nearly gave Xiulian the packet in the fridge marked “Lan” to plant. Same word as orchid."
+      ],
+      [
+       "happy",
+       "打開是兩個芝麻包。老明啊，寫個「給」字有多難？",
+       "Two sesame buns inside. Ming, how hard is it to write “For Lan”?"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "最小的一刀",
+      "The smallest cut"
+     ],
+     "lines": [
+      [
+       "calm",
+       "剪小貓，鬍鬚可以少兩根，眼睛那點光不能省。",
+       "When you cut a paper cat, skip a whisker or two if you like. Never skip the glint in its eye."
+      ],
+      [
+       "happy",
+       "對著燈照。剛剛這刀一剪，牠就看見你了。",
+       "Hold it to the light. One tiny snip and now it sees you."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "月門裡的人",
+      "Framed by the moon gate"
+     ],
+     "lines": [
+      [
+       "calm",
+       "書屋買的黑紙，我捲成一筒，坐在花園看人穿過月門。",
+       "I roll black paper from the bookshop into a tube to watch folks pass the moon gate."
+      ],
+      [
+       "worried",
+       "有個背書包的孩子走了六趟。哎，他以為我在拍照，還等著拿呢。",
+       "A boy went through six times. He thinks I took his picture and wants a print!"
+      ]
+     ]
+    }
+   ],
+   "family": [
+    [
+     "guest",
+     "worried",
+     "老明，這是你今天頭一口熱的吧？",
+     "Ming, is this the first hot thing you’ve had all day?"
+    ],
+    [
+     "host",
+     "shy",
+     "哪能呢。早上還喝了碗湯。",
+     "Of course not. I had soup this morning."
+    ],
+    [
+     "guest",
+     "calm",
+     "那是我拿來燙碗的水。",
+     "That was the water I warmed the bowl in."
+    ],
+    [
+     "host",
+     "surprised",
+     "……難怪我說淡了點。",
+     "…I did think it was a little bland."
+    ]
+   ],
+   "familyHome": [
+    [
+     "host",
+     "calm",
+     "外孫來電話了。他要看兔子。",
+     "Our grandson’s calling. He wants to see a rabbit."
+    ],
+    [
+     "guest",
+     "calm",
+     "你把燈往牆上照。我伸兩根手指就好。",
+     "Point the lamp at the wall. I only need two fingers."
+    ],
+    [
+     "host",
+     "happy",
+     "慢點，等我把手也放過去。兔子總得有個伴。",
+     "Wait till I get my hand up there. A rabbit needs company."
+    ]
+   ]
+  }
+ },
+ "guest-bxcook": {
+  "id": "guest-bxcook",
+  "host": "bxcook",
+  "district": "bronx",
+  "name": [
+   "露茲",
+   "Luz"
+  ],
+  "role": [
+   "玉米餅師傅",
+   "Tortilla cook"
+  ],
+  "job": "bxgrill",
+  "home": "bxloft",
+  "route": [
+   {
+    "start": 480,
+    "end": 505,
+    "activity": "home",
+    "from": "bxloft",
+    "to": "bxloft"
+   },
+   {
+    "start": 505,
+    "end": 555,
+    "activity": "walk",
+    "from": "bxloft",
+    "to": "bxgrill"
+   },
+   {
+    "start": 555,
+    "end": 750,
+    "activity": "work",
+    "from": "bxgrill",
+    "to": "bxgrill"
+   },
+   {
+    "start": 750,
+    "end": 782,
+    "activity": "walk",
+    "from": "bxgrill",
+    "to": "bxfood"
+   },
+   {
+    "start": 782,
+    "end": 821,
+    "activity": "eat",
+    "from": "bxfood",
+    "to": "bxfood"
+   },
+   {
+    "start": 821,
+    "end": 855,
+    "activity": "walk",
+    "from": "bxfood",
+    "to": "bxgrill"
+   },
+   {
+    "start": 855,
+    "end": 975,
+    "activity": "work",
+    "from": "bxgrill",
+    "to": "bxgrill"
+   },
+   {
+    "start": 975,
+    "end": 1006,
+    "activity": "walk",
+    "from": "bxgrill",
+    "to": "bxstore"
+   },
+   {
+    "start": 1006,
+    "end": 1056,
+    "activity": "shop",
+    "from": "bxstore",
+    "to": "bxstore"
+   },
+   {
+    "start": 1056,
+    "end": 1085,
+    "activity": "walk",
+    "from": "bxstore",
+    "to": "bxview"
+   },
+   {
+    "start": 1085,
+    "end": 1116,
+    "activity": "leisure",
+    "from": "bxview",
+    "to": "bxview"
+   },
+   {
+    "start": 1116,
+    "end": 1159,
+    "activity": "walk",
+    "from": "bxview",
+    "to": "bxloft"
+   },
+   {
+    "start": 1159,
+    "end": 1261,
+    "activity": "home",
+    "from": "bxloft",
+    "to": "bxloft"
+   }
+  ],
+  "visitRoute": [
+   {
+    "start": 480,
+    "end": 515,
+    "activity": "home",
+    "from": "bxloft",
+    "to": "bxloft"
+   },
+   {
+    "start": 515,
+    "end": 565,
+    "activity": "walk",
+    "from": "bxloft",
+    "to": "bxgrill"
+   },
+   {
+    "start": 565,
+    "end": 750,
+    "activity": "leisure",
+    "from": "bxgrill",
+    "to": "bxgrill"
+   },
+   {
+    "start": 750,
+    "end": 782,
+    "activity": "walk",
+    "from": "bxgrill",
+    "to": "bxfood"
+   },
+   {
+    "start": 782,
+    "end": 821,
+    "activity": "eat",
+    "from": "bxfood",
+    "to": "bxfood"
+   },
+   {
+    "start": 821,
+    "end": 855,
+    "activity": "walk",
+    "from": "bxfood",
+    "to": "gardenBX"
+   },
+   {
+    "start": 855,
+    "end": 965,
+    "activity": "leisure",
+    "from": "gardenBX",
+    "to": "gardenBX"
+   },
+   {
+    "start": 965,
+    "end": 996,
+    "activity": "walk",
+    "from": "gardenBX",
+    "to": "bxstore"
+   },
+   {
+    "start": 996,
+    "end": 1046,
+    "activity": "shop",
+    "from": "bxstore",
+    "to": "bxstore"
+   },
+   {
+    "start": 1046,
+    "end": 1075,
+    "activity": "walk",
+    "from": "bxstore",
+    "to": "bxview"
+   },
+   {
+    "start": 1075,
+    "end": 1106,
+    "activity": "leisure",
+    "from": "bxview",
+    "to": "bxview"
+   },
+   {
+    "start": 1106,
+    "end": 1149,
+    "activity": "walk",
+    "from": "bxview",
+    "to": "bxloft"
+   },
+   {
+    "start": 1149,
+    "end": 1261,
+    "activity": "home",
+    "from": "bxloft",
+    "to": "bxloft"
+   }
+  ],
+  "voice": {
+   "home": [
+    "happy",
+    "進門小心頭。那株小番茄，昨晚又長高了一截。",
+    "Duck on your way in. That little tomato had a growth spurt last night."
+   ],
+   "away": [
+    "surprised",
+    "誰在門階上畫了顆大鳳梨？我一屁股坐在葉子上了！",
+    "Who painted a pineapple on the steps? I sat right on the spikes!"
+   ],
+   "work": [
+    "calm",
+    "先聞烤過的辣椒，再跟我說你能吃多辣。",
+    "Smell those roasted peppers first. Then tell me how much heat you can handle."
+   ],
+   "replyMood": "happy",
+   "reply": [
+    "你那份我留著呢。知道你喜歡邊邊帶一點焦。",
+    "Saved yours. I know you like a little char around the edges."
+   ],
+   "arc": [
+    "一層樓一棵豆",
+    "A Bean on Every Floor"
+   ],
+   "moments": [
+    {
+     "title": [
+      "伸下來的手",
+      "A hand from above"
+     ],
+     "lines": [
+      [
+       "surprised",
+       "我那棵豆子爬過頭了！今天一抬眼，樓上一隻手正掐它的尖。",
+       "My bean’s climbed too high! I looked up and a hand from upstairs was pinching the tip."
+      ],
+      [
+       "calm",
+       "我正要開罵，就看見那隻手在發抖。",
+       "I was about to give them an earful. Then I saw that hand shake."
+      ],
+      [
+       "happy",
+       "你替我拿著這小盆子。我得上去瞧瞧。",
+       "Hold this little pot for me. I’m going up to have a look."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "五樓的菜園",
+      "The fifth-floor garden"
+     ],
+     "lines": [
+      [
+       "calm",
+       "五樓那位太太以前有一整片地。搬來以後，兩隻手連土都沒摸過。",
+       "The lady on five used to have a whole field. Hasn’t touched soil since she moved here."
+      ],
+      [
+       "happy",
+       "她說，豆尖得掐，旁邊才冒得出新芽。她說得對。",
+       "Pinch the tip, she says, and the side shoots come in. She’s right."
+      ],
+      [
+       "surprised",
+       "回頭一看，咦，我帶去的小盆子已經種上了！",
+       "I turned around and she’d planted that little pot already!"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "從街上往上看",
+      "Look up from the sidewalk"
+     ],
+     "lines": [
+      [
+       "happy",
+       "站這裡，仰頭。從我家到頂樓，那一串綠的都是豆子。",
+       "Stand here. Look up. That green trail from my place to the roof? All beans."
+      ],
+      [
+       "calm",
+       "五樓那位太太每天替大家巡一遍。今天她帶我去看第一朵花。",
+       "The lady on five checks them all every day. Today she took me to see the first blossom."
+      ],
+      [
+       "happy",
+       "她挽著我的手走了六層樓。一路上，沒讓我插進半句話！",
+       "Six flights, her arm in mine. Didn’t let me get half a word in!"
+      ]
+     ]
+    }
+   ],
+   "freeTopics": [
+    {
+     "title": [
+      "窗臺上的暗號",
+      "Windowsill code"
+     ],
+     "lines": [
+      [
+       "calm",
+       "我出門前，哪盆澆過水，就把小木牌翻個面。",
+       "Before I go out I flip the marker in each pot I’ve watered."
+      ],
+      [
+       "surprised",
+       "今天全翻過來了。瑪雅說陽台上有隻鴿子學會了！",
+       "Every one was flipped today. Maya says a pigeon on the balcony’s learned the trick!"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "掌心的節拍",
+      "The beat in my palms"
+     ],
+     "lines": [
+      [
+       "happy",
+       "啪、啪、停。小時候我媽一拍玉米餅，我就在桌底下跳舞。",
+       "Pat, pat, rest. When my mother made tortillas I’d dance under the table."
+      ],
+      [
+       "calm",
+       "現在我拍。停的那一下，剛好夠我偷偷扭個腰。",
+       "Now I do the patting. The rest gives me just enough time to sneak in a hip swing."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "唱片行到門階",
+      "From the record shop to the steps"
+     ],
+     "lines": [
+      [
+       "surprised",
+       "南區唱片行那小子，只聽我哼了兩個音，就找到了我年輕時跳的曲子。",
+       "Two notes I hummed, and the kid at the record shop found the tune I danced to as a girl!"
+      ],
+      [
+       "happy",
+       "回到彩繪門階，哎，腳倒比我早一拍想起來。",
+       "Got to the painted steps and my feet remembered a beat before I did."
+      ]
+     ]
+    }
+   ],
+   "family": [
+    [
+     "host",
+     "happy",
+     "外婆，這碗飯上頭那顆辣椒我替妳挑掉了。",
+     "Grandma, I took that pepper off your rice for you."
+    ],
+    [
+     "guest",
+     "surprised",
+     "誰說我怕辣？",
+     "Who says I can’t take the heat?"
+    ],
+    [
+     "host",
+     "shy",
+     "我想留它的種子。",
+     "I wanted to save the seeds."
+    ],
+    [
+     "guest",
+     "happy",
+     "哦！那刀拿來。籽給妳，皮給我。",
+     "Oh! Get me a knife. Seeds for you, the rest for me."
+    ]
+   ],
+   "familyHome": [
+    [
+     "guest",
+     "calm",
+     "瑪雅，電話響了。香菜找妳。",
+     "Maya, phone’s ringing. Cilantro for you."
+    ],
+    [
+     "host",
+     "shy",
+     "連妳也知道了？",
+     "You’ve heard about that too?"
+    ],
+    [
+     "guest",
+     "happy",
+     "快接，薄荷還在等第二線呢！",
+     "Pick up! Mint’s waiting on line two!"
+    ]
+   ]
+  }
+ },
+ "guest-siseller": {
+  "id": "guest-siseller",
+  "host": "siseller",
+  "district": "staten",
+  "name": [
+   "艾芮絲",
+   "Iris"
+  ],
+  "role": [
+   "陶藝師",
+   "Ceramicist"
+  ],
+  "job": "simart",
+  "home": "siloft",
+  "route": [
+   {
+    "start": 480,
+    "end": 531,
+    "activity": "home",
+    "from": "siloft",
+    "to": "siloft"
+   },
+   {
+    "start": 531,
+    "end": 581,
+    "activity": "walk",
+    "from": "siloft",
+    "to": "simart"
+   },
+   {
+    "start": 581,
+    "end": 720,
+    "activity": "work",
+    "from": "simart",
+    "to": "simart"
+   },
+   {
+    "start": 720,
+    "end": 752,
+    "activity": "walk",
+    "from": "simart",
+    "to": "sicafe"
+   },
+   {
+    "start": 752,
+    "end": 791,
+    "activity": "eat",
+    "from": "sicafe",
+    "to": "sicafe"
+   },
+   {
+    "start": 791,
+    "end": 825,
+    "activity": "walk",
+    "from": "sicafe",
+    "to": "simart"
+   },
+   {
+    "start": 825,
+    "end": 1001,
+    "activity": "work",
+    "from": "simart",
+    "to": "simart"
+   },
+   {
+    "start": 1001,
+    "end": 1032,
+    "activity": "walk",
+    "from": "simart",
+    "to": "sistore"
+   },
+   {
+    "start": 1032,
+    "end": 1081,
+    "activity": "shop",
+    "from": "sistore",
+    "to": "sistore"
+   },
+   {
+    "start": 1081,
+    "end": 1110,
+    "activity": "walk",
+    "from": "sistore",
+    "to": "siview"
+   },
+   {
+    "start": 1110,
+    "end": 1156,
+    "activity": "leisure",
+    "from": "siview",
+    "to": "siview"
+   },
+   {
+    "start": 1156,
+    "end": 1199,
+    "activity": "walk",
+    "from": "siview",
+    "to": "siloft"
+   },
+   {
+    "start": 1199,
+    "end": 1261,
+    "activity": "home",
+    "from": "siloft",
+    "to": "siloft"
+   }
+  ],
+  "visitRoute": [
+   {
+    "start": 480,
+    "end": 543,
+    "activity": "home",
+    "from": "siloft",
+    "to": "siloft"
+   },
+   {
+    "start": 543,
+    "end": 593,
+    "activity": "walk",
+    "from": "siloft",
+    "to": "simart"
+   },
+   {
+    "start": 593,
+    "end": 720,
+    "activity": "leisure",
+    "from": "simart",
+    "to": "simart"
+   },
+   {
+    "start": 720,
+    "end": 752,
+    "activity": "walk",
+    "from": "simart",
+    "to": "sicafe"
+   },
+   {
+    "start": 752,
+    "end": 791,
+    "activity": "eat",
+    "from": "sicafe",
+    "to": "sicafe"
+   },
+   {
+    "start": 791,
+    "end": 825,
+    "activity": "walk",
+    "from": "sicafe",
+    "to": "bird"
+   },
+   {
+    "start": 825,
+    "end": 989,
+    "activity": "leisure",
+    "from": "bird",
+    "to": "bird"
+   },
+   {
+    "start": 989,
+    "end": 1020,
+    "activity": "walk",
+    "from": "bird",
+    "to": "sistore"
+   },
+   {
+    "start": 1020,
+    "end": 1069,
+    "activity": "shop",
+    "from": "sistore",
+    "to": "sistore"
+   },
+   {
+    "start": 1069,
+    "end": 1098,
+    "activity": "walk",
+    "from": "sistore",
+    "to": "siview"
+   },
+   {
+    "start": 1098,
+    "end": 1144,
+    "activity": "leisure",
+    "from": "siview",
+    "to": "siview"
+   },
+   {
+    "start": 1144,
+    "end": 1187,
+    "activity": "walk",
+    "from": "siview",
+    "to": "siloft"
+   },
+   {
+    "start": 1187,
+    "end": 1261,
+    "activity": "home",
+    "from": "siloft",
+    "to": "siloft"
+   }
+  ],
+  "voice": {
+   "home": [
+    "calm",
+    "收音機轉到船期那一台好嗎？聽見報站，手就穩了。",
+    "Could you tune the radio to the ferry report? The calls steady my hands."
+   ],
+   "away": [
+    "happy",
+    "今天的風把渡輪吹得好近。連上層那頂紅帽子都看得清。",
+    "The wind brought the ferry close today. I could make out a red cap on the upper deck."
+   ],
+   "work": [
+    "calm",
+    "左邊那塊布掀開看看。別碰，泥還軟。",
+    "Lift the cloth on the left. Don’t touch yet. The clay’s still soft."
+   ],
+   "replyMood": "happy",
+   "reply": [
+    "我把檯面挪出一小塊了。坐我右邊，咱們就不會撞手。",
+    "Cleared a spot at my bench. Sit on my right and our elbows won’t knock."
+   ],
+   "arc": [
+    "潮水會讀的信",
+    "Letters for the Tide"
+   ],
+   "moments": [
+    {
+     "title": [
+      "沒寄出的地址",
+      "No forwarding address"
+     ],
+     "lines": [
+      [
+       "sad",
+       "我在波士頓搬了七次家。每回走之前，我都寫封信，把舊門牌壓在泥上。",
+       "Seven moves in Boston. Each time I wrote a letter and pressed the old house number into clay."
+      ],
+      [
+       "calm",
+       "七塊都帶回來了。你願意替我挑一塊，放在新工作間門口嗎？",
+       "I brought all seven back. Would you pick one to hang by the new studio door?"
+      ]
+     ]
+    },
+    {
+     "title": [
+      "第八塊",
+      "The eighth tile"
+     ],
+     "lines": [
+      [
+       "happy",
+       "你挑的這塊，翻過來，背面有隻小腳丫。房東的貓踩的。",
+       "Turn over the one you picked. A tiny paw print. My landlady’s cat."
+      ],
+      [
+       "sad",
+       "那間房子看得見港口。那天我在窗邊寫了封信給黛西，寫完又撕掉了。",
+       "That place overlooked the harbor. I wrote Daisy a letter at the window and tore it up."
+      ],
+      [
+       "calm",
+       "這次，趁泥還沒乾，幫我把門打開。我要請她進來。",
+       "This time, open the door for me while the clay’s wet. I’d like to invite her in."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "兩個拇指",
+      "Two thumbprints"
+     ],
+     "lines": [
+      [
+       "calm",
+       "我跟妹妹一左一右，各按了一個指印。這就是第八塊門牌。",
+       "My sister and I each pressed a thumb into the clay. That’s door plaque number eight."
+      ],
+      [
+       "happy",
+       "她在中間刻了兩個字，「請進」。船一靠岸，夕陽剛好照進筆畫裡。",
+       "She carved “Come in” between them. When the ferry docks, the sunset fills the letters."
+      ],
+      [
+       "happy",
+       "七封信都沒寄出去。第八封，她親自來回信了。",
+       "Seven letters I never sent. She answered the eighth in person."
+      ]
+     ]
+    }
+   ],
+   "freeTopics": [
+    {
+     "title": [
+      "閣樓的低音",
+      "Bass in the attic"
+     ],
+     "lines": [
+      [
+       "sad",
+       "有一晚收音機忽然沒了聲音。安靜得我以為自己又搬家了。",
+       "One night the radio went quiet. For a moment I thought I’d moved again."
+      ],
+      [
+       "happy",
+       "然後瑪戈在隔壁接著唱。比原來低兩個調，詞倒是全對。",
+       "Then Margo picked up the song next door. Two keys lower, every word right."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "沾了泥的鉛筆",
+      "A pencil in the clay"
+     ],
+     "lines": [
+      [
+       "calm",
+       "陶舍那支鉛筆，兩頭都能用。尖的那頭簽名，橡皮那頭壓小圓點。",
+       "Both ends of the studio pencil work. The point signs my name. The eraser stamps little dots."
+      ],
+      [
+       "happy",
+       "黛西把它借去一下午，捏了一隻滿身吸盤的章魚。",
+       "Daisy borrowed it for an afternoon and made an octopus with every sucker in place."
+      ]
+     ]
+    },
+    {
+     "title": [
+      "空船",
+      "An empty boat"
+     ],
+     "lines": [
+      [
+       "sad",
+       "模型店有艘船一直沒賣出去。船艙裡一個人也沒有。",
+       "There’s one boat nobody buys at the model shop. Not a soul in the cabin."
+      ],
+      [
+       "calm",
+       "我在瞭望台畫了幾個等船的人。想照著捏，再一個個送上船。",
+       "I drew passengers at the lookout. I’ll sculpt them and put them aboard one by one."
+      ]
+     ]
+    }
+   ],
+   "family": [
+    [
+     "host",
+     "surprised",
+     "姊，妳把甜甜圈切成兩個半圓做什麼？",
+     "Why did you cut the doughnut into two half circles?"
+    ],
+    [
+     "guest",
+     "calm",
+     "給妳的花瓶挑耳朵。這邊一個，這邊一個。",
+     "Trying handles for your vase. One here, one here."
+    ],
+    [
+     "host",
+     "happy",
+     "我選左邊那個。",
+     "I like the left one."
+    ],
+    [
+     "guest",
+     "happy",
+     "好。右邊這個我就吃掉了。",
+     "Good. I’ll eat the right one."
+    ]
+   ],
+   "familyHome": [
+    [
+     "host",
+     "sad",
+     "姊，我把妳的圍裙洗了，口袋裡那團泥……",
+     "I washed your apron, Iris. That lump of clay in the pocket…"
+    ],
+    [
+     "guest",
+     "calm",
+     "有兩隻耳朵，四隻腳？",
+     "Two ears, four legs?"
+    ],
+    [
+     "host",
+     "happy",
+     "現在有一條尾巴了。我替牠補的！",
+     "And a tail now. I made it one!"
+    ]
+   ]
+  }
+ }
+}

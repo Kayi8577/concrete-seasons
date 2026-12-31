@@ -1,0 +1,13 @@
+{
+ "yearDays": 120,
+ "seasonDays": 30,
+  "morningMinute": 480,
+ "visitorStayDays": 3,
+ "visitorReturnGapDays": 4,
+ "festivalOfferWindowDays": 4,
+ "declinedOfferPauseDays": 30,
+ "festivalPlay": {
+  "fourth": {"startMinute": 1230, "endMinute": 1260, "privateDate": true},
+  "drop": {"startMinute": 1260, "advanceDays": 1, "storyFirst": true, "privateDate": true}
+ }
+}
