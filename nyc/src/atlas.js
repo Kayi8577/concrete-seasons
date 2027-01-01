@@ -52,8 +52,14 @@ export function validIntro(i){
   (!i.done||(i.name.trim().length>0&&i.motive!==''))
 }
 export function ensureIntro(c){
- // A passport saved before the opening existed belongs to a continuing player.
- if(!c.intro)c.intro={done:true,name:'旅人',look:0,motive:'newStart',met:c.done.filter(id=>Object.hasOwn(people,id)||Object.hasOwn(guests,id))}
+ // Opening the old build wrote a passport before the player did anything.
+ // That empty passport is still a first visit; real progress stays intact.
+ if(!c.intro){
+  const played=c.visited.length>1||c.done.length>0||c.records.length>0||c.filed.length>0||c.goods.length>0||
+   c.cash!==36||c.mural>0||c.high>0||c.fish>0||c.cityNights>0||c.fruit>0||c.meals>0||
+   c.steps?.length>0||c.stories?.length>0||c.souvenirs?.length>0||c.purchases?.length>0||c.festivalAlbum?.length>0
+  c.intro={done:!!played,name:played?'旅人':'',look:0,motive:played?'newStart':'',met:c.done.filter(id=>Object.hasOwn(people,id)||Object.hasOwn(guests,id))}
+ }
  return c.intro
 }
 export function checkCity(c){

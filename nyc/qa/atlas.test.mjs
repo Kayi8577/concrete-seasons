@@ -2,13 +2,20 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {
   places, labels, localNames, transitIds, districtIds, sounds, modes, role,
-  newCity, checkCity, ensureCity, citySeason, trip, arrive, collect, stamp, buy, fileStory
+  newCity, checkCity, ensureCity, ensureIntro, citySeason, trip, arrive, collect, stamp, buy, fileStory
 } from '../src/atlas.js'
 import {fresh,valid,tick,tend,rest,deliver,broadcast,goal} from '../src/story.js'
 import {visits} from '../src/visits.js'
 import {routeMap} from '../src/routeMap.js'
 
 const ids=['island','manhattan','park','times','brooklyn','queens','bronx','staten','roof']
+test('empty old autosave is still a first visit; played passports keep their history',()=>{
+ const untouched=newCity();delete untouched.intro
+ assert.equal(ensureIntro(untouched).done,false)
+ const played=newCity();delete played.intro;played.records.push('island');played.done.push('mina')
+ assert.equal(ensureIntro(played).done,true)
+ assert.deepEqual(played.intro.met,['mina'])
+})
 const minutes={tram:10,ferry:25,walk:15,metro:30,subway:30,orange:40,home:10}
 const marks={tram:'tramRide',ferry:'ferryRide',orange:'orangeRide',subway:'sevenRide',metro:'metroRide'}
 const routeTable=[

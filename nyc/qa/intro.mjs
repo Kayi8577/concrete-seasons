@@ -4,6 +4,7 @@ import assert from 'node:assert/strict'
 import {createServer} from 'node:http'
 import {readFile} from 'node:fs/promises'
 import {resolve,extname} from 'node:path'
+import {newCity} from '../src/atlas.js'
 
 const root=resolve('..')
 const types={'.html':'text/html','.js':'text/javascript','.css':'text/css','.json':'application/json','.png':'image/png'}
@@ -42,20 +43,41 @@ try{
  assert.match(await page.locator('#card').innerText(),/第一次見面/)
  await page.locator(`[data-do="ny:meetFirst:${id}"]`).first().click()
  assert.equal(await page.evaluate(id=>Q.state().ny.intro.met.includes(id),id),true)
+ await page.locator('#card .exit').click()
+ await page.locator('#tr [data-do="menu"]').click()
+ await page.locator('[data-do="reintro"]').click()
+ await page.locator('[data-do="intro:next"]').click()
+ await page.locator('#starterName').fill('阿夏')
+ await page.locator('[data-do="intro:look:1"]').click()
+ await page.locator('[data-do="intro:name"]').click()
+ await page.locator('[data-do="intro:motive:sound"]').click()
+ await page.locator('[data-do="intro:next"]').click()
+ await page.locator('[data-do="intro:finish"]').click()
+ assert.equal(await page.evaluate(id=>Q.state().ny.intro.met.includes(id),id),true)
+ assert.equal(await page.evaluate(()=>Q.state().ny.intro.name),'阿夏')
  await page.reload()
  await page.locator('#load[hidden]').waitFor({state:'attached'})
  assert.equal(await page.locator('#card[data-dialog="intro"]').count(),0)
- assert.equal(await page.evaluate(()=>Q.state().ny.intro.look),2)
+ assert.equal(await page.evaluate(()=>Q.state().ny.intro.look),1)
  await page.evaluate(()=>{
   const key='concreteSeasons.rooftopRadio.v1'
   const save=JSON.parse(localStorage.getItem(key))
   delete save.ny.intro
+  save.ny.records=['island']
   localStorage.setItem(key,JSON.stringify(save))
  })
  await page.reload()
  await page.locator('#load[hidden]').waitFor({state:'attached'})
  assert.equal(await page.locator('#card[data-dialog="intro"]').count(),0)
  assert.equal(await page.evaluate(()=>Q.state().ny.intro.done),true)
+ await page.evaluate(city=>{
+  const key='concreteSeasons.rooftopRadio.v1'
+  const save=JSON.parse(localStorage.getItem(key))
+  save.ny=city
+  localStorage.setItem(key,JSON.stringify(save))
+ },(()=>{const city=newCity();delete city.intro;return city})())
+ await page.reload()
+ await page.locator('#card[data-dialog="intro"]').waitFor()
  assert.deepEqual(errors,[])
- console.log('WebKit iPhone first launch, first meeting, reload and old save: OK')
+ console.log('WebKit iPhone first launch, first meeting, character edit and old save migration: OK')
 }finally{await browser.close();server.close()}

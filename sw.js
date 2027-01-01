@@ -1,7 +1,7 @@
 /* Concrete Seasons — complete local game bundle.
    Installed assets start from the device, including on a weak connection.
    Bump CACHE_VERSION on every release so clients pick up new files. */
-const CACHE_VERSION = 'cs-v65';
+const CACHE_VERSION = 'cs-v66';
 const ASSETS = [
   './',
   './index.html',

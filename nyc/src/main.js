@@ -92,16 +92,16 @@ const engine=walk($('world'),{
  }
 })
 engine.setPlayerLook(s.ny.intro.look)
-let introDraft={name:'',look:0,motive:''},introStep=0
+let introDraft={name:s.ny.intro.name,look:s.ny.intro.look,motive:s.ny.intro.motive},introStep=0,introReplay=false
 const escapeText=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function opening(step=0){
- if(s.ny.intro.done)return
+ if(s.ny.intro.done&&!introReplay)return
  introStep=step
  const artKey=step===3?'mina':'tram'
  const title=['你的紐約，從這班車開始','先認識你自己','為什麼來到這裡？','第一天，慢慢來'][step]
  const caption='CONCRETE SEASONS　/　序章 '+(step+1)+' / 4'
  let content=''
- if(step===0)content='<p>纜車離開曼哈頓，東河在腳下展開。你帶著一只行李箱，來到羅斯福島。街坊還不認識你；今天從一個名字開始。</p>'+button('intro:next','抵達羅斯福島　▸','full main')
+ if(step===0)content='<p>纜車離開曼哈頓，東河在腳下展開。你帶著一只行李箱，來到羅斯福島。'+(introReplay?'重看抵達的那天，也可以換個名字與外觀。':'街坊還不認識你；今天從一個名字開始。')+'</p>'+button('intro:next','抵達羅斯福島　▸','full main')+(introReplay?button('intro:cancel','返回遊戲','full'):'')
  if(step===1)content='<p>街坊要怎麼稱呼你？名字會留在這份存檔裡。</p><label class="starterLabel" for="starterName">你的名字</label><input id="starterName" class="starterName" maxlength="16" autocomplete="nickname" value="'+escapeText(introDraft.name)+'" placeholder="例如：小夏">'+
   '<p class="sub">挑一套出門的樣子。可以看著後面的角色試穿。</p><div class="starterLooks">'+['暖黃色外套','藍綠色外套','莓粉色外套'].map((name,i)=>button('intro:look:'+i,'<i class="lookSwatch look'+i+'"></i>'+name,i===introDraft.look?'chosen':'' )).join('')+'</div>'+row(button('intro:back','返回'),button('intro:name','下一步　▸','main'))
  if(step===2)content='<p>每個人在這座城都有自己的理由。你想從哪個心情開始？</p><div class="responses">'+[
@@ -113,13 +113,14 @@ function opening(step=0){
  modal('intro',title,caption,artKey,content,true)
 }
 function introCommand(arg,extra){
+ if(arg==='cancel'&&introReplay){introReplay=false;engine.setPlayerLook(s.ny.intro.look);close();return}
  if(arg==='look'&&introStep===1){introDraft.name=$('starterName')?.value.slice(0,16)||'';introDraft.look=Number(extra);engine.setPlayerLook(introDraft.look);opening(1);return}
  if(arg==='name'&&introStep===1){const name=$('starterName')?.value.trim().replace(/\s+/g,' ').slice(0,16);if(!name){$('starterName')?.focus();return}introDraft.name=name;opening(2);return}
  if(arg==='motive'&&introStep===2){introDraft.motive=extra;opening(2);return}
  if(arg==='back'){opening(Math.max(0,introStep-1));return}
  if(arg==='next'&&introStep===2&&!introDraft.motive)return
  if(arg==='next'){opening(Math.min(3,introStep+1));return}
- if(arg==='finish'&&introStep===3){s.ny.intro={...introDraft,done:true,met:[]};close();refresh();toast('歡迎來到羅斯福島，'+escapeText(introDraft.name),'tram',3800)}
+ if(arg==='finish'&&introStep===3){s.ny.intro={...introDraft,done:true,met:s.ny.intro.met};introReplay=false;close();refresh();toast('歡迎來到羅斯福島，'+escapeText(introDraft.name),'tram',3800)}
 }
 const town=makeTown({state:()=>s,engine,modal,sound,button,icon,face,close,refresh,toast,row,art,busy,lock:v=>locked=v,
  playSample:id=>{streetSound(sound,id);playMelody(sounds[id],null,citySeason(s))}})
@@ -375,7 +376,7 @@ function menu(){
  const help=host?.linked?'街區錄音及季度節目會存入同一份農場存檔。每個街區首次採音可得 $15，每季首次開播可得 $30。此處僅匯出紐約進度，完整存檔可在農場選單匯出。':'遊戲會自動儲存在這個瀏覽器。搬動檔案或更換裝置前，請先匯出進度。'
  modal('menu','Concrete Seasons','紐約漫遊　/　FM 88.6','radio',exit+'<div class="grid">'+
   button('ny:map','紐約地圖')+button('ny:passport','採訪護照')+button('help','玩法與操作')+button('audio',icon(quiet?'mute':'sound')+(quiet?'開啟音樂':'關閉音樂'))+
-  button('resetCam','鏡頭復位')+button('photo','拍張照片')+button('export','匯出進度')+button('import','匯入進度')+
+  button('resetCam','鏡頭復位')+button('photo','拍張照片')+button('reintro','角色設定與序章')+button('export','匯出進度')+button('import','匯入進度')+
   '</div><p class="sub">'+(storageError?'瀏覽器未能寫入進度，請匯出存檔。':help)+'</p>'+button('reset','重新開始','full'))
 }
 function guidance(){
@@ -424,7 +425,7 @@ function chooseTool(id){
  toast(id==='hand'?'點選作物或鄰居即可互動':'點選剛播種的種植床',''+id)
 }
 function command(op){
- if(current==='intro'&&!s.ny.intro.done){
+ if(current==='intro'&&(!s.ny.intro.done||introReplay)){
   const [key,arg,extra]=op.split(':')
   if(key==='intro')introCommand(arg,extra)
   return
@@ -464,6 +465,7 @@ function command(op){
   case 'bag':inventory();break
   case 'journal':journal();break
   case 'menu':menu();break
+  case 'reintro':introReplay=true;introDraft={name:s.ny.intro.name,look:s.ny.intro.look,motive:s.ny.intro.motive};opening();break
   case 'help':guidance();break
   case 'close':close();break
   case 'rest':town.away()?town.localTime():restPanel();break
@@ -509,8 +511,8 @@ function command(op){
   case 'reset':modal('check','重新開始？','紐約漫遊　/　存檔','book','<p>這會清除本機的街區探索、護照、屋頂、收成和錄音。要保留這一年的故事，可以先匯出進度。</p>'+button('export','匯出進度','full')+row(button('menu','取消'),button('erase','重新開始','red')));break
   case 'load':case 'erase':
    if(key==='load'&&!incoming)break
-   s=key==='load'?incoming:fresh();syncCalendar();incoming=null;tool='hand';seed=null
-   close();engine.reset();engine.setPlayerLook(s.ny.intro.look);refresh();if(!s.ny.intro.done){introDraft={name:'',look:0,motive:''};opening()}else toast('歡迎來到'+places[s.ny.here][0],'radio');break
+   s=key==='load'?incoming:fresh();syncCalendar();incoming=null;tool='hand';seed=null;introReplay=false
+   close();engine.reset();engine.setPlayerLook(s.ny.intro.look);refresh();if(!s.ny.intro.done){introDraft={name:s.ny.intro.name,look:s.ny.intro.look,motive:s.ny.intro.motive};opening()}else toast('歡迎來到'+places[s.ny.here][0],'radio');break
  }
 }
 function wake(){if(!quiet&&!sound.enabled)sound.setEnabled(true)}
@@ -524,7 +526,7 @@ addEventListener('keydown',e=>{
  if(e.altKey||e.ctrlKey||e.metaKey)return
  wake()
  if(e.key==='Escape'&&town.active){town.command('skip');return}
- if(current==='intro'&&!s.ny.intro.done){if(e.key==='Escape')e.preventDefault();return}
+ if(current==='intro'&&(!s.ny.intro.done||introReplay)){if(e.key==='Escape'){e.preventDefault();introCommand('cancel')}return}
  if(e.repeat||locked||engine.locked)return
  if((e.key==='Enter'||e.key===' ')&&e.target.closest('.route-stop')){e.preventDefault();command(e.target.closest('.route-stop').dataset.do);return}
  if(e.key==='Escape'){
