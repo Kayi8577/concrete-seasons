@@ -41,7 +41,7 @@ export function walk(canvas,io){
   const s=io.state()
   if(inside&&s.ny?.here!==(venues[inside]?.district||'island'))inside=''
   const next=inside||s.ny?.here||'roof',season=citySeason(s)
-  const key=next+'-'+season
+  const key=next+'-'+season+(next==='myhome'?'-'+s.ny.home.level+'-'+s.ny.home.items.join(',')+'-'+s.ny.home.petOut+'-'+s.ny.intro.pet.kind:'')
   if(key!==locationKey){
    const keep=next===district&&district!=='roof'&&{x:pos.x,z:pos.z}
    const area=v.locate(next,season,s.ny)
@@ -79,12 +79,13 @@ export function walk(canvas,io){
   return true
  }
  function enter(id){
-  if(district==='island'&&Object.hasOwn(doors,id)){inside=doors[id];sync()}
+  if(district==='island'&&Object.hasOwn(doors,id)){inside=doors[id];if(id==='homeDoor')io.state().ny.home.inside=true;sync()}
   else if(venues[id]?.district===district){inside=id;sync()}
  }
  function leave(){
   if(!inside)return
   const door=venues[inside]?inside:Object.keys(doors).find(id=>doors[id]===inside)
+  if(inside==='myhome')io.state().ny.home.inside=false
   inside='';sync();jump(door)
  }
  function project(id){let a=byId[id];return a?center(a,above(a)+(a.type==="crop"?.22:.09)):null}

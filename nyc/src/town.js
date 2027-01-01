@@ -1,4 +1,5 @@
 import {makeFestivalMenu,festLink} from './festivalMenu.js'
+import {makeHomeMenu} from './homeMenu.js'
 import {incoming,invitationMood} from './invitations.js'
 import {eventOn} from './festivals.js'
 import {activeDelay,incident,preview} from './commute.js'
@@ -59,10 +60,11 @@ export function makeTown(api){
  const state=api.state,c=()=>state().ny,here=()=>c().here,away=()=>here()!=='roof'
  const place=()=>places[here()]
  const activities=()=>engine.targets.filter(a=>!a.type)
- const count=()=>activities().filter(a=>c().done.includes(a.id)).length+' / '+activities().length
+ const count=()=>activities().some(a=>!c().done.includes(a.id))?'走走看看':'再逛一會兒'
  const btn=(action,text,style='',disabled=false)=>button('ny:'+action,text,style,disabled)
  const full=(action,text,style='main')=>btn(action,text,'full '+style)
  const festivals=makeFestivalMenu(api,full,btn)
+ const home=makeHomeMenu(api,full,btn)
  const news=makeNews(api,full,btn)
  const life=localLife(api,btn,full)
  const commissions=makeCommissionMenu(api,btn,full,life.neighbors)
@@ -123,14 +125,14 @@ export function makeTown(api){
   }
   const disruption=incident(c())
   const notice=ringing?'來電':returning.length?'探親':news?.badge||total||(activeDelay(disruption,cTime())?'延誤':'')||(neighborhood(c(),id)?.date?'新事':'')
-  $('people').innerHTML=icon('book')+'街坊作息'+(notice?'<b class="postBadge">'+notice+'</b>':'')+icon('next')
-  $('goal').innerHTML=icon('compass')+(blocks[id]?'住家・商店・餐廳<span class="visitCount">'+count()+'</span>':'探索街區 '+count())+icon('next')
+  $('people').innerHTML=icon('book')+'街坊手帳'+(notice?'<b class="postBadge">'+notice+'</b>':'')+icon('next')
+  $('goal').innerHTML=icon('compass')+(blocks[id]?'住家・商店・餐廳':'探索街區　'+count())+icon('next')
   $('pin').hidden=true
   $('neighbors').dataset.do=room?'ny:leave':'ny:journal'
   $('neighbors').innerHTML=icon(room?'left':'mail')+'<span>'+(venues[room]?'回到街上':local.label())+'</span>'+icon('next')
   if(room)$('goal').innerHTML=icon('compass')+(venues[room]?.info.name[0]||roomNames[room])+icon('next')
   const errand=commissions.active()
-  $('goal').dataset.do=errand?'ny:commissionStatus':'goal'
+  $('goal').dataset.do=room==='myhome'?'ny:homeOpen':errand?'ny:commissionStatus':'goal'
   if(errand)$('goal').innerHTML=icon('mail')+'答應了'+localNames[errand.issuer]+'　·　'+errand.title[0]+icon('next')
   markers=makeMarkers($('notes'),engine,icon,emblem,here)
  }
@@ -318,6 +320,7 @@ export function makeTown(api){
  }
  function visit(id,meta={}){
   if(people[id])return scenes.talk(id)
+  if(home.visit(id))return
   if(life.visit(id)||here()==='island'&&local.visit(id,meta))return
   const ny=c(),s=state()
   if(transitIds.includes(id))return stations(id)
@@ -333,11 +336,11 @@ export function makeTown(api){
     (got?full('enjoy:'+id,'再待一會兒'):ny.cash>=price?full('buy:'+id,'買下'+name+'　$'+price):full('press','去報社值班賺稿費')))
   }
   if(playable.includes(id))return startGame(id,{modal,button,sound,close,win(score,caption){
-   const reward=5+Math.floor(score/20),bonus=stamp(ny,id)?3:0
+   const reward=5+Math.floor(score/20);stamp(ny,id)
    if(id==='baseball')ny.high=Math.max(ny.high,score)
    if(id==='fishing')ny.fish++
    ny.cash+=reward;tick(s,20);sound.play('reward');refresh();engine.partyFor(3)
-   modal('won',caption,labels[id]+'　/　'+score+' 分','vinyl','<p>演出與活動獎金　＋$'+(reward+bonus)+'</p>'+row(btn('again:'+id,'再來一次'),button('close','回到街區','main')))
+   modal('won',caption,labels[id]+'　/　'+score+' 分','vinyl','<p>演出與活動獎金　＋$'+reward+'</p>'+row(btn('again:'+id,'再來一次'),button('close','回到街區','main')))
   }})
   switch(id){
    case 'press':press();break
@@ -379,10 +382,10 @@ export function makeTown(api){
   const newMark=stamp(ny,id);tick(s,id==='laundry'?60:15);close();refresh()
   engine.animate(act,null,engine.targets.some(a=>a.id===id)?id:null);sound.play(soundId)
   if(['museum','freedoms','fountain'].includes(id))api.playSample(id==='museum'?['island','queens','park','times'][citySeason(s)]:here())
-  toast(message+(newMark?'　＋$3':''),emblem(id))
+  toast(message,emblem(id))
  }
  function command(op,a,b){
-  if(commissions.command(op,a,b)||festivals(op,a)||news(op,a)||scenes.command(op,a)||life.command(op,a,b)||local.command(op,a,b))return
+  if(home.command(op,a)||commissions.command(op,a,b)||festivals(op,a)||news(op,a)||scenes.command(op,a)||life.command(op,a,b)||local.command(op,a,b))return
   const ny=c(),s=state()
   switch(op){
    case 'hours':localTime();break
@@ -392,7 +395,7 @@ export function makeTown(api){
    case 'commute':openBoard(api,btn,full,a);break
    case 'detour':depart(a,b,true);break
    case 'depart':depart(a,b);break
-   case 'home':depart('roof');break
+   case 'home':if(here()==='island'){close();engine.go('homeDoor')}else depart('island');break
    case 'skip':if(journey)land();else stopEvent();break
    case 'event':event(a);break
    case 'spot':close();engine.go(a);break
@@ -418,7 +421,7 @@ export function makeTown(api){
    case 'paint':ny.mural=Number(a);finish('mural');break
    case 'talk':
     if(!engine.targets.some(t=>t.id===a))break
-    s.bonds[a]++;tick(s,15);close();refresh()
+    s.bonds[a]++;close();refresh()
     engine.animate('wave',null,engine.targets.some(t=>t.id===a)?a:null)
     sound.play('heart');toast(localNames[a]+'　♥ +1');break
    case 'time':s.time=+a;close();refresh();break

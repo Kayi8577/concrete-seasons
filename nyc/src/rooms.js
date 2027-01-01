@@ -2,9 +2,9 @@ import * as T from 'three'
 import {Kit,group,panel,sign,rand,PI} from './kit.js'
 
 // Four cutaway sets on Main Street. This geometry also feeds Godot's scene exporter.
-export const doors={apartment:'flat',grocer:'store',diner:'cafein',library:'books'}
-export const roomNames={flat:'河景公寓 3B',store:'島上鮮果店',cafein:'渡口小館',books:'社區圖書館'}
-export const roomProps={flat:['radioRI','tableRI'],store:['produce','till'],cafein:['stove','booth'],books:['archive','shelf']}
+export const doors={homeDoor:'myhome',apartment:'flat',grocer:'store',diner:'cafein',library:'books'}
+export const roomNames={myhome:'你的河景小屋',flat:'河景公寓 3B',store:'島上鮮果店',cafein:'渡口小館',books:'社區圖書館'}
+export const roomProps={myhome:['homeBed','homeWindow','homeDecor'],flat:['radioRI','tableRI'],store:['produce','till'],cafein:['stove','booth'],books:['archive','shelf']}
 export function room(id){
  const root=group(),k=new Kit(),l=new Kit(),rng=rand(177),spots=[],blocks=[]
  const ink='#243541',dark='#5b3430',cream='#fff0d1',wood='#b36b45',gold='#edb453',mint='#8ccbb0',green='#185653',chili='#c54235'

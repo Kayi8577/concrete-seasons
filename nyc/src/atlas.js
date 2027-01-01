@@ -2,6 +2,7 @@ import {guests,people,resident} from './routines.js'
 import {newIdentity,upgradeIdentity,validIdentity,motives} from './identity.js'
 import {validChapters} from './chapters.js'
 import {validCommissions,resolveCommissions} from './commissions.js'
+import {newHome,validHome} from './home.js'
 import {blockNames,districtLabels,validLife} from './neighborhoods.js'
 import {tokens,validReceipts} from './errands.js'
 // These are condensed playable districts, not timetable or routing data.
@@ -18,7 +19,7 @@ export const places={
 }
 export const districtIds=Object.keys(places)
 export const labels={...districtLabels,
- ruins:'舊醫院遺址',campus:'科技校園',apartment:'河景公寓',grocer:'島上鮮果店',diner:'渡口小館',library:'社區圖書館',gardenRI:'北岸菜園',
+ ruins:'舊醫院遺址',campus:'科技校園',homeDoor:'我的家',homeBed:'床邊',homeWindow:'窗邊',homeDecor:'家具與裝修',companioncat:'你的貓',dog:'你的狗',apartment:'河景公寓',grocer:'島上鮮果店',diner:'渡口小館',library:'社區圖書館',gardenRI:'北岸菜園',
  exit:'回到主街',radioRI:'收音機',tableRI:'餐桌',produce:'蔬果架',till:'收銀台',stove:'爐台',booth:'靠窗座',archive:'典藏桌',shelf:'地方誌書架',
  tram:'空中纜車',ferry:'NYC Ferry',lighthouse:'北端燈塔',freedoms:'四大自由公園',redbus:'環島紅巴士',cherry:'河岸櫻花步道',islandMap:'島上導覽',
  deli:'街角 Bodega',laundry:'自助洗衣店',bagel:'手工貝果',tramEast:'空中纜車',halal:'清真餐車',metroMH:'地鐵站',busker:'地鐵樂手',
@@ -43,7 +44,7 @@ import {album,eventOn} from './festivals.js'
 import {validPlay} from './festivalSocial.js'
 import {validTown} from './townlife.js'
 export function newCity(here='island'){
- return {here,visited:[here],done:[],records:[],filed:[],goods:[],cash:36,scenery:null,mural:0,high:0,fish:0,intro:newIdentity(),commissions:{}}
+ return {here,visited:[here],done:[],records:[],filed:[],goods:[],cash:36,scenery:null,mural:0,high:0,fish:0,intro:newIdentity(),home:{...newHome(),inside:here==='island'},commissions:{}}
 }
 export const starterMotives=motives
 export const validIntro=i=>validIdentity(i,people,guests)
@@ -61,12 +62,13 @@ export function ensureIntro(c){
 export function checkCity(c){
  const list=(a,allowed)=>Array.isArray(a)&&new Set(a).size===a.length&&[...a].every(i=>allowed.includes(i))
  const n=i=>Number.isSafeInteger(i)&&i>=0
- return !!c&&(c.intro===undefined||validIntro(c.intro))&&validCommissions(c)&&validTown(c)&&districtIds.includes(c.here)&&list(c.visited,districtIds)&&c.visited.includes(c.here)&&album(c)!==null&&validPlay(c)&&
+ return !!c&&(c.intro===undefined||validIntro(c.intro))&&(c.home===undefined||validHome(c.home))&&validCommissions(c)&&validTown(c)&&districtIds.includes(c.here)&&list(c.visited,districtIds)&&c.visited.includes(c.here)&&album(c)!==null&&validPlay(c)&&
   list(c.done,known)&&validReceipts(c)&&validLife(c)&&validChapters(c)&&list(c.records,Object.keys(sounds))&&c.records.every(id=>c.visited.includes(id))&&list(c.filed,c.records)&&list(c.goods,goods)&&
   n(c.cash)&&n(c.high)&&n(c.fish)&&[null,0,1,2,3].includes(c.scenery)&&[0,1,2,3].includes(c.mural)
 }
 export function ensureCity(s){
  if(!s.ny)s.ny=newCity()
+ if(!s.ny.home)s.ny.home={...newHome(),inside:!s.ny.intro?.done}
  // Older rooftops had a seasonal date but no separate city calendar.
  const day=(s.year-1)*120+s.season*30+s.day
  if(s.ny.cityDay===undefined&&Number.isSafeInteger(day)&&day>1&&day<=2147483647)s.ny.cityDay=day
@@ -83,10 +85,11 @@ export function citySeason(s){
 export function stamp(c,id){
  if(guests[id]&&(!resident(c,id)||!c.visited.includes(guests[id].district)))return false
  if(!known.includes(id)||c.done.includes(id))return false
- c.done.push(id);c.cash+=3;return true
+ c.done.push(id);return true
 }
 export function arrive(c,to,mode){
  if(!districtIds.includes(to))return
+ if(c.home)c.home.inside=false
  if(!c.visited.includes(to))c.visited.push(to)
  const mark={tram:'tramRide',ferry:'ferryRide',orange:'orangeRide',subway:'sevenRide',metro:'metroRide'}[mode]
  if(mark&&!c.done.includes(mark))c.done.push(mark)

@@ -34,14 +34,16 @@ export function incoming(s){
   if(pause.has(who))continue
   const h=Math.min(12,ny.friends?.[who]||s.bonds?.[who]||0)
   const m=Math.min(3,(ny.festivalDates||[]).filter(d=>d.who===who&&d.day<day).length)
-  const known=h+m>0
-  if(!known&&!(day===4&&district[who]==='island'))continue
+  // A newcomer first meets people in person and learns part of their story.
+  // The opening day belongs to the player, not a guaranteed invitation.
+  const known=ny.intro?.done&&ny.intro.met.includes(who)&&h>=3&&(ny.personal?.[who]||0)>0
+  if(day<21||!known)continue
   const life=residentLife(future,who),now=residentLife(ny,who)
   if(life.off||now.off)continue
   const voice=invitations[who],fav=event.key===voice.favorite
   const r=(seed*13+day*17+(i+3)*31+i*i*7+Math.floor((day-1)/yearDays)*11)%101
   const romantic=h+m>=voice.nerve&&intimate(event,who,life,now)
-  if(!(day===4&&district[who]==='island')&&!romantic&&!fav&&r>=Math.min(91,22+9*h+10*m))continue
+  if(!romantic&&!fav&&r>=Math.min(91,22+9*h+10*m))continue
   const score=(romantic?500:0)+(known?100:0)+13*h+17*m+(fav?56:0)+(event.district===district[who]?12:0)+r
   if(score>best){
    best=score

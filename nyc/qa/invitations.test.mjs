@@ -13,6 +13,11 @@ function player(day=1,seed=61,mina=0){
  const s=fresh()
  s.ny={...newCity(),cityDay:day,townSeed:seed}
  s.bonds.mina=mina
+ if(day>=21){
+  s.ny.intro={...s.ny.intro,done:true,name:'Aster',motive:'sound',met:Object.keys(people)}
+  s.ny.visited=['island','manhattan','park','times','brooklyn','queens','bronx','staten']
+  s.ny.personal=Object.fromEntries(Object.keys(people).map(id=>[id,1]))
+ }
  return s
 }
 
@@ -45,17 +50,22 @@ test('56 residents speak in their own voices, both languages and both kinds of i
  assert(levels.size>=3&&moods.size>=3)
 })
 
-test('The first invitation comes to you, later ones depend on actual connections',()=>{
+test('A first day has no invitation; later offers require acquaintance and a personal story',()=>{
  for(const seed of [1,61,77,9384,1000000]){
   const s=player(1,seed),snapshot=structuredClone(s)
-  const a=incoming(s)
-  assert.equal(a.day,4)
-  assert.equal(districtsByResident[a.who],'island')
-  assert(!a.romantic)
-  assert.deepEqual(incoming(structuredClone(s)),a)
+  assert.equal(incoming(s),null)
   assert.deepEqual(s,snapshot)
   assert(valid(s))
  }
+ const mature=player(39,61,4),a=incoming(mature)
+ assert.equal(a.day,43)
+ assert.equal(districtsByResident[a.who],'island')
+ assert.deepEqual(incoming(structuredClone(mature)),a)
+ const stranger=player(39,61,4)
+ stranger.ny.intro.met=[]
+ assert.equal(incoming(stranger),null)
+ stranger.ny.intro.met=['mina'];stranger.ny.personal={}
+ assert.equal(incoming(stranger),null)
  assert.equal(incoming(player(34)),null)
  assert.equal(incoming(player(39)),null)
  assert.equal(incoming(player(38,61,10)),null)
@@ -84,7 +94,6 @@ test('Friends remember time together, singles can ask for a date, busy or partne
  assert(!incoming(s)?.romantic)
  s.ny.festivalDates=[{day:4,who:'mina'}]
  s.ny.festivalBest={opener:92}
- s.ny.visited.push('bronx')
  assert(valid(s))
  assert(incoming(s).romantic)
  assert(incoming(player(97,2,12)).romantic)
@@ -134,7 +143,7 @@ test('Opening freezes the invitation and later survives reload, advances and hig
  assert(valid(saved))
  assert.equal(social(saved.ny,a.event).who,a.who)
  cityNight(saved.ny,1)
- saved.ny.here='brooklyn';saved.ny.visited.push('brooklyn')
+ saved.ny.here='brooklyn'
  assert(finishGame(saved.ny,43,80,a.who))
  assert(finishGame(saved.ny,43,100,a.who))
  assert.deepEqual(saved.ny.festivalDates,[{day:43,who:a.who}])
@@ -155,7 +164,7 @@ test('Declines are private, do not reduce affection, and block repeat approaches
  }
  s.ny.cityDay=159
  assert.equal(incoming(s)?.day,163)
- const friend=player()
+ const friend=player(39,61,3)
  const b=incoming(friend)
  assert(respond(friend,b,'later')&&respond(friend,b,'no'))
  assert.equal(invitationLine({...b,status:'no'}),invitations[b.who].no[0])

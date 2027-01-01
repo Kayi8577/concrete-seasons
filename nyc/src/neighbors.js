@@ -45,19 +45,19 @@ export function neighbors(api,btn,full,tour,tourMap,households){
    const d=dispatch[ny().here]
    if(!d)return ''
    const n=d.slice(1,3).filter(id=>ny().done.includes(id)).length
-   return ny().done.includes('story_'+ny().here)?'街坊委託 ✓':n===2?'領取稿費 ＋$10':d[0]+'　'+n+'/2'
+   return ny().done.includes('story_'+ny().here)?'街坊故事 ✓':n===2?'領取稿費 ＋$10':d[0]
   }
   if(engine.room)return '回到主街'
   const count=errands.filter(q=>!next(q)).length
-  return '居民委託　'+count+'/3'
+  return count===3?'街坊故事 ✓':'街坊來信'
  }
  function directory(){
   const c=ny(),n=errands.filter(q=>!next(q)).length
   const completed=n+Object.keys(dispatch).filter(id=>c.done.includes('story_'+id)).length
   const line=(id,text,done)=>btn(id===c.here?'journal':'whereStory:'+id,'<b>'+places[id][0]+'</b><small>'+text+(done?'　✓':'')+'</small>',done?'earned':'')
-  modal('assignments','街坊任務','NEW YORK　/　'+completed+' OF 10','mail',
+  modal('assignments','街坊來信','紐約　·　故事手帳','mail',
    '<p class="sub">回訪街坊，收集十篇故事。點地名查看委託和交通。</p><div class="passportGrid">'+
-    line('island','居民委託 '+n+'/3',n===3)+Object.entries(dispatch).map(([id,row])=>line(id,row[0],c.done.includes('story_'+id))).join('')+'</div>')
+    line('island',n===3?'島上的故事已記下':'島上的街坊來信',n===3)+Object.entries(dispatch).map(([id,row])=>line(id,row[0],c.done.includes('story_'+id))).join('')+'</div>')
  }
  function story(id){
   const [title,a,b,line]=dispatch[id],paid=ny().done.includes('story_'+id)
@@ -76,7 +76,7 @@ export function neighbors(api,btn,full,tour,tourMap,households){
  function quest(q){
   const step=progress(ny(),q),dest=next(q)
   const list=q.steps.map(([id,act],i)=>'<li class="'+(i===step?'target':i<step?'checked':'')+'"><b>'+(i<step?'✓':i+1)+'</b><span>'+act+'<small>'+hint(id)+'</small></span></li>').join('')
-  modal('letter',q.name,name(q.owner)+'　/　'+step+' OF 4',q.owner,
+  modal('letter',q.name,name(q.owner)+'　·　街坊來信',q.owner,
    '<p>'+(!dest?q.end:q.intro)+'</p><ol class="routeSteps">'+list+'</ol>'+
    (dest?row(btn('follow:'+q.id,'走過去','main'),btn('rideQuest:'+q.id,'紅巴士直達','gold')):'<p class="sub">委託完成　·　$18 已入帳</p>')+full('journal','其他委託',''))
  }
@@ -126,7 +126,7 @@ export function neighbors(api,btn,full,tour,tourMap,households){
   const q=atStep(ny(),id)
   if(q&&!meta?.regular){
    const i=progress(ny(),q),[,act,line,choices]=q.steps[i]
-   modal('help',act,q.name+'　/　'+(i+1)+' OF 4',q.owner,'<p>'+line+'</p>'+
+   modal('help',act,q.name+'　·　街坊來信',q.owner,'<p>'+line+'</p>'+
      (choices?choices.map((t,n)=>full('step:'+id+':'+n,t)).join(''):full('step:'+id,act))+
      full('regular:'+id,'先看看這裡',''))
    return true
@@ -193,7 +193,7 @@ export function neighbors(api,btn,full,tour,tourMap,households){
     tick(s,10);close();refresh()
     if(kind==='sound')api.playSample('island')
     else sound.play('reward')
-    toast(msg+(first?'　＋$3':''),'basket');break
+    toast(msg,'basket');break
    }
    default:return false
   }

@@ -6,13 +6,13 @@ import {affection} from './letters.js'
 import {mailLink} from './mailbox.js'
 import {visits,guestAtHome,visitStatus} from './visits.js'
 import {chapterStatus,personalStatus,words} from './chapters.js'
-import {cast as people,avenues,activity,statusAt,timeLabel,contacts,routeFor,resident,guests} from './routines.js'
-import {localNames,labels,stamp} from './atlas.js'
+import {cast as people,avenues,activity,statusAt,contacts,resident,guests} from './routines.js'
+import {localNames,labels} from './atlas.js'
 import {venues} from './neighborhoods.js'
 
 export const timeOptions=[[480,'起床'],[520,'通勤'],[550,'尖峰'],[630,'上班'],[748,'午休'],[870,'下午'],[1050,'逛街'],[1090,'赴約'],[1130,'散步'],[1230,'回家']]
 export function households(api,btn,full){
- const {state,engine,modal,refresh,icon,close,toast}=api
+ const {state,engine,modal,icon,close,toast}=api
  const city=()=>state().ny
  const status=id=>statusAt(id,state().time,city())
  const roster=()=>contacts(city().here,city())
@@ -34,69 +34,40 @@ export function households(api,btn,full){
  }
  function find(id){
   if(people[id]?.district!==city().here)return
-  const s=status(id)
-  if(!s)return
   close()
-  if(!engine.targets.some(t=>t.id===id)){
-   if(engine.room)engine.leave()
-   if(!s.outside){
-    engine.jump(s.to)
-    stamp(city(),s.to)
-    engine.enter(s.to)
-   }else engine.jump(id)
-   refresh()
-  }
   if(engine.targets.some(t=>t.id===id))engine.go(id)
-  else toast('街坊已經移動，請重新查看作息。','compass')
- }
- const visitTime=leg=>leg.activity==='walk'?Math.floor((leg.start+leg.end)/2):leg.start
- function outing(id,activity){
-  if(!guests[id]||people[id].district!==city().here||!['walk','shop','eat'].includes(activity))return
-  const leg=routeFor(id,city())?.find(r=>r.activity===activity)
-  if(!leg)return
-  close()
-  state().time=visitTime(leg)
-  if(engine.room)engine.leave()
-  refresh()
-  if(activity==='walk')engine.jump(id)
-  find(id)
- }
- function stops(id,route){
-  const links=[['walk','早晨出門'],['eat','一起午餐'],['shop','逛街']].map(([activity,label])=>{
-   const leg=route.find(r=>r.activity===activity)
-   return btn('outing:'+id+':'+activity,label+'<small>'+timeLabel(visitTime(leg))+'</small>')
-  }).join('')
-  return '<div class="guestStops">'+links+'</div>'
+  else toast('這位街坊不在眼前。留意街區的店門、住家和日常去向。','compass')
  }
  function profile(id){
-  const p=people[id],leg=status(id),route=routeFor(id,city())
+  const p=people[id],leg=status(id)
   if(!leg||p.district!==city().here)return
-  const hours=route.map(r=>'<li class="'+(leg.start===r.start?'now':'')+'"><time>'+timeLabel(r.start)+'</time><span>'+describe(r)+'</span></li>').join('')
-  const name=p.name[0],arc=personalStatus(city(),id)
+  const met=city().intro?.met.includes(id),nearby=engine.targets.some(t=>t.id===id&&t.activity)
+  const name=p.name[0],arc=met?personalStatus(city(),id):null
   const social=residentLife(city(),id)
-  const address=guests[id]?(resident(city(),id)?p.role[0]+'　·　'+labels[p.job]:'短住　·　'+visits[p.host].relation[0])+'　·　'+labels[p.home]:
-   '住在'+labels[social.home]+'　·　'+(social.role?.[0]||'工作')+' · '+labels[social.job]
-  modal('plan',name+note(id),timeLabel(state().time)+'　·　'+describe(leg),id,
-   '<div class="address">'+address+'</div>'+commuterNote(state(),id,btn)+
+  const role=p.role?.[0]||social?.role?.[0]||'街坊'
+  modal('plan',met?name+note(id):'還沒認識的街坊',met?'街坊手帳　·　'+role:'在附近擦肩而過',met?id:'mail',
+   '<div class="address">'+(met?'你們認識了。多在街上、店裡和活動中碰面，慢慢摸清彼此的日常。':'先親自打聲招呼，才知道對方是誰。')+'</div>'+ (met?commuterNote(state(),id,btn):'')+
    (arc?'<div class="address">個人故事《'+arc.title+'》　'+arc.label+'</div>':'')+
-   full('find:'+id,'去找'+name+'　›　'+labels[leg.to])+
-   invitationLink(state(),full,icon,id)+(guests[id]?'':full('festWith:'+id,'約'+name+'一起參加活動','gold'))+
-   (social?.outing?full('festMeet:'+id,'19:10 和'+localNames[social.outing.with]+'一起逛活動',''):'')+(guests[id]?stops(id,route):'')+homecoming(p.host||id)+relationships(city(),id,full)+'<ol class="dayPlan">'+hours+'</ol>'+
-   full('people','街坊名冊',''),false,words(state(),id)[0])
+   (nearby?full('find:'+id,'就在附近，走過去打招呼','main'):'')+
+   (met?invitationLink(state(),full,icon,id)+(guests[id]?'':full('festWith:'+id,'約'+name+'一起參加活動','gold'))+
+   homecoming(p.host||id)+relationships(city(),id,full):'')+
+   full('people','回到街坊手帳',''),false,met?words(state(),id)[0]:'calm')
  }
  function list(){
   const q=chapterStatus(state())
-  const ids=roster()
+  const ids=roster().filter(id=>city().intro?.met.includes(id))
   const cards=ids.map(id=>{
    const arc=personalStatus(city(),id)
    return btn('profile:'+id,icon(id)+'<span>'+localNames[id]+note(id)+
-    (arc?'<b class="storyCount">故事 '+arc.label+'</b>':'')+'<small>'+describe(status(id))+'</small></span>'+icon('next'),'contact')
+    (arc?'<b class="storyCount">'+arc.title+'　·　'+arc.label+'</b>':'')+'<small>'+(engine.targets.some(t=>t.id===id&&t.activity)?'就在附近':'留意街區裡的日常')+'</small></span>'+icon('next'),'contact')
   }).join('')
-  modal('neighbors','街坊的一天',timeLabel(state().time)+'　·　'+ids.filter(id=>resident(city(),id)).length+' 位居民'+(ids.some(id=>!resident(city(),id))?'、1 位訪客':''),'mail',
+  const strangers=roster().filter(id=>!city().intro?.met.includes(id)&&engine.targets.some(t=>t.id===id&&t.activity))
+  modal('neighbors','街坊手帳','在街上遇見的人','mail',
    invitationLink(state(),full,icon)+newsLink(city(),full,icon)+serviceLink(state(),btn,icon)+festLink(city(),full,icon)+roomNotes(city(),engine.room,full)+
    full('chapter',icon('book')+'<span>'+q.story.title[0]+'<small>'+localNames[q.lead]+'、'+localNames[q.other]+'　·　'+(q.stage===3?'回憶':q.waiting?'明天見':q.ready?'現在可以去聽':'找人聽故事')+'</small></span>'+icon('next'),'storyHint')+
    homecoming(ids.find(id=>visits[id]))+mailLink(city(),full,icon)+
-   '<div class="people">'+cards+'</div>'+full('hours','選擇時段','gold'))
+   '<div class="people">'+cards+strangers.map(id=>btn('spot:'+id,'附近有位還沒認識的街坊　›','contact')).join('')+'</div>'+
+   '<p class="sub">留意誰在什麼時候出門、開店或回家；行程要靠你自己慢慢發現。</p>')
  }
  function link(id){
   const v=venues[id],here=roomsAt(id)
@@ -114,5 +85,5 @@ export function households(api,btn,full){
   const wing=(one,two,three)=>city().here==='island'?[two,three]:[one,two,three]
   return '<div class="addresses">'+row('住宅',wing('home','flat','loft'))+row('商店',wing('shop','store','mart'))+row('餐廳',wing('food','cafe','grill'))+'</div>'
  }
- return {guest,outing,find,list,profile,describe,occupants,streets,roomsAt,bond}
+ return {guest,find,list,profile,describe,occupants,streets,roomsAt,bond}
 }

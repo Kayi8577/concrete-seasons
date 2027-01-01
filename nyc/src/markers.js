@@ -7,7 +7,7 @@ export function makeMarkers(holder,engine,icon,emblem,here){
  holder.replaceChildren()
  const shops=engine.targets.filter(a=>['shop','food'].includes(venues[a.id]?.type)&&!venues[a.id]?.extra)
  const markers=engine.targets.map(a=>{
-  const id=a.id,b=document.createElement('button'),text=labels[id]||localNames[id]
+  const id=a.id,b=document.createElement('button'),text=labels[id]||localNames[id]||id
   const transit=transitIds.includes(id),npc=!!a.type
   b.className='waypoint'+(id==='exit'?' doorArrow':'')+(transit?' routeMark':'')+(npc?' localPin':'')+((doors[id]||venues[id])?' frontDoor':'')
   b.dataset.do='ny:spot:'+id

@@ -32,7 +32,7 @@ export function dialogue(api,neighbors,btn,full){
   const pages=Object.entries(stories).map(([district,story])=>{
    const step=state().ny.chapters?.[district]?.stage||0
    const where=district===state().ny.here?'chapter':'select:'+district
-   return btn(where,api.icon(story.lead)+'<span>'+story.title[0]+'<small>'+places[district][0]+'　·　'+step+' / 3</small></span>'+api.icon('next'),'contact')
+   return btn(where,api.icon(story.lead)+'<span>'+story.title[0]+'<small>'+places[district][0]+'　·　'+(step===3?'一段回憶':step?'待續':'還沒聽過')+'</small></span>'+api.icon('next'),'contact')
   })
   modal('chapters','街坊的故事','八次相遇','book','<div class="people">'+pages.join('')+'</div>'+full('passport','回到護照',''))
  }
@@ -56,7 +56,7 @@ export function dialogue(api,neighbors,btn,full){
    (stage===3?full('profile:'+lead,'看看'+name(lead)+'的近況'):
     waiting?full('cityNight','街區過一晚　·　屋頂日期不變')+button('tomorrow','睡到明天早上','full'):
     ready?full('find:'+lead,'去找'+name(lead)):
-    full('meetLater',stage===1?'等到 20:30，一起回家':'約在 10:30 去找'+name(lead)))+
+    full('meetLater','留意街區，再找'+name(lead)))+
    (stage?full('replayStory','重溫對話',''):'')+
    full('shelf','八區的故事','')+full('people','街坊作息',''))
  }
@@ -96,7 +96,7 @@ export function dialogue(api,neighbors,btn,full){
    options.push(full('family:'+id,'一家人聊聊　·　'+(pair.group==='family'?'一起午餐':'在家'),'main'))
   if(visits[host])options.push(full('visitOpen:'+host,'家書與重逢　·　'+visits[host].title[0],'gold'))
   if(p?.history.length)options.push(full('newsPerson:'+id,'街坊近況　·　'+p.history.at(-1).title[0],''))
-  if(quest)options.push(full('quest:'+quest.id,quest.name+'　'+progress(s.ny,quest)+'/4','gold'))
+  if(quest)options.push(full('quest:'+quest.id,quest.name,'gold'))
   modal('neighbor',name(id),neighbors.describe(statusAt(id,s.time,s.ny))+(settled?'　♥ '+neighbors.bond(id):'　短住 ♥ '+affection(s.ny,host).total),id,
    '<p>'+text+'</p><div class="responses">'+options.join('')+'</div>',false,mood)
  }
@@ -109,10 +109,9 @@ export function dialogue(api,neighbors,btn,full){
   const hint=suggestedTopic(id,statusAt(id,state().time,state().ny).activity)
   const options=topics.map((topic,i)=>{
    if(!arc)return btn('freeTopic:'+i,topic.title[0],hint===i?'main':'')
+   if(i>arc.read)return ''
    const action='moment:'+i
-   const chapter='第 '+(i+1)+' 章　'
-   if(i>arc.read)return btn(action,chapter+'未解鎖','',true)
-   return btn(action,chapter+topic.title[0]+(i<arc.read?' ✓':''),i===arc.read?'main':'')
+   return btn(action,topic.title[0]+(i<arc.read?'　·　聊過':'') ,i===arc.read?'main':'')
   }).join('')
   modal('talk',name(id),arc?arc.title+'　'+arc.label:hint<0?'聊聊近況':'聊聊近況　·　此刻推薦 ★',id,
    '<div class="responses topics'+(arc?' chapters':'')+'" data-group="'+group+'">'+options+btn('backToTalk','回到對話')+'</div>',false,words(state(),id)[0])
@@ -165,8 +164,8 @@ export function dialogue(api,neighbors,btn,full){
  function momentButtons(more){
   if(scene.group==='family')return full(more?'nextLine':'endScene',more?'繼續　▸':'回到對話')
   if(!scene.arc)return btn('freeTopics','其他話題')+btn(more?'nextLine':'endScene',more?'繼續　▸':'回到對話','main')
-  if(!more)return full('endScene',scene.replay?'章節列表':'完成本章')
-  return btn('moments','章節列表')+btn('nextLine','繼續　▸','main')
+  if(!more)return full('endScene',scene.replay?'其他話題':'先聊到這裡')
+  return btn('moments','其他話題')+btn('nextLine','繼續　▸','main')
  }
  function paint(){
   const {story,lines,i,stage}=scene
@@ -198,7 +197,7 @@ export function dialogue(api,neighbors,btn,full){
   if(op==='meetLater'){
    const q=current()
    if(q&&!q.waiting&&q.stage<3){
-    close();state().time=q.stage===1?1230:630;refresh();neighbors.find(q.lead)
+    close();neighbors.find(q.lead)
    }
    return true
   }

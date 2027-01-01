@@ -17,7 +17,7 @@ export function personalStatus(ny,id){
  const voice=allVoices[id]
  if(!voice?.arc||!resident(ny,id))return null
  const read=ny.personal?.[id]??0,total=voice.moments.length
- return {title:voice.arc[0],read,label:read+'/'+total+(read===total?' ✓':'')}
+ return {title:voice.arc[0],read,label:read===0?'還沒聊過':read===total?'聊過這段往事 ✓':'還想聽下去'}
 }
 export function finishPersonal(ny,id,index){
  const status=personalStatus(ny,id)

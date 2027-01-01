@@ -290,24 +290,24 @@ test('each of the eight field recordings pays once and filing only pays for unpu
   assert.equal(s.tracks.length,0)
 })
 
-test('activity stamps and shop purchases apply only one bonus and charge exactly the quoted price',()=>{
+test('activity stamps do not create money; shops charge the quoted price once',()=>{
   const c=newCity('manhattan')
   assert.equal(buy(c,'bagel',6),true)
-  assert.equal(c.cash,33)
+  assert.equal(c.cash,30)
   assert.deepEqual(c.goods,['bagel'])
   assert.deepEqual(c.done,['bagel'])
   noChange(c,()=>buy(c,'bagel',6))
   noChange(c,()=>stamp(c,'bagel'))
   assert.equal(stamp(c,'deli'),true)
-  assert.equal(c.cash,36)
+  assert.equal(c.cash,30)
   assert.equal(buy(c,'deli',5),true)
-  assert.equal(c.cash,31)
+  assert.equal(c.cash,25)
   for(const price of [32,100,-1,1.5,NaN,Infinity,'3',null])noChange(c,()=>buy(c,'halal',price))
   noChange(c,()=>buy(c,'not-a-shop',1))
   noChange(c,()=>stamp(c,'not-an-activity'))
   c.cash=7
   assert.equal(buy(c,'halal',7),true)
-  assert.equal(c.cash,3)
+  assert.equal(c.cash,0)
   assert.deepEqual(c.goods,['bagel','deli','halal'])
   roundTrip({...fresh(),ny:c})
 })
@@ -329,7 +329,7 @@ test('only the 13 souvenir counters can sell items or be listed in the saved col
     noChange(c,()=>buy(c,id,price))
   }
   assert.deepEqual(c.goods,Object.keys(shops))
-  assert.equal(c.cash,100+13*3-Object.values(shops).reduce((a,b)=>a+b,0))
+  assert.equal(c.cash,100-Object.values(shops).reduce((a,b)=>a+b,0))
   roundTrip({...fresh(),ny:c})
 })
 
@@ -355,7 +355,7 @@ test('every listed place interaction and resident stamp survives serialization a
     noChange(c,()=>stamp(c,id))
   }
   assert.deepEqual(c.done,known)
-  assert.equal(c.cash,36+known.length*3)
+  assert.equal(c.cash,36)
   roundTrip({...fresh(),ny:c})
 })
 
@@ -364,7 +364,7 @@ test('invalid city data cannot silently pass rooftop save validation',()=>{
   collect(base)
   const invalid=[null,false,{},[],1,'island']
   for(const key of Object.keys(base)){
-    if(key==='intro'||key==='commissions')continue // older saves acquire these on load
+    if(key==='intro'||key==='home'||key==='commissions')continue // older saves acquire these on load
     const copy=structuredClone(base)
     delete copy[key]
     invalid.push(copy)

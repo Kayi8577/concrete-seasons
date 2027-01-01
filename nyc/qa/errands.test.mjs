@@ -35,7 +35,7 @@ test('ordered errands survive reload and have exactly one payout each',()=>{
   assert(checkCity(c))
   assert(!advanceErrand(c,id,answer))
  }
- assert.equal(c.cash,36+54+36)
+ assert.equal(c.cash,36+54)
 })
 
 test('district stories use previous activity stamps, reject missing requirements and never pay twice',()=>{

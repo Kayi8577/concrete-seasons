@@ -405,6 +405,8 @@ export function rooseveltIsland(season,{world,tag,tramStop,redCar,ferryAt,path,l
  }
  const top=flats(4,-2.326,4.859,3,'#ba6045','#f5c99a','#894232')
  door('apartment',4,-2.1,4.859,pine)
+ door('homeDoor',2.29,-2.1,1.8,'#477d78')
+ label('YOUR APT',2.29,2.464,-1.59,1.7,.3,'#235852')
  panes(4,-2.326,4.859,'#6d473b')
  k.box('#15584d',4,2.344,-1.762,2.461,.152,1.117)
  k.box(pine,4,2.236,-1.196,2.52,.384,.097)

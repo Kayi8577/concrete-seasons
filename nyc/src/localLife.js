@@ -93,7 +93,7 @@ export function localLife(api,btn,full){
   }else if(b&&id===b.code+'view'){
    const first=stamp(ny,id)
    state().time=viewTime[ny.here];refresh()
-   modal('vista',b.view.name[0],b.area[1]+(first?'　＋$3':''),'camera','<p>'+b.view.story[0]+'</p>'+row(btn('time:510','晨光'),btn('time:1035','日落','gold'),btn('time:1180','夜色')))
+   modal('vista',b.view.name[0],b.area[1],'camera','<p>'+b.view.story[0]+'</p>'+row(btn('time:510','晨光'),btn('time:1035','日落','gold'),btn('time:1180','夜色')))
    api.playSample(ny.here)
   }else return false
   return true
@@ -111,7 +111,6 @@ export function localLife(api,btn,full){
   if(op==='purchases'){shopJournal();return true}
   if(!b&&!venues[engine.room]&&!venues[a]&&!people[a]&&op!=='people')return false
   if(op==='people')neighbors.list()
-  else if(op==='outing')neighbors.outing(a,k)
   else if(op==='profile'&&people[a]?.district===ny.here)neighbors.profile(a)
   else if(op==='find'&&people[a])neighbors.find(a)
   else if(op==='list'&&venues[engine.room])directory()
@@ -125,8 +124,8 @@ export function localLife(api,btn,full){
   }else if(op==='befriend'&&(residents[a]||guests[a])?.district===ny.here&&resident(ny,a)&&engine.targets.some(t=>t.id===a)){
    const first=stamp(ny,a)
    befriend(ny,a)
-   tick(s,15);close();refresh();sound.play('heart')
-   toast(people[a].name[0]+'　♥ +1'+(first?'　＋$3':''))
+   close();refresh();sound.play('heart')
+   toast(people[a].name[0]+'　♥ +1')
   }else if(op==='order'&&engine.room===a){
    if(!order(s,a))return true
    const {info,type}=venues[a]

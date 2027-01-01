@@ -9,6 +9,7 @@ import {venues,residents} from './neighborhoods.js'
 import {expandDistrict} from './districtArt.js'
 import {districtRoom} from './districtRooms.js'
 import {room,roomNames} from './rooms.js'
+import {homeRoom} from './homeRoom.js'
 import * as T from 'three'
 import {makeRide} from './rides.js'
 import {citySeason} from './atlas.js'
@@ -98,7 +99,7 @@ export function view(canvas){
   disposeGroup(root)
  }
  function locate(id,season,ny){
-  const key=id+'-'+season
+  const key=id+'-'+season+(id==='myhome'?'-'+ny?.home?.level+'-'+ny?.home?.items?.join(',')+'-'+ny?.home?.petOut+'-'+ny?.intro?.pet?.kind:'')
   const parent=venues[id]?.district||(roomNames[id]?'island':null)
   if(key===activeKey)return area
   if(area){
@@ -117,6 +118,7 @@ export function view(canvas){
    if(outside&&id===outside.id){area=outside;outside=null}
    else if(extraDoors[id])area=avenueRoom(id)
    else if(venues[id])area=districtRoom(id)
+   else if(id==='myhome')area=homeRoom(ny)
    else if(roomNames[id])area=room(id)
    else{
     const base=maker?maker(season):['queens','brooklyn'].includes(id)?brookQueens(id,season):bronxStaten(id,season)
