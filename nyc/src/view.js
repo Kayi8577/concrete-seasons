@@ -52,17 +52,18 @@ export function view(canvas){
   if(current.length!==replacement.length)throw Error('Player look mesh mismatch')
   current.forEach((mesh,i)=>{
    mesh.geometry.dispose()
+   mesh.material.dispose()
    mesh.geometry=replacement[i].geometry.clone()
    mesh.material=replacement[i].material.clone()
   })
-  sample.root.traverse(node=>{if(node.isMesh)node.geometry.dispose()})
+  sample.root.traverse(node=>{if(node.isMesh){node.geometry.dispose();node.material.dispose()}})
   playerLook=look
  }
  let companion=null,companionKind='none'
  function setCompanion(kind){
   if(!['none','cat','dog'].includes(kind)||kind===companionKind)return
   if(companion){
-   companion.root.traverse(node=>{if(node.isMesh)node.geometry.dispose()})
+   companion.root.traverse(node=>{if(node.isMesh){node.geometry.dispose();node.material.dispose()}})
    companion.root.removeFromParent();companion.shade.removeFromParent();companion.shade.material.dispose()
   }
   companionKind=kind;companion=null
