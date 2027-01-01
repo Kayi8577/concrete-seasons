@@ -364,7 +364,7 @@ test('invalid city data cannot silently pass rooftop save validation',()=>{
   collect(base)
   const invalid=[null,false,{},[],1,'island']
   for(const key of Object.keys(base)){
-    if(key==='intro')continue // pre-onboarding saves migrate on load
+    if(key==='intro'||key==='commissions')continue // older saves acquire these on load
     const copy=structuredClone(base)
     delete copy[key]
     invalid.push(copy)

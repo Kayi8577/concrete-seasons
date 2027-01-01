@@ -1,0 +1,96 @@
+{
+ "island": {
+  "id":"ny.commission.island","district":"island","issuer":"riseller","helper":"rivendor","place":"ristore","mode":"introduce","start":4,"reward":8,
+  "title":["雨後的碼頭告示","After the Rain at the Pier"],
+  "ask":["昨夜的雨把渡輪時刻表淋花了。維諾懂得替舊書加一層保護；你願意幫我問他，能不能一起做張耐雨的新告示嗎？","Rain blurred the ferry timetable. Vino knows how to protect old books. Could you ask if he might help make a weatherproof notice?"],
+  "accept":["謝謝。我先把字重新寫好，等你帶消息回來。","Thanks. I’ll rewrite the times while you speak with him."],
+  "decline":["沒關係，你也有自己的行程。我再想辦法。","That’s all right. You have your own day to manage. I’ll find another way."],
+  "miss":["雨停後我自己把新告示貼上去了。下次若你走不開，直接告訴我就好。","I put up a new notice after the rain stopped. Next time, tell me if you can’t make it."],
+  "complete":["維諾帶來透明封套，我們一起把時刻表貼回碼頭。等船的人終於不用猜了。","Vino brought a clear sleeve. We posted the times at the pier together; passengers no longer have to guess."],
+  "followup":["今天碼頭有人照著新告示趕上船。維諾說改天還能做一張給纜車站。","Someone caught the ferry using our new notice. Vino wants to make one for the tram next."],
+  "objective":["先去找維諾聊聊防雨封套，再回來找我。","Talk with Vino about a weatherproof sleeve, then come back."]
+ },
+ "manhattan": {
+  "id":"ny.commission.manhattan","district":"manhattan","issuer":"mhkeeper","place":"mhcafe","mode":"carry","start":4,"reward":7,
+  "title":["借來的一盒聲音","A Borrowed Box of Sounds"],
+  "ask":["街角咖啡館替我們收了一盒社區錄音。我的店快要打烊，你若路過，能幫我帶回來嗎？","The corner café held a box of neighborhood recordings for us. My shop closes soon. Could you bring it back if you pass by?"],
+  "accept":["紙袋上寫著我的名字，櫃檯的人會交給你。","My name is on the bag. The person at the counter will give it to you."],
+  "decline":["好，我會改天自己去拿。謝謝你坦白說。","I’ll collect it another day. Thanks for telling me plainly."],
+  "miss":["咖啡館替我多留了一晚。東西沒丟，但我原本答應今天要播放給大家聽。","The café held it another night. Nothing was lost, though I’d promised to play it today."],
+  "complete":["錄音盒平安到了。店裡響起街口樂手的第一個音，排隊的人都安靜下來聽。","The recordings arrived safely. A street musician’s first note filled the shop, and even the queue stopped to listen."],
+  "followup":["昨晚有人來問那段錄音是誰做的。我把你的名字也寫在借閱卡上了。","Someone asked who brought in the recording. I put your name on the loan card too."],
+  "objective":["到街角咖啡館取紙袋，再帶回來交給我。","Collect the bag at the corner café, then bring it back to me."],
+  "arrival":["櫃檯把寫有店主名字的紙袋交給你。","The counter staff hands you the labeled paper bag."]
+ },
+ "park": {
+  "id":"ny.commission.park","district":"park","issuer":"cphost","helper":"cpseller","place":"cpcafe","mode":"accompany","start":4,"reward":8,
+  "title":["湖邊的另一條路","Another Way Around the Lake"],
+  "ask":["我想帶新來的攤主看看無階梯的湖邊路線。她不熟這裡，能請你陪她走到咖啡館嗎？我會在這裡等消息。","I want the new vendor to know the step-free route by the lake. Could you walk with her to the café? I’ll wait for news here."],
+  "accept":["先去跟她打聲招呼。一路慢慢走就好。","Say hello to her first. Take your time along the path."],
+  "decline":["明白。我會找一個熟路的志工，別擔心。","I understand. I’ll find a volunteer who knows the route."],
+  "miss":["她後來跟別人走到了咖啡館。下次答應同行前，先看看自己的時間吧。","She reached the café with someone else. Next time, check your schedule before promising to accompany her."],
+  "complete":["你們一路找到平坦的轉角。她說以後也能替路過的人指路。","You found the level turns together. She says she can help other visitors find the way now."],
+  "followup":["那位攤主今天還帶了一位長者走湖邊小路。你教的路，她記住了。","The vendor guided an older visitor along the lake today. She remembered the path you showed her."],
+  "objective":["先找攤主，陪她走到湖邊咖啡館，再回來告訴我。","Meet the vendor, walk with her to the lakeside café, then report back."],
+  "arrival":["你們沿著平坦的湖邊路走到咖啡館。她把轉角記在小本子裡。","You reach the café along the level path. She notes each turn in a small book."]
+ },
+ "times": {
+  "id":"ny.commission.times","district":"times","issuer":"tschef","place":"tscafe","mode":"cover","start":4,"reward":10,
+  "title":["散場後的三張單","Three Orders After the Show"],
+  "ask":["劇院剛散場，咖啡館一下來了三桌客人。我得去接晚班的同事，你能替我顧一下櫃檯嗎？","The theater just emptied into our café. Three tables came in at once, and I need to meet the night shift. Could you cover the counter?"],
+  "accept":["先核對外帶單，再顧飲水壺，最後收好找零。忙完來找我。","Check the takeout slip, refill the water, then close the cash drawer. Come find me afterward."],
+  "decline":["我懂，晚班不能硬拜託人。先把隊伍分開就好。","I understand. I shouldn’t press you into a shift. I’ll split the queue."],
+  "miss":["同事趕到了，但排隊的人等了很久。若臨時來不了，傳個訊息就好。","My coworker arrived, though the queue waited a long time. A message would have helped."],
+  "complete":["你把最後一杯水送出，三桌客人都坐下了。廚師終於能放心交班。","You serve the last glass of water. All three tables settle in, and the chef can hand over the shift."],
+  "followup":["昨天的晚班同事說你整理的櫃檯最好接手。下次散場，我會先多備一壺水。","The night shift said your counter was easy to take over. I’ll prepare extra water next show night."],
+  "objective":["到咖啡館幫忙完成三件櫃檯工作，再回來找我。","Complete three counter tasks at the café, then come back."],
+  "work":[["核對外帶單","Check the takeout slip"],["補滿飲水壺","Refill the water"],["收好找零","Close the cash drawer"]]
+ },
+ "brooklyn": {
+  "id":"ny.commission.brooklyn","district":"brooklyn","issuer":"bkbaker","place":"bkgrill","mode":"carry","start":4,"reward":7,
+  "title":["生日蛋糕的最後一哩","The Last Mile for a Birthday Cake"],
+  "ask":["小館替鄰居留著蛋糕盒，我得守著烤箱。你能幫我把盒子帶回來嗎？我還要寫祝福卡。","The diner is holding a cake box for a neighbor. I have to watch the oven. Could you bring it here while I write a card?"],
+  "accept":["別急著跑，盒子裡的糖霜還沒完全定型。","No need to run. The frosting has not quite set."],
+  "decline":["了解。我等麵包出爐後自己過去。","Understood. I’ll go after the bread comes out."],
+  "miss":["我趕在打烊前取回來了。卡片只好留到明天再寫。","I picked it up before closing. The card will have to wait until tomorrow."],
+  "complete":["盒子一點沒晃。烘焙師把手寫卡片放進袋裡，趕上鄰居的生日晚餐。","The box barely moved. The baker slips in a handwritten card, just in time for the birthday dinner."],
+  "followup":["昨天的壽星把卡片貼在冰箱上。她說糖霜上的字也沒有歪。","The birthday neighbor pinned the card to her fridge. Even the frosting lettering stayed straight."],
+  "objective":["到小館取蛋糕盒，小心帶回烘焙師身邊。","Collect the cake box at the diner and bring it back carefully."],
+  "arrival":["小館把紙盒交到你手裡，盒底還有一點涼。","The diner hands you a cool paper box."]
+ },
+ "queens": {
+  "id":"ny.commission.queens","district":"queens","issuer":"qnseller","helper":"qnhost","place":"qncafe","mode":"introduce","start":4,"reward":8,
+  "title":["四種語言的同一張紙","One Notice, Four Languages"],
+  "ask":["市場入口的新告示只寫了一種語言。店主認識幾位願意幫忙校對的鄰居，你能替我先去問問她嗎？","The new market notice is in one language only. The café host knows neighbors who could proofread it. Would you ask her?"],
+  "accept":["不用替我決定文字，只要把需求說清楚，再帶回她的想法。","You don’t need to decide the wording. Explain the need and bring back her thoughts."],
+  "decline":["好的。我會自己去問，先把單語告示貼在窗口。","All right. I’ll ask her myself and keep the first notice by the window."],
+  "miss":["她後來主動來市場問起這張告示。我希望下次能早一點把大家找齊。","She came by the market to ask about the notice. I wish we’d gathered everyone sooner."],
+  "complete":["她答應找鄰居一起校對。攤主把空白留好，讓每種語言都有同樣大的位置。","She agrees to gather proofreaders. The vendor leaves equal space for every language."],
+  "followup":["四種語言都貼上去了。有人指著其中一行，笑著教我正確的發音。","All four versions are up. Someone pointed to a line and taught me how to say it."],
+  "objective":["去找咖啡館店主說明告示，再回市場找我。","Speak with the café host about the notice, then return to the market."]
+ },
+ "bronx": {
+  "id":"ny.commission.bronx","district":"bronx","issuer":"bxkeeper","place":"bxmart","mode":"cover","start":4,"reward":10,
+  "title":["球賽前的小店輪班","A Shop Shift Before the Game"],
+  "ask":["社區球賽前小店忙翻了，我得去接孩子放學。你可以幫忙顧三件小事嗎？我很快回來。","The shop is busy before the community game, and I need to pick up my child. Could you cover three things until I return?"],
+  "accept":["先整理飲水，再把隊伍分流，最後確認留下的收據。","Restock the water, guide the queue, and check the remaining receipts."],
+  "decline":["沒關係，我會請隔壁幫忙看一下。你不用勉強。","No problem. I’ll ask next door to watch the counter. You needn’t force it."],
+  "miss":["隔壁幫我撐過了尖峰。下回若有變動，直接告訴我，我好安排。","The neighbor covered the rush. If plans change next time, tell me so I can arrange help."],
+  "complete":["你把最後一張收據收好。店主帶孩子回來時，水瓶和隊伍都已安頓。","You file the last receipt. The owner returns with her child to a calm queue and stocked water."],
+  "followup":["孩子今天來店裡幫我把水瓶排整齊。她說你昨天做得比我快。","My child lined up the water bottles today. She says you were faster than me yesterday."],
+  "objective":["到小店完成三件輪班工作，再回來找店主。","Cover three tasks at the shop, then report back."],
+  "work":[["補上飲水","Restock water"],["替排隊的人分流","Guide the queue"],["核對收據","Check the receipts"]]
+ },
+ "staten": {
+  "id":"ny.commission.staten","district":"staten","issuer":"sivendor","helper":"sihost","place":"sicafe","mode":"accompany","start":4,"reward":8,
+  "title":["渡輪停靠前的一段路","A Walk Before the Ferry Docks"],
+  "ask":["朋友剛搬來，還不熟碼頭這一帶。我想請她到咖啡館坐坐，你能陪她走過去嗎？","A friend just moved here and doesn’t know the pier. Could you walk with her to the café? I’d like to sit down with her."],
+  "accept":["先去找到她。若她今天太忙，就改天，不必催她。","Find her first. If she’s too busy today, we can try another time."],
+  "decline":["沒事，我會等她有空，自己去接她。","No worries. I’ll meet her when she has time."],
+  "miss":["她最後自己找到了路，卻沒趕上我等的那班船。先約好時間會比較好。","She found the way herself but missed the ferry I was waiting for. We should set a clearer time."],
+  "complete":["你們一起走進咖啡館。她認出了窗外的渡輪，說這裡終於有一處熟悉的角落。","You enter the café together. She recognizes the ferry outside and says she has found a familiar corner."],
+  "followup":["她今天自己走到咖啡館了，還記得你提醒她看的那盞碼頭燈。","She reached the café herself today and remembered the pier light you pointed out."],
+  "objective":["先找她說話，陪她到咖啡館，再回來告訴我。","Speak with her, accompany her to the café, then come back."],
+  "arrival":["你們沿著碼頭燈走到咖啡館，她已經記住回程的方向。","You follow the pier lights to the café. She now knows the way back."]
+ }
+}

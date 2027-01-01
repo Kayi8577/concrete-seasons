@@ -83,6 +83,8 @@ export function dialogue(api,neighbors,btn,full){
   if(update&&update.date===cityDay(s.ny))options.push(full('newsScene:'+update.token,(meeting?'聽聽兩人的對話':'今天的事')+'　·　'+update.title[0],'gold'))
   const request=requestFor(s.ny,id,s.time)
   if(request)options.push(full('newsRequest:'+request.token,'今天的委託　·　'+request.title[0],'gold'))
+  const personalCommission=api.commissions?.buttons(id)
+  if(personalCommission)options.push(personalCommission)
   if(available(q,id))options.push(full('scene:'+id,'聽下去　·　'+q.story.title[0]+'　›','main'))
   if(settled)options.push(btn((quest?'talk:':'befriend:')+id,'聊一會兒',options.length?'':'main'))
   options.push(btn('profile:'+id,'今天的行程'))

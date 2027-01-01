@@ -5,6 +5,7 @@ import {activeDelay,incident,preview} from './commute.js'
 import {serviceLink,serviceNote,openBoard} from './trafficBoard.js'
 import {visits} from './visits.js'
 import {dialogue} from './dialogue.js'
+import {makeCommissionMenu} from './commissionMenu.js'
 import {makeNews} from './cityNews.js'
 import {neighborhood} from './townlife.js'
 import {mailSummary} from './mailbox.js'
@@ -64,7 +65,8 @@ export function makeTown(api){
  const festivals=makeFestivalMenu(api,full,btn)
  const news=makeNews(api,full,btn)
  const life=localLife(api,btn,full)
- const scenes=dialogue(api,life.neighbors,btn,full)
+ const commissions=makeCommissionMenu(api,btn,full,life.neighbors)
+ const scenes=dialogue({...api,commissions},life.neighbors,btn,full)
  const local=neighbors(api,btn,full,visit,map,life.neighbors)
  let remainder=0,minute=-1,lastRing=0,lastInvite=0,lastEncounter=''
  let selected='',journey=null,festival=null,markers=null
@@ -127,6 +129,9 @@ export function makeTown(api){
   $('neighbors').dataset.do=room?'ny:leave':'ny:journal'
   $('neighbors').innerHTML=icon(room?'left':'mail')+'<span>'+(venues[room]?'回到街上':local.label())+'</span>'+icon('next')
   if(room)$('goal').innerHTML=icon('compass')+(venues[room]?.info.name[0]||roomNames[room])+icon('next')
+  const errand=commissions.active()
+  $('goal').dataset.do=errand?'ny:commissionStatus':'goal'
+  if(errand)$('goal').innerHTML=icon('mail')+'答應了'+localNames[errand.issuer]+'　·　'+errand.title[0]+icon('next')
   markers=makeMarkers($('notes'),engine,icon,emblem,here)
  }
  function tools(){
@@ -174,6 +179,7 @@ export function makeTown(api){
    if(engine.reschedule(Math.min(1260,cTime()+remainder))){showGuest();markers=makeMarkers($('notes'),engine,icon,emblem,here)}
   }
   markers?.(api.busy()||engine.moving||engine.locked)
+  commissions.update()
  }
  function map(dest){
   const ny=c()
@@ -376,7 +382,7 @@ export function makeTown(api){
   toast(message+(newMark?'　＋$3':''),emblem(id))
  }
  function command(op,a,b){
-  if(festivals(op,a)||news(op,a)||scenes.command(op,a)||life.command(op,a,b)||local.command(op,a,b))return
+  if(commissions.command(op,a,b)||festivals(op,a)||news(op,a)||scenes.command(op,a)||life.command(op,a,b)||local.command(op,a,b))return
   const ny=c(),s=state()
   switch(op){
    case 'hours':localTime();break

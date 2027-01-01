@@ -1,6 +1,7 @@
 import {guests,people,resident} from './routines.js'
 import {newIdentity,upgradeIdentity,validIdentity,motives} from './identity.js'
 import {validChapters} from './chapters.js'
+import {validCommissions,resolveCommissions} from './commissions.js'
 import {blockNames,districtLabels,validLife} from './neighborhoods.js'
 import {tokens,validReceipts} from './errands.js'
 // These are condensed playable districts, not timetable or routing data.
@@ -42,7 +43,7 @@ import {album,eventOn} from './festivals.js'
 import {validPlay} from './festivalSocial.js'
 import {validTown} from './townlife.js'
 export function newCity(here='island'){
- return {here,visited:[here],done:[],records:[],filed:[],goods:[],cash:36,scenery:null,mural:0,high:0,fish:0,intro:newIdentity()}
+ return {here,visited:[here],done:[],records:[],filed:[],goods:[],cash:36,scenery:null,mural:0,high:0,fish:0,intro:newIdentity(),commissions:{}}
 }
 export const starterMotives=motives
 export const validIntro=i=>validIdentity(i,people,guests)
@@ -60,7 +61,7 @@ export function ensureIntro(c){
 export function checkCity(c){
  const list=(a,allowed)=>Array.isArray(a)&&new Set(a).size===a.length&&[...a].every(i=>allowed.includes(i))
  const n=i=>Number.isSafeInteger(i)&&i>=0
- return !!c&&(c.intro===undefined||validIntro(c.intro))&&validTown(c)&&districtIds.includes(c.here)&&list(c.visited,districtIds)&&c.visited.includes(c.here)&&album(c)!==null&&validPlay(c)&&
+ return !!c&&(c.intro===undefined||validIntro(c.intro))&&validCommissions(c)&&validTown(c)&&districtIds.includes(c.here)&&list(c.visited,districtIds)&&c.visited.includes(c.here)&&album(c)!==null&&validPlay(c)&&
   list(c.done,known)&&validReceipts(c)&&validLife(c)&&validChapters(c)&&list(c.records,Object.keys(sounds))&&c.records.every(id=>c.visited.includes(id))&&list(c.filed,c.records)&&list(c.goods,goods)&&
   n(c.cash)&&n(c.high)&&n(c.fish)&&[null,0,1,2,3].includes(c.scenery)&&[0,1,2,3].includes(c.mural)
 }
@@ -69,6 +70,7 @@ export function ensureCity(s){
  // Older rooftops had a seasonal date but no separate city calendar.
  const day=(s.year-1)*120+s.season*30+s.day
  if(s.ny.cityDay===undefined&&Number.isSafeInteger(day)&&day>1&&day<=2147483647)s.ny.cityDay=day
+ resolveCommissions(s.ny)
  return s.ny
 }
 export function citySeason(s){

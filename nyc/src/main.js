@@ -10,6 +10,7 @@ import {adoptResidents} from './lives.js'
 import {syncFarmDay} from './visits.js'
 import {storeKey,loadCity,writeCity} from './cityStorage.js'
 import {dayName,cityDay} from './letters.js'
+import {resolveCommissions} from './commissions.js'
 import {seasons as birthdaySeasons,petKinds,defaultAppearance,birthdayDue,celebrateBirthday,careForPet} from './identity.js'
 import {citySeason,ensureCity,ensureIntro,labels,sounds,places,localNames} from './atlas.js'
 const art=id=>nyArt(id)||oldArt(id)
@@ -59,6 +60,7 @@ function syncCalendar(){
  if(!first)ensureIntro(s.ny)
  s.ny.townSeed??=first?1+Math.floor(Math.random()*1000000):61
  if(host?.linked)syncFarmDay(s.ny,host.farmDay)
+ resolveCommissions(s.ny)
  adoptResidents(s.ny)
 }
 syncCalendar()
@@ -185,6 +187,7 @@ function float(id,label,which){
  $('hud').appendChild(item);setTimeout(()=>item.remove(),1520)
 }
 function refresh(save=true){
+ resolveCommissions(s.ny)
  engine.sync();hud()
  sound.scene({season:citySeason(s),period:s.time<720?0:s.time<1040?1:2,rain:s.rain&&s.season!==3,voices:s.tracks.length})
  sound.setCue(current?modalMusic:streetMusic())
