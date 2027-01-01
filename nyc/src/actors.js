@@ -120,6 +120,11 @@ const palette = {
   jun: {skin:0xf8b582, blush:0xee795e, hair:0xb8aab7, streak:0xf7ebdf,
     coat:0x924771, trim:0xcd7690, bib:0xf7a6a3, trousers:0x53345a, shoes:0x6f3752}
 }
+const playerLooks=[
+ palette.player,
+ {...palette.player,skin:0x995c42,blush:0xbb735d,hair:0x211a29,streak:0x4b3453,coat:0x48a7a1,trim:0xa8dfce,bib:0x245476,trousers:0x393d5d,shoes:0x342537},
+ {...palette.player,skin:0xf6d1ac,blush:0xe69582,hair:0x462931,streak:0x9d6268,coat:0xbd668d,trim:0xf5bfcb,bib:0x8e4364,trousers:0x4e3553,shoes:0x573a43}
+]
 
 function strawHat(b) {
   const wave=(a,r)=>r*r*(.038*sin(3*a+.3) + .037*cos(2*a))
@@ -709,6 +714,12 @@ function tabby() {
 }
 
 export function makeActor(kind='player',{mood='calm',portrait=false}={}) {
+  if(/^player[012]$/.test(kind)){
+    const previous=palette.player
+    palette.player=playerLooks[Number(kind.at(-1))]
+    try{const actor=resident('player',mood,portrait);actor.root.name=kind;return actor}
+    finally{palette.player=previous}
+  }
   const actor=kind==='cat'?tabby():resident(kind,mood,portrait)
   actor.root.name=kind
   return actor

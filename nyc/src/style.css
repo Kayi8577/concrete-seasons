@@ -70,6 +70,16 @@ h1,h2,h3,p{margin:0}
 #card header{margin-bottom:17px;display:flex;align-items:center;gap:10px;padding-right:36px}
 #card header>svg{width:54px;flex:none}
 #card .exit{position:absolute;right:16px;top:18px;width:34px;height:34px;border-radius:50%;background:#ecd7ae}
+#card[data-dialog="intro"] .exit{display:none}
+#card .starterLabel{display:block;font-weight:800;margin:12px 0 6px}
+#card .starterName{width:100%;padding:12px 14px;border:2px solid #aa9b7e;border-radius:14px;background:#fffef7;color:#392d25;font:inherit;font-size:18px}
+#card .starterName:focus{outline:3px solid #68a8a0;outline-offset:2px}
+#card .starterLooks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#card .starterLooks .btn{display:flex;flex-direction:column;align-items:center;font-size:13px;min-height:94px;gap:7px}
+#card .lookSwatch{display:block;width:36px;height:36px;border-radius:50%;border:3px solid #fdf4df;box-shadow:0 1px 6px #5033235c;background:#ffb828}
+#card .look1{background:#48a7a1}#card .look2{background:#bd668d}
+#card .starterMotive{text-align:left;display:block;width:100%}
+#card .starterMotive small{display:block;font-size:12px;font-weight:500;margin-top:3px}
 .exit svg{width:18px}
 #heading{font-size:24px;line-height:1.35;letter-spacing:1px;font-weight:800}
 .eyebrow{color:#a25436;font-size:12px;letter-spacing:1.4px;font-weight:800}
@@ -690,5 +700,5 @@ body:has(#layer.listening:not([hidden])) #hud{visibility:hidden}
  #hud.away #festBanner{grid-area:3/1}
  #hud.away #datePing{grid-area:3/2}
 }
-#install-status{position:fixed;z-index:8;left:50%;bottom:max(108px,calc(88px + env(safe-area-inset-bottom)));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 30px);padding:10px 15px;border-radius:18px;background:#fff9edeb;color:#244b49;font-size:13px;font-weight:750;text-align:center;box-shadow:0 10px 35px #172e3b45;backdrop-filter:blur(12px)}
+#install-status{position:fixed;z-index:8;pointer-events:none;left:50%;bottom:max(108px,calc(88px + env(safe-area-inset-bottom)));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 30px);padding:10px 15px;border-radius:18px;background:#fff9edeb;color:#244b49;font-size:13px;font-weight:750;text-align:center;box-shadow:0 10px 35px #172e3b45;backdrop-filter:blur(12px)}
 #install-status[data-ready=true]{background:#e8fff0ec;color:#175d43}

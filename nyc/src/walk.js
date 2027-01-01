@@ -270,7 +270,7 @@ export function walk(canvas,io){
  addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()))
  addEventListener('blur',()=>{keys.clear();pan=null})
  sync();requestAnimationFrame(frame)
- return {festivalSign:v.festivalSign,reschedule:time=>setClock?.(time),jump,enter,leave,avatar(){return center(pos,1.47)},get room(){return inside},get dragging(){return !!pan?.drag},go,stop,sync,animate,project,zoomBy,resetCam,portrait:v.portrait,
+ return {festivalSign:v.festivalSign,setPlayerLook:v.setPlayerLook,reschedule:time=>setClock?.(time),jump,enter,leave,avatar(){return center(pos,1.47)},get room(){return inside},get dragging(){return !!pan?.drag},go,stop,sync,animate,project,zoomBy,resetCam,portrait:v.portrait,
   flags:v.flags,travel:v.travel,targets,
   lookAt(x,z,amt=1.22){manual=true;focus={x,z};zoom=amt},
   partyFor(duration){partyEnd=elapsed+duration},

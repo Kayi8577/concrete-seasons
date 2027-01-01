@@ -37,6 +37,16 @@ function listen(p){
 }
 const farm=(p,key=slot)=>p.evaluate(k=>JSON.parse(localStorage.getItem(k)),key)
 const shot=(p,name)=>p.screenshot({path:resolve(output,'bridge-'+name+'.jpg'),quality:90})
+async function finishIntro(f){
+ if(!await f.locator('#card[data-dialog="intro"]').count())return
+ await f.locator('[data-do="intro:next"]').click()
+ await f.locator('#starterName').fill('Harper')
+ await f.locator('[data-do="intro:look:1"]').click()
+ await f.locator('[data-do="intro:name"]').click()
+ await f.locator('[data-do="intro:motive:sound"]').click()
+ await f.locator('[data-do="intro:next"]').click()
+ await f.locator('[data-do="intro:finish"]').click()
+}
 async function city(p,fromFarm=false){
  if(fromFarm)await p.locator('#btn-menu').click()
  await p.locator(fromFarm?'#menu-city':'#city-start').click()
@@ -44,6 +54,7 @@ async function city(p,fromFarm=false){
  const f=p.frameLocator('#city-window iframe')
  await f.locator('#load[hidden]').waitFor({state:'attached'})
  await p.locator('#city-loading[hidden]').waitFor({state:'attached'})
+ await finishIntro(f)
  return f
 }
 async function leave(p,f,viaMenu=false){
@@ -136,6 +147,7 @@ try {
  await f.locator('#tr [data-do=menu]').click()
  await f.locator('[data-do=reset]').click()
  await f.locator('[data-do=erase]').click()
+ await finishIntro(f)
  await record(f)
  await leave(p,f)
  assert.equal((await farm(p,'concreteSeasons_slot1')).player.money,843)

@@ -1,4 +1,4 @@
-import {guests,resident} from './routines.js'
+import {guests,people,resident} from './routines.js'
 import {validChapters} from './chapters.js'
 import {blockNames,districtLabels,validLife} from './neighborhoods.js'
 import {tokens,validReceipts} from './errands.js'
@@ -41,12 +41,25 @@ import {album,eventOn} from './festivals.js'
 import {validPlay} from './festivalSocial.js'
 import {validTown} from './townlife.js'
 export function newCity(here='island'){
- return {here,visited:[here],done:[],records:[],filed:[],goods:[],cash:36,scenery:null,mural:0,high:0,fish:0}
+ return {here,visited:[here],done:[],records:[],filed:[],goods:[],cash:36,scenery:null,mural:0,high:0,fish:0,intro:{done:false,name:'',look:0,motive:'',met:[]}}
+}
+export const starterMotives=['newStart','sound','family']
+export function validIntro(i){
+ return !!i&&typeof i.done==='boolean'&&typeof i.name==='string'&&i.name.length<=24&&
+  Number.isSafeInteger(i.look)&&i.look>=0&&i.look<=2&&
+  typeof i.motive==='string'&&(i.motive===''||starterMotives.includes(i.motive))&&
+  Array.isArray(i.met)&&new Set(i.met).size===i.met.length&&i.met.every(id=>Object.hasOwn(people,id)||Object.hasOwn(guests,id))&&
+  (!i.done||(i.name.trim().length>0&&i.motive!==''))
+}
+export function ensureIntro(c){
+ // A passport saved before the opening existed belongs to a continuing player.
+ if(!c.intro)c.intro={done:true,name:'旅人',look:0,motive:'newStart',met:c.done.filter(id=>Object.hasOwn(people,id)||Object.hasOwn(guests,id))}
+ return c.intro
 }
 export function checkCity(c){
  const list=(a,allowed)=>Array.isArray(a)&&new Set(a).size===a.length&&[...a].every(i=>allowed.includes(i))
  const n=i=>Number.isSafeInteger(i)&&i>=0
- return !!c&&validTown(c)&&districtIds.includes(c.here)&&list(c.visited,districtIds)&&c.visited.includes(c.here)&&album(c)!==null&&validPlay(c)&&
+ return !!c&&(c.intro===undefined||validIntro(c.intro))&&validTown(c)&&districtIds.includes(c.here)&&list(c.visited,districtIds)&&c.visited.includes(c.here)&&album(c)!==null&&validPlay(c)&&
   list(c.done,known)&&validReceipts(c)&&validLife(c)&&validChapters(c)&&list(c.records,Object.keys(sounds))&&c.records.every(id=>c.visited.includes(id))&&list(c.filed,c.records)&&list(c.goods,goods)&&
   n(c.cash)&&n(c.high)&&n(c.fish)&&[null,0,1,2,3].includes(c.scenery)&&[0,1,2,3].includes(c.mural)
 }

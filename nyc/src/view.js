@@ -38,6 +38,22 @@ export function view(canvas){
  scene.background=upstairs.background
  const npcs={},player=makeActor('player')
  scene.add(player.root);player.root.position.set(-.88,0,.86)
+ let playerLook=0
+ function setPlayerLook(look){
+  if(!Number.isInteger(look)||look<0||look>2||look===playerLook)return
+  const sample=makeActor('player'+look)
+  const current=[],replacement=[]
+  player.root.traverse(node=>{if(node.isMesh)current.push(node)})
+  sample.root.traverse(node=>{if(node.isMesh)replacement.push(node)})
+  if(current.length!==replacement.length)throw Error('Player look mesh mismatch')
+  current.forEach((mesh,i)=>{
+   mesh.geometry.dispose()
+   mesh.geometry=replacement[i].geometry.clone()
+   mesh.material=replacement[i].material.clone()
+  })
+  sample.root.traverse(node=>{if(node.isMesh)node.geometry.dispose()})
+  playerLook=look
+ }
  const shade=blob(scene,0,0,1.65,1.25,.47,.045)
  for(let [id,x,z,a,w] of [['mina',-3.27,-.11,1,1.29],['jun',-4.77,3.34,.47,1.19],['theo',-.89,-3.25,.54,1.33],['cat',-2,2.01,.69,1]]){
   const actor=npcs[id]=makeActor(id);actor.baseAngle=a;actor.root.position.set(x,.035,z);actor.root.rotation.y=a
@@ -214,5 +230,5 @@ export function view(canvas){
   renderer.render(scene,camera)
  }
  const portrait=portraitStudio(renderer)
- return {locate,syncFestival,festivalSign,placePerson,hidePerson,travel,flags,scene,camera,renderer,cam,render,portrait,player,npcs,crops,screen,ground,get scale(){return height/span}}
+ return {locate,syncFestival,festivalSign,placePerson,hidePerson,travel,flags,scene,camera,renderer,cam,render,portrait,player,setPlayerLook,npcs,crops,screen,ground,get scale(){return height/span}}
 }

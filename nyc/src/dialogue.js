@@ -63,6 +63,16 @@ export function dialogue(api,neighbors,btn,full){
  function talk(id){
   scene=null
   if(!present(id)){neighbors.profile(id);return}
+  if(state().ny.intro?.done&&!state().ny.intro.met.includes(id)){
+   const person=people[id],role=person.role?.[0]||labels[person.job]||'街坊鄰居'
+   const greeting=person.talk?.[0]||'你好，我是'+name(id)+'。今天剛好在這裡碰到你。'
+   const first=person.talk?.[0]?'我是'+name(id)+'。我平常在'+role+'。'+greeting:'我是'+name(id)+'，'+role+'。今天剛好在這裡碰到你。'
+   const player=state().ny.intro.name.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+   modal('neighbor',name(id),'第一次見面　·　'+role,id,
+    '<p>'+first+'</p><div class="responses">'+
+    full('meetFirst:'+id,'我叫'+player+'，很高興認識你')+'</div>',false,'calm')
+   return
+  }
   const q=current(),s=state(),[mood,text]=words(s,id)
   const quest=errands.find(a=>a.owner===id),settled=resident(s.ny,id)
   const options=[]
@@ -167,6 +177,12 @@ export function dialogue(api,neighbors,btn,full){
     '<p aria-live="polite">'+text+'</p><div class="responses">'+buttons+'</div>',false,mood)
  }
  function command(op,a){
+  if(op==='meetFirst'){
+   if(present(a)&&state().ny.intro?.done&&!state().ny.intro.met.includes(a)){
+    state().ny.intro.met.push(a);refresh();talk(a)
+   }
+   return true
+  }
   if(family.command(op,a))return true
   if(op==='family'){share(a);return true}
   if(['moments','moment','freeTopics','freeTopic','backToTalk'].includes(op)){momentCommand(op,a);return true}

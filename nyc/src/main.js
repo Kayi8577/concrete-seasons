@@ -10,7 +10,7 @@ import {adoptResidents} from './lives.js'
 import {syncFarmDay} from './visits.js'
 import {storeKey,loadCity,writeCity} from './cityStorage.js'
 import {dayName,cityDay} from './letters.js'
-import {citySeason,ensureCity,labels,sounds,places,localNames} from './atlas.js'
+import {citySeason,ensureCity,ensureIntro,labels,sounds,places,localNames} from './atlas.js'
 const art=id=>nyArt(id)||oldArt(id)
 import {RadioAudio} from './audio.js'
 import {musicCue} from './musicScore.js'
@@ -55,6 +55,7 @@ if(host&&wasInvalid&&!recovered)throw Error('invalid city save')
 function syncCalendar(){
  const first=!s.ny
  ensureCity(s)
+ if(!first)ensureIntro(s.ny)
  s.ny.townSeed??=first?1+Math.floor(Math.random()*1000000):61
  if(host?.linked)syncFarmDay(s.ny,host.farmDay)
  adoptResidents(s.ny)
@@ -90,6 +91,36 @@ const engine=walk($('world'),{
   el.style.transform='translate('+Math.max(6,Math.min(innerWidth-el.offsetWidth-8,x+12))+'px,'+Math.max(6,y-49)+'px)'
  }
 })
+engine.setPlayerLook(s.ny.intro.look)
+let introDraft={name:'',look:0,motive:''},introStep=0
+const escapeText=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
+function opening(step=0){
+ if(s.ny.intro.done)return
+ introStep=step
+ const artKey=step===3?'mina':'tram'
+ const title=['你的紐約，從這班車開始','先認識你自己','為什麼來到這裡？','第一天，慢慢來'][step]
+ const caption='CONCRETE SEASONS　/　序章 '+(step+1)+' / 4'
+ let content=''
+ if(step===0)content='<p>纜車離開曼哈頓，東河在腳下展開。你帶著一只行李箱，來到羅斯福島。街坊還不認識你；今天從一個名字開始。</p>'+button('intro:next','抵達羅斯福島　▸','full main')
+ if(step===1)content='<p>街坊要怎麼稱呼你？名字會留在這份存檔裡。</p><label class="starterLabel" for="starterName">你的名字</label><input id="starterName" class="starterName" maxlength="16" autocomplete="nickname" value="'+escapeText(introDraft.name)+'" placeholder="例如：小夏">'+
+  '<p class="sub">挑一套出門的樣子。可以看著後面的角色試穿。</p><div class="starterLooks">'+['暖黃色外套','藍綠色外套','莓粉色外套'].map((name,i)=>button('intro:look:'+i,'<i class="lookSwatch look'+i+'"></i>'+name,i===introDraft.look?'chosen':'' )).join('')+'</div>'+row(button('intro:back','返回'),button('intro:name','下一步　▸','main'))
+ if(step===2)content='<p>每個人在這座城都有自己的理由。你想從哪個心情開始？</p><div class="responses">'+[
+  ['newStart','重新開始','搬來這裡，試著在城市裡安一個家。'],
+  ['sound','收集城市的聲音','沿著纜車、渡輪和地鐵，替電台找故事。'],
+  ['family','靠近想念的人','想和遠方的人重新聯繫，也認識新朋友。']
+ ].map(([id,label,desc])=>button('intro:motive:'+id,'<b>'+label+'</b><small>'+desc+'</small>','starterMotive '+(introDraft.motive===id?'chosen':''))).join('')+'</div>'+row(button('intro:back','返回'),button('intro:next','繼續　▸','main'))
+ if(step===3)content='<p>車門打開了。街上的人各有自己的工作和去處；第一次見面，他們會先向你介紹自己。你可以慢慢探索、聊天，從自己的選擇開始留下故事。</p><p class="sub">'+escapeText(introDraft.name||'旅人')+'　·　'+({newStart:'重新開始',sound:'收集城市的聲音',family:'靠近想念的人'}[introDraft.motive]||'重新開始')+'</p>'+row(button('intro:back','返回'),button('intro:finish','開始第一天　▸','main'))
+ modal('intro',title,caption,artKey,content,true)
+}
+function introCommand(arg,extra){
+ if(arg==='look'&&introStep===1){introDraft.name=$('starterName')?.value.slice(0,16)||'';introDraft.look=Number(extra);engine.setPlayerLook(introDraft.look);opening(1);return}
+ if(arg==='name'&&introStep===1){const name=$('starterName')?.value.trim().replace(/\s+/g,' ').slice(0,16);if(!name){$('starterName')?.focus();return}introDraft.name=name;opening(2);return}
+ if(arg==='motive'&&introStep===2){introDraft.motive=extra;opening(2);return}
+ if(arg==='back'){opening(Math.max(0,introStep-1));return}
+ if(arg==='next'&&introStep===2&&!introDraft.motive)return
+ if(arg==='next'){opening(Math.min(3,introStep+1));return}
+ if(arg==='finish'&&introStep===3){s.ny.intro={...introDraft,done:true,met:[]};close();refresh();toast('歡迎來到羅斯福島，'+escapeText(introDraft.name),'tram',3800)}
+}
 const town=makeTown({state:()=>s,engine,modal,sound,button,icon,face,close,refresh,toast,row,art,busy,lock:v=>locked=v,
  playSample:id=>{streetSound(sound,id);playMelody(sounds[id],null,citySeason(s))}})
 if(__QA__)window.Q={engine,state:()=>s,goal:()=>request,command,interact,sound,town,hud,refresh}
@@ -168,6 +199,7 @@ function stopPlayback(){
  for(const el of document.querySelectorAll('.lit'))el.classList.remove('lit')
 }
 function close(){
+ if(current==='intro'&&!s.ny.intro.done)return
  stopPlayback()
  current='';$('hud').inert=false;$('layer').hidden=true;$('card').replaceChildren()
  modalMusic=null;sound.setCue(streetMusic())
@@ -392,6 +424,11 @@ function chooseTool(id){
  toast(id==='hand'?'點選作物或鄰居即可互動':'點選剛播種的種植床',''+id)
 }
 function command(op){
+ if(current==='intro'&&!s.ny.intro.done){
+  const [key,arg,extra]=op.split(':')
+  if(key==='intro')introCommand(arg,extra)
+  return
+ }
  if(op==='ny:skip'){town.command('skip');return}
  if(locked||engine.locked)return
  const [key,arg,extra,more]=op.split(':')
@@ -473,7 +510,7 @@ function command(op){
   case 'load':case 'erase':
    if(key==='load'&&!incoming)break
    s=key==='load'?incoming:fresh();syncCalendar();incoming=null;tool='hand';seed=null
-   close();engine.reset();refresh();toast('歡迎來到'+places[s.ny.here][0],'radio');break
+   close();engine.reset();engine.setPlayerLook(s.ny.intro.look);refresh();if(!s.ny.intro.done){introDraft={name:'',look:0,motive:''};opening()}else toast('歡迎來到'+places[s.ny.here][0],'radio');break
  }
 }
 function wake(){if(!quiet&&!sound.enabled)sound.setEnabled(true)}
@@ -487,6 +524,7 @@ addEventListener('keydown',e=>{
  if(e.altKey||e.ctrlKey||e.metaKey)return
  wake()
  if(e.key==='Escape'&&town.active){town.command('skip');return}
+ if(current==='intro'&&!s.ny.intro.done){if(e.key==='Escape')e.preventDefault();return}
  if(e.repeat||locked||engine.locked)return
  if((e.key==='Enter'||e.key===' ')&&e.target.closest('.route-stop')){e.preventDefault();command(e.target.closest('.route-stop').dataset.do);return}
  if(e.key==='Escape'){
@@ -516,6 +554,7 @@ if(host){
 }
 preparePortraits().catch(error=>console.warn('Portrait unavailable',error)).then(()=>{
  refresh(!!host&&recovered)
+ if(!s.ny.intro.done)opening()
  if(host)host.port.postMessage({type:'ready',recovered})
  requestAnimationFrame(()=>$('load').hidden=true)
  if(recovered)toast('已從上一份備份恢復進度','book',4600)
