@@ -35,7 +35,7 @@
   }
 
   // procedural audio: unlock on first gesture, retune about once a second
-  document.addEventListener('pointerdown', () => CS.audio.unlock(), { once: true });
+  document.addEventListener('pointerdown', () => CS.audio.unlock());
   setInterval(() => {
     const S = CS.game.state();
     if (S && !CS.radio.active && document.getElementById('screen-game').classList.contains('active')) {

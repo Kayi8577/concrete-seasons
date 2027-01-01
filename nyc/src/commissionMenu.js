@@ -2,6 +2,7 @@ import {commissions,recordFor,canOffer,decideCommission,advanceCommission,finish
 import {labels,localNames} from './atlas.js'
 import {cityDay} from './letters.js'
 import {tick} from './story.js'
+import {musicCue} from './musicScore.js'
 
 // A request can approach the player only while both characters are present.
 // Its saved outcome remains entirely in the passport.
@@ -10,6 +11,8 @@ export function makeCommissionMenu(api,btn,full,neighbors){
  const ny=()=>state().ny
  const present=id=>engine.targets.some(t=>t.activity&&t.id===id)
  const name=id=>localNames[id]||id
+ const cueFor=(e,status='accepted')=>musicCue({kind:status==='missed'?'split':status==='done'?'friend':
+  e.mode==='accompany'?'date':e.mode==='carry'?'friend':'career'})
  let lastAuto=''
  const active=()=>Object.values(commissions).find(e=>e.district===ny().here&&recordFor(ny(),e)?.status==='accepted')
  const destination=(e,r)=>e.mode==='carry'&&r.step===0||e.mode==='cover'&&r.step<3||e.mode==='accompany'&&r.step===1?e.place:
@@ -24,7 +27,7 @@ export function makeCommissionMenu(api,btn,full,neighbors){
   const next=r.status==='accepted'?destination(e,r):null
   modal('commission',e.title[0],name(e.issuer)+'　/　'+label,e.issuer,
    '<p>'+text+'</p>'+(next?full('commissionGo:'+e.district,'前往'+(labels[next]||name(next)),'gold'):'')+
-   full('people','查看街坊行程',''))
+   full('people','查看街坊行程',''),false,undefined,cueFor(e,r.status))
  }
  function offer(e){
   if(!canOffer(ny(),e,state().time)||!present(e.issuer))return
@@ -32,7 +35,7 @@ export function makeCommissionMenu(api,btn,full,neighbors){
    '<p>'+e.ask[0]+'</p><p class="sub">'+e.objective[0]+'　·　答應後有三個遊戲日可完成。</p>'+
    full('commissionAccept:'+e.district,'我可以幫忙','gold')+
    btn('commissionDecline:'+e.district,'今天實在走不開')+
-   btn('commissionLater','讓我想一下'))
+   btn('commissionLater','讓我想一下'),false,undefined,cueFor(e))
  }
  function scene(e){
   const r=recordFor(ny(),e)
@@ -47,7 +50,7 @@ export function makeCommissionMenu(api,btn,full,neighbors){
   const actions=work?'<div class="grid">'+e.work.map((item,i)=>btn('commissionWork:'+e.district+':'+i,item[0],i===r.step?'gold':'')).join('')+'</div>':
    full('commissionStep:'+e.district,arrival?'陪她走到這裡，記下路線':'收好要帶回去的東西','gold')
   modal('commission',e.title[0],labels[e.place]+'　/　'+(r.step+1)+' / '+objectiveStep(e),e.issuer,
-   '<p>'+intro+'</p>'+actions+btn('commissionLater','稍後再做'))
+   '<p>'+intro+'</p>'+actions+btn('commissionLater','稍後再做'),false,undefined,cueFor(e))
  }
  function buttons(id){
   const e=Object.values(commissions).find(item=>item.issuer===id||item.helper===id)
@@ -93,7 +96,7 @@ export function makeCommissionMenu(api,btn,full,neighbors){
    refresh();sound.play('heart')
    modal('commission',e.title[0],name(e.helper)+'　/　已答應',e.helper,
     '<p>'+name(e.helper)+'　'+(e.mode==='accompany'?'會和你一起去'+labels[e.place]+'。':'願意幫忙。把消息帶回'+name(e.issuer)+'。')+'</p>'+
-    full('commissionGo:'+district,'繼續幫忙','gold'))
+    full('commissionGo:'+district,'繼續幫忙','gold'),false,undefined,cueFor(e))
    return true
   }
   if(op==='commissionStep'||op==='commissionWork'){
@@ -134,7 +137,7 @@ export function makeCommissionMenu(api,btn,full,neighbors){
   if(!r)offer(e)
   else if(possible===e.issuer)status(e)
   else modal('commission',e.title[0],name(e.helper)+'　/　想知道你在忙什麼',e.helper,
-   '<p>聽說你在幫'+name(e.issuer)+'。可以跟我說說需要什麼嗎？</p>'+full('commissionHelper:'+e.district,'說明街坊的委託','gold'))
+   '<p>聽說你在幫'+name(e.issuer)+'。可以跟我說說需要什麼嗎？</p>'+full('commissionHelper:'+e.district,'說明街坊的委託','gold'),false,undefined,cueFor(e))
  }
  return {active,buttons,command,update,status}
 }

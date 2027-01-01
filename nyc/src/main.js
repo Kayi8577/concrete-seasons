@@ -150,9 +150,12 @@ function targetName(id){
  return people[id]?.name||({studio:'屋頂電台',rest:'休息',picnic:'野餐桌',barrel:'雨水桶'})[id]
 }
 function updateFrequency(){
- $('frequency').className=quiet?'mute':''
- $('frequency').innerHTML=icon(quiet?'mute':'sound')+'<b>FM 88.6</b>'+waves
- $('frequency').setAttribute('aria-pressed',String(!quiet))
+ const playing=!quiet&&sound.enabled
+ $('frequency').className=playing?'':'mute'
+ $('frequency').innerHTML=icon(playing?'sound':'mute')+'<b>FM 88.6</b>'+waves
+ $('frequency').setAttribute('aria-pressed',String(playing))
+ $('frequency').setAttribute('aria-label',playing?'關閉音樂與音效':'開啟音樂與音效')
+ $('frequency').title=playing?'關閉音樂與音效':'點一下開啟音樂與音效'
 }
 function hud(){
  request=goal(s)
@@ -399,7 +402,7 @@ function menu(){
  const exit=host?button('exitCity',exitLabel,'main full'):''
  const help=host?.linked?'街區錄音及季度節目會存入同一份農場存檔。每個街區首次採音可得 $15，每季首次開播可得 $30。此處僅匯出紐約進度，完整存檔可在農場選單匯出。':'遊戲會自動儲存在這個瀏覽器。搬動檔案或更換裝置前，請先匯出進度。'
  modal('menu','Concrete Seasons','紐約漫遊　/　FM 88.6','radio',exit+'<div class="grid">'+
-  button('ny:map','紐約地圖')+button('ny:passport','採訪護照')+button('help','玩法與操作')+button('audio',icon(quiet?'mute':'sound')+(quiet?'開啟音樂':'關閉音樂'))+
+  button('ny:map','紐約地圖')+button('ny:passport','採訪護照')+button('help','玩法與操作')+button('audio',icon(!quiet&&sound.enabled?'sound':'mute')+(!quiet&&sound.enabled?'關閉音樂':'開啟音樂'))+
   button('resetCam','鏡頭復位')+button('photo','拍張照片')+button('reintro',s.ny.intro.details?'角色設定與序章':'補選生日、外貌與寵物')+button('export','匯出進度')+button('import','匯入進度')+
   '</div><p class="sub">'+(storageError?'瀏覽器未能寫入進度，請匯出存檔。':help)+'</p>'+button('reset','重新開始','full'))
 }
@@ -470,7 +473,10 @@ function command(op){
   case 'discardCity':host?.port.postMessage({type:'discard'});break
   case 'retrySave':close();refresh();break
   case 'audio':
-   quiet=!quiet;sound.setEnabled(!quiet)
+   if(quiet||!sound.enabled||sound.ctx?.state!=='running'){
+    quiet=!sound.setEnabled(true)
+    if(quiet)toast('這個瀏覽器無法啟動音樂，請用 Safari 開啟。','mute')
+   }else{quiet=true;sound.setEnabled(false)}
    try{localStorage.setItem(prefsKey,quiet?'off':'on')}catch{}
    updateFrequency();if(!quiet)document.querySelector('.unmute')?.remove();if(current==='menu')menu();break
   case 'goal':{
@@ -542,7 +548,10 @@ function command(op){
    close();engine.reset();engine.setPlayerLook(s.ny.intro.appearance);engine.setCompanion(s.ny.intro.pet.kind);refresh();if(!s.ny.intro.done){introDraft=draftIntro();opening()}else toast('歡迎來到'+places[s.ny.here][0],'radio');break
  }
 }
-function wake(){if(!quiet&&!sound.enabled)sound.setEnabled(true)}
+function wake(){
+ if(quiet||sound.enabled&&sound.ctx?.state==='running')return
+ if(sound.setEnabled(true))updateFrequency()
+}
 addEventListener('pointerdown',e=>{if(!e.target.closest('[data-do=audio]'))wake()},{capture:true})
 addEventListener('click',e=>{
  const hit=e.target.closest('[data-do]')

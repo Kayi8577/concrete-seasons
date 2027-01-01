@@ -11,7 +11,7 @@
   const padOsc = [];
   let unlocked = false, chordTimer = null, plinkTimer = null;
 
-  const MASTER_LEVEL = 0.16;
+  const MASTER_LEVEL = 0.38;
 
   function ensure() {
     if (ctx) return;
@@ -19,9 +19,9 @@
     if (!AC) return;
     ctx = new AC();
     master = ctx.createGain(); master.gain.value = 0; master.connect(ctx.destination);
-    padGain = ctx.createGain(); padGain.gain.value = 0.42; padGain.connect(master);
-    ambGain = ctx.createGain(); ambGain.gain.value = 0.3; ambGain.connect(master);
-    plinkGainBus = ctx.createGain(); plinkGainBus.gain.value = 0.5; plinkGainBus.connect(master);
+    padGain = ctx.createGain(); padGain.gain.value = 0.55; padGain.connect(master);
+    ambGain = ctx.createGain(); ambGain.gain.value = 0.22; ambGain.connect(master);
+    plinkGainBus = ctx.createGain(); plinkGainBus.gain.value = 0.55; plinkGainBus.connect(master);
 
     // looped noise → river / wind / rain, shaped by a filter
     const buf = ctx.createBuffer(1, ctx.sampleRate * 2, ctx.sampleRate);
@@ -73,8 +73,8 @@
     padOsc.forEach((v, i) => {
       v.o.frequency.linearRampToValueAtTime(freqs[i], t + 2);
       v.g.gain.cancelScheduledValues(t);
-      v.g.gain.linearRampToValueAtTime(0.10 - i * 0.02, t + 3.5);
-      v.g.gain.linearRampToValueAtTime(0.05 - i * 0.01, t + 8.5);
+      v.g.gain.linearRampToValueAtTime(0.13 - i * 0.02, t + 3.5);
+      v.g.gain.linearRampToValueAtTime(0.07 - i * 0.01, t + 8.5);
     });
     chordTimer = setTimeout(scheduleChord, 9000 + Math.random() * 4000);
   }
@@ -180,11 +180,12 @@
   };
 
   AU.unlock = function () {
-    if (unlocked) return;
-    ensure();
-    if (!ctx) return;
-    ctx.resume && ctx.resume();
-    unlocked = true;
+    if (!unlocked) {
+      ensure();
+      if (!ctx) return;
+      unlocked = true;
+    }
+    if (ctx.state !== 'running') ctx.resume && ctx.resume().catch(() => {});
   };
 
   // Keep the farm preference intact while the city runs its own soundscape.
@@ -197,6 +198,7 @@
   AU.setEnabled = function (on) {
     const S = CS.game.state();
     if (S) S.settings.sound = on;
+    if (on) AU.unlock();
     if (ctx && master) {
       master.gain.linearRampToValueAtTime(on ? MASTER_LEVEL : 0, ctx.currentTime + 0.5);
     }
