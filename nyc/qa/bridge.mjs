@@ -41,8 +41,12 @@ async function finishIntro(f){
  if(!await f.locator('#card[data-dialog="intro"]').count())return
  await f.locator('[data-do="intro:next"]').click()
  await f.locator('#starterName').fill('Harper')
- await f.locator('[data-do="intro:look:1"]').click()
  await f.locator('[data-do="intro:name"]').click()
+ await f.locator('[data-do="intro:coat:1"]').click()
+ await f.locator('[data-do="intro:next"]').click()
+ await f.locator('#birthdayDay').selectOption('8')
+ await f.locator('[data-do="intro:birthday"]').click()
+ await f.locator('[data-do="intro:petNext"]').click()
  await f.locator('[data-do="intro:motive:sound"]').click()
  await f.locator('[data-do="intro:next"]').click()
  await f.locator('[data-do="intro:finish"]').click()

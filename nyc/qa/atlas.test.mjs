@@ -7,6 +7,7 @@ import {
 import {fresh,valid,tick,tend,rest,deliver,broadcast,goal} from '../src/story.js'
 import {visits} from '../src/visits.js'
 import {routeMap} from '../src/routeMap.js'
+import {birthdayDue,celebrateBirthday,careForPet,validIdentity} from '../src/identity.js'
 
 const ids=['island','manhattan','park','times','brooklyn','queens','bronx','staten','roof']
 test('empty old autosave is still a first visit; played passports keep their history',()=>{
@@ -15,6 +16,28 @@ test('empty old autosave is still a first visit; played passports keep their his
  const played=newCity();delete played.intro;played.records.push('island');played.done.push('mina')
  assert.equal(ensureIntro(played).done,true)
  assert.deepEqual(played.intro.met,['mina'])
+})
+test('player identity migrates, birthdays celebrate once per year, and pets gain one daily bond',()=>{
+ const c=newCity()
+ c.intro={done:true,name:'Alex',look:2,motive:'sound',met:[]}
+ ensureIntro(c)
+ assert.deepEqual(c.intro.appearance,{skin:2,hair:2,coat:2})
+ assert.equal(c.intro.details,false)
+ c.intro.details=true;c.intro.birthday={season:1,day:7}
+ c.intro.pet={kind:'dog',name:'Mochi',bond:0,lastCareDay:0}
+ assert.equal(birthdayDue(c,37),true)
+ assert.equal(birthdayDue(c,38),false)
+ assert.equal(celebrateBirthday(c,37,'pet'),true)
+ assert.equal(celebrateBirthday(c,37,'pet'),false)
+ assert.equal(c.intro.pet.bond,2)
+ assert.equal(careForPet(c,37),true)
+ assert.equal(careForPet(c,37),false)
+ assert.equal(careForPet(c,38),true)
+ assert.equal(birthdayDue(c,157),true)
+ assert.equal(celebrateBirthday(c,157,'neighbors'),true)
+ assert.equal(c.cash,44)
+ assert.equal(validIdentity(c.intro,{},{}),true)
+ assert.equal(checkCity(c),true)
 })
 const minutes={tram:10,ferry:25,walk:15,metro:30,subway:30,orange:40,home:10}
 const marks={tram:'tramRide',ferry:'ferryRide',orange:'orangeRide',subway:'sevenRide',metro:'metroRide'}

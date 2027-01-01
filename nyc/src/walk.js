@@ -194,6 +194,7 @@ export function walk(canvas,io){
   const dt=Math.min(.075,(now-last)/1000);last=now;elapsed+=dt
   if(v.flags.festivalPlay){requestAnimationFrame(frame);return}
   step(dt)
+  v.updateCompanion(elapsed,dt)
   if(!manual){
    let rangeX=inside?clamp(6.65-innerWidth/v.scale*.5,0,4.25):district==='island'?clamp(54.5-innerWidth/v.scale*.39,44,51.8):areas[district]?clamp(49.6-innerWidth/v.scale*.39,39,47.1):clamp(9.75-innerWidth/v.scale*.435,0,7.65)
    focus.x=clamp(pos.x,-rangeX,rangeX)
@@ -270,7 +271,7 @@ export function walk(canvas,io){
  addEventListener('keyup',e=>keys.delete(e.key.toLowerCase()))
  addEventListener('blur',()=>{keys.clear();pan=null})
  sync();requestAnimationFrame(frame)
- return {festivalSign:v.festivalSign,setPlayerLook:v.setPlayerLook,reschedule:time=>setClock?.(time),jump,enter,leave,avatar(){return center(pos,1.47)},get room(){return inside},get dragging(){return !!pan?.drag},go,stop,sync,animate,project,zoomBy,resetCam,portrait:v.portrait,
+ return {festivalSign:v.festivalSign,setPlayerLook:v.setPlayerLook,setCompanion:v.setCompanion,reschedule:time=>setClock?.(time),jump,enter,leave,avatar(){return center(pos,1.47)},get room(){return inside},get dragging(){return !!pan?.drag},go,stop,sync,animate,project,zoomBy,resetCam,portrait:v.portrait,
   flags:v.flags,travel:v.travel,targets,
   lookAt(x,z,amt=1.22){manual=true;focus={x,z};zoom=amt},
   partyFor(duration){partyEnd=elapsed+duration},

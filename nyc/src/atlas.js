@@ -1,4 +1,5 @@
 import {guests,people,resident} from './routines.js'
+import {newIdentity,upgradeIdentity,validIdentity,motives} from './identity.js'
 import {validChapters} from './chapters.js'
 import {blockNames,districtLabels,validLife} from './neighborhoods.js'
 import {tokens,validReceipts} from './errands.js'
@@ -41,16 +42,10 @@ import {album,eventOn} from './festivals.js'
 import {validPlay} from './festivalSocial.js'
 import {validTown} from './townlife.js'
 export function newCity(here='island'){
- return {here,visited:[here],done:[],records:[],filed:[],goods:[],cash:36,scenery:null,mural:0,high:0,fish:0,intro:{done:false,name:'',look:0,motive:'',met:[]}}
+ return {here,visited:[here],done:[],records:[],filed:[],goods:[],cash:36,scenery:null,mural:0,high:0,fish:0,intro:newIdentity()}
 }
-export const starterMotives=['newStart','sound','family']
-export function validIntro(i){
- return !!i&&typeof i.done==='boolean'&&typeof i.name==='string'&&i.name.length<=24&&
-  Number.isSafeInteger(i.look)&&i.look>=0&&i.look<=2&&
-  typeof i.motive==='string'&&(i.motive===''||starterMotives.includes(i.motive))&&
-  Array.isArray(i.met)&&new Set(i.met).size===i.met.length&&i.met.every(id=>Object.hasOwn(people,id)||Object.hasOwn(guests,id))&&
-  (!i.done||(i.name.trim().length>0&&i.motive!==''))
-}
+export const starterMotives=motives
+export const validIntro=i=>validIdentity(i,people,guests)
 export function ensureIntro(c){
  // Opening the old build wrote a passport before the player did anything.
  // That empty passport is still a first visit; real progress stays intact.
@@ -60,7 +55,7 @@ export function ensureIntro(c){
    c.steps?.length>0||c.stories?.length>0||c.souvenirs?.length>0||c.purchases?.length>0||c.festivalAlbum?.length>0
   c.intro={done:!!played,name:played?'旅人':'',look:0,motive:played?'newStart':'',met:c.done.filter(id=>Object.hasOwn(people,id)||Object.hasOwn(guests,id))}
  }
- return c.intro
+ return upgradeIdentity(c.intro)
 }
 export function checkCity(c){
  const list=(a,allowed)=>Array.isArray(a)&&new Set(a).size===a.length&&[...a].every(i=>allowed.includes(i))

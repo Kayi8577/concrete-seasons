@@ -78,6 +78,14 @@ h1,h2,h3,p{margin:0}
 #card .starterLooks .btn{display:flex;flex-direction:column;align-items:center;font-size:13px;min-height:94px;gap:7px}
 #card .lookSwatch{display:block;width:36px;height:36px;border-radius:50%;border:3px solid #fdf4df;box-shadow:0 1px 6px #5033235c;background:#ffb828}
 #card .look1{background:#48a7a1}#card .look2{background:#bd668d}
+#card .identityGroup{margin:13px 0}
+#card .identityGroup>b{display:block;margin-bottom:7px;color:#295b50}
+#card .identityGroup .starterLooks .btn{min-height:68px;padding:7px}
+#card .identitySwatch{display:block;width:30px;height:30px;border-radius:50%;border:3px solid #fff7e7;box-shadow:0 2px 5px #49332a44}
+#card .skin0{background:#efd0a6}#card .skin1{background:#c98b58}#card .skin2{background:#754c38}
+#card .hair0{background:#86513d}#card .hair1{background:#28282c}#card .hair2{background:#d7b777}
+#card .coat0{background:#efba49}#card .coat1{background:#4f9a98}#card .coat2{background:#b96587}
+#tr .petButton{font-size:25px}
 #card .starterMotive{text-align:left;display:block;width:100%}
 #card .starterMotive small{display:block;font-size:12px;font-weight:500;margin-top:3px}
 .exit svg{width:18px}

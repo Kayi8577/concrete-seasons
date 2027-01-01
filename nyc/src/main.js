@@ -10,6 +10,7 @@ import {adoptResidents} from './lives.js'
 import {syncFarmDay} from './visits.js'
 import {storeKey,loadCity,writeCity} from './cityStorage.js'
 import {dayName,cityDay} from './letters.js'
+import {seasons as birthdaySeasons,petKinds,defaultAppearance,birthdayDue,celebrateBirthday,careForPet} from './identity.js'
 import {citySeason,ensureCity,ensureIntro,labels,sounds,places,localNames} from './atlas.js'
 const art=id=>nyArt(id)||oldArt(id)
 import {RadioAudio} from './audio.js'
@@ -91,36 +92,46 @@ const engine=walk($('world'),{
   el.style.transform='translate('+Math.max(6,Math.min(innerWidth-el.offsetWidth-8,x+12))+'px,'+Math.max(6,y-49)+'px)'
  }
 })
-engine.setPlayerLook(s.ny.intro.look)
-let introDraft={name:s.ny.intro.name,look:s.ny.intro.look,motive:s.ny.intro.motive},introStep=0,introReplay=false
+engine.setPlayerLook(s.ny.intro.appearance)
+engine.setCompanion(s.ny.intro.pet.kind)
+const draftIntro=()=>structuredClone(s.ny.intro)
+let introDraft=draftIntro(),introStep=0,introReplay=false
 const escapeText=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 function opening(step=0){
  if(s.ny.intro.done&&!introReplay)return
  introStep=step
- const artKey=step===3?'mina':'tram'
- const title=['你的紐約，從這班車開始','先認識你自己','為什麼來到這裡？','第一天，慢慢來'][step]
- const caption='CONCRETE SEASONS　/　序章 '+(step+1)+' / 4'
+ const artKey=step===6?'mina':'tram'
+ const title=['你的紐約，從這班車開始','先認識你自己','穿出自己的樣子','你的生日','帶誰一起探索？','為什麼來到這裡？','第一天，慢慢來'][step]
+ const caption='CONCRETE SEASONS　/　序章 '+(step+1)+' / 7'
  let content=''
- if(step===0)content='<p>纜車離開曼哈頓，東河在腳下展開。你帶著一只行李箱，來到羅斯福島。'+(introReplay?'重看抵達的那天，也可以換個名字與外觀。':'街坊還不認識你；今天從一個名字開始。')+'</p>'+button('intro:next','抵達羅斯福島　▸','full main')+(introReplay?button('intro:cancel','返回遊戲','full'):'')
- if(step===1)content='<p>街坊要怎麼稱呼你？名字會留在這份存檔裡。</p><label class="starterLabel" for="starterName">你的名字</label><input id="starterName" class="starterName" maxlength="16" autocomplete="nickname" value="'+escapeText(introDraft.name)+'" placeholder="例如：小夏">'+
-  '<p class="sub">挑一套出門的樣子。可以看著後面的角色試穿。</p><div class="starterLooks">'+['暖黃色外套','藍綠色外套','莓粉色外套'].map((name,i)=>button('intro:look:'+i,'<i class="lookSwatch look'+i+'"></i>'+name,i===introDraft.look?'chosen':'' )).join('')+'</div>'+row(button('intro:back','返回'),button('intro:name','下一步　▸','main'))
- if(step===2)content='<p>每個人在這座城都有自己的理由。你想從哪個心情開始？</p><div class="responses">'+[
+ if(step===0)content='<p>纜車離開曼哈頓，東河在腳下展開。你帶著一只行李箱，來到羅斯福島。'+(introReplay?'你的生日、外貌和旅伴都可以在這裡調整，原本的進度會保留。':'街坊還不認識你；從你自己的選擇開始。')+'</p>'+button('intro:next','抵達羅斯福島　▸','full main')+(introReplay?button('intro:cancel','返回遊戲','full'):'')
+ if(step===1)content='<p>街坊要怎麼稱呼你？名字會留在這份存檔裡。</p><label class="starterLabel" for="starterName">你的名字</label><input id="starterName" class="starterName" maxlength="16" autocomplete="nickname" value="'+escapeText(introDraft.name)+'" placeholder="例如：小夏">'+row(button('intro:back','返回'),button('intro:name','下一步　▸','main'))
+ if(step===2)content='<p>膚色、髮色和外套可各自選擇。角色會在街上即時換裝。</p>'+
+  [['skin','膚色',['暖白','蜜糖','深棕']],['hair','髮色',['栗棕','烏黑','亞麻']],['coat','外套',['暖黃','湖藍','莓粉']]].map(([part,label,options])=>'<div class="identityGroup"><b>'+label+'</b><div class="starterLooks">'+options.map((name,i)=>button('intro:'+part+':'+i,'<i class="identitySwatch '+part+i+'"></i>'+name,introDraft.appearance[part]===i?'chosen':'' )).join('')+'</div></div>').join('')+row(button('intro:back','返回'),button('intro:next','下一步　▸','main'))
+ if(step===3)content='<p>在生日那天，街坊會記得你，寵物也能陪你慶祝。</p><div class="identityGroup"><b>季節</b><div class="starterLooks">'+birthdaySeasons.map((name,i)=>button('intro:season:'+i,name,introDraft.birthday.season===i?'chosen':'' )).join('')+'</div></div><label class="starterLabel" for="birthdayDay">日期　1–30 日</label><select id="birthdayDay" class="starterName">'+Array.from({length:30},(_,i)=>'<option value="'+(i+1)+'" '+(introDraft.birthday.day===i+1?'selected':'')+'>'+(i+1)+' 日</option>').join('')+'</select>'+row(button('intro:back','返回'),button('intro:birthday','下一步　▸','main'))
+ if(step===4)content='<p>可以帶貓或狗一起走遍紐約；也可以獨自出發。之後仍能在角色設定裡更改。</p><div class="starterLooks">'+['暫時不養','貓','狗'].map((name,i)=>button('intro:pet:'+petKinds[i],name,introDraft.pet.kind===petKinds[i]?'chosen':'' )).join('')+'</div>'+(introDraft.pet.kind!=='none'?'<label class="starterLabel" for="petName">牠的名字</label><input id="petName" class="starterName" maxlength="16" value="'+escapeText(introDraft.pet.name)+'" placeholder="例如：豆豆">':'')+row(button('intro:back','返回'),button('intro:petNext','下一步　▸','main'))
+ if(step===5)content='<p>每個人在這座城都有自己的理由。你想從哪個心情開始？</p><div class="responses">'+[
   ['newStart','重新開始','搬來這裡，試著在城市裡安一個家。'],
   ['sound','收集城市的聲音','沿著纜車、渡輪和地鐵，替電台找故事。'],
   ['family','靠近想念的人','想和遠方的人重新聯繫，也認識新朋友。']
  ].map(([id,label,desc])=>button('intro:motive:'+id,'<b>'+label+'</b><small>'+desc+'</small>','starterMotive '+(introDraft.motive===id?'chosen':''))).join('')+'</div>'+row(button('intro:back','返回'),button('intro:next','繼續　▸','main'))
- if(step===3)content='<p>車門打開了。街上的人各有自己的工作和去處；第一次見面，他們會先向你介紹自己。你可以慢慢探索、聊天，從自己的選擇開始留下故事。</p><p class="sub">'+escapeText(introDraft.name||'旅人')+'　·　'+({newStart:'重新開始',sound:'收集城市的聲音',family:'靠近想念的人'}[introDraft.motive]||'重新開始')+'</p>'+row(button('intro:back','返回'),button('intro:finish','開始第一天　▸','main'))
+ if(step===6)content='<p>車門打開了。第一次見面，街坊會先向你介紹自己；你可以慢慢探索、聊天。</p><p class="sub">'+escapeText(introDraft.name||'旅人')+'　·　'+birthdaySeasons[introDraft.birthday.season]+introDraft.birthday.day+' 日生日　·　'+(introDraft.pet.kind==='none'?'獨自出發':escapeText(introDraft.pet.name)+'同行')+'</p>'+row(button('intro:back','返回'),button('intro:finish',introReplay?'儲存角色設定':'開始第一天　▸','main'))
  modal('intro',title,caption,artKey,content,true)
 }
 function introCommand(arg,extra){
- if(arg==='cancel'&&introReplay){introReplay=false;engine.setPlayerLook(s.ny.intro.look);close();return}
- if(arg==='look'&&introStep===1){introDraft.name=$('starterName')?.value.slice(0,16)||'';introDraft.look=Number(extra);engine.setPlayerLook(introDraft.look);opening(1);return}
+ if(arg==='cancel'&&introReplay){introReplay=false;engine.setPlayerLook(s.ny.intro.appearance);engine.setCompanion(s.ny.intro.pet.kind);close();return}
  if(arg==='name'&&introStep===1){const name=$('starterName')?.value.trim().replace(/\s+/g,' ').slice(0,16);if(!name){$('starterName')?.focus();return}introDraft.name=name;opening(2);return}
- if(arg==='motive'&&introStep===2){introDraft.motive=extra;opening(2);return}
+ if(['skin','hair','coat'].includes(arg)&&introStep===2&&[0,1,2].includes(Number(extra))){introDraft.appearance[arg]=Number(extra);introDraft.look=introDraft.appearance.coat;engine.setPlayerLook(introDraft.appearance);opening(2);return}
+ if(arg==='look'&&introStep===2&&[0,1,2].includes(Number(extra))){introDraft.look=Number(extra);introDraft.appearance=defaultAppearance(introDraft.look);engine.setPlayerLook(introDraft.appearance);opening(2);return}
+ if(arg==='season'&&introStep===3&&[0,1,2,3].includes(Number(extra))){introDraft.birthday.season=Number(extra);introDraft.birthdayYears=[];opening(3);return}
+ if(arg==='birthday'&&introStep===3){introDraft.birthday.day=Number($('birthdayDay')?.value);introDraft.birthdayYears=[];opening(4);return}
+ if(arg==='pet'&&introStep===4&&petKinds.includes(extra)){introDraft.pet={kind:extra,name:extra==='none'?'':introDraft.pet.kind===extra?introDraft.pet.name:'',bond:introDraft.pet.kind===extra?introDraft.pet.bond:0,lastCareDay:introDraft.pet.kind===extra?introDraft.pet.lastCareDay:0};engine.setCompanion(extra);opening(4);return}
+ if(arg==='petNext'&&introStep===4){if(introDraft.pet.kind!=='none'){const name=$('petName')?.value.trim().replace(/\s+/g,' ').slice(0,16);if(!name){$('petName')?.focus();return}introDraft.pet.name=name}opening(5);return}
+ if(arg==='motive'&&introStep===5){introDraft.motive=extra;opening(5);return}
  if(arg==='back'){opening(Math.max(0,introStep-1));return}
- if(arg==='next'&&introStep===2&&!introDraft.motive)return
- if(arg==='next'){opening(Math.min(3,introStep+1));return}
- if(arg==='finish'&&introStep===3){s.ny.intro={...introDraft,done:true,met:s.ny.intro.met};introReplay=false;close();refresh();toast('歡迎來到羅斯福島，'+escapeText(introDraft.name),'tram',3800)}
+ if(arg==='next'&&introStep===5&&!introDraft.motive)return
+ if(arg==='next'){opening(Math.min(6,introStep+1));return}
+ if(arg==='finish'&&introStep===6){s.ny.intro={...introDraft,details:true,done:true,met:s.ny.intro.met};introReplay=false;close();refresh();toast('歡迎來到羅斯福島，'+escapeText(introDraft.name),'tram',3800)}
 }
 const town=makeTown({state:()=>s,engine,modal,sound,button,icon,face,close,refresh,toast,row,art,busy,lock:v=>locked=v,
  playSample:id=>{streetSound(sound,id);playMelody(sounds[id],null,citySeason(s))}})
@@ -150,7 +161,7 @@ function hud(){
  $('pin').innerHTML=art(request.icon)
  $('pin').setAttribute('aria-label',request.label)
  const back=host?'<button class="round cityBack" data-do="exitCity" aria-label="'+exitLabel+'" title="'+exitLabel+'"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8 4 16l8 8M5 16h21M21 6h7v20h-7"/></svg><span>Back</span></button>':''
- $('tr').innerHTML=back+tag('photo','camera','拍照')+(town.away()?tag('ny:passport','passport','紐約採訪護照'):tag('journal','book','四季手帳'))+tag('menu','menu','選單')
+ $('tr').innerHTML=back+tag('photo','camera','拍照')+(s.ny.intro.pet.kind!=='none'?'<button class="round petButton" data-do="companion" aria-label="照顧寵物" title="照顧寵物">'+(s.ny.intro.pet.kind==='cat'?'🐈':'🐕')+'</button>':'')+(town.away()?tag('ny:passport','passport','紐約採訪護照'):tag('journal','book','四季手帳'))+tag('menu','menu','選單')
  $('rest').innerHTML=icon('moon')+(town.away()?'時光':'休息')
  updateFrequency()
  town.renderHUD()
@@ -178,6 +189,16 @@ function refresh(save=true){
  sound.scene({season:citySeason(s),period:s.time<720?0:s.time<1040?1:2,rain:s.rain&&s.season!==3,voices:s.tracks.length})
  sound.setCue(current?modalMusic:streetMusic())
  if(save)saveCity()
+ if(!current&&birthdayDue(s.ny,cityDay(s.ny)))setTimeout(()=>{if(!current&&birthdayDue(s.ny,cityDay(s.ny)))birthdayPanel()},60)
+}
+function birthdayPanel(){
+ const pet=s.ny.intro.pet
+ modal('birthday','今天是你的生日','紐約日曆　/　'+birthdaySeasons[s.ny.intro.birthday.season]+s.ny.intro.birthday.day+' 日','gift','<p>這座城記得你的生日。街坊準備了一張卡片；'+(pet.kind==='none'?'你也可以出門走走，替自己慶祝。':escapeText(pet.name)+'在門口等你一起散步。')+'</p>'+button('birthday:neighbors','收下街坊的卡片　·　+$8','full main')+(pet.kind!=='none'?button('birthday:pet','和'+escapeText(pet.name)+'過生日　·　羈絆 +2','full'):''))
+}
+function companionPanel(){
+ const pet=s.ny.intro.pet
+ if(pet.kind==='none')return
+ modal('companion',escapeText(pet.name),'一起探索紐約　/　羈絆 '+pet.bond,'cat','<p>'+escapeText(pet.name)+'會跟著你走遍街區，也會在你生日那天陪你慶祝。</p>'+button('carePet','陪牠玩一會兒　·　羈絆 +1','full main',pet.lastCareDay===cityDay(s.ny))+button('reintro','調整角色與寵物','full'))
 }
 function streetMusic(){
  if(!town.away())return null
@@ -376,7 +397,7 @@ function menu(){
  const help=host?.linked?'街區錄音及季度節目會存入同一份農場存檔。每個街區首次採音可得 $15，每季首次開播可得 $30。此處僅匯出紐約進度，完整存檔可在農場選單匯出。':'遊戲會自動儲存在這個瀏覽器。搬動檔案或更換裝置前，請先匯出進度。'
  modal('menu','Concrete Seasons','紐約漫遊　/　FM 88.6','radio',exit+'<div class="grid">'+
   button('ny:map','紐約地圖')+button('ny:passport','採訪護照')+button('help','玩法與操作')+button('audio',icon(quiet?'mute':'sound')+(quiet?'開啟音樂':'關閉音樂'))+
-  button('resetCam','鏡頭復位')+button('photo','拍張照片')+button('reintro','角色設定與序章')+button('export','匯出進度')+button('import','匯入進度')+
+  button('resetCam','鏡頭復位')+button('photo','拍張照片')+button('reintro',s.ny.intro.details?'角色設定與序章':'補選生日、外貌與寵物')+button('export','匯出進度')+button('import','匯入進度')+
   '</div><p class="sub">'+(storageError?'瀏覽器未能寫入進度，請匯出存檔。':help)+'</p>'+button('reset','重新開始','full'))
 }
 function guidance(){
@@ -465,7 +486,10 @@ function command(op){
   case 'bag':inventory();break
   case 'journal':journal();break
   case 'menu':menu();break
-  case 'reintro':introReplay=true;introDraft={name:s.ny.intro.name,look:s.ny.intro.look,motive:s.ny.intro.motive};opening();break
+  case 'reintro':introReplay=true;introDraft=draftIntro();opening();break
+  case 'companion':companionPanel();break
+  case 'carePet':if(careForPet(s.ny,cityDay(s.ny))){sfx('cat');refresh();companionPanel()}break
+  case 'birthday':if(celebrateBirthday(s.ny,cityDay(s.ny),arg)){close();refresh();toast('生日快樂，'+escapeText(s.ny.intro.name),'gift',3800)}break
   case 'help':guidance();break
   case 'close':close();break
   case 'rest':town.away()?town.localTime():restPanel();break
@@ -512,7 +536,7 @@ function command(op){
   case 'load':case 'erase':
    if(key==='load'&&!incoming)break
    s=key==='load'?incoming:fresh();syncCalendar();incoming=null;tool='hand';seed=null;introReplay=false
-   close();engine.reset();engine.setPlayerLook(s.ny.intro.look);refresh();if(!s.ny.intro.done){introDraft={name:s.ny.intro.name,look:s.ny.intro.look,motive:s.ny.intro.motive};opening()}else toast('歡迎來到'+places[s.ny.here][0],'radio');break
+   close();engine.reset();engine.setPlayerLook(s.ny.intro.appearance);engine.setCompanion(s.ny.intro.pet.kind);refresh();if(!s.ny.intro.done){introDraft=draftIntro();opening()}else toast('歡迎來到'+places[s.ny.here][0],'radio');break
  }
 }
 function wake(){if(!quiet&&!sound.enabled)sound.setEnabled(true)}
@@ -557,6 +581,7 @@ if(host){
 preparePortraits().catch(error=>console.warn('Portrait unavailable',error)).then(()=>{
  refresh(!!host&&recovered)
  if(!s.ny.intro.done)opening()
+ else if(!s.ny.intro.details){introReplay=true;introDraft=draftIntro();opening()}
  if(host)host.port.postMessage({type:'ready',recovered})
  requestAnimationFrame(()=>$('load').hidden=true)
  if(recovered)toast('已從上一份備份恢復進度','book',4600)

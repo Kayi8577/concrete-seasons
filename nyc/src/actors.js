@@ -125,6 +125,11 @@ const playerLooks=[
  {...palette.player,skin:0x995c42,blush:0xbb735d,hair:0x211a29,streak:0x4b3453,coat:0x48a7a1,trim:0xa8dfce,bib:0x245476,trousers:0x393d5d,shoes:0x342537},
  {...palette.player,skin:0xf6d1ac,blush:0xe69582,hair:0x462931,streak:0x9d6268,coat:0xbd668d,trim:0xf5bfcb,bib:0x8e4364,trousers:0x4e3553,shoes:0x573a43}
 ]
+export function playerPalette(appearance){
+ const skin=playerLooks[appearance.skin],hair=playerLooks[appearance.hair],coat=playerLooks[appearance.coat]
+ return {...palette.player,skin:skin.skin,blush:skin.blush,hair:hair.hair,streak:hair.streak,
+  coat:coat.coat,trim:coat.trim,bib:coat.bib,trousers:coat.trousers,shoes:coat.shoes}
+}
 
 function strawHat(b) {
   const wave=(a,r)=>r*r*(.038*sin(3*a+.3) + .037*cos(2*a))
@@ -630,9 +635,10 @@ function resident(kind,mood,portrait) {
   return {root,update,poseForPortrait}
 }
 
-function tabby() {
+function tabby(companion=false) {
   const root=new T.Group(), body=joint(root,0,.328), head=joint(body,0,.207,.239)
-  const ginger=0xf88225, stripe=0xb74313, peach=0xff997c, cheek=0xfff1cd
+  const ginger=companion?0x929caf:0xf88225, stripe=companion?0x56657c:0xb74313,
+   peach=companion?0xdfa8aa:0xff997c, cheek=companion?0xfff2e6:0xfff1cd
   const torso=assembly(body)
   torso.dot(ginger,0,.01,-.031,.227,.214,.361,0,0,0,18)
   torso.dot(cheek,0,-.037,.132,.205,.209,.197,0,0,0,16)
@@ -713,14 +719,66 @@ function tabby() {
   return {root,update}
 }
 
+function dog(){
+ const root=new T.Group(),body=joint(root,0,.39),head=joint(body,0,.225,.275)
+ const tan=0xc9976a,cream=0xffead0,brown=0x6c4a3d,ear=0x885a49,collar=0x427f81
+ const torso=assembly(body)
+ torso.dot(tan,0,0,-.04,.248,.254,.405,0,0,0,18)
+ torso.dot(cream,0,-.065,.217,.17,.18,.2,0,0,0,14)
+ torso.ring(collar,.022,.205,.19,.11,0,.22)
+ torso.dot(brass,0,-.015,.415,.048)
+ torso.finish()
+ const face=assembly(head),eyes=joint(head,0,.025,.022),eye=assembly(eyes)
+ face.dot(tan,0,0,0,.294,.273,.285,0,0,0,18)
+ face.dot(cream,0,-.117,.198,.234,.15,.19,0,0,0,16)
+ face.dot(brown,0,-.081,.365,.073,.052,.056,0,0,0,12)
+ face.dot(0xb16f6d,0,-.138,.391,.038,.026,.018,0,0,0,10)
+ for(const side of SIDES){
+  face.dot(ear,.27*side,.04,-.035,.106,.205,.102,.22*side,0,0,14)
+  face.dot(cream,.115*side,-.132,.264,.074,.076,.06,0,0,0,10)
+  eye.dot(ink,.123*side,.039,.255,.036,.045,.019,0,0,0,12)
+  eye.dot(glint,.119*side,.053,.276,.011)
+ }
+ face.finish();eye.finish()
+ const legs=[]
+ for(const z of SIDES)for(const x of SIDES){
+  const leg=joint(body,.17*x,-.105,.25*z-.06),part=assembly(leg)
+  part.dot(z>0?cream:tan,0,-.112,0,.087,.188,.1,0,0,0,12)
+  part.dot(cream,0,-.247,.042,.094,.065,.134,0,0,0,12)
+  part.finish();legs.push(leg)
+ }
+ const tail=joint(body,0,.087,-.418),brush=assembly(tail)
+ brush.dot(tan,0,.142,-.046,.083,.22,.095,-.24,0,0,12)
+ brush.dot(cream,0,.315,-.083,.068,.078,.07,0,0,0,10)
+ brush.finish()
+ function update(time=0,speed=0,action=null,progress=0){
+  const step=sin(14*time)*clamp(speed),joy=action==='dance'||action==='pet'?envelope(clamp(progress)):0
+  body.position.y=.39+.024*Math.abs(step)+.006*sin(2.7*time)+joy*.06
+  body.rotation.z=step*.035+joy*.08
+  head.rotation.x=-.11+.045*cos(time*2.2)-joy*.12
+  eyes.scale.y=blink(time+.4)
+  legs.forEach((leg,i)=>{leg.rotation.x=(i===1||i===2?-1:1)*step*.67})
+  tail.rotation.x=-.33+joy*.25
+  tail.rotation.z=.24*sin(time*5)*(joy > 0 ? .7 : .25)
+ }
+ update()
+ return {root,update}
+}
+
 export function makeActor(kind='player',{mood='calm',portrait=false}={}) {
+  if(/^player\d\d$/.test(kind)&&Number(kind.slice(-2))<27){
+    const previous=palette.player,index=Number(kind.slice(-2))
+    palette.player=playerPalette({skin:Math.floor(index/9),hair:Math.floor(index/3)%3,coat:index%3})
+    try{const actor=resident('player',mood,portrait);actor.root.name=kind;return actor}
+    finally{palette.player=previous}
+  }
   if(/^player[012]$/.test(kind)){
     const previous=palette.player
     palette.player=playerLooks[Number(kind.at(-1))]
     try{const actor=resident('player',mood,portrait);actor.root.name=kind;return actor}
     finally{palette.player=previous}
   }
-  const actor=kind==='cat'?tabby():resident(kind,mood,portrait)
+  const actor=kind==='dog'?dog():kind==='cat'||kind==='companioncat'?tabby(kind==='companioncat'):resident(kind,mood,portrait)
   actor.root.name=kind
   return actor
 }

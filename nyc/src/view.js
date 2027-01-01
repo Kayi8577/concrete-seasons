@@ -19,6 +19,7 @@ import {PI,TAU,group,blob,clamp,rand,disposeGroup} from './kit.js'
 import {makeCity} from './city.js'
 import {makeRoof} from './roof.js'
 import {makeActor} from './actors.js'
+import {appearanceIndex,validAppearance} from './identity.js'
 import {makeCrops,beds} from './crops.js'
 import {weather} from './weather.js'
 export function view(canvas){
@@ -39,9 +40,12 @@ export function view(canvas){
  const npcs={},player=makeActor('player')
  scene.add(player.root);player.root.position.set(-.88,0,.86)
  let playerLook=0
- function setPlayerLook(look){
-  if(!Number.isInteger(look)||look<0||look>2||look===playerLook)return
-  const sample=makeActor('player'+look)
+ function setPlayerLook(appearance){
+  if(typeof appearance==='number')appearance={skin:appearance,hair:appearance,coat:appearance}
+  if(!validAppearance(appearance))return
+  const look=appearanceIndex(appearance)
+  if(look===playerLook)return
+  const sample=makeActor('player'+String(look).padStart(2,'0'))
   const current=[],replacement=[]
   player.root.traverse(node=>{if(node.isMesh)current.push(node)})
   sample.root.traverse(node=>{if(node.isMesh)replacement.push(node)})
@@ -53,6 +57,32 @@ export function view(canvas){
   })
   sample.root.traverse(node=>{if(node.isMesh)node.geometry.dispose()})
   playerLook=look
+ }
+ let companion=null,companionKind='none'
+ function setCompanion(kind){
+  if(!['none','cat','dog'].includes(kind)||kind===companionKind)return
+  if(companion){
+   companion.root.traverse(node=>{if(node.isMesh)node.geometry.dispose()})
+   companion.root.removeFromParent();companion.shade.removeFromParent();companion.shade.material.dispose()
+  }
+  companionKind=kind;companion=null
+  if(kind==='none')return
+  companion=makeActor(kind==='cat'?'companioncat':'dog')
+  companion.root.position.copy(player.root.position).add(new T.Vector3(-.6,0,-.72))
+  companion.shade=blob(scene,companion.root.position.x,companion.root.position.z,1.05,.7,.38,.045)
+  scene.add(companion.root)
+ }
+ function updateCompanion(time,dt){
+  if(!companion)return
+  const yaw=player.root.rotation.y,behind=new T.Vector3(-Math.sin(yaw)*.9-.43,0,-Math.cos(yaw)*.9-.28)
+  const target=player.root.position.clone().add(behind)
+  target.y=player.root.position.y
+  const delta=target.clone().sub(companion.root.position),distance=delta.length()
+  if(distance>3.2)companion.root.position.copy(target)
+  else companion.root.position.addScaledVector(delta,Math.min(1,dt*3.2))
+  if(distance>.06)companion.root.rotation.y=Math.atan2(delta.x,delta.z)
+  companion.update(time,Math.min(1,distance*2.2))
+  companion.shade.position.set(companion.root.position.x,player.root.position.y+.045,companion.root.position.z)
  }
  const shade=blob(scene,0,0,1.65,1.25,.47,.045)
  for(let [id,x,z,a,w] of [['mina',-3.27,-.11,1,1.29],['jun',-4.77,3.34,.47,1.19],['theo',-.89,-3.25,.54,1.33],['cat',-2,2.01,.69,1]]){
@@ -230,5 +260,5 @@ export function view(canvas){
   renderer.render(scene,camera)
  }
  const portrait=portraitStudio(renderer)
- return {locate,syncFestival,festivalSign,placePerson,hidePerson,travel,flags,scene,camera,renderer,cam,render,portrait,player,setPlayerLook,npcs,crops,screen,ground,get scale(){return height/span}}
+ return {locate,syncFestival,festivalSign,placePerson,hidePerson,travel,flags,scene,camera,renderer,cam,render,portrait,player,setPlayerLook,setCompanion,updateCompanion,npcs,crops,screen,ground,get scale(){return height/span}}
 }
